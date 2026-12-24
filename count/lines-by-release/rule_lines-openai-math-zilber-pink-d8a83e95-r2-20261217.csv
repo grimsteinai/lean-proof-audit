@@ -1,0 +1,44 @@
+path,line,names,kinds,text
+lean/OAI/AlgebraicGeometry/ZilberPink/Availability/LowEnergy.lean,129,integral_undef,A,· rw [integral_undef ig]
+lean/OAI/AlgebraicGeometry/ZilberPink/Boundary/Opposite.lean,105,zero_div,B,"lemma opp_zero : S.opp k 0 = 1 := by rw [opp,zero_div,op_zero,map_one]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Coefficients/LegendreResidues.lean,82,zero_div,B,"simp only [zero_mul, zero_div, add_zero]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Coefficients/RamificationAtInfinity.lean,90,inv_zero,A,"exact fun h => nz _ (e.trans (by rw [show x (q z) = 0 from h, _root_.inv_zero]))⟩"
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/CurveDetection/AtInfinity.lean,56,zero_div,B,"fun i h e => h (by rw [e,zero_div])"
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/CurveDetection/AtInfinity.lean,64,zero_div,B,rw [zero_div] at g
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/CurveDetection/CoefficientsLineDivisor.lean,81,div_eq_zero_iff,B,"div_eq_zero_iff,mul_eq_zero,or_iff_right this,or_iff_left hz]"
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/CurveDetection/RationalGerm.lean,51,zero_div,B,"have w : A.ev A.x p ≠ 0 := fun hp => h0 (by rw [(A.self h).2,hp,zero_div])"
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/CurveDetection/RationalGerm.lean,60,zero_div,B,"exact ⟨fun e => ny (by rw [hy.2,e,zero_div]), by rw [hy.2,inv_div]⟩"
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/LineCohomology/ParabolicPairingIntegrationByParts.lean,151,integral_undef,A,"· rw [flux, integral_undef hi, abs_zero]"
+lean/OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/LineCohomology/ParabolicPairingPrimitiveKernel.lean,46,inv_eq_zero,B,"rw [isLittleO_iff_tendsto (by intro x hx; rw [inv_eq_zero, sub_eq_zero] at hx; simp [hx])]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Grid/Scale/Walk.lean,152,zero_div,B,"rw [steps,Nat.cast_zero,zero_div]"
+lean/OAI/AlgebraicGeometry/ZilberPink/HodgeMetric/FixedBase.lean,71,zero_div,B,"rw [show ∑ i, ((V.w : ℝ) - h i) = 0 by exact_mod_cast l.sum, zero_div,Real.rpow_zero]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Jacobi/Arc/LaurentTransfer.lean,59,div_zero,A,"have ne : MvPolynomial.aeval a q ≠ 0 := fun n => z (by rw [eq,n,div_zero])"
+lean/OAI/AlgebraicGeometry/ZilberPink/Jacobi/Arc/LeadingTerm.lean,48,zero_div,B,"exact fun e => h (by rw [e,zero_div])"
+lean/OAI/AlgebraicGeometry/ZilberPink/Jacobi/Arc/LeadingTerm.lean,64,zero_div,B,"exact h.mono fun z e => show f z / g z = 0 by rw [e,Pi.zero_apply,zero_div]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Jacobi/Arc/LeadingTerm.lean,67,div_zero,A,"exact h.mono fun z e => show f z / g z = 0 by rw [e,Pi.zero_apply,div_zero]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Jacobi/Coinvariant/Rates.lean,128,zero_div,B,"zero := by rw [zero_div,d.opp_zero,map_one]; exact map_one boat"
+lean/OAI/AlgebraicGeometry/ZilberPink/Listing/Refine.lean,68,sub_eq_zero_of_le,B,exact Nat.sub_eq_zero_of_le (dimZ_mono (hs.minimal h subset_rfl))
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Algebra.lean,295,inv_zero,A,inv_zero : (0 : ★ K)⁻¹ = 0
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Algebra.lean,313,inv_zero,A,inv_zero := HasField.inv_zero
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Algebra.lean,326,inv_zero,A,inv_zero := ?_ }
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Algebra.lean,338,inv_zero,A,· transfer; exact DivisionRing.inv_zero
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Cost.lean,132,sqrt_eq_zero_of_nonpos,B,· rw [sqrt_eq_zero_of_nonpos h]; exact .zero hu
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Exponential.lean,119,zero_rpow,B,"rw [← h, zero_rpow hy0.ne']; exact Tiny.zero"
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Exponential.lean,138,sqrt_eq_zero_of_nonpos,B,· simp [sqrt_eq_zero_of_nonpos h]
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Exponential.lean,144,sqrt_eq_zero_of_nonpos,B,"· rw [sqrt_eq_zero_of_nonpos h, st_zero,"
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Exponential.lean,145,sqrt_eq_zero_of_nonpos,B,Real.sqrt_eq_zero_of_nonpos (by simpa using hx.st_mono .zero h)]
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Main.lean,23,log_zero,A,exp_zero exp_le_exp exp_lt_exp log_exp log_zero log_one
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,44,log_zero,A,log_zero : sLog 0 = 0
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,46,log_neg_eq_log,A,"log_neg_eq_log : ∀ x, sLog (-x) = sLog x"
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,55,zero_rpow,B,"zero_rpow : ∀ {x : ★ ℝ}, x ≠ 0 → (0 : ★ ℝ) ^ x = 0"
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,77,sqrt_eq_zero_of_nonpos,B,"sqrt_eq_zero_of_nonpos : ∀ {x}, x ≤ 0 → sSqrt x = 0"
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,93,log_zero,A,log_zero := by transfer; exact Real.log_zero
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,95,log_neg_eq_log,A,log_neg_eq_log := by transfer; exact Real.log_neg_eq_log
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,104,zero_rpow,B,zero_rpow := by transfer; exact Real.zero_rpow
+lean/OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Real.lean,126,sqrt_eq_zero_of_nonpos,B,sqrt_eq_zero_of_nonpos := by transfer; exact Real.sqrt_eq_zero_of_nonpos
+lean/OAI/AlgebraicGeometry/ZilberPink/Pink/FiltrationLimits.lean,111,zero_zpow,B,simpa [_root_.zero_zpow _ (show d + -c.cut i ≠ 0 by omega)] using
+lean/OAI/AlgebraicGeometry/ZilberPink/PurePeriod/ProjectiveHeightEval.lean,109,log_zero,A,"· simp only [n,norm_zero,log_zero,abs_zero]; positivity"
+lean/OAI/AlgebraicGeometry/ZilberPink/PurePeriod/ProjectiveModel.lean,126,zero_div,B,"zero_mem' := fun _ _ _ => by simp only [Pi.zero_apply, zero_div]; exact regAt_const"
+lean/OAI/AlgebraicGeometry/ZilberPink/Transport/Exterior/MatrixEvaluation.lean,120,zero_div,B,"simp only [Console.operand, Gen.push, neg_zero, zero_div, exp_zero, Complex.ofReal_one,"
+lean/OAI/AlgebraicGeometry/ZilberPink/Transport/Height/Descent.lean,106,zero_zpow,B,"simp [term,mon,h,zero_zpow _ hz]"
+lean/OAI/AlgebraicGeometry/ZilberPink/Transport/Height/Descent.lean,107,zero_zpow,B,"· simp [term,mon,zero_zpow _ h]"

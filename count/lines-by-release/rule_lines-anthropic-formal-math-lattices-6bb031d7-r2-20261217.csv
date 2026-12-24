@@ -1,0 +1,90 @@
+path,line,names,kinds,text
+lattices/proof/QL/Algebra/RootsOfUnity.lean,28,zero_div,B,"· rw [geom_sum_eq ((h.zpow_eq_one_iff_dvd b).not.2 dvd), ← swap, h.pow_eq_one, one_zpow, sub_self, zero_div]"
+lattices/proof/QL/Algo/Draw/Gaussian/Half.lean,171,zero_div,B,"· simp only [Nat.cast_zero, zero_div, add_zero]"
+lattices/proof/QL/Algo/Draw/Gaussian/Half.lean,277,zero_div,B,"rw [show rest √sq (⌈x⌉ - x) 4 = 0 by simp [rest], zero_div, add_zero] at choice"
+lattices/proof/QL/Algo/Field/Ideals.lean,44,inv_zero,A,"· rw [rankBasis_zero, vee, _root_.inv_zero, zero_mul]"
+lattices/proof/QL/Algo/Lattice/Data/Size.lean,121,inv_zero,A,"· rw [Euclid.normalizedDet, h.rk_latP, Nat.cast_zero, _root_.inv_zero, Real.rpow_zero]"
+lattices/proof/QL/Algo/Lattice/Rat/Schmidt.lean,93,zero_div,B,"· exact ⟨0, .zero, by rw [gsMu_eq_zero _ (not_lt.1 lt), zero_div]⟩"
+lattices/proof/QL/Analysis/Asymp/Tactic/Rules.lean,92,zero_div,B,zero_add one_pow div_one inv_one inv_inv neg_zero zero_div abs_one abs_zero max_self min_self neg_mul mul_neg
+lattices/proof/QL/Analysis/Measure/Count.lean,24,integral_undef tsum_eq_zero_of_not_summable,A,"· rw [integral_undef hg, tsum_eq_zero_of_not_summable]"
+lattices/proof/QL/Cited/GINX16/Structural.lean,302,zero_div,B,"rw [zero, Nat.cast_zero, zero_div]"
+lattices/proof/QL/Cited/GINX16/Unbalanced.lean,104,sqrt_eq_zero_of_nonpos,B,"simp [Real.sqrt_eq_zero_of_nonpos radicand, short]"
+lattices/proof/QL/Cited/GINX16/Unbalanced.lean,121,sqrt_eq_zero_of_nonpos,B,"have aim_eq : aim (norms D.B) σ i j = 0 := by rw [aim, Real.sqrt_eq_zero_of_nonpos radicand, mul_zero]"
+lattices/proof/QL/Cited/PRS17/Plain/Main.lean,103,sqrt_eq_zero_of_nonpos,B,· rw [sqrt_eq_zero_of_nonpos (mod_cast hw)]
+lattices/proof/QL/Cited/PT18/Steps.lean,183,emod_zero,A,"· simp only [zero, Nat.cast_zero, Int.emod_zero, Left.neg_nonpos_iff]"
+lattices/proof/QL/Cited/Reg09/Eff/LWE.lean,36,sqrt_eq_zero',B,"· rw [Real.sqrt_eq_zero'.2 (mod_cast not_lt.1 ‹_›), mul_zero, floorLaw_zero, Rat.floor_cast]"
+lattices/proof/QL/Cited/Reg09/States/Line.lean,310,zero_div,B,"rw [PMF.real_map_of_injective _ lineVal_injective, real, flat, zero_div]"
+lattices/proof/QL/Close/Letters/Close.lean,629,tsub_eq_zero_of_le,B,"· have lost s : 1 - G (read (p ++ c :: s)) = 0 := tsub_eq_zero_of_le (long _ fun ⟨y, spelt, brief⟩ => by"
+lattices/proof/QL/Consistency/P01/PartThree.lean,324,zero_div,B,"deg_plane, zero_div] at le"
+lattices/proof/QL/Data/Height/Basic.lean,351,div_zero,A,"· exact ⟨1, one_pos, Nat.one_le_two_pow, fun _ ⟨_, _, e⟩ => e.trans (div_zero _) ▸ .zero⟩"
+lattices/proof/QL/Data/Matrix/Low.lean,346,nonsing_inv_apply_not_isUnit,A,simpa only [nonsing_inv_apply_not_isUnit _ singular] using! Tame.zero⟩
+lattices/proof/QL/Data/Real/Bounds.lean,187,sqrt_eq_zero_of_nonpos,B,· simp [sqrt_eq_zero_of_nonpos nonpos]
+lattices/proof/QL/Gauss/Continuous/Density.lean,36,of_integral_ne_zero,A,.of_integral_ne_zero (by rw [integral_gaussianWeight hs]; positivity)
+lattices/proof/QL/Gauss/Continuous/Normal.lean,111,of_integral_ne_zero,A,.of_integral_ne_zero (by rw [integral_rhoOp hT]; exact (hT.sqrt_det_pos).ne')
+lattices/proof/QL/Host/Oblivious/Rounds.lean,176,tsub_eq_zero_of_le,B,(hE.price τ) (f := fun y => f (enc y)) (fun _ _ _ => tsub_eq_zero_of_le stop) (fun m v c k hc => ?_)
+lattices/proof/QL/Lattice/Euclid/Short/Minima.lean,127,sInf_empty,B,"rw [successiveMinimum, eq_empty_of_forall_notMem (s := {l | j ≤ _}), Real.sInf_empty]"
+lattices/proof/QL/Lattice/Hermitian/Degree/Product.lean,142,div_eq_zero_iff,B,"exact ⟨(rk_eq_card _).trans_ne Fintype.card_ne_zero, div_eq_zero_iff.2 (.inl deg_free_std)⟩"
+lattices/proof/QL/Lattice/ReverseMinkowski/Critical.lean,53,zero_div,B,"simp only [cosetVar, latticeLawOp, PMF.cov, neg_zero, sub_zero, ex_gaussianLaw summable, odd, zero_div, mul_zero, sq]"
+lattices/proof/QL/Lattice/Slope/RankTwo.lean,44,zero_div,B,"rw [slope_bot, slope_bot, hd, zero_div]"
+lattices/proof/QL/LinAlg/Gram/Vectors.lean,45,div_zero,A,"· rw [isotropic, div_zero, zero_mul]"
+lattices/proof/QL/LinAlg/Matrix/Inverse.lean,48,nonsing_inv_apply_not_isUnit,A,"· rw [nonsing_inv_apply_not_isUnit A h, smul_zero, nonsing_inv_apply_not_isUnit]"
+lattices/proof/QL/Num/App/FloorLog.lean,44,log_zero,A,"simp only [Nat.cast_zero, log_zero, Nat.floor_zero] at upper ⊢"
+lattices/proof/QL/Num/Logs/Atoms.lean,219,inv_eq_zero,B,| .inv => record args[0]! (.ne (← forth (← mkAppM ``Iff.ne #[atArgs ``inv_eq_zero.real])))
+lattices/proof/QL/Num/Logs/Atoms.lean,265,log_neg_eq_log,A,| .neg => return mkApp (mkConst ``Real.log_neg_eq_log) a
+lattices/proof/QL/Num/Logs/Rules.lean,24,inv_eq_zero,B,pos_of_mul_pos_left pos_of_mul_pos_right mul_ne_zero_iff div_ne_zero_iff inv_eq_zero abs_ne_zero ne_zero_pow
+lattices/proof/QL/Num/Logs/Rules.lean,45,zero_rpow,B,"theorem ne_zero_of_rpow (hy : y ≠ 0) (h : a ^ y ≠ 0) : a ≠ 0 := fun e => h (by rw [e, zero_rpow hy])"
+lattices/proof/QL/Num/Logs/Rules.lean,72,log_zero,A,"· rw [← Nat.cast_pow, zero, Nat.cast_zero, log_zero]"
+lattices/proof/QL/NumberField/RealSubfield/Trace.lean,87,zero_div,B,"rw [tr_apply, tower, zero_div]"
+lattices/proof/QL/P01/Adjoint/Decomposition/Groups.lean,483,zero_rpow,B,"rw [Nat.cast_zero, Real.zero_rpow (ne_of_gt (by logs))]"
+lattices/proof/QL/P01/Dense/Gauss.lean,162,sqrt_eq_zero_of_nonpos,B,"rw [Real.sqrt_eq_zero_of_nonpos (x := x.lam) (mod_cast not_lt.1 h0), mul_zero] at h"
+lattices/proof/QL/P01/Descent/Count.lean,350,zero_div,B,"rw [e, zero_div, mul_zero, exp_zero, ENNReal.ofReal_one, ENNReal.add_le_add_iff_left ENNReal.one_ne_top] at h2"
+lattices/proof/QL/P01/Four/System/Numbers.lean,243,sub_eq_zero_of_le,B,"rw [Nat.sub_eq_zero_of_le h, Nat.cast_zero]"
+lattices/proof/QL/P01/KEM/Laws.lean,116,zero_div,B,"mean := by rw [flat, ← Finset.coe_Icc, integral_uniformOn, Finset.sum_Icc_neg_intCast, zero_div]"
+lattices/proof/QL/P01/LS15/Main.lean,179,of_integral_ne_zero,A,"rw [← h, ofReal_integral_eq_lintegral_ofReal (.of_integral_ne_zero (h ▸ (pow_pos hs n).ne'))"
+lattices/proof/QL/P01/MLWE/Data.lean,100,inv_zero,A,"· rw [← h0, inv_zero, zero_mul]"
+lattices/proof/QL/P01/Maps/Hom.lean,325,div_eq_zero_iff,B,"rw [homInner_eq hB.1 hA, div_eq_zero_iff, or_iff_left (Nat.cast_ne_zero.2 (dimV_pos _).ne'), mulVecLin_apply]"
+lattices/proof/QL/P01/MaxSlope/Hexagonal.lean,364,zero_div,B,"show lat.metric.degree lat.carrierModule = 0 from deg_lat, zero_div]"
+lattices/proof/QL/P01/MaxSlope/Refined.lean,822,zero_div,B,"simp only [slopes, coe_sum_ereal, Real.log_one, zero_div, EReal.coe_zero, sum_const_zero, add_zero, t]"
+lattices/proof/QL/P01/MaxSlope/Stronger.lean,673,zero_div,B,"have mu_eq : M.slopeOfLattice = 0 := by rw [HermitianLattice.slopeOfLattice, Metric.submoduleSlope, deg_eq, zero_div]"
+lattices/proof/QL/P01/Rank2/Cycle.lean,259,div_eq_zero_iff,B,"rwa [show U.lat.slopeOfLattice = 0 from (div_eq_zero_iff.2 (.inl hU) : U.lat.deg / _ = 0), mul_zero] at this"
+lattices/proof/QL/P01/RankTwo/Up.lean,155,zero_div,B,"← HermitianLattice.deg, deg_lat, zero_div, zero_sub]"
+lattices/proof/QL/P01/Shape/Basic.lean,115,sub_eq_zero_of_le,B,· simp [Nat.sub_eq_zero_of_le h]
+lattices/proof/QL/P01/Sharp/Remarks/Scale.lean,247,sSup_empty,B,"have std_eq : integerVectors ι = ⊥ := by rw [← (components_decompose hS).2, empty, sSup_empty]"
+lattices/proof/QL/P01/Square/Sigma.lean,370,zero_div,B,"simp only [h, zero_kronecker, kronecker_zero, zero_mulVec, smul_zero, len_zero, zero_pow two_ne_zero, zero_div]"
+lattices/proof/QL/P01/Square/Sigma.lean,513,zero_div,B,"· rw [hZ, len_zero, zero_pow two_ne_zero, zero_div, zero_div, mul_zero]"
+lattices/proof/QL/P01/Trace/GaussForm.lean,156,zero_div,B,"simp only [half, zero_div] at scaled"
+lattices/proof/QL/P01/Weyl/Corner.lean,375,sub_eq_zero_of_le,B,"exact hp.not_dvd_one (by simpa only [Nat.sub_eq_zero_of_le hlt.le, pow_zero] using h2)"
+lattices/proof/QL/P01/Weyl/Corner.lean,378,sub_eq_zero_of_le,B,"rw [← key, cornerMon, prod_eq_one fun c hc => by rw [Nat.sub_eq_zero_of_le (hle c (mem_range.1 hc)), pow_zero],"
+lattices/proof/QL/P02/Haar/Hermite.lean,435,zero_div,B,"· rw [dens, (tent_eq_zero pos).2 (.inl h'), zero_div]"
+lattices/proof/QL/P02/Haar/Hermite.lean,439,zero_div,B,"rw [dens, (tent_eq_zero (by linarith)).2 (.inr h), zero_div]"
+lattices/proof/QL/P02/Haar/Hermite.lean,486,zero_div,B,"rw [intervalIntegral.integral_comp_div _ hx.ne', smul_eq_mul, zero_div]"
+lattices/proof/QL/P02/Haar/Hermite.lean,557,zero_div,B,"rw [(tent_eq_zero (by positivity)).2 (.inr ((le_div_iff₀ hx).2 (by push_cast; linarith))), zero_div]"
+lattices/proof/QL/P02/Haar/Hom.lean,499,zero_div,B,"· rw [Set.indicator_of_notMem (by exact hx), zero_div, PMF.real_eq_zero]"
+lattices/proof/QL/P02/Haar/Lattices.lean,179,inv_zero,A,"rw [glDens, hA, abs_zero, GroupWithZero.inv_zero, zero_pow (by omega), ENNReal.ofReal_zero]"
+lattices/proof/QL/P02/Lwe/Response.lean,135,of_integral_ne_zero,A,"rw [integral_sub weighted ((Integrable.of_integral_ne_zero pos.ne').smul_const _), integral_smul_const, response,"
+lattices/proof/QL/P02/PairsTrial/Mirror.lean,259,zero_div,B,"· rw [ite_eq_right, ENNReal.zero_div]"
+lattices/proof/QL/P02/PartTwo/Remarks.lean,47,zero_div,B,"rw [never, zero_div, zero_div, zero_sub, abs_neg, abs_one, not_le]"
+lattices/proof/QL/P02/Probe/Algorithm.lean,489,sub_eq_zero_of_le,B,"· rw [Nat.sub_eq_zero_of_le lt.le, Nat.cast_zero]"
+lattices/proof/QL/P02/Probe/Algorithm.lean,645,zero_div,B,"· rw [(tent_eq_zero (div_pos hH.det_cast_pos (by positivity))).2, mul_zero, mul_zero, zero_div, mul_zero]"
+lattices/proof/QL/P02/Probe/Coins.lean,69,sub_eq_zero_of_le,B,"· rw [Nat.sub_eq_zero_of_le aborted, PMF.pure_bind, onesLaw, Sum.elim_inr]"
+lattices/proof/QL/P02/Probe/Steps.lean,473,zero_div,B,"ite_div, zero_div, div_eq_inv_mul]"
+lattices/proof/QL/P02/Probe/Walk.lean,77,zero_div,B,"toMS_mem_colLat, ← rowsIn_iff_le, lat_ratM, gaussianWeight, norm_toMS_sub, ite_div, zero_div, gaussianWeight]"
+lattices/proof/QL/P02/Q/Prep.lean,226,div_eq_zero_iff zero_div,B,"ZMod.val_zero, Nat.zero_div, Nat.div_eq_zero_iff, (Nat.two_pow_pos _).ne', false_or]"
+lattices/proof/QL/P03/Estimate/Estimators.lean,167,zero_div,B,"Set.preimage_mul_const_Icc₀ _ _ hx, zero_div, div_self hx.ne']"
+lattices/proof/QL/P03/ExtrapolateWeights.lean,121,zero_div,B,"· rw [sub_self, zero_div]"
+lattices/proof/QL/P03/Inhabited.lean,220,logb_zero,A,· exact logb_zero.trans_le (logb_natCast_nonneg T)
+lattices/proof/QL/P03/Invert/ThreeRuns.lean,52,sqrt_eq_zero',B,· exact (norm_pt_two _).trans_le ((Real.sqrt_eq_zero'.2 (mod_cast nonpos)).trans_le nonneg)
+lattices/proof/QL/P03/Levels/Perturb.lean,449,tsub_eq_zero_of_le,B,"· simp [hz, tsub_eq_zero_of_le (ENNReal.ofReal_le_ofReal (le_of_not_ge hz))]"
+lattices/proof/QL/P03/Peel/Rational.lean,338,zero_div,B,"rw [← zero_div ((2 : ℚ) ^ (6 * n)), max_div_div_right (by positivity), show 6 * n = n + 5 * n by ring, pow_add,"
+lattices/proof/QL/P03/Peel/Sizes.lean,172,zero_div,B,"rw [zero_div, zero_add] at top"
+lattices/proof/QL/P04/Coarse/Coarse.lean,196,zero_div,B,"rw [none_small, Nat.cast_zero, zero_div, Nat.cast_nonpos] at small"
+lattices/proof/QL/P04/End/Maps.lean,712,sqrt_eq_zero_of_nonpos,B,· have root : √(ρ : ℝ) = 0 := sqrt_eq_zero_of_nonpos (mod_cast not_lt.1 pos)
+lattices/proof/QL/P04/End/Maps.lean,801,tsub_eq_zero_of_le,B,· simp [tsub_eq_zero_of_le le]
+lattices/proof/QL/Papers/P01/Classes.lean,136,sqrt_eq_zero_of_nonpos,B,· simp [sqrt_eq_zero_of_nonpos neg]
+lattices/proof/QL/Papers/P01/Weyl.lean,44,sSup_empty,B,((congrArg sSup (Set.eq_empty_of_forall_notMem fun y hy => ?_)).trans Real.sSup_empty).symm
+lattices/proof/QL/Quantum/Built/Prepare/Fine.lean,393,zero_div,B,zero_div]
+lattices/proof/QL/Quantum/Built/Prepare/Regev/Bound.lean,182,tsum_eq_zero_of_not_summable,A,"· rw [tsum_eq_zero_of_not_summable (by simpa only [PMF.HasEx, mul_comm] using hs)]"
+lattices/proof/QL/Quantum/Expand/Segments.lean,136,sub_eq_zero_of_le,B,"· simp [Nat.div_eq_of_lt lt, Nat.mod_eq_of_lt lt, Nat.sub_eq_zero_of_le lt.le]"
+lattices/proof/QL/Quantum/Long/Closings/Typed.lean,248,sub_eq_zero_of_le,B,"rw [e, fill_eq, Nat.sub_eq_zero_of_le ‹_›, List.replicate_zero, List.append_nil, ← List.append_assoc,"
+lattices/proof/QL/Quantum/Uniform/Template/Numbered.lean,47,div_zero,A,"· rw [zero, Nat.div_zero]"
+lattices/proof/QL/Run/Inside/Replay.lean,133,tsub_eq_zero_of_le,B,"have zero v c k μ : T 0 v (c ⫶ k) μ = 0 := tsub_eq_zero_of_le (by simpa [unfolded, effect, onward] using stop μ)"

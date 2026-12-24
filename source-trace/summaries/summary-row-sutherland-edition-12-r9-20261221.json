@@ -1,0 +1,136 @@
+{
+ "key": "sutherland-edition-12",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 12",
+ "commit": "91ea0fd9",
+ "scope": "3282 of the 3283 Lean files of the folder projects/12-four-term-equation, the ones the main theorems' files import",
+ "seconds": 30,
+ "ok": true,
+ "files": 3282,
+ "lines": 626295,
+ "declarations": 52063,
+ "mains_found": 5,
+ "mains_missing": 0,
+ "rule_lines": 383,
+ "by_class": {
+  "1": {
+   "lines": 238,
+   "division": 79,
+   "kindA": 87
+  },
+  "2": {
+   "lines": 28,
+   "division": 4,
+   "kindA": 4
+  },
+  "3": {
+   "lines": 42,
+   "division": 4,
+   "kindA": 13
+  },
+  "4": {
+   "lines": 75,
+   "division": 13,
+   "kindA": 21
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 27,
+  "division": 4,
+  "kindA": 4
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean",
+   "line": 1450,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean",
+   "line": 139,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 14,
+   "path": "projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/PowIdentity.lean",
+   "line": 17,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 10,
+   "path": "projects/12-four-term-equation/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean",
+   "line": 38,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 10,
+   "path": "projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLeOneMapAddLe.lean",
+   "line": 491,
+   "form": "rewrite"
+  },
+  {
+   "rule": "inv_eq_zero",
+   "kindA": false,
+   "links": 10,
+   "path": "projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean",
+   "line": 3765,
+   "form": "term"
+  },
+  {
+   "rule": "zero_zpow",
+   "kindA": false,
+   "links": 11,
+   "path": "projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/AnalyticAtIdentity.lean",
+   "line": 25,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 12,
+   "path": "projects/12-four-term-equation/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 17,
+   "path": "projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean",
+   "line": 46,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 17,
+   "path": "projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

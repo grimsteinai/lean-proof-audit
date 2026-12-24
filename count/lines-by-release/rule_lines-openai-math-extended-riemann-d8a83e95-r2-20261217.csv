@@ -1,0 +1,24 @@
+path,line,names,kinds,text
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Angular/Radial.lean,42,toReal_top,A,"rw [Measure.real, he, ENNReal.toReal_top] at h"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Angular/Radial.lean,57,zero_div,B,"· rw [max_eq_right h, zero_div, ENNReal.ofReal_zero, ← measure_empty (μ := rayMeasure)]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/LowBudget.lean,45,zero_div,B,"rw [integrand, max_eq_right (sub_nonpos.mpr <| hs'.trans h), zero_div, mul_zero]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean,165,Gammaℝ_eq_zero_iff,A,"obtain ⟨n, hn⟩ := Complex.Gammaℝ_eq_zero_iff.mp ((ho.gammaFactor_def s).symm.trans h)"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean,171,Gammaℝ_eq_zero_iff,A,"obtain ⟨n, hn⟩ := Complex.Gammaℝ_eq_zero_iff.mp ((he.gammaFactor_def s).symm.trans h)"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean,186,riemannZeta_one_ne_zero,A,refine riemannHypothesis s hs ?_ (by rintro rfl; exact riemannZeta_one_ne_zero hs)
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean,205,div_eq_zero_iff,B,"rw [LFunction_eq_completed_div_gammaFactor _ _ (.inr hq), div_eq_zero_iff] at hs"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean,206,zero_div,B,"rw [hs.resolve_right (gamma_ne_zero hq hs_nontrivial), mul_zero, zero_div]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Pressure/Measure/Hyperbolic.lean,115,zero_div,B,"simp only [sinh_zero, zero_div, sub_zero, sub_nonneg] at h"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/ChebotarevProof.lean,128,zero_div,B,"simp only [rz, zero_div, sub_zero] at h"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/DirichletAPI.lean,67,zero_div,B,"· simp only [zero_div, sub_zero]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Gaussian/Kernel.lean,44,integral_undef,A,exact zero_ne_one ((integral_undef hn).symm.trans (integral_density hv))
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Hecke.lean,160,div_zero,A,"rw [continuousAt_iff_punctured_nhds, sub_self, div_zero, sub_zero, hreg]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean,66,riemannZeta_ne_zero_of_one_le_re,B,lt_of_not_ge fun h ↦ riemannZeta_ne_zero_of_one_le_re h hz
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean,75,Gammaℝ_eq_zero_iff,A,"obtain ⟨_ | n, heq⟩ := Complex.Gammaℝ_eq_zero_iff.mp hbad"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean,78,div_eq_zero_iff,B,"rw [riemannZeta_def_of_ne_zero hzero, div_eq_zero_iff] at hz"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean,79,riemannZeta_ne_zero_of_one_le_re,B,apply riemannZeta_ne_zero_of_one_le_re (s := 1 - s) (by simpa using h)
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean,81,zero_div,B,"hz.resolve_right hGamma, zero_div]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Proof.lean,82,zero_div,B,have h : divPL (coord 0) p.k 0 = 0 := zero_div _
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/TensorPrice.lean,135,zero_div,B,"· rw [hx, map_zero, p.quoteVal_bot.mpr rfl, WithBot.unbotD_bot, zero_div]"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/TensorPrice.lean,137,zero_div,B,exact zero_div _
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/Entropy.lean,226,zero_rpow,B,"· rw [z,p.ρ_zero, zero_rpow (by positivity)]; positivity"
+lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/FullWidth.lean,115,zero_rpow,B,"· simp [hx,Real.zero_rpow hr.ne']"

@@ -1,0 +1,492 @@
+LINES OF LEAN CODE THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE, AND LINES THAT CALL A TACTIC WHICH CAN APPLY ONE UNNAMED
+Script: count_every_rule_that_gives_a_value_where_mathematics_gives_none-r2-20261217.py; run 2026-12-17 14:39 UTC
+Rules: 74 names from rules_to_find_and_count-r4-20261217.json; kind A: every use gives a value where mathematics gives none (53 names); kind B: the rule also covers inputs where mathematics gives the same value, so a line may use either case (21 names)
+Comment reader: lines_of from division_by_zero_rules_in_public_lean_proofs-r1-20261207.py, run unchanged
+
+RIEMANN HYPOTHESIS, THE FIRST RELEASE (branch alpoge of the community repository), ITS FIRST VERSION
+   repository: https://github.com/leanprover-community/riemann-hypothesis ; version: commit 40e56bab of 2026-11-20T09:36:09-05:00 ; folder: (the whole repository)
+   Lean files: 175,187 ; lines: 17,374,215 ; lines of code: 15,531,759 ; seconds for this version: 469
+   BY NAME. Lines of code that name at least one rule of the list: 2,713; of them naming a rule of kind A: 1,016; naming only rules of kind B: 1,697
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1,435; lines naming div_zero or inv_zero 433
+      each rule named, lines of code: div_zero 235 (A); inv_zero 199 (A); zero_div 1,125 (B); div_eq_zero_iff 188 (B); inv_eq_zero 95 (B); ediv_zero 1 (A); tmod_zero 1 (A); log_zero 176 (A); logb_zero 8 (A); log_neg_eq_log 2 (A); sqrt_eq_zero_of_nonpos 7 (B); sqrt_eq_zero' 32 (B); zero_rpow 133 (B); zero_zpow 26 (B); zero_cpow 14 (B); rpow_def_of_neg 4 (B); integral_undef 124 (A); of_integral_ne_zero 32 (A); integral_non_aestronglyMeasurable 9 (A); tsum_eq_zero_of_not_summable 34 (A); tprod_eq_one_of_not_multipliable 9 (A); deriv_zero_of_not_differentiableAt 33 (A); fderiv_zero_of_not_differentiableAt 40 (A); riemannZeta_one_ne_zero 3 (A); riemannZeta_ne_zero_of_one_le_re 24 (B); Gamma_zero 2 (A); Gamma_neg_nat_eq_zero 2 (A); Gammaℝ_eq_zero_iff 11 (A); sSup_of_not_bddAbove 9 (A); sInf_of_not_bddBelow 2 (A); card_eq_zero_of_infinite 34 (A); toNat_top 3 (A); toReal_top 10 (A); sub_eq_zero_of_le 50 (B); nonsing_inv_apply_not_isUnit 59 (A); csSup_of_not_bddAbove 2 (A); sSup_empty 13 (B); sInf_empty 34 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 526,629; norm_num in any form 24,581; the ring normalizer 138,422; grind 123
+   The release states lemmas of its own under one of the names, on 6 lines (first ones):
+      src/Development/AbelianVarietyTheory/Definitions/SemilocalFrames/FractionFieldToGenericStalkAlgebraMapEq.lean:244: @[simp] theorem tmod_zero (ν : ℤ) (s : ℕ) (p : HeightOneSpectrum (𝓞 F)) : X.tmod ν s p 0 = 0 := by
+      src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LogMetricNormDivisorSum.lean:57: theorem log_zero : Real.log ((Y.met G 0).h 1 p) = 0 := by
+      src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:269: @[simp] theorem log_zero : h.log 0 = 0 := h.doublingLog_zero h.halving_doubling
+      src/Development/AbelianVarietyTheory/Proofs/RingsOfIntegers/DetJacobianFormalModuleMatrixEqConstMulUnit.lean:131: theorem inv_zero : Inv G (0 : Pt R n d) := by
+      src/Formalism/DistinguishedUnitIdeals/DistinguishedOrderProofs/Graded.lean:535: lemma inv_zero (Lev : Level LL Ks Δ) (f : Amb LL Ks D) (h : Lev.Inv f) (j : Δ) :
+      src/Formalism/EllipticTorsion/EllipticTorsionProofs/ConstantCoeffLogOnePlus.lean:152: theorem log_zero : logOnePlus (0 : MvPowerSeries σ K) = 0 := by
+
+RIEMANN HYPOTHESIS, THE FIRST RELEASE (branch alpoge), ITS NEWEST VERSION
+   repository: https://github.com/leanprover-community/riemann-hypothesis ; version: commit 0ca81d63 of 2026-11-25T22:56:00-05:00 ; folder: (the whole repository)
+   Lean files: 58,956 ; lines: 13,709,130 ; lines of code: 11,876,786 ; seconds for this version: 134
+   BY NAME. Lines of code that name at least one rule of the list: 1,951; of them naming a rule of kind A: 745; naming only rules of kind B: 1,206
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1,031; lines naming div_zero or inv_zero 326
+      each rule named, lines of code: div_zero 183 (A); inv_zero 144 (A); zero_div 821 (B); div_eq_zero_iff 132 (B); inv_eq_zero 70 (B); log_zero 118 (A); logb_zero 6 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 5 (B); sqrt_eq_zero' 25 (B); zero_rpow 82 (B); zero_zpow 18 (B); zero_cpow 15 (B); rpow_def_of_neg 2 (B); integral_undef 98 (A); of_integral_ne_zero 21 (A); integral_non_aestronglyMeasurable 6 (A); tsum_eq_zero_of_not_summable 26 (A); tprod_eq_one_of_not_multipliable 6 (A); deriv_zero_of_not_differentiableAt 24 (A); fderiv_zero_of_not_differentiableAt 24 (A); riemannZeta_one_ne_zero 2 (A); riemannZeta_ne_zero_of_one_le_re 8 (B); Gamma_zero 1 (A); Gamma_neg_nat_eq_zero 1 (A); Gammaℝ_eq_zero_iff 9 (A); sSup_of_not_bddAbove 8 (A); card_eq_zero_of_infinite 24 (A); toNat_top 3 (A); toReal_top 8 (A); sub_eq_zero_of_le 37 (B); nonsing_inv_apply_not_isUnit 45 (A); csSup_of_not_bddAbove 1 (A); sSup_empty 5 (B); sInf_empty 22 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 385,939; norm_num in any form 15,521; the ring normalizer 102,465; grind 213
+   The release states lemmas of its own under one of the names, on 3 lines (first ones):
+      src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:282: @[simp] theorem log_zero : h.log 0 = 0 := h.doublingLog_zero h.halving_doubling
+      src/Development/AbelianVarietyTheory/Proofs/RingsOfIntegers/DetJacobianFormalModuleMatrixEqConstMulUnitStatement.lean:142: theorem inv_zero : Inv G (0 : Pt R n d) := by
+      src/Formalism/DistinguishedUnitIdeals/DistinguishedOrderProofs/Graded.lean:473: lemma inv_zero (Lev : Level LL Ks Δ) (f : Amb LL Ks D) (h : Lev.Inv f) (j : Δ) :
+
+RIEMANN HYPOTHESIS, THE MAIN BRANCH OF THE COMMUNITY REPOSITORY, ITS NEWEST VERSION
+   repository: https://github.com/leanprover-community/riemann-hypothesis ; version: commit 9b603cc6 of 2026-12-16T12:25:47+00:00 ; folder: (the whole repository)
+   Lean files: 827 ; lines: 492,142 ; lines of code: 306,452 ; seconds for this version: 4
+   BY NAME. Lines of code that name at least one rule of the list: 57; of them naming a rule of kind A: 22; naming only rules of kind B: 35
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 38; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 3 (A); inv_zero 2 (A); zero_div 14 (B); div_eq_zero_iff 2 (B); inv_eq_zero 5 (B); sqrt_eq_zero' 4 (B); zero_zpow 1 (B); zero_cpow 1 (B); integral_undef 4 (A); of_integral_ne_zero 7 (A); riemannZeta_one_ne_zero 1 (A); Gammaℝ_eq_zero_iff 2 (A); card_eq_zero_of_infinite 3 (A); sub_eq_zero_of_le 7 (B); nonsing_inv_apply_not_isUnit 1 (A); sSup_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 22,452; norm_num in any form 242; the ring normalizer 1,366; grind 1,145
+
+RIEMANN HYPOTHESIS, THE SHORTENED RELEASE, READABLE EDITION (folder grh)
+   repository: https://github.com/lsernau/grh-lean ; version: commit 72fead10 of 2026-11-25T12:38:07-08:00 ; folder: grh
+   Lean files: 805 ; lines: 477,151 ; lines of code: 299,919 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 55; of them naming a rule of kind A: 28; naming only rules of kind B: 27
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 42; lines naming div_zero or inv_zero 2
+      each rule named, lines of code: div_zero 1 (A); inv_zero 1 (A); zero_div 9 (B); div_eq_zero_iff 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 3 (B); zero_cpow 1 (B); integral_undef 3 (A); of_integral_ne_zero 18 (A); tsum_eq_zero_of_not_summable 1 (A); Gammaℝ_eq_zero_iff 2 (A); card_eq_zero_of_infinite 3 (A); sub_eq_zero_of_le 7 (B); sSup_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 27,862; norm_num in any form 290; the ring normalizer 1,556; grind 1,747
+
+RIEMANN HYPOTHESIS, THE SHORTENED RELEASE, COMPACT EDITION (folder grh-compact)
+   repository: https://github.com/lsernau/grh-lean ; version: commit 72fead10 of 2026-11-25T12:38:07-08:00 ; folder: grh-compact
+   Lean files: 796 ; lines: 112,854 ; lines of code: 76,166 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 44; of them naming a rule of kind A: 30; naming only rules of kind B: 14
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 39; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 2 (B); div_eq_zero_iff 1 (B); sqrt_eq_zero' 4 (B); zero_rpow 1 (B); integral_undef 4 (A); of_integral_ne_zero 20 (A); tsum_eq_zero_of_not_summable 1 (A); Gammaℝ_eq_zero_iff 2 (A); card_eq_zero_of_infinite 3 (A); tsub_eq_zero_of_le 4 (B); sub_eq_zero_of_le 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 17,698; norm_num in any form 39; the ring normalizer 343; grind 2,623
+
+OPENAI'S NAVIER-STOKES AND EULER RELEASE, FOLDER NavierStokes
+   repository: https://github.com/openai/NavierStokesAndEuler ; version: commit f9e8bc5b of 2026-09-10T09:40:53-04:00 ; folder: NavierStokes
+   Lean files: 816 ; lines: 429,279 ; lines of code: 362,374 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 164; of them naming a rule of kind A: 10; naming only rules of kind B: 154
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 23; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 5 (A); inv_zero 2 (A); zero_div 138 (B); div_eq_zero_iff 3 (B); sqrt_eq_zero_of_nonpos 1 (B); zero_rpow 10 (B); rpow_def_of_neg 2 (B); fderiv_zero_of_not_differentiableAt 2 (A); nonsing_inv_apply_not_isUnit 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 9,244; norm_num in any form 3,009; the ring normalizer 4,321; grind 0
+
+OPENAI'S NAVIER-STOKES AND EULER RELEASE, FOLDER Euler
+   repository: https://github.com/openai/NavierStokesAndEuler ; version: commit f9e8bc5b of 2026-09-10T09:40:53-04:00 ; folder: Euler
+   Lean files: 1,839 ; lines: 211,578 ; lines of code: 170,886 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 29; of them naming a rule of kind A: 11; naming only rules of kind B: 18
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 12; lines naming div_zero or inv_zero 11
+      each rule named, lines of code: div_zero 3 (A); inv_zero 8 (A); zero_div 17 (B); zero_rpow 1 (B); toReal_top 2 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 3,693; norm_num in any form 1,391; the ring normalizer 1,212; grind 0
+
+OPENAI'S NAVIER-STOKES AND EULER RELEASE, FOLDER ComparatorChallenges (the files that state the problems)
+   repository: https://github.com/openai/NavierStokesAndEuler ; version: commit f9e8bc5b of 2026-09-10T09:40:53-04:00 ; folder: ComparatorChallenges
+   Lean files: 2 ; lines: 472 ; lines of code: 164 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 1; of them naming a rule of kind A: 1; naming only rules of kind B: 0
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: fderiv_zero_of_not_differentiableAt 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 7; norm_num in any form 0; the ring normalizer 0; grind 0
+
+NAVIER-STOKES OF ALPÖGE AND BUCKMASTER (folder lean)
+   repository: https://github.com/tristanbuckmaster/navier-stokes ; version: commit ad53419d of 2026-11-20T08:33:17-05:00 ; folder: lean
+   Lean files: 2,271 ; lines: 616,060 ; lines of code: 554,172 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 299; of them naming a rule of kind A: 123; naming only rules of kind B: 176
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 217; lines naming div_zero or inv_zero 14
+      each rule named, lines of code: div_zero 9 (A); inv_zero 5 (A); zero_div 77 (B); div_eq_zero_iff 2 (B); inv_eq_zero 1 (B); sqrt_eq_zero_of_nonpos 1 (B); sqrt_eq_zero' 12 (B); zero_rpow 83 (B); integral_undef 77 (A); of_integral_ne_zero 2 (A); integral_non_aestronglyMeasurable 2 (A); tsum_eq_zero_of_not_summable 11 (A); deriv_zero_of_not_differentiableAt 6 (A); fderiv_zero_of_not_differentiableAt 6 (A); toReal_top 3 (A); nonsing_inv_apply_not_isUnit 2 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 21,884; norm_num in any form 5,324; the ring normalizer 10,676; grind 9
+
+OPENAI'S REPOSITORY NAMED math, FOLDER lean, VERSION OF 14 DECEMBER 2026 (commit d8a83e95, the release of Beal's conjecture)
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean
+   Lean files: 212,303 ; lines: 37,956,201 ; lines of code: 31,512,468 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 5,178; of them naming a rule of kind A: 786; naming only rules of kind B: 4,392
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1,879; lines naming div_zero or inv_zero 405
+      each rule named, lines of code: div_zero 252 (A); inv_zero 155 (A); zero_div 3,254 (B); div_eq_zero_iff 168 (B); inv_eq_zero 35 (B); mod_zero 6 (A); ediv_zero 1 (A); log_zero 161 (A); logb_zero 2 (A); log_neg_eq_log 14 (A); arg_zero 10 (A); sqrt_eq_zero_of_nonpos 48 (B); zero_rpow 663 (B); zero_zpow 22 (B); zero_cpow 8 (B); integral_undef 64 (A); of_integral_ne_zero 27 (A); tsum_eq_zero_of_not_summable 9 (A); deriv_zero_of_not_differentiableAt 12 (A); differentiableAt_of_deriv_ne_zero 14 (A); fderiv_zero_of_not_differentiableAt 21 (A); fderivWithin_zero_of_not_differentiableWithinAt 1 (A); lineDeriv_zero_of_not_lineDifferentiableAt 2 (A); derivWithin_zero_of_notMem_closure 1 (A); riemannZeta_one_ne_zero 2 (A); riemannZeta_ne_zero_of_one_le_re 18 (B); Gamma_zero 3 (A); Gamma_neg_nat_eq_zero 4 (A); Gamma_eq_zero_iff 1 (A); Gammaℝ_eq_zero_iff 6 (A); sSup_of_not_bddAbove 3 (A); sInf_of_not_bddBelow 3 (A); card_eq_zero_of_infinite 5 (A); toNat_top 1 (A); toReal_top 8 (A); toNNReal_top 1 (A); tsub_eq_zero_of_le 12 (B); sub_eq_zero_of_le 180 (B); nonsing_inv_apply_not_isUnit 10 (A); dist_eq_zero_of_not_reachable 3 (A); csSup_of_not_bddAbove 1 (A); sSup_empty 7 (B); sInf_empty 17 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 790,225; norm_num in any form 173,905; the ring normalizer 156,068; grind 1,320
+   The release states lemmas of its own under one of the names, on 13 lines (first ones):
+      lean/OAI/Analysis/AncientFlat/Profile/ProfileFamilies.lean:74: lemma arg_zero (z : V) : arg (0,z)=0 := by simp [arg]
+      lean/OAI/Computability/SpaceSimulation/Epoch/Agrees.lean:61: theorem log_zero (t : ℕ) : D.log t 0 = (D.story t).ctrl := by
+      lean/OAI/Geometry/Cannon/Conformal/Sphere.lean:19: @[simp] lemma inv_zero : inv ((0:ℂ):Sphere)=∞ := by simp [inv]
+      lean/OAI/NumberTheory/Transcendence/Deep/Fontaine/Modulo.lean:119: lemma mod_zero {x} : mod p n R x = 0 ↔ (p : PadicFinish p R)^n ∣ x := by
+      lean/OAI/NumberTheory/Transcendence/Exponential/Lift/Signals.lean:136: lemma arg_zero (u) :
+      lean/OAI/NumberTheory/Transcendence/MixedTate/AV/CodeExt.lean:180: lemma arg_zero (x : A.pt s) : b.binary x 0 = b.binary 0 (0 : A.pt s) := by
+      lean/OAI/NumberTheory/Transcendence/MixedTate/AV/Lambda.lean:62: @[simp] lemma log_zero : (0 : G.Lambda j s).log = 0 := rfl
+      lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:146: public lemma log_zero : log (0 : ℂ_[p]) = 0 := (isLog p).at_zero
+
+OPENAI: THE FOLDER OF THE abc CONJECTURE
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/NumberTheory/ABC
+   Lean files: 333 ; lines: 36,242 ; lines of code: 25,920 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 4; of them naming a rule of kind A: 2; naming only rules of kind B: 2
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 3; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 1 (B); log_zero 2 (A); sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 980; norm_num in any form 176; the ring normalizer 165; grind 2
+
+OPENAI: THE FOLDER OF THE EXTENDED RIEMANN HYPOTHESIS
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/NumberTheory/ExtendedRiemannHypothesis
+   Lean files: 631 ; lines: 78,078 ; lines of code: 55,919 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 23; of them naming a rule of kind A: 7; naming only rules of kind B: 16
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 9; lines naming div_zero or inv_zero 1
+      each rule named, lines of code: div_zero 1 (A); zero_div 10 (B); div_eq_zero_iff 2 (B); zero_rpow 2 (B); integral_undef 1 (A); riemannZeta_one_ne_zero 1 (A); riemannZeta_ne_zero_of_one_le_re 2 (B); Gammaℝ_eq_zero_iff 3 (A); toReal_top 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 2,512; norm_num in any form 204; the ring normalizer 234; grind 7
+
+OPENAI: THE FOLDER OF BEAL'S CONJECTURE (lean/OAI/NumberTheory/Beal), commit d8a83e95
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/NumberTheory/Beal
+   Lean files: 655 ; lines: 98,128 ; lines of code: 77,467 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 26; of them naming a rule of kind A: 4; naming only rules of kind B: 22
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 8; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 18 (B); log_zero 4 (A); sqrt_eq_zero_of_nonpos 2 (B); zero_rpow 1 (B); sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 2,968; norm_num in any form 274; the ring normalizer 654; grind 18
+
+OPENAI: THE FOLDER Transcendence (Schanuel and the other transcendence results)
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/NumberTheory/Transcendence
+   Lean files: 11,725 ; lines: 2,418,707 ; lines of code: 1,854,398 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 385; of them naming a rule of kind A: 121; naming only rules of kind B: 264
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 228; lines naming div_zero or inv_zero 37
+      each rule named, lines of code: div_zero 24 (A); inv_zero 13 (A); zero_div 148 (B); div_eq_zero_iff 12 (B); inv_eq_zero 5 (B); mod_zero 3 (A); log_zero 42 (A); logb_zero 1 (A); log_neg_eq_log 3 (A); arg_zero 6 (A); sqrt_eq_zero_of_nonpos 9 (B); zero_rpow 64 (B); zero_zpow 15 (B); zero_cpow 2 (B); integral_undef 8 (A); tsum_eq_zero_of_not_summable 3 (A); deriv_zero_of_not_differentiableAt 2 (A); fderiv_zero_of_not_differentiableAt 5 (A); lineDeriv_zero_of_not_lineDifferentiableAt 2 (A); Gamma_eq_zero_iff 1 (A); Gammaℝ_eq_zero_iff 3 (A); sub_eq_zero_of_le 10 (B); nonsing_inv_apply_not_isUnit 5 (A); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 71,343; norm_num in any form 3,673; the ring normalizer 5,872; grind 96
+   The release states lemmas of its own under one of the names, on 8 lines (first ones):
+      lean/OAI/NumberTheory/Transcendence/Deep/Fontaine/Modulo.lean:119: lemma mod_zero {x} : mod p n R x = 0 ↔ (p : PadicFinish p R)^n ∣ x := by
+      lean/OAI/NumberTheory/Transcendence/Exponential/Lift/Signals.lean:136: lemma arg_zero (u) :
+      lean/OAI/NumberTheory/Transcendence/MixedTate/AV/CodeExt.lean:180: lemma arg_zero (x : A.pt s) : b.binary x 0 = b.binary 0 (0 : A.pt s) := by
+      lean/OAI/NumberTheory/Transcendence/MixedTate/AV/Lambda.lean:62: @[simp] lemma log_zero : (0 : G.Lambda j s).log = 0 := rfl
+      lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:146: public lemma log_zero : log (0 : ℂ_[p]) = 0 := (isLog p).at_zero
+      lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:175: public lemma log_zero : log (0 : ℚ_[p]) = 0 := (isLog p).at_zero
+      lean/OAI/NumberTheory/Transcendence/Schanuel/EllipticTwist/Lattice.lean:117: @[simp] lemma arg_zero (τ : ℍ) : arg τ 0 = 0 := by simp [arg]
+      lean/OAI/NumberTheory/Transcendence/Schanuel/Places/ProductFormula.lean:54: @[simp] lemma log_zero : v.log 0 = 0 := by simp [log]
+
+OPENAI: THE FOLDER Vojta
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/NumberTheory/Vojta
+   Lean files: 569 ; lines: 76,733 ; lines of code: 59,419 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 28; of them naming a rule of kind A: 11; naming only rules of kind B: 17
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 14; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: inv_zero 7 (A); zero_div 14 (B); inv_eq_zero 1 (B); log_zero 4 (A); zero_rpow 1 (B); sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 1,613; norm_num in any form 110; the ring normalizer 190; grind 0
+
+OPENAI: THE FOLDER EffectiveVojta
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/NumberTheory/EffectiveVojta
+   Lean files: 234 ; lines: 29,081 ; lines of code: 20,788 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 25; of them naming a rule of kind A: 17; naming only rules of kind B: 8
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 18; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 2 (A); inv_zero 3 (A); zero_div 7 (B); inv_eq_zero 1 (B); log_zero 9 (A); log_neg_eq_log 4 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 489; norm_num in any form 30; the ring normalizer 44; grind 0
+
+OPENAI: THE FOLDER ZilberPink
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/OAI/AlgebraicGeometry/ZilberPink
+   Lean files: 2,358 ; lines: 243,857 ; lines of code: 186,952 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 43; of them naming a rule of kind A: 15; naming only rules of kind B: 28
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 30; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 2 (A); inv_zero 5 (A); zero_div 13 (B); div_eq_zero_iff 1 (B); inv_eq_zero 1 (B); log_zero 4 (A); log_neg_eq_log 2 (A); sqrt_eq_zero_of_nonpos 6 (B); zero_rpow 3 (B); zero_zpow 3 (B); integral_undef 2 (A); sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 4,522; norm_num in any form 401; the ring normalizer 408; grind 16
+
+OPENAI: THE FOLDER ComparatorChallenges (the files that state the problems)
+   repository: https://github.com/openai/math ; version: commit d8a83e95 of 2026-12-14T23:46:08-08:00 ; folder: lean/ComparatorChallenges
+   Lean files: 717 ; lines: 149,487 ; lines of code: 111,336 ; seconds for this version: 312
+   BY NAME. Lines of code that name at least one rule of the list: 1; of them naming a rule of kind A: 0; naming only rules of kind B: 1
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 2,606; norm_num in any form 151; the ring normalizer 87; grind 2
+
+OPENAI'S REPOSITORY NAMED ten-proofs (whole repository)
+   repository: https://github.com/openai/ten-proofs ; version: commit 94bc0feb of 2026-08-01T17:22:31-07:00 ; folder: (the whole repository)
+   Lean files: 23 ; lines: 549,980 ; lines of code: 511,999 ; seconds for this version: 3
+   BY NAME. Lines of code that name at least one rule of the list: 59; of them naming a rule of kind A: 24; naming only rules of kind B: 35
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 23; lines naming div_zero or inv_zero 1
+      each rule named, lines of code: inv_zero 1 (A); zero_div 11 (B); div_eq_zero_iff 10 (B); zero_cpow 9 (B); integral_undef 1 (A); fderiv_zero_of_not_differentiableAt 1 (A); Gamma_zero 21 (A); sub_eq_zero_of_le 1 (B); sSup_empty 4 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 18,386; norm_num in any form 1,711; the ring normalizer 2,844; grind 4
+   The release states lemmas of its own under one of the names, on 2 lines (first ones):
+      MetricCodes.lean:21313: theorem Gamma_zero {a : ℝ} (ha : 0 < a) :
+      MetricCodes.lean:29294: theorem Gamma_zero (a : Fin 1 → ℝ) (b : Fin 0 → ℝ) :
+
+YANG-MILLS: OPENAI'S SUBMISSION OF 28 OCTOBER 2026, AS THE YANG-MILLS WORKING GROUP PUBLISHED IT (whole repository)
+   repository: https://github.com/yang-mills-group/OpenAI-YM-20261028 ; version: commit 3456e5e7 of 2026-11-05T18:01:12-05:00 ; folder: (the whole repository)
+   Lean files: 9,477 ; lines: 987,594 ; lines of code: 820,107 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 141; of them naming a rule of kind A: 36; naming only rules of kind B: 105
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 51; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 2 (A); inv_zero 5 (A); zero_div 87 (B); div_eq_zero_iff 7 (B); inv_eq_zero 1 (B); log_zero 6 (A); arg_zero 1 (A); sqrt_eq_zero_of_nonpos 2 (B); zero_rpow 6 (B); zero_cpow 3 (B); integral_undef 7 (A); of_integral_ne_zero 3 (A); deriv_zero_of_not_differentiableAt 2 (A); fderiv_zero_of_not_differentiableAt 4 (A); sub_eq_zero_of_le 2 (B); nonsing_inv_apply_not_isUnit 6 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 34,630; norm_num in any form 4,599; the ring normalizer 7,415; grind 112
+   The release states lemmas of its own under one of the names, on 4 lines (first ones):
+      YM/Extension/UV/Station/FlowValue.lean:16: lemma log_zero : LogMap 0=0:= congr_arg Prod.snd (Work.F03.inclusion_zero B)
+      YM/Next/STATIONARY/Lift/Koszul.lean:174: theorem zero_div (r v : ℝ) (hv : v≠0) (he : Complex.exp (Complex.I*r)=1) :
+      YM/Progress/CLASSICAL_KIN_RECURSION/WardChart.lean:31: lemma log_zero : translatedLog (1:Config G n)=0 := by ext; simp [translatedLog]
+      YM/Push/LOOP_COEFFICIENT/Paths/Polynomial.lean:50: @[simp] lemma arg_zero : S.arg 0 = 0 := by simp [arg]
+
+ANTHROPIC'S REPOSITORY NAMED formal-math, THE WHOLE REPOSITORY
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: (the whole repository)
+   Lean files: 6,480 ; lines: 1,329,081 ; lines of code: 949,476 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 205; of them naming a rule of kind A: 53; naming only rules of kind B: 152
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 101; lines naming div_zero or inv_zero 19
+      each rule named, lines of code: div_zero 13 (A); inv_zero 6 (A); zero_div 65 (B); div_eq_zero_iff 16 (B); inv_eq_zero 6 (B); mod_zero 1 (A); emod_zero 1 (A); log_zero 10 (A); logb_zero 5 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 7 (B); sqrt_eq_zero' 2 (B); zero_rpow 8 (B); zero_cpow 3 (B); integral_undef 2 (A); of_integral_ne_zero 4 (A); tsum_eq_zero_of_not_summable 2 (A); deriv_zero_of_not_differentiableAt 1 (A); riemannZeta_ne_zero_of_one_le_re 16 (B); riemannZeta_conj 13 (B); Gammaℝ_eq_zero_iff 6 (A); tsub_eq_zero_of_le 5 (B); sub_eq_zero_of_le 11 (B); nonsing_inv_apply_not_isUnit 2 (A); sSup_empty 2 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 49,723; norm_num in any form 5,925; the ring normalizer 8,807; grind 827
+   The release states lemmas of its own under one of the names, on 1 lines (first ones):
+      zeta23/Zeta23/ZetaReflect.lean:62: theorem riemannZeta_conj {s : ℂ} (hs : s ≠ 1) :
+
+ANTHROPIC, FOLDER isp-hilbert-spaces
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: isp-hilbert-spaces
+   Lean files: 16 ; lines: 3,753 ; lines of code: 2,655 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 1; of them naming a rule of kind A: 0; naming only rules of kind B: 1
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 0; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 147; norm_num in any form 34; the ring normalizer 25; grind 0
+
+ANTHROPIC, FOLDER lattices
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: lattices
+   Lean files: 4,328 ; lines: 894,634 ; lines of code: 650,600 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 89; of them naming a rule of kind A: 20; naming only rules of kind B: 69
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 46; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 3 (A); inv_zero 4 (A); zero_div 37 (B); div_eq_zero_iff 4 (B); inv_eq_zero 2 (B); emod_zero 1 (A); log_zero 2 (A); logb_zero 1 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 7 (B); sqrt_eq_zero' 2 (B); zero_rpow 2 (B); integral_undef 1 (A); of_integral_ne_zero 4 (A); tsum_eq_zero_of_not_summable 2 (A); tsub_eq_zero_of_le 5 (B); sub_eq_zero_of_le 8 (B); nonsing_inv_apply_not_isUnit 2 (A); sSup_empty 2 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 34,477; norm_num in any form 2,309; the ring normalizer 3,538; grind 784
+
+ANTHROPIC, FOLDER eth
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: eth
+   Lean files: 1,052 ; lines: 152,420 ; lines of code: 92,396 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 17; of them naming a rule of kind A: 11; naming only rules of kind B: 6
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 11; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 7 (A); zero_div 3 (B); div_eq_zero_iff 1 (B); mod_zero 1 (A); logb_zero 3 (A); sub_eq_zero_of_le 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 4,355; norm_num in any form 1,193; the ring normalizer 1,451; grind 16
+
+ANTHROPIC, FOLDER 3sum-apsp
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: 3sum-apsp
+   Lean files: 434 ; lines: 102,310 ; lines of code: 64,015 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 9; of them naming a rule of kind A: 4; naming only rules of kind B: 5
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 5; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 3 (B); div_eq_zero_iff 1 (B); log_zero 3 (A); logb_zero 1 (A); sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 3,200; norm_num in any form 687; the ring normalizer 527; grind 14
+
+ANTHROPIC, FOLDER zeta23
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: zeta23
+   Lean files: 326 ; lines: 103,032 ; lines of code: 80,949 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 82; of them naming a rule of kind A: 17; naming only rules of kind B: 65
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 35; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 3 (A); inv_zero 2 (A); zero_div 18 (B); div_eq_zero_iff 9 (B); inv_eq_zero 4 (B); log_zero 4 (A); zero_rpow 4 (B); zero_cpow 3 (B); integral_undef 1 (A); deriv_zero_of_not_differentiableAt 1 (A); riemannZeta_ne_zero_of_one_le_re 16 (B); riemannZeta_conj 13 (B); Gammaℝ_eq_zero_iff 6 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 4,241; norm_num in any form 1,335; the ring normalizer 2,449; grind 13
+   The release states lemmas of its own under one of the names, on 1 lines (first ones):
+      zeta23/Zeta23/ZetaReflect.lean:62: theorem riemannZeta_conj {s : ℂ} (hs : s ≠ 1) :
+
+ANTHROPIC, FOLDER vp-vnp
+   repository: https://github.com/anthropics/formal-math ; version: commit 6bb031d7 of 2026-12-02T10:16:55-08:00 ; folder: vp-vnp
+   Lean files: 324 ; lines: 72,932 ; lines of code: 58,861 ; seconds for this version: 9
+   BY NAME. Lines of code that name at least one rule of the list: 7; of them naming a rule of kind A: 1; naming only rules of kind B: 6
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 4; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 3 (B); div_eq_zero_iff 1 (B); log_zero 1 (A); zero_rpow 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 3,303; norm_num in any form 367; the ring normalizer 817; grind 0
+
+GOOGLE DEEPMIND'S REPOSITORY NAMED alphaproof-nexus-results (whole repository)
+   repository: https://github.com/google-deepmind/alphaproof-nexus-results ; version: commit 0647711a of 2026-06-05T14:10:13+00:00 ; folder: (the whole repository)
+   Lean files: 71 ; lines: 44,857 ; lines of code: 36,968 ; seconds for this version: 0
+   BY NAME. Lines of code that name at least one rule of the list: 14; of them naming a rule of kind A: 3; naming only rules of kind B: 11
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 11; lines naming div_zero or inv_zero 2
+      each rule named, lines of code: div_zero 2 (A); zero_div 3 (B); div_eq_zero_iff 3 (B); sSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 3 (B); sub_eq_zero_of_le 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 2,188; norm_num in any form 1,193; the ring normalizer 512; grind 85
+
+GOOGLE DEEPMIND'S REPOSITORY NAMED formal-papers (the library PaperLib; whole repository)
+   repository: https://github.com/google-deepmind/formal-papers ; version: commit 6fbdced1 of 2026-12-11T15:53:08+00:00 ; folder: (the whole repository)
+   Lean files: 43,527 ; lines: 38,996,849 ; lines of code: 31,357,117 ; seconds for this version: 285
+   BY NAME. Lines of code that name at least one rule of the list: 15,784; of them naming a rule of kind A: 2,711; naming only rules of kind B: 13,073
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 8,881; lines naming div_zero or inv_zero 1,085
+      each rule named, lines of code: div_zero 703 (A); inv_zero 388 (A); zero_div 5,717 (B); div_eq_zero_iff 918 (B); inv_eq_zero 180 (B); mod_zero 8 (A); ediv_zero 2 (A); emod_zero 1 (A); log_zero 227 (A); logb_zero 12 (A); log_neg_eq_log 21 (A); arg_zero 12 (A); sqrt_eq_zero_of_nonpos 119 (B); sqrt_eq_zero' 19 (B); zero_rpow 4,866 (B); zero_zpow 40 (B); zero_cpow 152 (B); rpow_def_of_neg 10 (B); integral_undef 383 (A); of_integral_ne_zero 48 (A); integral_non_aestronglyMeasurable 6 (A); tsum_eq_zero_of_not_summable 76 (A); tprod_eq_one_of_not_multipliable 3 (A); deriv_zero_of_not_differentiableAt 93 (A); differentiableAt_of_deriv_ne_zero 18 (A); fderiv_zero_of_not_differentiableAt 125 (A); derivWithin_zero_of_not_differentiableWithinAt 19 (A); fderivWithin_zero_of_not_differentiableWithinAt 1 (A); lineDeriv_zero_of_not_lineDifferentiableAt 2 (A); derivWithin_zero_of_not_accPt 4 (A); fderivWithin_zero_of_not_accPt 1 (A); derivWithin_zero_of_notMem_closure 4 (A); riemannZeta_one 1 (A); riemannZeta_one_ne_zero 5 (A); riemannZeta_ne_zero_of_one_le_re 110 (B); riemannZeta_conj 33 (B); Gamma_zero 104 (A); Gamma_neg_nat_eq_zero 81 (A); Gamma_eq_zero_iff 22 (A); Gammaℝ_eq_zero_iff 18 (A); arccos_of_one_le 4 (B); arccos_of_le_neg_one 4 (B); sSup_of_not_bddAbove 122 (A); iSup_of_not_bddAbove 7 (A); sInf_of_not_bddBelow 20 (A); iInf_of_not_bddBelow 7 (A); card_eq_zero_of_infinite 39 (A); toNat_top 21 (A); toReal_top 109 (A); toNNReal_top 1 (A); tsub_eq_zero_of_le 68 (B); sub_eq_zero_of_le 253 (B); gradient_eq_zero_of_not_differentiableAt 11 (A); nonsing_inv_apply_not_isUnit 134 (A); dist_eq_zero_of_not_reachable 26 (A); csSup_of_not_bddAbove 8 (A); csInf_of_not_bddBelow 3 (A); sSup_empty 398 (B); sInf_empty 457 (B); isNat_inv_zero 1 (A); isInt_ediv_zero 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 1,876,085; norm_num in any form 216,926; the ring normalizer 411,709; grind 229,884
+   The release states lemmas of its own under one of the names, on 17 lines (first ones):
+      PaperLib/Algebra/Quaternion/HybridNumberAnalysis.lean:293: @[simp] theorem inv_zero : inv (0 : HybridNumber K) = 0 :=
+      PaperLib/Algebra/Quaternion/SplitQuaternion.lean:488: @[simp] theorem inv_zero : inv (0 : SplitQuaternion K) = 0 :=
+      PaperLib/Analysis/Complex/BiharmonicAlgebra/Defs.lean:745: theorem inv_zero : (0 : BiharmonicAlgebra)⁻¹ = 0 := by
+      PaperLib/Analysis/FunctionSpace/MusielakOrliczSeq/OrliczFunction.lean:288: theorem inv_zero : Φ.inv 0 = 0 :=
+      PaperLib/Analysis/Sobolev/HDiv/Basic.lean:337: theorem HDiv.div_zero : HDiv.div (0 : HDiv Ω) = 0 := by
+      PaperLib/Analysis/Sobolev/PeriodicHDiv.lean:467: @[simp] theorem div_zero : div (0 : Space d L) = 0 := map_zero divL
+      PaperLib/Analysis/Sobolev/ZeroNormalDiv.lean:269: theorem div_zero : div (0 : Space μ Ω) = 0 :=
+      PaperLib/Analysis/StarAlgebra/CStarSeminorm.lean:382: @[simp] theorem sSup_empty : sSup (∅ : Set (CStarSeminorm A)) = 0 := by
+
+CHECKS AGAINST STORED RESULTS OF EARLIER SCRIPTS
+   AGREE  anthropic-formal-math-whole, lean_files: stored 6480, this run 6480 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-whole, log_zero_any_name_space: stored 10, this run 10 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-whole, integral_undef: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-whole, tsum_eq_zero_of_not_summable: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-whole, deriv_zero_of_not_differentiableAt: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-whole, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-whole, division_any_name_space: stored 19, this run 19 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, lean_files: stored 16, this run 16 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-isp-hilbert-spaces, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, lean_files: stored 4328, this run 4328 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, log_zero_any_name_space: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, integral_undef: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, tsum_eq_zero_of_not_summable: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-lattices, division_any_name_space: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, lean_files: stored 1052, this run 1052 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-eth, division_any_name_space: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, lean_files: stored 434, this run 434 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, log_zero_any_name_space: stored 3, this run 3 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-3sum-apsp, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, lean_files: stored 326, this run 326 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, log_zero_any_name_space: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, integral_undef: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, deriv_zero_of_not_differentiableAt: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-zeta23, division_any_name_space: stored 5, this run 5 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, lean_files: stored 324, this run 324 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, log_zero_any_name_space: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  anthropic-formal-math-vp-vnp, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Anthropic-formal-math-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, lean_files: stored 71, this run 71 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-alphaproof-nexus, division_any_name_space: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-DeepMind-AlphaProof-Nexus-20261213.json)
+   AGREE  deepmind-formal-papers, lean_files: stored 43527, this run 43527 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  deepmind-formal-papers, log_zero_any_name_space: stored 227, this run 227 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  deepmind-formal-papers, integral_undef: stored 383, this run 383 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  deepmind-formal-papers, tsum_eq_zero_of_not_summable: stored 76, this run 76 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  deepmind-formal-papers, deriv_zero_of_not_differentiableAt: stored 93, this run 93 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  deepmind-formal-papers, fderiv_zero_of_not_differentiableAt: stored 125, this run 125 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  deepmind-formal-papers, division_any_name_space: stored 1085, this run 1085 (exact_name_counts_for_every_version-r1-results-DeepMind-formal-papers-20261213.json)
+   AGREE  alpoge-buckmaster-navier-stokes, lean_files: stored 2271, this run 2271 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  alpoge-buckmaster-navier-stokes, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  alpoge-buckmaster-navier-stokes, integral_undef: stored 77, this run 77 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  alpoge-buckmaster-navier-stokes, tsum_eq_zero_of_not_summable: stored 11, this run 11 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  alpoge-buckmaster-navier-stokes, deriv_zero_of_not_differentiableAt: stored 6, this run 6 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  alpoge-buckmaster-navier-stokes, fderiv_zero_of_not_differentiableAt: stored 6, this run 6 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  alpoge-buckmaster-navier-stokes, division_any_name_space: stored 14, this run 14 (exact_name_counts_for_every_version-r1-results-Navier-Stokes-Alpoge-Buckmaster-20261210.json)
+   AGREE  openai-navier-stokes, lean_files: stored 816, this run 816 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes, fderiv_zero_of_not_differentiableAt: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes, division_any_name_space: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, lean_files: stored 1839, this run 1839 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-euler, division_any_name_space: stored 11, this run 11 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, lean_files: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, fderiv_zero_of_not_differentiableAt: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-navier-stokes-statement-files, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-Navier-Stokes-and-Euler-20261210.json)
+   AGREE  openai-ten-proofs, lean_files: stored 23, this run 23 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  openai-ten-proofs, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  openai-ten-proofs, integral_undef: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  openai-ten-proofs, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  openai-ten-proofs, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  openai-ten-proofs, fderiv_zero_of_not_differentiableAt: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  openai-ten-proofs, division_any_name_space: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-OpenAI-ten-proofs-20261213.json)
+   AGREE  riemann-first-release-first-version, lean_files: stored 175187, this run 175187 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-first-version, log_zero_any_name_space: stored 176, this run 176 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-first-version, integral_undef: stored 124, this run 124 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-first-version, tsum_eq_zero_of_not_summable: stored 34, this run 34 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-first-version, deriv_zero_of_not_differentiableAt: stored 33, this run 33 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-first-version, fderiv_zero_of_not_differentiableAt: stored 40, this run 40 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-first-version, division_any_name_space: stored 433, this run 433 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, lean_files: stored 58956, this run 58956 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, log_zero_any_name_space: stored 118, this run 118 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, integral_undef: stored 98, this run 98 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, tsum_eq_zero_of_not_summable: stored 26, this run 26 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, deriv_zero_of_not_differentiableAt: stored 24, this run 24 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, fderiv_zero_of_not_differentiableAt: stored 24, this run 24 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-first-release-newest-version, division_any_name_space: stored 326, this run 326 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, lean_files: stored 827, this run 827 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, integral_undef: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-community-main-newest-version, division_any_name_space: stored 5, this run 5 (exact_name_counts_for_every_version-r1-results-Riemann-hypothesis-20261216.json)
+   AGREE  riemann-shortened-readable, lean_files: stored 805, this run 805 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-readable, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-readable, integral_undef: stored 3, this run 3 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-readable, tsum_eq_zero_of_not_summable: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-readable, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-readable, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-readable, division_any_name_space: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, lean_files: stored 796, this run 796 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, integral_undef: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, tsum_eq_zero_of_not_summable: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  riemann-shortened-compact, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Riemann-shortened-release-20261210.json)
+   AGREE  yang-mills-openai-submission, lean_files: stored 9477, this run 9477 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  yang-mills-openai-submission, log_zero_any_name_space: stored 6, this run 6 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  yang-mills-openai-submission, integral_undef: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  yang-mills-openai-submission, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  yang-mills-openai-submission, deriv_zero_of_not_differentiableAt: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  yang-mills-openai-submission, fderiv_zero_of_not_differentiableAt: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  yang-mills-openai-submission, division_any_name_space: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-Yang-Mills-20261213.json)
+   AGREE  openai-math-whole, lean_files: stored 212303, this run 212303 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-whole, log_zero_any_name_space: stored 161, this run 161 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-whole, integral_undef: stored 64, this run 64 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-whole, tsum_eq_zero_of_not_summable: stored 9, this run 9 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-whole, deriv_zero_of_not_differentiableAt: stored 12, this run 12 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-whole, fderiv_zero_of_not_differentiableAt: stored 21, this run 21 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-whole, division_any_name_space: stored 405, this run 405 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, lean_files: stored 655, this run 655 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, log_zero_any_name_space: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-beal, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, lean_files: stored 333, this run 333 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, log_zero_any_name_space: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-abc, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, lean_files: stored 631, this run 631 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, integral_undef: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-extended-riemann, division_any_name_space: stored 1, this run 1 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, lean_files: stored 11725, this run 11725 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, log_zero_any_name_space: stored 42, this run 42 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, integral_undef: stored 8, this run 8 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, tsum_eq_zero_of_not_summable: stored 3, this run 3 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, deriv_zero_of_not_differentiableAt: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, fderiv_zero_of_not_differentiableAt: stored 5, this run 5 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-transcendence, division_any_name_space: stored 37, this run 37 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, lean_files: stored 569, this run 569 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, log_zero_any_name_space: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-vojta, division_any_name_space: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, lean_files: stored 234, this run 234 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, log_zero_any_name_space: stored 9, this run 9 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-effective-vojta, division_any_name_space: stored 5, this run 5 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, lean_files: stored 2358, this run 2358 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, log_zero_any_name_space: stored 4, this run 4 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, integral_undef: stored 2, this run 2 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-zilber-pink, division_any_name_space: stored 7, this run 7 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, lean_files: stored 717, this run 717 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, log_zero_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, integral_undef: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, tsum_eq_zero_of_not_summable: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, deriv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, fderiv_zero_of_not_differentiableAt: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+   AGREE  openai-math-statement-files, division_any_name_space: stored 0, this run 0 (exact_name_counts_for_every_version-r1-results-openai-math-20261215.json)
+checks made: 203; differ: 0

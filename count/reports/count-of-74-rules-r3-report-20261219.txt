@@ -1,0 +1,396 @@
+LINES OF LEAN CODE THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE, AND LINES THAT CALL A TACTIC WHICH CAN APPLY ONE UNNAMED
+Script: count_every_rule_that_gives_a_value_where_mathematics_gives_none-r3-20261219.py; run 2026-12-19 17:15 UTC
+Rules: 74 names from rules_to_find_and_count-r4-20261217.json; kind A: every use gives a value where mathematics gives none (53 names); kind B: the rule also covers inputs where mathematics gives the same value, so a line may use either case (21 names)
+Comment reader: lines_of from division_by_zero_rules_in_public_lean_proofs-r1-20261207.py, run unchanged
+
+THE PROOFS OF THE 41 STATEMENTS, AS SENT ON 12 DECEMBER 2026: THE 14 ARCHIVES, EACH DISTINCT FILE ONCE
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: (the whole release) ; each distinct file counted once
+   Lean files: 39,600 ; lines: 6,004,532 ; lines of code: 5,492,759 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 2,837; of them naming a rule of kind A: 1,006; naming only rules of kind B: 1,831
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1,475; lines naming div_zero or inv_zero 635
+      each rule named, lines of code: div_zero 448 (A); inv_zero 187 (A); zero_div 1,331 (B); div_eq_zero_iff 219 (B); inv_eq_zero 53 (B); log_zero 280 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 6 (B); sqrt_eq_zero' 24 (B); zero_rpow 64 (B); zero_zpow 15 (B); zero_cpow 3 (B); rpow_def_of_neg 1 (B); integral_undef 12 (A); of_integral_ne_zero 9 (A); tsum_eq_zero_of_not_summable 5 (A); fderiv_zero_of_not_differentiableAt 4 (A); riemannZeta_ne_zero_of_one_le_re 6 (B); Gamma_zero 5 (A); Gammaℝ_eq_zero_iff 3 (A); sSup_of_not_bddAbove 14 (A); iSup_of_not_bddAbove 2 (A); sInf_of_not_bddBelow 3 (A); iInf_of_not_bddBelow 1 (A); card_eq_zero_of_infinite 12 (A); toReal_top 4 (A); tsub_eq_zero_of_le 63 (B); sub_eq_zero_of_le 70 (B); nonsing_inv_apply_not_isUnit 18 (A); csSup_of_not_bddAbove 6 (A); sSup_empty 5 (B); sInf_empty 5 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 258,282; norm_num in any form 41,831; the ring normalizer 83,038; grind 277
+
+THE PROOFS OF THE 41 STATEMENTS, AS SENT: THE 14 ARCHIVES, EVERY PROJECT WITH ITS OWN COPIES
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: (the whole release)
+   Lean files: 100,481 ; lines: 14,588,931 ; lines of code: 13,176,756 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 5,981; of them naming a rule of kind A: 1,954; naming only rules of kind B: 4,027
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 2,970; lines naming div_zero or inv_zero 1,098
+      each rule named, lines of code: div_zero 777 (A); inv_zero 321 (A); zero_div 2,948 (B); div_eq_zero_iff 434 (B); inv_eq_zero 82 (B); log_zero 680 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 30 (B); sqrt_eq_zero' 44 (B); zero_rpow 108 (B); zero_zpow 23 (B); zero_cpow 3 (B); rpow_def_of_neg 1 (B); integral_undef 23 (A); of_integral_ne_zero 31 (A); tsum_eq_zero_of_not_summable 7 (A); fderiv_zero_of_not_differentiableAt 8 (A); riemannZeta_ne_zero_of_one_le_re 10 (B); Gamma_zero 5 (A); Gammaℝ_eq_zero_iff 4 (A); sSup_of_not_bddAbove 17 (A); iSup_of_not_bddAbove 15 (A); sInf_of_not_bddBelow 6 (A); iInf_of_not_bddBelow 2 (A); card_eq_zero_of_infinite 17 (A); toReal_top 5 (A); tsub_eq_zero_of_le 191 (B); sub_eq_zero_of_le 183 (B); nonsing_inv_apply_not_isUnit 45 (A); csSup_of_not_bddAbove 6 (A); sSup_empty 20 (B); sInf_empty 17 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 610,873; norm_num in any form 87,585; the ring normalizer 176,540; grind 1,164
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-01
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-01
+   Lean files: 13,129 ; lines: 1,881,898 ; lines of code: 1,709,410 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 736; of them naming a rule of kind A: 280; naming only rules of kind B: 456
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 390; lines naming div_zero or inv_zero 197
+      each rule named, lines of code: div_zero 128 (A); inv_zero 69 (A); zero_div 341 (B); div_eq_zero_iff 58 (B); inv_eq_zero 19 (B); log_zero 61 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 9 (B); zero_zpow 2 (B); integral_undef 3 (A); of_integral_ne_zero 5 (A); fderiv_zero_of_not_differentiableAt 2 (A); sSup_of_not_bddAbove 3 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 2 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 17 (B); nonsing_inv_apply_not_isUnit 10 (A); sSup_empty 1 (B); sInf_empty 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 76,463; norm_num in any form 8,350; the ring normalizer 21,540; grind 77
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-02
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-02
+   Lean files: 11,459 ; lines: 1,642,304 ; lines of code: 1,478,847 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 681; of them naming a rule of kind A: 233; naming only rules of kind B: 448
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 338; lines naming div_zero or inv_zero 148
+      each rule named, lines of code: div_zero 95 (A); inv_zero 53 (A); zero_div 339 (B); div_eq_zero_iff 50 (B); inv_eq_zero 15 (B); log_zero 54 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 14 (B); zero_zpow 5 (B); integral_undef 3 (A); of_integral_ne_zero 3 (A); fderiv_zero_of_not_differentiableAt 2 (A); sSup_of_not_bddAbove 11 (A); iSup_of_not_bddAbove 1 (A); iInf_of_not_bddBelow 1 (A); card_eq_zero_of_infinite 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 16 (B); nonsing_inv_apply_not_isUnit 4 (A); csSup_of_not_bddAbove 6 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 67,649; norm_num in any form 8,323; the ring normalizer 16,160; grind 68
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-03
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-03
+   Lean files: 8,043 ; lines: 1,145,993 ; lines of code: 1,028,215 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 483; of them naming a rule of kind A: 168; naming only rules of kind B: 315
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 229; lines naming div_zero or inv_zero 93
+      each rule named, lines of code: div_zero 62 (A); inv_zero 31 (A); zero_div 248 (B); div_eq_zero_iff 27 (B); inv_eq_zero 12 (B); log_zero 62 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 3 (B); zero_zpow 3 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); card_eq_zero_of_infinite 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 15 (B); nonsing_inv_apply_not_isUnit 11 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 48,727; norm_num in any form 6,187; the ring normalizer 14,200; grind 68
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-04
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-04
+   Lean files: 7,806 ; lines: 1,177,322 ; lines of code: 1,065,789 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 572; of them naming a rule of kind A: 208; naming only rules of kind B: 364
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 316; lines naming div_zero or inv_zero 143
+      each rule named, lines of code: div_zero 99 (A); inv_zero 44 (A); zero_div 260 (B); div_eq_zero_iff 50 (B); inv_eq_zero 10 (B); log_zero 48 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 12 (B); zero_zpow 3 (B); integral_undef 6 (A); of_integral_ne_zero 5 (A); tsum_eq_zero_of_not_summable 1 (A); fderiv_zero_of_not_differentiableAt 2 (A); sSup_of_not_bddAbove 3 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 2 (A); iInf_of_not_bddBelow 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 17 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 48,080; norm_num in any form 6,061; the ring normalizer 13,218; grind 73
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-05
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-05
+   Lean files: 7,093 ; lines: 1,044,790 ; lines of code: 938,627 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 350; of them naming a rule of kind A: 106; naming only rules of kind B: 244
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 179; lines naming div_zero or inv_zero 50
+      each rule named, lines of code: div_zero 36 (A); inv_zero 14 (A); zero_div 173 (B); div_eq_zero_iff 28 (B); inv_eq_zero 1 (B); log_zero 56 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 12 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 19 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 40,242; norm_num in any form 6,019; the ring normalizer 10,215; grind 68
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-06
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-06
+   Lean files: 6,154 ; lines: 798,337 ; lines of code: 714,949 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 322; of them naming a rule of kind A: 99; naming only rules of kind B: 223
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 155; lines naming div_zero or inv_zero 47
+      each rule named, lines of code: div_zero 42 (A); inv_zero 5 (A); zero_div 161 (B); div_eq_zero_iff 30 (B); inv_eq_zero 3 (B); log_zero 46 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 2 (B); zero_zpow 1 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 10 (B); nonsing_inv_apply_not_isUnit 4 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 36,079; norm_num in any form 5,724; the ring normalizer 10,581; grind 97
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-07
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-07
+   Lean files: 4,787 ; lines: 641,402 ; lines of code: 573,386 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 281; of them naming a rule of kind A: 92; naming only rules of kind B: 189
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 141; lines naming div_zero or inv_zero 44
+      each rule named, lines of code: div_zero 34 (A); inv_zero 10 (A); zero_div 142 (B); div_eq_zero_iff 24 (B); inv_eq_zero 1 (B); log_zero 44 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 4 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 9 (B); nonsing_inv_apply_not_isUnit 2 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 29,255; norm_num in any form 4,823; the ring normalizer 8,274; grind 72
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-08
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-08
+   Lean files: 4,667 ; lines: 651,473 ; lines of code: 582,240 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 272; of them naming a rule of kind A: 74; naming only rules of kind B: 198
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 119; lines naming div_zero or inv_zero 39
+      each rule named, lines of code: div_zero 28 (A); inv_zero 11 (A); zero_div 153 (B); div_eq_zero_iff 22 (B); inv_eq_zero 2 (B); log_zero 30 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 2 (B); zero_cpow 1 (B); of_integral_ne_zero 1 (A); tsum_eq_zero_of_not_summable 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 7 (B); nonsing_inv_apply_not_isUnit 2 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 29,845; norm_num in any form 5,229; the ring normalizer 9,129; grind 71
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-09
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-09
+   Lean files: 4,236 ; lines: 638,837 ; lines of code: 572,211 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 191; of them naming a rule of kind A: 52; naming only rules of kind B: 139
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 93; lines naming div_zero or inv_zero 20
+      each rule named, lines of code: div_zero 13 (A); inv_zero 7 (A); zero_div 100 (B); div_eq_zero_iff 14 (B); log_zero 24 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 4 (B); integral_undef 3 (A); of_integral_ne_zero 5 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 1 (A); tsub_eq_zero_of_le 9 (B); sub_eq_zero_of_le 10 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 23,774; norm_num in any form 2,807; the ring normalizer 5,215; grind 67
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-10
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-10
+   Lean files: 4,077 ; lines: 547,413 ; lines of code: 488,398 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 228; of them naming a rule of kind A: 65; naming only rules of kind B: 163
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 110; lines naming div_zero or inv_zero 24
+      each rule named, lines of code: div_zero 16 (A); inv_zero 8 (A); zero_div 112 (B); div_eq_zero_iff 13 (B); log_zero 31 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 8 (B); zero_rpow 11 (B); zero_cpow 1 (B); of_integral_ne_zero 1 (A); Gamma_zero 1 (A); iSup_of_not_bddAbove 1 (A); card_eq_zero_of_infinite 5 (A); toReal_top 2 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 9 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 23,610; norm_num in any form 4,042; the ring normalizer 7,593; grind 67
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-11
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-11
+   Lean files: 3,435 ; lines: 482,646 ; lines of code: 429,974 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 157; of them naming a rule of kind A: 37; naming only rules of kind B: 120
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 73; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 5 (A); inv_zero 2 (A); zero_div 82 (B); div_eq_zero_iff 9 (B); log_zero 29 (A); sqrt_eq_zero_of_nonpos 2 (B); zero_rpow 3 (B); zero_zpow 1 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 11 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 19,313; norm_num in any form 2,064; the ring normalizer 5,403; grind 72
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-12
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-12
+   Lean files: 3,283 ; lines: 623,017 ; lines of code: 565,349 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 383; of them naming a rule of kind A: 125; naming only rules of kind B: 258
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 177; lines naming div_zero or inv_zero 100
+      each rule named, lines of code: div_zero 81 (A); inv_zero 19 (A); zero_div 207 (B); div_eq_zero_iff 20 (B); inv_eq_zero 4 (B); log_zero 23 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 1 (B); zero_zpow 8 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 9 (B); sub_eq_zero_of_le 7 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 27,411; norm_num in any form 3,611; the ring normalizer 10,546; grind 67
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-13
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-13
+   Lean files: 3,176 ; lines: 499,039 ; lines of code: 442,388 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 145; of them naming a rule of kind A: 31; naming only rules of kind B: 114
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 58; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 5 (A); zero_div 85 (B); div_eq_zero_iff 5 (B); log_zero 24 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 1 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 7 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 20,250; norm_num in any form 2,329; the ring normalizer 5,349; grind 67
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-ZEROS
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-zeros
+   Lean files: 6,525 ; lines: 927,579 ; lines of code: 842,011 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 426; of them naming a rule of kind A: 136; naming only rules of kind B: 290
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 215; lines naming div_zero or inv_zero 39
+      each rule named, lines of code: div_zero 32 (A); inv_zero 7 (A); zero_div 192 (B); div_eq_zero_iff 11 (B); log_zero 76 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 4 (B); sqrt_eq_zero' 9 (B); zero_rpow 19 (B); zero_cpow 1 (B); rpow_def_of_neg 1 (B); integral_undef 5 (A); of_integral_ne_zero 1 (A); tsum_eq_zero_of_not_summable 1 (A); riemannZeta_ne_zero_of_one_le_re 6 (B); Gamma_zero 2 (A); Gammaℝ_eq_zero_iff 3 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 1 (A); card_eq_zero_of_infinite 6 (A); toReal_top 1 (A); tsub_eq_zero_of_le 34 (B); sub_eq_zero_of_le 10 (B); sSup_empty 4 (B); sInf_empty 3 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 38,495; norm_num in any form 11,913; the ring normalizer 14,377; grind 69
+
+THE PROOFS AS SENT, ARITHMETIC/PROJECT-ZILBER-PINK
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude (folder original, the 14 archives received 12 December 2026) ; version: the 14 archives as sent ; folder: Arithmetic/project-zilber-pink
+   Lean files: 12,611 ; lines: 1,886,881 ; lines of code: 1,744,962 ; seconds for this version: 85
+   BY NAME. Lines of code that name at least one rule of the list: 754; of them naming a rule of kind A: 248; naming only rules of kind B: 506
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 377; lines naming div_zero or inv_zero 142
+      each rule named, lines of code: div_zero 101 (A); inv_zero 41 (A); zero_div 353 (B); div_eq_zero_iff 73 (B); inv_eq_zero 15 (B); log_zero 72 (A); sqrt_eq_zero' 3 (B); zero_rpow 11 (B); integral_undef 3 (A); of_integral_ne_zero 3 (A); tsum_eq_zero_of_not_summable 4 (A); fderiv_zero_of_not_differentiableAt 2 (A); riemannZeta_ne_zero_of_one_le_re 4 (B); Gamma_zero 2 (A); Gammaℝ_eq_zero_iff 1 (A); iSup_of_not_bddAbove 1 (A); card_eq_zero_of_infinite 4 (A); toReal_top 2 (A); tsub_eq_zero_of_le 29 (B); sub_eq_zero_of_le 19 (B); nonsing_inv_apply_not_isUnit 12 (A); sSup_empty 3 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 81,680; norm_num in any form 10,103; the ring normalizer 24,740; grind 161
+
+ANDREW SUTHERLAND'S READABLE EDITION OF 16 DECEMBER 2026, FOLDER projects, EACH DISTINCT FILE ONCE
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects ; each distinct file counted once
+   Lean files: 39,724 ; lines: 6,027,244 ; lines of code: 5,513,315 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 2,845; of them naming a rule of kind A: 1,007; naming only rules of kind B: 1,838
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1,480; lines naming div_zero or inv_zero 636
+      each rule named, lines of code: div_zero 449 (A); inv_zero 187 (A); zero_div 1,334 (B); div_eq_zero_iff 219 (B); inv_eq_zero 54 (B); log_zero 280 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 6 (B); sqrt_eq_zero' 24 (B); zero_rpow 64 (B); zero_zpow 15 (B); zero_cpow 3 (B); rpow_def_of_neg 1 (B); integral_undef 12 (A); of_integral_ne_zero 9 (A); tsum_eq_zero_of_not_summable 5 (A); fderiv_zero_of_not_differentiableAt 4 (A); riemannZeta_ne_zero_of_one_le_re 6 (B); Gamma_zero 5 (A); Gammaℝ_eq_zero_iff 3 (A); sSup_of_not_bddAbove 14 (A); iSup_of_not_bddAbove 2 (A); sInf_of_not_bddBelow 3 (A); iInf_of_not_bddBelow 1 (A); card_eq_zero_of_infinite 12 (A); toReal_top 4 (A); tsub_eq_zero_of_le 66 (B); sub_eq_zero_of_le 70 (B); nonsing_inv_apply_not_isUnit 18 (A); csSup_of_not_bddAbove 6 (A); sSup_empty 5 (B); sInf_empty 5 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 259,308; norm_num in any form 41,904; the ring normalizer 83,343; grind 278
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/01-TORSION-LANG-SILVERMAN-SHAFAREVICH
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/01-torsion-lang-silverman-shafarevich
+   Lean files: 13,129 ; lines: 1,882,207 ; lines of code: 1,709,676 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 736; of them naming a rule of kind A: 280; naming only rules of kind B: 456
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 390; lines naming div_zero or inv_zero 197
+      each rule named, lines of code: div_zero 128 (A); inv_zero 69 (A); zero_div 341 (B); div_eq_zero_iff 58 (B); inv_eq_zero 19 (B); log_zero 61 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 9 (B); zero_zpow 2 (B); integral_undef 3 (A); of_integral_ne_zero 5 (A); fderiv_zero_of_not_differentiableAt 2 (A); sSup_of_not_bddAbove 3 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 2 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 17 (B); nonsing_inv_apply_not_isUnit 10 (A); sSup_empty 1 (B); sInf_empty 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 76,463; norm_num in any form 8,350; the ring normalizer 21,541; grind 77
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/02-SHARP-MORDELL-FALTINGS-BMY
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/02-sharp-mordell-faltings-bmy
+   Lean files: 11,459 ; lines: 1,642,624 ; lines of code: 1,479,116 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 681; of them naming a rule of kind A: 233; naming only rules of kind B: 448
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 338; lines naming div_zero or inv_zero 148
+      each rule named, lines of code: div_zero 95 (A); inv_zero 53 (A); zero_div 339 (B); div_eq_zero_iff 50 (B); inv_eq_zero 15 (B); log_zero 54 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 14 (B); zero_zpow 5 (B); integral_undef 3 (A); of_integral_ne_zero 3 (A); fderiv_zero_of_not_differentiableAt 2 (A); sSup_of_not_bddAbove 11 (A); iSup_of_not_bddAbove 1 (A); iInf_of_not_bddBelow 1 (A); card_eq_zero_of_infinite 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 16 (B); nonsing_inv_apply_not_isUnit 4 (A); csSup_of_not_bddAbove 6 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 67,649; norm_num in any form 8,323; the ring normalizer 16,160; grind 68
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/03-EFFECTIVE-MORDELL-SKOLEM-RIDOUT
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/03-effective-mordell-skolem-ridout
+   Lean files: 8,043 ; lines: 1,146,061 ; lines of code: 1,028,267 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 483; of them naming a rule of kind A: 168; naming only rules of kind B: 315
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 229; lines naming div_zero or inv_zero 93
+      each rule named, lines of code: div_zero 62 (A); inv_zero 31 (A); zero_div 248 (B); div_eq_zero_iff 27 (B); inv_eq_zero 12 (B); log_zero 62 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 3 (B); zero_zpow 3 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); card_eq_zero_of_infinite 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 15 (B); nonsing_inv_apply_not_isUnit 11 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 48,727; norm_num in any form 6,187; the ring normalizer 14,200; grind 68
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/04-BOMBIERI-LANG-HEIGHTS-HYPERSURFACES
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/04-bombieri-lang-heights-hypersurfaces
+   Lean files: 7,806 ; lines: 1,177,561 ; lines of code: 1,066,001 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 572; of them naming a rule of kind A: 208; naming only rules of kind B: 364
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 316; lines naming div_zero or inv_zero 143
+      each rule named, lines of code: div_zero 99 (A); inv_zero 44 (A); zero_div 260 (B); div_eq_zero_iff 50 (B); inv_eq_zero 10 (B); log_zero 48 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 4 (B); zero_rpow 12 (B); zero_zpow 3 (B); integral_undef 6 (A); of_integral_ne_zero 5 (A); tsum_eq_zero_of_not_summable 1 (A); fderiv_zero_of_not_differentiableAt 2 (A); sSup_of_not_bddAbove 3 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 2 (A); iInf_of_not_bddBelow 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 17 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 48,080; norm_num in any form 6,061; the ring normalizer 13,218; grind 73
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/05-SZPIRO-FUETER-POLYA-FALTINGS-COSETS
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/05-szpiro-fueter-polya-faltings-cosets
+   Lean files: 7,093 ; lines: 1,045,029 ; lines of code: 938,839 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 350; of them naming a rule of kind A: 106; naming only rules of kind B: 244
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 179; lines naming div_zero or inv_zero 50
+      each rule named, lines of code: div_zero 36 (A); inv_zero 14 (A); zero_div 173 (B); div_eq_zero_iff 28 (B); inv_eq_zero 1 (B); log_zero 56 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 12 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 19 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 40,242; norm_num in any form 6,019; the ring normalizer 10,215; grind 68
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/06-VOJTA
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/06-vojta
+   Lean files: 6,154 ; lines: 798,421 ; lines of code: 715,007 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 322; of them naming a rule of kind A: 99; naming only rules of kind B: 223
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 155; lines naming div_zero or inv_zero 47
+      each rule named, lines of code: div_zero 42 (A); inv_zero 5 (A); zero_div 161 (B); div_eq_zero_iff 30 (B); inv_eq_zero 3 (B); log_zero 46 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 2 (B); zero_zpow 1 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 10 (B); nonsing_inv_apply_not_isUnit 4 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 36,078; norm_num in any form 5,724; the ring normalizer 10,579; grind 97
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/07-POLYNOMIAL-VALUES
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/07-polynomial-values
+   Lean files: 4,787 ; lines: 641,402 ; lines of code: 573,386 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 281; of them naming a rule of kind A: 92; naming only rules of kind B: 189
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 141; lines naming div_zero or inv_zero 44
+      each rule named, lines of code: div_zero 34 (A); inv_zero 10 (A); zero_div 142 (B); div_eq_zero_iff 24 (B); inv_eq_zero 1 (B); log_zero 44 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 4 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 9 (B); nonsing_inv_apply_not_isUnit 2 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 29,255; norm_num in any form 4,823; the ring normalizer 8,274; grind 72
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/08-UNIFORM-MORDELL-COUNT
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/08-uniform-mordell-count
+   Lean files: 4,667 ; lines: 651,610 ; lines of code: 582,341 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 272; of them naming a rule of kind A: 74; naming only rules of kind B: 198
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 119; lines naming div_zero or inv_zero 39
+      each rule named, lines of code: div_zero 28 (A); inv_zero 11 (A); zero_div 153 (B); div_eq_zero_iff 22 (B); inv_eq_zero 2 (B); log_zero 30 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 2 (B); zero_cpow 1 (B); of_integral_ne_zero 1 (A); tsum_eq_zero_of_not_summable 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 7 (B); nonsing_inv_apply_not_isUnit 2 (A); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 29,849; norm_num in any form 5,232; the ring normalizer 9,129; grind 71
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/09-BOMBIERI-LANG-HEIGHTS-EXPLICIT
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/09-bombieri-lang-heights-explicit
+   Lean files: 4,236 ; lines: 639,076 ; lines of code: 572,423 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 191; of them naming a rule of kind A: 52; naming only rules of kind B: 139
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 93; lines naming div_zero or inv_zero 20
+      each rule named, lines of code: div_zero 13 (A); inv_zero 7 (A); zero_div 100 (B); div_eq_zero_iff 14 (B); log_zero 24 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 4 (B); integral_undef 3 (A); of_integral_ne_zero 5 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 1 (A); tsub_eq_zero_of_le 9 (B); sub_eq_zero_of_le 10 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 23,774; norm_num in any form 2,807; the ring normalizer 5,215; grind 67
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/10-SZPIRO-OVER-RATIONALS
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/10-szpiro-over-rationals
+   Lean files: 4,077 ; lines: 547,413 ; lines of code: 488,398 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 228; of them naming a rule of kind A: 65; naming only rules of kind B: 163
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 110; lines naming div_zero or inv_zero 24
+      each rule named, lines of code: div_zero 16 (A); inv_zero 8 (A); zero_div 112 (B); div_eq_zero_iff 13 (B); log_zero 31 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 8 (B); zero_rpow 11 (B); zero_cpow 1 (B); of_integral_ne_zero 1 (A); Gamma_zero 1 (A); iSup_of_not_bddAbove 1 (A); card_eq_zero_of_infinite 5 (A); toReal_top 2 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 9 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 23,610; norm_num in any form 4,042; the ring normalizer 7,593; grind 67
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/11-ABC-ROTH-SUBSPACE-CLASS-GROUPS
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/11-abc-roth-subspace-class-groups
+   Lean files: 3,435 ; lines: 482,650 ; lines of code: 429,976 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 157; of them naming a rule of kind A: 37; naming only rules of kind B: 120
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 73; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 5 (A); inv_zero 2 (A); zero_div 82 (B); div_eq_zero_iff 9 (B); log_zero 29 (A); sqrt_eq_zero_of_nonpos 2 (B); zero_rpow 3 (B); zero_zpow 1 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 11 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 19,313; norm_num in any form 2,064; the ring normalizer 5,403; grind 72
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/12-FOUR-TERM-EQUATION
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/12-four-term-equation
+   Lean files: 3,283 ; lines: 623,014 ; lines of code: 565,346 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 383; of them naming a rule of kind A: 125; naming only rules of kind B: 258
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 177; lines naming div_zero or inv_zero 100
+      each rule named, lines of code: div_zero 81 (A); inv_zero 19 (A); zero_div 207 (B); div_eq_zero_iff 20 (B); inv_eq_zero 4 (B); log_zero 23 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 1 (B); zero_rpow 1 (B); zero_zpow 8 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 9 (B); sub_eq_zero_of_le 7 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 27,411; norm_num in any form 3,611; the ring normalizer 10,546; grind 67
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/13-ABC-NUMBER-FIELDS
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/13-abc-number-fields
+   Lean files: 3,176 ; lines: 499,039 ; lines of code: 442,388 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 145; of them naming a rule of kind A: 31; naming only rules of kind B: 114
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 58; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 5 (A); zero_div 85 (B); div_eq_zero_iff 5 (B); log_zero 24 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 2 (B); zero_rpow 1 (B); of_integral_ne_zero 1 (A); iSup_of_not_bddAbove 1 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 7 (B); sSup_empty 1 (B); sInf_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 20,250; norm_num in any form 2,329; the ring normalizer 5,349; grind 67
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/14-L-FUNCTION-ZEROS
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/14-l-function-zeros
+   Lean files: 6,525 ; lines: 927,579 ; lines of code: 842,011 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 426; of them naming a rule of kind A: 136; naming only rules of kind B: 290
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 215; lines naming div_zero or inv_zero 39
+      each rule named, lines of code: div_zero 32 (A); inv_zero 7 (A); zero_div 192 (B); div_eq_zero_iff 11 (B); log_zero 76 (A); log_neg_eq_log 1 (A); sqrt_eq_zero_of_nonpos 4 (B); sqrt_eq_zero' 9 (B); zero_rpow 19 (B); zero_cpow 1 (B); rpow_def_of_neg 1 (B); integral_undef 5 (A); of_integral_ne_zero 1 (A); tsum_eq_zero_of_not_summable 1 (A); riemannZeta_ne_zero_of_one_le_re 6 (B); Gamma_zero 2 (A); Gammaℝ_eq_zero_iff 3 (A); iSup_of_not_bddAbove 1 (A); sInf_of_not_bddBelow 1 (A); card_eq_zero_of_infinite 6 (A); toReal_top 1 (A); tsub_eq_zero_of_le 34 (B); sub_eq_zero_of_le 10 (B); sSup_empty 4 (B); sInf_empty 3 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 38,495; norm_num in any form 11,913; the ring normalizer 14,377; grind 69
+
+SUTHERLAND'S READABLE EDITION, PROJECTS/15-ZILBER-PINK
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: projects/15-zilber-pink
+   Lean files: 12,611 ; lines: 1,886,881 ; lines of code: 1,744,962 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 754; of them naming a rule of kind A: 248; naming only rules of kind B: 506
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 377; lines naming div_zero or inv_zero 142
+      each rule named, lines of code: div_zero 101 (A); inv_zero 41 (A); zero_div 353 (B); div_eq_zero_iff 73 (B); inv_eq_zero 15 (B); log_zero 72 (A); sqrt_eq_zero' 3 (B); zero_rpow 11 (B); integral_undef 3 (A); of_integral_ne_zero 3 (A); tsum_eq_zero_of_not_summable 4 (A); fderiv_zero_of_not_differentiableAt 2 (A); riemannZeta_ne_zero_of_one_le_re 4 (B); Gamma_zero 2 (A); Gammaℝ_eq_zero_iff 1 (A); iSup_of_not_bddAbove 1 (A); card_eq_zero_of_infinite 4 (A); toReal_top 2 (A); tsub_eq_zero_of_le 29 (B); sub_eq_zero_of_le 19 (B); nonsing_inv_apply_not_isUnit 12 (A); sSup_empty 3 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 81,680; norm_num in any form 10,103; the ring normalizer 24,740; grind 161
+
+SUTHERLAND'S READABLE EDITION, FOLDER further (WRITTEN BY SUTHERLAND FOR THE EDITION, NOT PART OF THE RELEASE)
+   source: https://github.com/AndrewVSutherland/alpoge-anon-claude ; version: commit 91ea0fd9 of 2026-12-16T12:17:34-05:00 ; folder: further
+   Lean files: 191 ; lines: 12,088 ; lines of code: 7,589 ; seconds for this version: 137
+   BY NAME. Lines of code that name at least one rule of the list: 1; of them naming a rule of kind A: 1; naming only rules of kind B: 0
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1; lines naming div_zero or inv_zero 1
+      each rule named, lines of code: div_zero 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 59; norm_num in any form 7; the ring normalizer 17; grind 0
+
+GOOGLE DEEPMIND'S code-verification (ALPHAPROOF CODE, SIGNAL), THE WHOLE REPOSITORY, COMMIT 808b4b7f
+   source: https://github.com/google-deepmind/code-verification ; version: commit 808b4b7f of 2026-11-10T08:14:18+00:00 ; folder: (the whole release)
+   Lean files: 11,323 ; lines: 7,528,295 ; lines of code: 6,838,025 ; seconds for this version: 57
+   BY NAME. Lines of code that name at least one rule of the list: 23; of them naming a rule of kind A: 2; naming only rules of kind B: 21
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 18; lines naming div_zero or inv_zero 1
+      each rule named, lines of code: inv_zero 1 (A); zero_div 5 (B); div_eq_zero_iff 1 (B); mod_zero 1 (A); tsub_eq_zero_of_le 6 (B); sub_eq_zero_of_le 9 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 163,650; norm_num in any form 121; the ring normalizer 644; grind 28
+
+GOOGLE DEEPMIND'S code-verification (ALPHAPROOF CODE, SIGNAL), THE WHOLE REPOSITORY, COMMIT b0f729ac
+   source: https://github.com/google-deepmind/code-verification ; version: commit b0f729ac of 2026-11-11T15:43:55+00:00 ; folder: (the whole release)
+   Lean files: 11,377 ; lines: 7,546,996 ; lines of code: 6,852,047 ; seconds for this version: 57
+   BY NAME. Lines of code that name at least one rule of the list: 23; of them naming a rule of kind A: 2; naming only rules of kind B: 21
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 18; lines naming div_zero or inv_zero 1
+      each rule named, lines of code: inv_zero 1 (A); zero_div 5 (B); div_eq_zero_iff 1 (B); mod_zero 1 (A); tsub_eq_zero_of_le 6 (B); sub_eq_zero_of_le 9 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 163,643; norm_num in any form 121; the ring normalizer 644; grind 28
+
+GOOGLE DEEPMIND'S code-verification (ALPHAPROOF CODE, SIGNAL), THE WHOLE REPOSITORY, COMMIT 8c8d371f
+   source: https://github.com/google-deepmind/code-verification ; version: commit 8c8d371f of 2026-11-19T23:57:30+00:00 ; folder: (the whole release)
+   Lean files: 11,499 ; lines: 6,820,651 ; lines of code: 6,138,971 ; seconds for this version: 52
+   BY NAME. Lines of code that name at least one rule of the list: 32; of them naming a rule of kind A: 8; naming only rules of kind B: 24
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 27; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: inv_zero 7 (A); zero_div 5 (B); div_eq_zero_iff 2 (B); mod_zero 1 (A); tsub_eq_zero_of_le 6 (B); sub_eq_zero_of_le 11 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 175,598; norm_num in any form 188; the ring normalizer 704; grind 448
+
+GOOGLE DEEPMIND'S code-verification (ALPHAPROOF CODE, SIGNAL), THE WHOLE REPOSITORY, COMMIT 4cdd81c5
+   source: https://github.com/google-deepmind/code-verification ; version: commit 4cdd81c5 of 2026-12-04T14:17:02-08:00 ; folder: (the whole release)
+   Lean files: 9,582 ; lines: 6,728,234 ; lines of code: 6,072,422 ; seconds for this version: 57
+   BY NAME. Lines of code that name at least one rule of the list: 181; of them naming a rule of kind A: 10; naming only rules of kind B: 171
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 54; lines naming div_zero or inv_zero 8
+      each rule named, lines of code: div_zero 4 (A); inv_zero 4 (A); zero_div 127 (B); div_eq_zero_iff 6 (B); mod_zero 3 (A); tsub_eq_zero_of_le 11 (B); sub_eq_zero_of_le 27 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 180,975; norm_num in any form 4,933; the ring normalizer 2,507; grind 521
+
+GOOGLE DEEPMIND'S code-verification (ALPHAPROOF CODE, SIGNAL), THE WHOLE REPOSITORY, COMMIT 72cffaef
+   source: https://github.com/google-deepmind/code-verification ; version: commit 72cffaef of 2026-12-09T15:06:11-08:00 ; folder: (the whole release)
+   Lean files: 8,360 ; lines: 6,081,332 ; lines of code: 5,439,378 ; seconds for this version: 53
+   BY NAME. Lines of code that name at least one rule of the list: 139; of them naming a rule of kind A: 9; naming only rules of kind B: 130
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 54; lines naming div_zero or inv_zero 7
+      each rule named, lines of code: div_zero 2 (A); inv_zero 5 (A); zero_div 85 (B); div_eq_zero_iff 5 (B); mod_zero 3 (A); tsub_eq_zero_of_le 13 (B); sub_eq_zero_of_le 27 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 167,273; norm_num in any form 3,738; the ring normalizer 2,168; grind 535
+
+GOOGLE DEEPMIND'S code-verification (ALPHAPROOF CODE, SIGNAL), THE WHOLE REPOSITORY, COMMIT d0650dd3
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: (the whole release)
+   Lean files: 8,182 ; lines: 5,546,558 ; lines of code: 4,911,623 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 141; of them naming a rule of kind A: 10; naming only rules of kind B: 131
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 55; lines naming div_zero or inv_zero 8
+      each rule named, lines of code: div_zero 2 (A); inv_zero 6 (A); zero_div 86 (B); div_eq_zero_iff 4 (B); mod_zero 3 (A); tsub_eq_zero_of_le 11 (B); sub_eq_zero_of_le 30 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 158,660; norm_num in any form 2,416; the ring normalizer 1,322; grind 652
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER BugInjection
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: BugInjection
+   Lean files: 1,404 ; lines: 552,491 ; lines of code: 486,577 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 5; of them naming a rule of kind A: 0; naming only rules of kind B: 5
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 4; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 1 (B); div_eq_zero_iff 1 (B); tsub_eq_zero_of_le 1 (B); sub_eq_zero_of_le 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 10,500; norm_num in any form 22; the ring normalizer 0; grind 12
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER Computational
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: Computational
+   Lean files: 2,749 ; lines: 2,233,929 ; lines of code: 2,002,604 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 90; of them naming a rule of kind A: 3; naming only rules of kind B: 87
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 31; lines naming div_zero or inv_zero 2
+      each rule named, lines of code: div_zero 2 (A); zero_div 59 (B); div_eq_zero_iff 3 (B); mod_zero 2 (A); tsub_eq_zero_of_le 10 (B); sub_eq_zero_of_le 15 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 70,886; norm_num in any form 2,390; the ring normalizer 1,035; grind 25
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER DyLeanLemmas
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: DyLeanLemmas
+   Lean files: 20 ; lines: 768 ; lines of code: 468 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 0; of them naming a rule of kind A: 0; naming only rules of kind B: 0
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 0; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: none
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 0; norm_num in any form 0; the ring normalizer 0; grind 0
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER LibsignalBinary
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: LibsignalBinary
+   Lean files: 1,690 ; lines: 974,990 ; lines of code: 867,040 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 25; of them naming a rule of kind A: 6; naming only rules of kind B: 19
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 7; lines naming div_zero or inv_zero 6
+      each rule named, lines of code: inv_zero 6 (A); zero_div 18 (B); sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 29,690; norm_num in any form 3; the ring normalizer 73; grind 258
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER Symbolic
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: Symbolic
+   Lean files: 536 ; lines: 205,350 ; lines of code: 172,808 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 1; of them naming a rule of kind A: 0; naming only rules of kind B: 1
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 1; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: sub_eq_zero_of_le 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 5,430; norm_num in any form 1; the ring normalizer 0; grind 17
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER arm64-semantics
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: arm64-semantics
+   Lean files: 1,669 ; lines: 1,531,160 ; lines of code: 1,344,821 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 20; of them naming a rule of kind A: 1; naming only rules of kind B: 19
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 12; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: zero_div 8 (B); mod_zero 1 (A); sub_eq_zero_of_le 11 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 41,271; norm_num in any form 0; the ring normalizer 214; grind 54
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER comparator
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: comparator
+   Lean files: 11 ; lines: 1,767 ; lines of code: 1,324 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 0; of them naming a rule of kind A: 0; naming only rules of kind B: 0
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 0; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: none
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 0; norm_num in any form 0; the ring normalizer 0; grind 0
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER scripts
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: scripts
+   Lean files: 4 ; lines: 1,959 ; lines of code: 1,689 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 0; of them naming a rule of kind A: 0; naming only rules of kind B: 0
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 0; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: none
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 0; norm_num in any form 0; the ring normalizer 0; grind 0
+
+GOOGLE DEEPMIND'S code-verification, NEWEST COMMIT, FOLDER third_party (COPIES OF OTHER PEOPLE'S CODE)
+   source: https://github.com/google-deepmind/code-verification ; version: commit d0650dd3 of 2026-12-16T17:44:48-08:00 ; folder: third_party
+   Lean files: 94 ; lines: 40,058 ; lines of code: 30,576 ; seconds for this version: 46
+   BY NAME. Lines of code that name at least one rule of the list: 0; of them naming a rule of kind A: 0; naming only rules of kind B: 0
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 0; lines naming div_zero or inv_zero 0
+      each rule named, lines of code: none
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 883; norm_num in any form 0; the ring normalizer 0; grind 286

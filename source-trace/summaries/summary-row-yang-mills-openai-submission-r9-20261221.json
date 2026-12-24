@@ -1,0 +1,80 @@
+{
+ "key": "yang-mills-openai-submission",
+ "label": "Yang-Mills, the submission of 28 October 2026",
+ "commit": "3456e5e7",
+ "scope": "9467 of the 9477 Lean files of the folder (the whole repository), the ones the main theorems' files import",
+ "seconds": 196,
+ "ok": true,
+ "files": 9467,
+ "lines": 996488,
+ "declarations": 99919,
+ "mains_found": 1,
+ "mains_missing": 0,
+ "rule_lines": 141,
+ "by_class": {
+  "1": {
+   "lines": 12,
+   "division": 1,
+   "kindA": 3
+  },
+  "2": {
+   "lines": 3,
+   "division": 1,
+   "kindA": 1
+  },
+  "3": {
+   "lines": 51,
+   "division": 1,
+   "kindA": 7
+  },
+  "4": {
+   "lines": 71,
+   "division": 4,
+   "kindA": 22
+  },
+  "5": {
+   "lines": 4,
+   "division": 0,
+   "kindA": 3
+  }
+ },
+ "class_2a": {
+  "lines": 3,
+  "division": 1,
+  "kindA": 1
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 9,
+   "path": "YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Lyres.lean",
+   "line": 123,
+   "form": "rewrite"
+  },
+  {
+   "rule": "integral_undef",
+   "kindA": true,
+   "links": 7,
+   "path": "YM/EveryPhase/Decay.lean",
+   "line": 55,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 8,
+   "path": "YM/SharpGram/Dense/Width.lean",
+   "line": 50,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 15,
+   "path": "YM/FullVolume/Artes/Letters.lean",
+   "line": 76,
+   "form": "term"
+  }
+ ]
+}

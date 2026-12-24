@@ -1,0 +1,408 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 13
+version: commit 91ea0fd9; folder: the 3175 files listed in sutherland-edition-13.txt; Lean files read: 3,175; lines read: 502,212; declarations found: 46,242 (with a name 46,085; examples and unnamed instances 157)
+seconds: reading the declarations 3; tying the names 22; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (9): PublishedStatementProof.definitions_agree, PublishedStatementProof.statement_eq_proof_type, PublishedStatementProof.theoremProved, AbcInequalityRelativeProofA.polynomialValuesEqRoot_2, AbcInequalityRelativeProofA.polynomialValuesEqRoot, AbcInequalityRelativeProofA.abcInequalityRelativeEqRoot, AbcInequalityRelativeProofA.abcInequalityRelativeEqRoot_2, AbcInequalityRelativeProofA.statement_eq_proof_type, AbcInequalityRelativeProofA.theoremProved; found: 9 of those
+ties between declarations: 292,318; of them sure and a step 174,477; sure and only offered 7,441; not sure 110,400
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 17,965; along sure names in any form 18,813; along every tie 29,965
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 145 (naming div_zero or inv_zero: 5; naming a rule of kind A: 31)
+  class 1: 46 lines (division 2; kind A 13). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 16 lines (division 0; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 38 lines (division 2; kind A 10). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 45 lines (division 1; kind A 7). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 5.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.RelativeForm.relativeAt_tower
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 19:  AbcInequalityFields.Statement = ((type_of% (Arithmetic.RelativeForm.sharpInequalityAllDegrees_of_relativeAt Arithmetic.RelativeForm.relativeAt_tower)) ∧
+   [1] Arithmetic.RelativeForm.relativeAt_tower
+        calls Arithmetic.RelativeForm.rootRelativeForm
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ArithmeticRelativeForm.lean, line 35:  theorem relativeAt_tower : RelativeAtTowerCondition := rootRelativeForm.2
+   [2] Arithmetic.RelativeForm.rootRelativeForm
+        calls Arithmetic.RelativeForm.arithmeticOne_4
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ArithmeticRelativeForm.lean, line 27:  ⟨valuationIdentityArch, arithmeticOne_4, bGtHc, hgateTotalDegree⟩
+   [3] Arithmetic.RelativeForm.arithmeticOne_4
+        calls Arithmetic.RelativeForm.ModelInProof.spanHr
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ExistsEtaleChart.lean, line 234:  (spanHr (hsizeCard bounded matrixIdentity_53) numDen_3 etaleCoordinatesEvalIdentity cardCardCongr
+   [4] Arithmetic.RelativeForm.ModelInProof.spanHr
+        calls Arithmetic.RelativeForm.ModelInProof.MatrixConditionCondition_3.quotOfSizeCard_5
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/SpanHr.lean, line 280:  · refine quotOfSizeCard_5 𝓛 ε c' x V A ν hB hT hQ hS isIntegralInProof_181 hν hr' W D l' _
+   [5] Arithmetic.RelativeForm.ModelInProof.MatrixConditionCondition_3.quotOfSizeCard_5
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/SpanHr.lean, line 123:  (by rw [aeval_rename, Sum.elim_comp_inr]; intro h0; exact hy (by rw [h0, div_zero]))
+
+RULE: log_zero (kind A). Links: 7.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 21:  (type_of% Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree)) :=
+   [1] Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        calls Arithmetic.AllDegreesForm.KeepKeepData.towerInProof_6
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 32:  have := KeepKeepData.towerInProof_6 boundedDegreeResRed_2 t F x h₀ h₁
+   [2] Arithmetic.AllDegreesForm.KeepKeepData.towerInProof_6
+        calls Arithmetic.AllDegreesForm.KeepKeepData.expSlope
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/TowerGt.lean, line 291:  refine (expSlope slope t F x h0 h1).trans (add_le_add le_rfl
+   [3] Arithmetic.AllDegreesForm.KeepKeepData.expSlope
+        calls Arithmetic.AllDegreesForm.KeepKeepData.expInProof_63
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/TowerGt.lean, line 137:  isFractionRingDivSurjective_4 (expInProof_63 slope le_rfl (t + 1))
+   [4] Arithmetic.AllDegreesForm.KeepKeepData.expInProof_63
+        calls Arithmetic.AllDegreesForm.BinaryForms.DataImpl.hcoefHleadHcoeffHnorm
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/TowerGt.lean, line 132:  (BinaryForms.DataImpl.hcoefHleadHcoeffHnorm hnormValuePos huFractionalIdeal)
+   [5] Arithmetic.AllDegreesForm.BinaryForms.DataImpl.hcoefHleadHcoeffHnorm
+        calls Arithmetic.BinaryForms.finrankSmall
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/HcoefHleadHcoeffHnorm.lean, line 437:  Arithmetic.BinaryForms.finrankSmall Arithmetic.BinaryForms.arithmeticInProof_47 Arithmetic.BinaryForms.castNonnegCoefficientNorm
+   [6] Arithmetic.BinaryForms.finrankSmall
+        calls Arithmetic.BinaryForms.NumberFieldMvPolynomialCondition_26.logBound_277
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/Polynomial.lean, line 172:  refine logBound_277 (le_max_of_le_left (apply_nonneg w _)) (fun h0 => ?_) ?_ ?_ (hH w)
+   [7] Arithmetic.BinaryForms.NumberFieldMvPolynomialCondition_26.logBound_277
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/Polynomial.lean, line 135:  · rw [hA h0.symm, Real.log_zero]
+
+RULE: of_integral_ne_zero (kind A). Links: 8.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 21:  (type_of% Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree)) :=
+   [1] Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        calls Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 32:  have := KeepKeepData.towerInProof_6 boundedDegreeResRed_2 t F x h₀ h₁
+   [2] Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        calls Arithmetic.AllDegreesForm.GaussianGeometryEstimates.measureBox
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 25:  GaussianGeometryEstimates.measureBox
+   [3] Arithmetic.AllDegreesForm.GaussianGeometryEstimates.measureBox
+        calls Arithmetic.AllDegreesForm.GaussianGeometryEstimates.hnPolynomialLog
+        at projects/13-abc-number-fields/src/P/LocalDegreesAtPrimes/ImageDefectSums/MeasureBox.lean, line 44:  derivationDerivationIdentity polynomialLog hnPolynomialLog logPolynomial (ConvIndexTheory.boxInProof_18 measureInProof_4)
+   [4] Arithmetic.AllDegreesForm.GaussianGeometryEstimates.hnPolynomialLog
+        calls Arithmetic.AllDegreesForm.GaussianGeometryEstimates.PrimesIntegralIdentityCondition_5.polynomialLog_2
+        at projects/13-abc-number-fields/src/P/LocalDegreesAtPrimes/ImageDefectSums/HnPolynomialLog.lean, line 50:  ⟨PrimesIntegralIdentityCondition_5.polynomialLog_2 A q n n', PrimesIntegralIdentityCondition_5.logDist A q n n' hn hn',
+   [5] Arithmetic.AllDegreesForm.GaussianGeometryEstimates.PrimesIntegralIdentityCondition_5.polynomialLog_2
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        at projects/13-abc-number-fields/src/P/LocalDegreesAtPrimes/ImageDefectSums/HnPolynomialLog.lean, line 18:  have h := ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit (T := (A.natDegreeNeEval_2 q).T) (A.B.hGrpOverIdentity q T).1 n n'
+   [6] ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModels/StepRankIntegrals/GrpOverStep.lean, line 30:  have h₃ := relLeDist_2 F G
+   [7] ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        calls ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        at projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/BoundedDegree.lean, line 170:  theorem relLeDist_2 (x x' : T.toLatticeSystem.X) : (T.rel x.pt.1 x'.pt.1).toReal ≤ dist x x' := ZeroNeTopSupMemTheory.relLeDist_2 x x'
+   [8] ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        applies the rule (a term) at projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean, line 72:  have hint : Integrable (fun a => a ^ 2) μ := Integrable.of_integral_ne_zero (hd ▸ (pow_pos h 2).ne')
+
+RULE: zero_div (kind B). Links: 3.
+   [0] AbcInequalityRelativeProofA.theoremProved
+        calls Arithmetic.FixedDegree.relativeForm
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityRelativeProvedA.lean, line 17:  theorem theoremProved : AbcInequalityRelative.RelativeForm := Eq.mpr statement_eq_proof_type _root_.Arithmetic.FixedDegree.relativeForm
+   [1] Arithmetic.FixedDegree.relativeForm
+        calls Arithmetic.FixedDegree.filterInProof_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/AbcInequalityRelativeRelativeForm.lean, line 54:  theorem relativeForm : AbcRelativeFixedDegree := abcRelativeFixedDegree filterInProof_2
+   [2] Arithmetic.FixedDegree.filterInProof_2
+        calls Arithmetic.FixedDegree.factorialInProof_99
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/AbcInequalityRelativeRelativeForm.lean, line 48:  small := factorialInProof_99
+   [3] Arithmetic.FixedDegree.factorialInProof_99
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/HnextHdown.lean, line 358:  rw [h, zero_div] at this
+
+RULE: div_eq_zero_iff (kind B). Links: 4.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.RelativeForm.relativeAt_tower
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 19:  AbcInequalityFields.Statement = ((type_of% (Arithmetic.RelativeForm.sharpInequalityAllDegrees_of_relativeAt Arithmetic.RelativeForm.relativeAt_tower)) ∧
+   [1] Arithmetic.RelativeForm.relativeAt_tower
+        calls Arithmetic.RelativeForm.rootRelativeForm
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ArithmeticRelativeForm.lean, line 35:  theorem relativeAt_tower : RelativeAtTowerCondition := rootRelativeForm.2
+   [2] Arithmetic.RelativeForm.rootRelativeForm
+        calls Arithmetic.RelativeForm.valuationIdentityArch
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ArithmeticRelativeForm.lean, line 27:  ⟨valuationIdentityArch, arithmeticOne_4, bGtHc, hgateTotalDegree⟩
+   [3] Arithmetic.RelativeForm.valuationIdentityArch
+        calls Arithmetic.RelativeForm.NumberFieldMatrixCondition_4.exists_etaleChart
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ValuationIdentityArch.lean, line 109:  obtain ⟨κ, κ₁, κ₂, κ₃⟩ := exists_etaleChart ε isIntegralInProof_181 v.1 ⟨2, true, e, .inr ⟨0, hr⟩, τ₀, B' v⟩ u D l'
+   [4] Arithmetic.RelativeForm.NumberFieldMatrixCondition_4.exists_etaleChart
+        applies the rule (a term) at projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ExistsEtaleChart.lean, line 181:  exact hB.2 a c (fun j => (div_eq_zero_iff.1 ((col a c _).symm.trans (h j))).resolve_right
+
+RULE: sub_eq_zero_of_le (kind B). Links: 7.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 21:  (type_of% Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree)) :=
+   [1] Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        calls Arithmetic.AllDegreesForm.KeepKeepData.towerInProof_6
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 32:  have := KeepKeepData.towerInProof_6 boundedDegreeResRed_2 t F x h₀ h₁
+   [2] Arithmetic.AllDegreesForm.KeepKeepData.towerInProof_6
+        calls Arithmetic.AllDegreesForm.KeepKeepData.expSlope
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/TowerGt.lean, line 291:  refine (expSlope slope t F x h0 h1).trans (add_le_add le_rfl
+   [3] Arithmetic.AllDegreesForm.KeepKeepData.expSlope
+        calls Arithmetic.AllDegreesForm.KeepKeepData.expInProof_63
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/TowerGt.lean, line 137:  isFractionRingDivSurjective_4 (expInProof_63 slope le_rfl (t + 1))
+   [4] Arithmetic.AllDegreesForm.KeepKeepData.expInProof_63
+        calls Arithmetic.AllDegreesForm.KeepKeepData.unfoldLeRfl
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/TowerGt.lean, line 131:  unfoldLeRfl (oneBound_192 (Nat.succ_pos _))
+   [5] Arithmetic.AllDegreesForm.KeepKeepData.unfoldLeRfl
+        calls Arithmetic.AllDegreesForm.BinaryForms.WittVectorWeights.arithmeticAlg
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/UnfoldLeRfl.lean, line 241:  obtain ⟨E, hE⟩ := WittVectorWeights.arithmeticAlg q s l m κ r k (hcert l) (by omega) hr2Impl hLBound le_rfl p hkp
+   [6] Arithmetic.AllDegreesForm.BinaryForms.WittVectorWeights.arithmeticAlg
+        calls Arithmetic.AllDegreesForm.BinaryForms.WittVectorWeights.hRootZeroLeOne
+        at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/ArithmeticAlg.lean, line 277:  mulPosUnfold Arithmetic.BinaryForms.WittVectorWeights.supportNonemptyWeightedHomogeneous hRootZeroMem hRootZeroLeOne haveICharP submoduleLinearIndependent finrankBoundLeRfl
+   [7] Arithmetic.AllDegreesForm.BinaryForms.WittVectorWeights.hRootZeroLeOne
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/HcoeffHnorm.lean, line 366:  · exact ⟨_, by rw [Nat.sub_eq_zero_of_le he, zero_mul, pow_zero, one_mul]⟩
+
+RULE: sqrt_eq_zero' (kind B). Links: 8.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 21:  (type_of% Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree)) :=
+   [1] Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        calls Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 32:  have := KeepKeepData.towerInProof_6 boundedDegreeResRed_2 t F x h₀ h₁
+   [2] Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        calls Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.filterInProof_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 28:  GaussianGeometryMethod.BoundedDegreeImpl.evalEqPow GaussianGeometryMethod.BoundedDegreeImpl.filterInProof_2 F T s m J hyp one
+   [3] Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.filterInProof_2
+        calls Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.cardLtOfLtOfLe
+        at projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/Filter.lean, line 150:  liouvilleInProof_28 := cardLtOfLtOfLe
+   [4] Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.cardLtOfLtOfLe
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/CardLtOfLtOfLe.lean, line 67:  have hWordsIdentity := (E.RuleSystemTransfer.varArithmetic.uniformMordellCountSharpEqRoot T s m h).2.1
+   [5] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.InlCondition.arithmeticFilter_2
+        at projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 28:  rep := InlCondition.arithmeticFilter_2
+   [6] Arithmetic.E.InlCondition.arithmeticFilter_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        at projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/ArithmeticArithmeticFilter.lean, line 33:  filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+   [7] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        at projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 100:  theorem keyUnfold_2 : HeightTransferCondition_35 := fun _ _ => keyUnfold
+   [8] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 97:  · rw [Real.sqrt_eq_zero'.mpr (not_le.mp h0).le]; simpa using hR
+
+RULE: zero_rpow (kind B). Links: 11.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 21:  (type_of% Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree)) :=
+   [1] Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        calls Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 32:  have := KeepKeepData.towerInProof_6 boundedDegreeResRed_2 t F x h₀ h₁
+   [2] Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        calls Arithmetic.G.nonempty_binaryGaussianModel
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 23:  GaussianGeometryMethod.BoundedDegreeImpl.transferHeightTransfer (resRed_2 (G.nonempty_binaryGaussianModel.elim nonempty_arithmeticGaussianGeometry_of_binaryModel))
+   [3] Arithmetic.G.nonempty_binaryGaussianModel
+        calls ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat
+        at projects/13-abc-number-fields/src/P/GaussianGeometryExistence/Diophantine/BinaryGaussianModel.lean, line 10:  FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat c
+   [4] ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat
+        calls ArithmeticProofFramework.FlatRealization.moveHcolsMatrix
+        at projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/ExistsPrimeFunctionalsOfFlatRealization.lean, line 31:  let ⟨Z⟩ := moveHcolsMatrix C.F (C.homogeneous _ C.mem)
+   [5] ArithmeticProofFramework.FlatRealization.moveHcolsMatrix
+        calls ArithmeticProofFramework.FlatRealization.existsUltrafilterOfLe
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/MoveHcolsMatrix.lean, line 18:  obtain ⟨r, hr, hs⟩ := existsUltrafilterOfLe F
+   [6] ArithmeticProofFramework.FlatRealization.existsUltrafilterOfLe
+        calls ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsUltrafilterOfLe
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/MatrixGeneralLinearGroup.lean, line 39:  theorem existsUltrafilterOfLe (F : Flat) : ∃ r, TagMatrixCondition_4 F r ∧ r.LocSubmoduleCondition_2 := FlatRecTheory.existsUltrafilterOfLe F
+   [7] ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsUltrafilterOfLe
+        calls ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsElimDistinctFilter_2
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean, line 162:  choose r hr hs using existsElimDistinctFilter_2 F
+   [8] ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsElimDistinctFilter_2
+        calls ArithmeticProofFramework.FlatRealization.existsDataAtToNNReal
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean, line 100:  obtain ⟨r, hr, hr'⟩ := existsDataAtToNNReal F elimDistinct one_pos _ _ hs hs fun c k =>
+   [9] ArithmeticProofFramework.FlatRealization.existsDataAtToNNReal
+        calls ArithmeticProofFramework.FlatRealization.RpowSumBoolTheory.dataAtLeB
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ComapSubmodule.lean, line 196:  obtain ⟨B, hB⟩ := RpowSumBoolTheory.dataAtLeB hs hu ht hb b a m
+   [10] ArithmeticProofFramework.FlatRealization.RpowSumBoolTheory.dataAtLeB
+        calls ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+        at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ScalarColumnImage2.lean, line 70:  rw [abs_of_nonneg (kroneckerMapTraceEnd.valueNonneg_16 ..), kroneckerMapTraceEnd.powIdentity_34 F h2 hs]
+   [11] ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean, line 46:  · rw [valueEqZero_147 F G h0, valueEqZero_147 F G' h0, Real.zero_rpow (div_pos hG hG').ne']
+
+RULE: sInf_empty (kind B). Links: 11.
+   [0] PublishedStatementProof.statement_eq_proof_type
+        calls Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityFieldsProved.lean, line 21:  (type_of% Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree)) :=
+   [1] Arithmetic.AllDegreesForm.BoundedDegree.inequalityFixedDegree
+        calls Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 32:  have := KeepKeepData.towerInProof_6 boundedDegreeResRed_2 t F x h₀ h₁
+   [2] Arithmetic.AllDegreesForm.BoundedDegree.boundedDegreeResRed_2
+        calls Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.transferHeightTransfer
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/LinLtOrGe.lean, line 23:  GaussianGeometryMethod.BoundedDegreeImpl.transferHeightTransfer (resRed_2 (G.nonempty_binaryGaussianModel.elim nonempty_arithmeticGaussianGeometry_of_binaryModel))
+   [3] Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.transferHeightTransfer
+        calls ArithmeticProofFramework.nonempty_arakelovDegree
+        at projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/SchemeBranchSmoothCurveIntegralData.lean, line 197:  obtain ⟨d₀⟩ := nonempty_arakelovDegree A₀
+   [4] ArithmeticProofFramework.nonempty_arakelovDegree
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.aevalIdentity_30
+        at projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/NonemptyArakelovDegree.lean, line 16:  obtain ⟨f, hG, φ, hφ, mulLeAdd⟩ := aevalIdentity_30 A
+   [5] ArithmeticProofFramework.WordSumSumSumCommTheory.aevalIdentity_30
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48.eNonpos
+        at projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/FinsuppLinearCombinationsInCompletion.lean, line 136:  (fun n hn => SubmoduleCondition_48.eNonpos (A := A) (by simpa only [hn, map_zero] using matrixGtMul_3 n))
+   [6] ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48.eNonpos
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48
+        at projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 102:  theorem SubmoduleCondition_48.eNonpos {γ : ℝ} (h : SubmoduleCondition_48 (0 : submoduleCompletion A) γ) : γ ≤ 0 := by
+   [7] ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.DependsOnMeasureCondition
+        at projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 78:  ∃ a b u t v h, submoduleInProof_28 a b v ∧ DependsOnMeasureCondition u h ∧ x = grImpl b + grImpl u - (grImpl a + grImpl t) ∧ γ ≤ v - h
+   [8] ArithmeticProofFramework.WordSumSumSumCommTheory.DependsOnMeasureCondition
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        at projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 16:  idealInclusion (BinaryForms.piSubspace U) (submoduleSystem fun j => submoduleSystemGen (hU j)) = u ∧ ∑ j, Real.binEntropy (FiniteMassSubmoduleSystem.rank (U j)) = h
+   [9] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        at projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 37:  submoduleSystemSub fun j => comapSubmoduleSub _ (h j)
+   [10] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        calls ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        at projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 35:  FiniteMassSubmoduleSystem.submoduleSystemSInf (Set.finite_range _) (Set.forall_mem_range.2 h)
+   [11] ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        applies the rule (a rewrite list) at projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean, line 24:  | empty => rw [sInf_empty]; exact .top ι
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 0).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: log_zero at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/FinrankFinrankPos.lean, line 425. Links above it: 3.
+   [0] AbcInequalityRelativeProofA.theoremProved
+        calls Arithmetic.FixedDegree.relativeForm
+        at projects/13-abc-number-fields/src/Statements/AbcInequalityRelativeProvedA.lean, line 17:  theorem theoremProved : AbcInequalityRelative.RelativeForm := Eq.mpr statement_eq_proof_type _root_.Arithmetic.FixedDegree.relativeForm
+   [1] Arithmetic.FixedDegree.relativeForm
+        calls Arithmetic.FixedDegree.filterInProof_2
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/AbcInequalityRelativeRelativeForm.lean, line 54:  theorem relativeForm : AbcRelativeFixedDegree := abcRelativeFixedDegree filterInProof_2
+   [2] Arithmetic.FixedDegree.filterInProof_2
+        calls Arithmetic.FixedDegree.finrankFinrankPos_12
+        at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/AbcInequalityRelativeRelativeForm.lean, line 44:  kinds := finrankFinrankPos_12
+   [3] Arithmetic.FixedDegree.finrankFinrankPos_12
+        offers the rule (the list of a tactic that may leave it unused) at projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/FinrankFinrankPos.lean, line 425:  simp only [map_zero, Real.log_zero, neg_zero] at h
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/NumberFieldAtomBounds/NumberFieldPrimeCondition.lean:308 | Arithmetic.AllDegreesForm.MvPolynomialEvalCondition_2.PrimeDepCondition_7.oneBound_174
+  class 1 | rewrite   | div_zero | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/SpanHr.lean:123 | Arithmetic.RelativeForm.ModelInProof.MatrixConditionCondition_3.quotOfSizeCard_5
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/AllDegreesAbcConstants/NumberFieldMvPolynomialCondition.lean:366 | Arithmetic.AllDegreesForm.WeightedHomogenization.ltOfLtOfLeOneDivPos
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/HcoefHleadHcoeffHnorm.lean:221 | Arithmetic.AllDegreesForm.BinaryForms.DataImpl.hrLog
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/HcoeffHnorm.lean:366 | Arithmetic.AllDegreesForm.BinaryForms.WittVectorWeights.hRootZeroLeOne
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/Polynomial.lean:135 | Arithmetic.BinaryForms.NumberFieldMvPolynomialCondition_26.logBound_277
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/BinaryFormAbc/Polynomial.lean:136 | Arithmetic.BinaryForms.NumberFieldMvPolynomialCondition_26.logBound_277
+  class 1 | term      | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Slice.lean:187 | Arithmetic.WittCoordinateVanishing.primeOut
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/NumberFieldAtomBounds/NumberFieldPrimeCondition.lean:343 | Arithmetic.AllDegreesForm.MvPolynomialEvalCondition_2.depX
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean:38 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+  class 1 | term      | zero_div | projects/13-abc-number-fields/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:81 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/CellFunctionalCalculus/CellStabilisers/TorCell.lean:27 | ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.zeroDivStab
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/BoundedStepFiltrations/ToTowerConstantsImpl.lean:73 | ArithmeticProofFramework.IsCoprimePadicValIntTheory.stepBoundInProof_45
+  class 1 | term      | of_integral_ne_zero | projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean:72 | ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:114 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/DegBound2.lean:41 | ArithmeticProofFramework.MatrixDegreeCalculus.logBound_122
+  class 1 | rewrite   | zero_rpow | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:46 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:17 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:165 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Slice.lean:31 | ArithmeticProofFramework.FlatRealization.SumFiberwiseProdNeZeroIffTheory.nonemptyIffNeEmptyNe
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/HUIoo.lean:128 | ArithmeticProofFramework.PrimePowerModules.SubalgebraEndIdemSupportIdentityData_3.tendstoAtTop_9
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/CAT0Geometry/HstTendstoCoeAtTop.lean:26 | ArithmeticProofFramework.IsCompleteCAT0.lamEqZero
+  class 1 | rewrite   | sInf_empty | projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:24 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:89 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:95 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | sqrt_eq_zero' | projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean:97 | Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/DenominatorBounds/MvPolynomial.lean:114 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.valueEqZero_19
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/HnextHdown.lean:358 | Arithmetic.FixedDegree.factorialInProof_99
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/HasseDerivatives/NatDegreeMvPolynomial.lean:80 | Arithmetic.V.UniformlyEncardCondition.wittVector_40
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/DegBound.lean:25 | Arithmetic.AllDegreesForm.BasisENNRealTheory.logBound_319
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/ExistsSubalgebraAlgebraicIndependent.lean:118 | Arithmetic.AllDegreesForm.relFlat_2
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/ExistsSubalgebraAlgebraicIndependent.lean:135 | Arithmetic.AllDegreesForm.StrictSubRelRelMapData.existsSubalgebraAlgebraicIndependent
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/ExistsSubalgebraAlgebraicIndependent.lean:147 | Arithmetic.AllDegreesForm.StrictSubRelRelMapData.existsSubalgebraAlgebraicIndependent
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/Matrix3.lean:172 | Arithmetic.AllDegreesForm.logLeAdd_3
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ArithmeticRelativeForm2.lean:255 | Arithmetic.RelativeForm.arithmeticRelativeForm_4
+  class 1 | term      | div_eq_zero_iff | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/ExistsEtaleChart.lean:181 | Arithmetic.RelativeForm.NumberFieldMatrixCondition_4.exists_etaleChart
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/LevelsConclusion.lean:132 | Arithmetic.RelativeForm.hcalcCard_2
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/Regular.lean:289 | Arithmetic.One.aEqEmpty
+  class 1 | rewrite   | div_eq_zero_iff | projects/13-abc-number-fields/src/P/NumberFieldAbc/UniformEffectiveAlgebra/PointFractionRing.lean:88 | Arithmetic.Variants.LogDerivativeLemmas.RenameSubfieldTheory.CharZeroPointCondition_2.ringHomBound_3
+  class 1 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/UniformEffectiveAlgebra/PointFractionRing.lean:93 | Arithmetic.Variants.LogDerivativeLemmas.RenameSubfieldTheory.CharZeroPointCondition_2.ringHomBound_3
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/P/ResidueGeometry/AdaptedBases/Box.lean:30 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 1 | term      | zero_div | projects/13-abc-number-fields/src/P/ResidueGeometry/ModuleRealizations/SubtypeLinearEquiv.lean:123 | Arithmetic.AllDegreesForm.ModFibreTransportBotData.IsAlgClosedCharZeroCondition.PrimeSubfieldCondition_7.wittVectorIdentity
+  class 1 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe2.lean:77 | Arithmetic.ScaleRegime.oneBound_31
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/Loc.lean:174 | WittVectorDegrees.finsuppDvdCoeff
+  class 1 | term      | zero_div | projects/13-abc-number-fields/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:318 | WittVectorDegrees.notIrreducible
+  class 1 | term      | zero_div | projects/13-abc-number-fields/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:324 | WittVectorDegrees.notIrreducible
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixEqZero.lean:40 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:29 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/GaussianModels/Step.lean:69 | ArithmeticProofFramework.FlatRealization.BotSupEqIntegrableOnExpMulIicTheory.submoduleMatrixIdentity_2
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/ProjectiveLineConfigurations/TendstoGtNatAbs.lean:34 | ArithmeticProofFramework.L2Filtration.stepBoundInProof_40
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/FinrankBoundIffToSubring.lean:33 | ArithmeticProofFramework.MemExpCondition.aEqZero
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/InvOrd.lean:202 | Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.sizeInProof_8
+  class 2a | offered   | log_zero | projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/FinrankFinrankPos.lean:425 | Arithmetic.FixedDegree.finrankFinrankPos_12
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/MvPolynomial.lean:402 | Arithmetic.FixedDegree.ArithmeticFixedDegreeCondition_18.injectiveMatrix_20
+  class 2a | offered   | div_eq_zero_iff | projects/13-abc-number-fields/src/P/NumberFieldAbc/NumberFieldGaussianGeometry/ExistsSubalgebraAlgebraicIndependent.lean:92 | Arithmetic.AllDegreesForm.cardIff_4
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/Matrix3.lean:137 | Arithmetic.One.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/Matrix3.lean:148 | Arithmetic.One.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/Matrix3.lean:155 | Arithmetic.One.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/Matrix3.lean:163 | Arithmetic.One.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/Telescope.lean:201 | Arithmetic.One.inlGtElim
+  class 2a | offered   | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/ResidueGeometry/LiftingModels/CovIs.lean:31 | Arithmetic.E.DenseGeometryEstimates.CutOutInWeightImpl.aevalIdentityIdentity_17
+  class 2a | offered   | zero_div | projects/13-abc-number-fields/src/P/ResidueGeometry/ModuleRealizations/Matrix2.lean:362 | Arithmetic.AllDegreesForm.ModFibreTransportBotData.hruleOfForall
+  class 3 | offered   | div_zero | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IntegrableOnLim.lean:154 | ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist
+  class 3 | offered   | div_zero | projects/13-abc-number-fields/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:132 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 3 | term      | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/ArtinHasseExponentials/MvPolynomialElimInr.lean:112 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ConstantCoeffEqCoeffPderivTheory.expandEqT
+  class 3 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:98 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:55 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:159 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:169 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/NodeMulSingle.lean:268 | ArithmeticProofFramework.FlatRealization.TensorFamilyValuation.posBound_3
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:77 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:85 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 3 | term      | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:176 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 3 | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:121 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:139 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:75 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:86 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:89 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:90 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:131 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/FlatTsubAddMin.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModIdentity_44
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/IInfCongrConeEq.lean:38 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:165 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/SpanRange.lean:36 | ArithmeticProofFramework.ResidueGeometry.IsDenseHjTheory.indicatorBaseEqZero_2
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean:55 | ArithmeticProofFramework.HasDyadicCycleApproximation.accInProof_6
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:59 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 3 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:81 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 3 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:141 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:204 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:227 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 3 | offered   | log_zero | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:66 | ArithmeticProofFramework.logBound_165
+  class 3 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:69 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/Ultralimits/Continuous.lean:69 | ArithmeticProofFramework.Ultralimits.IndepCondition.InlCondition.lamIdentity_17
+  class 3 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/Ultralimits/Forms.lean:46 | ArithmeticProofFramework.Ultralimits.UltrafilterFilterAtTopUniformOnData.logBound_14
+  class 3 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/Ultralimits/PowLeDist.lean:60 | ArithmeticProofFramework.Ultralimits.PrimesMassTheory.filterIdentity_36
+  class 3 | offered   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/Ultralimits/XIdentity.lean:36 | ArithmeticProofFramework.Ultralimits.OfBoundTransIsLittleOTheory.xIdentity_115
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/DenominatorBounds/MvPolynomial.lean:116 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.singleIdentity_7
+  class 3 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/FinrankFinrankPosLe.lean:105 | Arithmetic.AllDegreesForm.UniformVojtaSteps.ExplicitInequalitiesImpl.etaleLamElim
+  class 3 | offered   | zero_div | projects/13-abc-number-fields/src/P/ResidueGeometry/FiltrationSystems/HasDerivAtBddEvalBoundCosData.lean:167 | ArithmeticProofFramework.gaussianRealIdentity_6
+  class 4 | offered   | div_zero | projects/13-abc-number-fields/src/P/NumberFieldAbc/RelativeForm/IdealAbsNorm.lean:269 | Arithmetic.RelativeForm.valuationIdentityEqZero_17
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/ArtinHasseExponentials/AffineHeightCondition.lean:131 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ProdEqOneDepTheory.DepConditionDegreeCondition.finsuppSingle_18
+  class 4 | term      | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/DerivativeIdealElimination/HshiftHcoeff.lean:371 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | term      | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/DerivativeIdealElimination/HshiftHcoeff.lean:377 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/AbcPolynomialMethod/PrimitiveElementConstants/HVIh.lean:115 | ArithmeticProofFramework.PrimePowerModules.DataImpl.distBound_6
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/FixedDegreeWittMethod/WittCoordinateIdeals/HcalcRelativeForm.lean:109 | Arithmetic.FixedDegree.relativeForm_6
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:38 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/13-abc-number-fields/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixIdentity.lean:54 | ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeGam
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:139 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:16 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/LogCard.lean:65 | ArithmeticProofFramework.FlatRealization.IntegralFlatTheory.polynomialInProof_30
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/Pattern.lean:89 | ArithmeticProofFramework.FlatRealization.ProdSumUnusedSectionVarsTheory.flatIdentity_15
+  class 4 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:27 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:266 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean:43 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.tendstoGtAevalIff
+  class 4 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:99 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | offered   | zero_div | projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IocEvalIffCondition.lean:110 | ArithmeticProofFramework.FlatRealization.tendstoGt_38
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:265 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:271 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:143 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:18 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/13-abc-number-fields/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:96 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | offered   | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:26 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/13-abc-number-fields/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:74 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:94 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | sSup_empty | projects/13-abc-number-fields/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:17 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSSup
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:100 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:137 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:115 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/Framework/TensorValuations/LabelSpaceGeometry/YSub2.lean:138 | ArithmeticProofFramework.SubIntegralTheory.IndepCondition.oneIdentity_60
+  class 4 | offered   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryEstimates/Ultralimits/SubfieldLam2.lean:68 | ArithmeticProofFramework.Ultralimits.OfDistEqIsIsometricSMulTheory.lamEqZero
+  class 4 | rewrite   | sqrt_eq_zero' | projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/ArithmeticAllDegreesFormCondition.lean:304 | Arithmetic.AllDegreesForm.GaussianGeometryMethod.powLeSum_4
+  class 4 | offered   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/DepInt.lean:179 | Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.liftGtElim
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/DepMatrix.lean:285 | Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.sLeStep_4
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/Submodule.lean:170 | Arithmetic.AllDegreesForm.GaussianGeometryMethod.SubmoduleElimCondition.measureEqZero_4
+  class 4 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/GaussianGeometryMethod/AllDegreesFormSteps/Transfer.lean:231 | Arithmetic.AllDegreesForm.GaussianGeometryMethod.BoundedDegreeImpl.cardMembershipGtSingle
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ContinuousGtSupIdentity.lean:119 | ArithmeticProofFramework.Ultralimits.IndepCondition.CondSuccCondition.tendstoGtRel_4
+  class 4 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/NumberFieldAbc/CharPElimination/HstepAeval.lean:408 | Arithmetic.V.GrowthSteps.logHeightLeTotalWeight_4
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/CharPElimination/MonicEqZero.lean:285 | Arithmetic.FixedDegree.RelativeFormEffectiveFormCondition.DataImpl.wittVectorAlgebraMap_2
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/FixedDegreeInequality/Hkill.lean:95 | Arithmetic.FixedDegree.wittVectorAlgebraMap
+  class 4 | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RingOfIntegersGenerators/HsizeFinrankBound.lean:210 | Arithmetic.AllDegreesForm.infinitePlaceLePow_2
+  class 4 | offered   | zero_div | projects/13-abc-number-fields/src/P/NumberFieldAbc/RingOfIntegersGenerators/MvPolynomial.lean:199 | Arithmetic.AllDegreesForm.logLeFinrank_8
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/ResidueGeometry/ModuleRealizations/PrimeSubfieldCondition.lean:290 | Arithmetic.AllDegreesForm.ModFibreTransportBotData.nilEventually_2
+  class 4 | rewrite   | log_zero | projects/13-abc-number-fields/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe.lean:82 | ArithmeticProofFramework.ResidueGeometry.MvPolynomialReflMoveIntegerCases.oneBound_58
+  class 4 | rewrite   | zero_div | projects/13-abc-number-fields/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:58 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2

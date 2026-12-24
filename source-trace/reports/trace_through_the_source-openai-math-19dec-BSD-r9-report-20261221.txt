@@ -1,0 +1,658 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, math repository, release of 19 December 2026: the Birch and Swinnerton-Dyer rank conjecture over Q
+version: commit 25d68c07; folder: the 14695 files listed in openai-math-19dec-BSD.txt; Lean files read: 14,695; lines read: 2,103,700; declarations found: 239,561 (with a name 234,725; examples and unnamed instances 4,836)
+seconds: reading the declarations 11; tying the names 115; walking 0
+main theorems: WeierstrassCurve.Affine.Rat.weakBSD; found: 1 of 1
+ties between declarations: 1,112,616; of them sure and a step 610,982; sure and only offered 32,569; not sure 469,065
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 31,391; along sure names in any form 33,411; along every tie 106,522
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 441 (naming div_zero or inv_zero: 32; naming a rule of kind A: 198)
+  class 1: 33 lines (division 3; kind A 12). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 10 lines (division 0; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 123 lines (division 8; kind A 65). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 271 lines (division 21; kind A 116). not reached by name from a main theorem
+  class 5: 4 lines (division 0; kind A 4). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 7.
+   [0] WeierstrassCurve.Affine.Rat.weakBSD
+        calls OAI.NumberTheory.BSD.RADCOM.main
+        at lean/OAI/NumberTheory/BSD/WeakBSD.lean, line 97:  obtain ⟨hex, hrank⟩ := OAI.NumberTheory.BSD.RADCOM.main E inferInstance
+   [1] OAI.NumberTheory.BSD.RADCOM.main
+        calls OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        at lean/OAI/NumberTheory/BSD/RADCOM.lean, line 12:  Join.MainStatement
+   [2] OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 187:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Lower)
+   [3] OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        calls OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 181:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.LowerShort)
+   [4] OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        calls OAI.NumberTheory.BSD.RADCOM.Join.EvalTheory
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 151:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.EvalTheory)
+   [5] OAI.NumberTheory.BSD.RADCOM.Join.EvalTheory
+        calls OAI.NumberTheory.BSD.RADCOM.Coh.Place.Evaluation.eval
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part01.lean, line 64:  @_root_.OAI.NumberTheory.BSD.RADCOM.Coh.Place.Evaluation.eval
+   [6] OAI.NumberTheory.BSD.RADCOM.Coh.Place.Evaluation.eval
+        calls OAI.NumberTheory.BSD.RADCOM.Coh.Place.Evaluation.Space.pack
+        at lean/OAI/NumberTheory/BSD/RADCOM/C04/Eval/Specialization.lean, line 328:  ⟨Space.pack, fun _ _ _ => Space.match_pack⟩
+   [7] OAI.NumberTheory.BSD.RADCOM.Coh.Place.Evaluation.Space.pack
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/BSD/RADCOM/C04/Eval/Specialization.lean, line 314:  rw [div_zero, length_zero ω u, mul_zero]
+
+RULE: mod_zero (kind A). Links: 8.
+   [0] WeierstrassCurve.Affine.Rat.weakBSD
+        calls OAI.NumberTheory.BSD.RADCOM.main
+        at lean/OAI/NumberTheory/BSD/WeakBSD.lean, line 97:  obtain ⟨hex, hrank⟩ := OAI.NumberTheory.BSD.RADCOM.main E inferInstance
+   [1] OAI.NumberTheory.BSD.RADCOM.main
+        calls OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        at lean/OAI/NumberTheory/BSD/RADCOM.lean, line 12:  Join.MainStatement
+   [2] OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        calls OAI.NumberTheory.BSD.RADCOM.Join.EllipticRank.Upper
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 186:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.EllipticRank.Upper)
+   [3] OAI.NumberTheory.BSD.RADCOM.Join.EllipticRank.Upper
+        calls OAI.NumberTheory.EllipticRank.upper
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part01.lean, line 56:  @_root_.OAI.NumberTheory.EllipticRank.upper
+   [4] OAI.NumberTheory.EllipticRank.upper
+        calls OAI.NumberTheory.EllipticRank.arithmetic
+        at lean/OAI/NumberTheory/EllipticRank.lean, line 11:  upper_of_arithmetic OAI.NumberTheory.RankCircuits.LT.modularity.completion arithmetic
+   [5] OAI.NumberTheory.EllipticRank.arithmetic
+        calls OAI.NumberTheory.EllipticRank.Down.finish
+        at lean/OAI/NumberTheory/EllipticRank/Main.lean, line 18:  apply Down.finish hp setup
+   [6] OAI.NumberTheory.EllipticRank.Down.finish
+        calls OAI.NumberTheory.RankCircuits.SQ.soundness
+        at lean/OAI/NumberTheory/EllipticRank/Down/Finish.lean, line 21:  have := SQ.soundness
+   [7] OAI.NumberTheory.RankCircuits.SQ.soundness
+        calls OAI.NumberTheory.RankCircuits.SQ.Setup.Sail.carrier
+        at lean/OAI/NumberTheory/RankCircuits/SQ/Transfer/Close.lean, line 60:  carrier k _ hs := Setup.Sail.carrier (k := k) hs
+   [8] OAI.NumberTheory.RankCircuits.SQ.Setup.Sail.carrier
+        applies the rule (a term) at lean/OAI/NumberTheory/RankCircuits/SQ/Transfer/Close.lean, line 48:  invariant h := hs.invariant k.f.mod_zero (hs.paid h)
+
+RULE: log_zero (kind A). Links: 11.
+   [0] WeierstrassCurve.Affine.Rat.weakBSD
+        calls OAI.NumberTheory.BSD.RADCOM.main
+        at lean/OAI/NumberTheory/BSD/WeakBSD.lean, line 97:  obtain ⟨hex, hrank⟩ := OAI.NumberTheory.BSD.RADCOM.main E inferInstance
+   [1] OAI.NumberTheory.BSD.RADCOM.main
+        calls OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        at lean/OAI/NumberTheory/BSD/RADCOM.lean, line 12:  Join.MainStatement
+   [2] OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        calls OAI.NumberTheory.BSD.RADCOM.Join.EllipticRank.Upper
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 186:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.EllipticRank.Upper)
+   [3] OAI.NumberTheory.BSD.RADCOM.Join.EllipticRank.Upper
+        calls OAI.NumberTheory.EllipticRank.upper
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part01.lean, line 56:  @_root_.OAI.NumberTheory.EllipticRank.upper
+   [4] OAI.NumberTheory.EllipticRank.upper
+        calls OAI.NumberTheory.EllipticRank.arithmetic
+        at lean/OAI/NumberTheory/EllipticRank.lean, line 11:  upper_of_arithmetic OAI.NumberTheory.RankCircuits.LT.modularity.completion arithmetic
+   [5] OAI.NumberTheory.EllipticRank.arithmetic
+        calls OAI.NumberTheory.EllipticRank.Down.activate
+        at lean/OAI/NumberTheory/EllipticRank/Main.lean, line 23:  exact Down.activate
+   [6] OAI.NumberTheory.EllipticRank.Down.activate
+        calls OAI.NumberTheory.RankCircuits.Ramp.ticket
+        at lean/OAI/NumberTheory/EllipticRank/Oscillator/Completion.lean, line 17:  refine ⟨fun i => Ramp.ticket i.E, ?_⟩
+   [7] OAI.NumberTheory.RankCircuits.Ramp.ticket
+        calls OAI.NumberTheory.RankCircuits.Ramp.ticket_exists
+        at lean/OAI/NumberTheory/EllipticRank/Bisq/Ticket.lean, line 52:  menu := (ticket_exists E).choose
+   [8] OAI.NumberTheory.RankCircuits.Ramp.ticket_exists
+        calls OAI.NumberTheory.RankCircuits.Ramp.wideBudget
+        at lean/OAI/NumberTheory/EllipticRank/Bisq/Ticket.lean, line 20:  obtain ⟨q,h,c,_⟩ := wideBudget.capture (Q 60000000) (by trop)
+   [9] OAI.NumberTheory.RankCircuits.Ramp.wideBudget
+        calls OAI.NumberTheory.RankCircuits.Ramp.lists
+        at lean/OAI/NumberTheory/EllipticRank/Oscillator/Clay/Budget.lean, line 89:  def wideBudget := lists.high
+   [10] OAI.NumberTheory.RankCircuits.Ramp.lists
+        calls OAI.NumberTheory.RankCircuits.Ramp.tower
+        at lean/OAI/NumberTheory/EllipticRank/Oscillator/Clay/Budget.lean, line 85:  Classical.choice (tower _ _ _ (by trop) (by change ¬(QS 20000000).Mod _; trop)
+   [11] OAI.NumberTheory.RankCircuits.Ramp.tower
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/EllipticRank/Oscillator/Clay/Budget.lean, line 62:  · rw [h',Nat.cast_zero,Real.log_zero]
+
+RULE: integral_undef (kind A). Links: 11.
+   [0] WeierstrassCurve.Affine.Rat.weakBSD
+        calls OAI.NumberTheory.BSD.RADCOM.main
+        at lean/OAI/NumberTheory/BSD/WeakBSD.lean, line 97:  obtain ⟨hex, hrank⟩ := OAI.NumberTheory.BSD.RADCOM.main E inferInstance
+   [1] OAI.NumberTheory.BSD.RADCOM.main
+        calls OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        at lean/OAI/NumberTheory/BSD/RADCOM.lean, line 12:  Join.MainStatement
+   [2] OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 187:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Lower)
+   [3] OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        calls OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 181:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.LowerShort)
+   [4] OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        calls OAI.NumberTheory.BSD.RADCOM.Join.C09.Spine
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 156:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.C09.Spine)
+   [5] OAI.NumberTheory.BSD.RADCOM.Join.C09.Spine
+        calls OAI.NumberTheory.BSD.RADCOM.Join.C09.Energy.AnalyticInput
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part16.lean, line 84:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.C09.Energy.AnalyticInput)
+   [6] OAI.NumberTheory.BSD.RADCOM.Join.C09.Energy.AnalyticInput
+        calls OAI.NumberTheory.BSD.RADCOM.C09.Energy.provideAnalyticInput
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part15.lean, line 254:  @_root_.OAI.NumberTheory.BSD.RADCOM.C09.Energy.provideAnalyticInput
+   [7] OAI.NumberTheory.BSD.RADCOM.C09.Energy.provideAnalyticInput
+        calls OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.bound
+        at lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Analytic.lean, line 269:  ramps h := ⟨Scalar.bound hp, Elliptic.bound hm har h⟩
+   [8] OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.bound
+        calls OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.exists_small
+        at lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Analytic.lean, line 258:  obtain ⟨Λ,hc,hg⟩ := exists_small ha he hr hL
+   [9] OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.exists_small
+        calls OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.growth
+        at lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Analytic.lean, line 163:  refine ⟨_, hc, growth f (fun h => ?_) (fun s => ?_)⟩
+   [10] OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.growth
+        calls OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.growth_right
+        at lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Analytic.lean, line 113:  obtain ⟨C,hC⟩ := growth_right _ (div_pos hc hd) hK.le hf hn he
+   [11] OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.growth_right
+        applies the rule (a term) at lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Analytic.lean, line 55:  exact hn (integral_undef h)
+
+RULE: zero_div (kind B). Links: 10.
+   [0] WeierstrassCurve.Affine.Rat.weakBSD
+        calls OAI.NumberTheory.BSD.RADCOM.main
+        at lean/OAI/NumberTheory/BSD/WeakBSD.lean, line 97:  obtain ⟨hex, hrank⟩ := OAI.NumberTheory.BSD.RADCOM.main E inferInstance
+   [1] OAI.NumberTheory.BSD.RADCOM.main
+        calls OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        at lean/OAI/NumberTheory/BSD/RADCOM.lean, line 12:  Join.MainStatement
+   [2] OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 187:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Lower)
+   [3] OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        calls OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 181:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.LowerShort)
+   [4] OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        calls OAI.NumberTheory.BSD.RADCOM.Join.C04.Construction
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 153:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.C04.Construction)
+   [5] OAI.NumberTheory.BSD.RADCOM.Join.C04.Construction
+        calls OAI.NumberTheory.BSD.RADCOM.Join.C04.PairSupply
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part09.lean, line 221:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.C04.PairSupply)
+   [6] OAI.NumberTheory.BSD.RADCOM.Join.C04.PairSupply
+        calls OAI.NumberTheory.BSD.RADCOM.Join.HW.AR.StrikeAPI
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part06.lean, line 181:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.HW.AR.StrikeAPI)
+   [7] OAI.NumberTheory.BSD.RADCOM.Join.HW.AR.StrikeAPI
+        calls OAI.NumberTheory.HeckeWeil.AR.strikeAPI
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part01.lean, line 196:  @_root_.OAI.NumberTheory.HeckeWeil.AR.strikeAPI
+   [8] OAI.NumberTheory.HeckeWeil.AR.strikeAPI
+        calls OAI.NumberTheory.HeckeWeil.AR.Strike.ext
+        at lean/OAI/NumberTheory/HeckeWeil/AR/Strike.lean, line 293:  strike_ext := Strike.ext
+   [9] OAI.NumberTheory.HeckeWeil.AR.Strike.ext
+        calls OAI.NumberTheory.HeckeWeil.AR.Strike.slope_left
+        at lean/OAI/NumberTheory/HeckeWeil/AR/Strike.lean, line 120:  apply tendsto_nhds_unique (slope_left hμ _)
+   [10] OAI.NumberTheory.HeckeWeil.AR.Strike.slope_left
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/HeckeWeil/AR/Strike.lean, line 104:  (le_of_lt hs) (le_of_lt hs'), zero_div]
+
+RULE: inv_eq_zero (kind B). Links: 11.
+   [0] WeierstrassCurve.Affine.Rat.weakBSD
+        calls OAI.NumberTheory.BSD.RADCOM.main
+        at lean/OAI/NumberTheory/BSD/WeakBSD.lean, line 97:  obtain ⟨hex, hrank⟩ := OAI.NumberTheory.BSD.RADCOM.main E inferInstance
+   [1] OAI.NumberTheory.BSD.RADCOM.main
+        calls OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        at lean/OAI/NumberTheory/BSD/RADCOM.lean, line 12:  Join.MainStatement
+   [2] OAI.NumberTheory.BSD.RADCOM.Join.MainStatement
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 187:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Lower)
+   [3] OAI.NumberTheory.BSD.RADCOM.Join.Lower
+        calls OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 181:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.LowerShort)
+   [4] OAI.NumberTheory.BSD.RADCOM.Join.LowerShort
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Split.Spine
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 171:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Split.Spine.{(0 + 1)})
+   [5] OAI.NumberTheory.BSD.RADCOM.Join.Split.Spine
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Split.Theory
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 133:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Split.Theory.{jv0})
+   [6] OAI.NumberTheory.BSD.RADCOM.Join.Split.Theory
+        calls OAI.NumberTheory.BSD.RADCOM.Join.Split.ExecuteTask
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 124:  (@_root_.OAI.NumberTheory.BSD.RADCOM.Join.Split.ExecuteTask.{jv0})
+   [7] OAI.NumberTheory.BSD.RADCOM.Join.Split.ExecuteTask
+        calls OAI.NumberTheory.BSD.RADCOM.Split.executeTask
+        at lean/OAI/NumberTheory/BSD/RADCOM/Join/Part24.lean, line 101:  @_root_.OAI.NumberTheory.BSD.RADCOM.Split.executeTask.{jv0}
+   [8] OAI.NumberTheory.BSD.RADCOM.Split.executeTask
+        calls OAI.NumberTheory.BSD.RADCOM.Split.Exec.use_corrected
+        at lean/OAI/NumberTheory/BSD/RADCOM/C08/Split/ExecuteBuild.lean, line 240:  exact use_corrected (tendsto_one_div_add_atTop_nhds_zero_nat.comp hn) b h hb hh lim' p
+   [9] OAI.NumberTheory.BSD.RADCOM.Split.Exec.use_corrected
+        calls OAI.NumberTheory.BSD.RADCOM.Split.Exec.meanDist_zero
+        at lean/OAI/NumberTheory/BSD/RADCOM/C08/Split/ExecuteBuild.lean, line 192:  (meanDist_zero (t.commutes lim comm)).mp (le_antisymm d (integral_nonneg fun _ => dist_nonneg))
+   [10] OAI.NumberTheory.BSD.RADCOM.Split.Exec.meanDist_zero
+        calls OAI.NumberTheory.BSD.RADCOM.Label.ae_prob
+        at lean/OAI/NumberTheory/BSD/RADCOM/C08/Split/ExecuteBuild.lean, line 69:  rw [meanDist, integral_eq_zero_iff_of_nonneg (fun _ => dist_nonneg), ae_prob,
+   [11] OAI.NumberTheory.BSD.RADCOM.Label.ae_prob
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/BSD/RADCOM/C06/Label/Basic.lean, line 269:  ENNReal.inv_eq_zero, or_iff_right (measure_ne_top _ _)]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | lean/OAI/NumberTheory/BSD/RADCOM/C04/Eval/Specialization.lean:314 | OAI.NumberTheory.BSD.RADCOM.Coh.Place.Evaluation.Space.pack
+  class 1 | rewrite   | inv_zero zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Paint.lean:258 | OAI.NumberTheory.RankCircuits.XL.Analytic.FieldChart.light_fraction
+  class 1 | rewrite   | inv_zero | lean/OAI/NumberTheory/RankCircuits/XL/North/Seal.lean:242 | OAI.NumberTheory.RankCircuits.XL.North.small_inv
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Charge/Counter.lean:66 | OAI.NumberTheory.BSD.RADCOM.Charge.lick_secant
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Charge/Counter.lean:71 | OAI.NumberTheory.BSD.RADCOM.Charge.lick_secant
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Charge/Counter.lean:84 | OAI.NumberTheory.BSD.RADCOM.Charge.lick_secant
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Enlarge/Raise/Wind.lean:100 | OAI.NumberTheory.BSD.RADCOM.Enlarge.Raise.gust_shear
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Rays/Area.lean:18 | OAI.NumberTheory.BSD.RADCOM.Rays.tent_area
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/Warmup.lean:87 | OAI.NumberTheory.BSD.RADCOM.TPM.cold_contact
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/Warmup.lean:355 | OAI.NumberTheory.BSD.RADCOM.TPM.warmup
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Witt/ActiveIntegral.lean:148 | OAI.NumberTheory.BSD.RADCOM.Witt.Folding.integral_density
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Jet/CostsProof.lean:199 | OAI.NumberTheory.BSD.RADCOM.Jet.Bargain.menu_grid
+  class 1 | rewrite   | inv_eq_zero | lean/OAI/NumberTheory/BSD/RADCOM/C06/Label/Basic.lean:269 | OAI.NumberTheory.BSD.RADCOM.Label.ae_prob
+  class 1 | term      | integral_undef | lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Analytic.lean:55 | OAI.NumberTheory.BSD.RADCOM.C09.Energy.Elliptic.growth_right
+  class 1 | rewrite   | integral_undef | lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Laplace.lean:38 | OAI.NumberTheory.BSD.RADCOM.C09.Energy.Lap.of_pos
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Laplace.lean:205 | OAI.NumberTheory.BSD.RADCOM.C09.Energy.Lap.zero_of_moments
+  class 1 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Firing.lean:73 | OAI.NumberTheory.EllipticRank.Forge.Firing.good_panel
+  class 1 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Press/Scan.lean:33 | OAI.NumberTheory.EllipticRank.Press.Scan.good
+  class 1 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Press/Scan.lean:73 | OAI.NumberTheory.EllipticRank.Press.Scan.step_like
+  class 1 | rewrite   | log_zero | lean/OAI/NumberTheory/EllipticRank/Oscillator/Clay/Budget.lean:62 | OAI.NumberTheory.RankCircuits.Ramp.tower
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/HeckeWeil/AR/Strike.lean:104 | OAI.NumberTheory.HeckeWeil.AR.Strike.slope_left
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Analytic/DES/Fade.lean:80 | OAI.NumberTheory.RankCircuits.DES.interpolation
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Analytic/HW/Mass.lean:156 | OAI.NumberTheory.RankCircuits.HW.mass_est
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Partial.lean:141 | OAI.NumberTheory.RankCircuits.Zeta.partial_limit
+  class 1 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Poisson.lean:37 | OAI.NumberTheory.RankCircuits.Zeta.int_gau
+  class 1 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Layer.lean:195 | OAI.NumberTheory.RankCircuits.NSA.Piece.stair
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/LT/Arch/Tune.lean:275 | OAI.NumberTheory.RankCircuits.LT.Arch.exists_knob_shift
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/LT/Arch/Tune.lean:284 | OAI.NumberTheory.RankCircuits.LT.Arch.exists_knob_shift
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Place/Product.lean:87 | OAI.NumberTheory.RankCircuits.psum_log
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/QPrice/Width.lean:92 | OAI.NumberTheory.RankCircuits.QPrice.width_empty
+  class 1 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Transfer/Close.lean:48 | OAI.NumberTheory.RankCircuits.SQ.Setup.Sail.carrier
+  class 1 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Paint.lean:302 | OAI.NumberTheory.RankCircuits.XL.Analytic.FieldChart.extend_abs
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/North/Chill.lean:58 | OAI.NumberTheory.RankCircuits.XL.North.chill_resolve
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Compare/Mast.lean:55 | OAI.NumberTheory.BSD.RADCOM.CT.Mast.log_U
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Witt/DigitProvider.lean:133 | OAI.NumberTheory.BSD.RADCOM.Witt.Digit.Pos.nlen_bot
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C05/Post/AppendingProof.lean:222 | OAI.NumberTheory.BSD.RADCOM.C05.Post.AppendingProof.stabilize
+  class 2 | rewrite   | tsub_eq_zero_of_le | lean/OAI/NumberTheory/BSD/RADCOM/C08/Profile/Mass.lean:138 | OAI.NumberTheory.BSD.RADCOM.Profile.dist_eq_mass_sub_of_le
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C09/Energy/Zeta.lean:176 | OAI.NumberTheory.BSD.RADCOM.C09.Energy.Scalar.bound
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C13/Center/Route.lean:189 | OAI.NumberTheory.BSD.RADCOM.C13.Center.route
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C14/NFlag/Basic.lean:38 | OAI.NumberTheory.BSD.RADCOM.Sheet.NC.len_eq
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/EC/USize.lean:51 | OAI.NumberTheory.BSD.RADCOM.tendsto_usize
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/ChebotarevProof.lean:128 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.ChebAux.densityOne
+  class 2 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Mellin.lean:137 | OAI.NumberTheory.RankCircuits.Zeta.cell_charge
+  class 3 | rewrite   | div_zero | lean/OAI/NumberTheory/BSD/RADCOM/C05/Grid/Profile.lean:398 | OAI.NumberTheory.BSD.RADCOM.C05.Shape.CapProfile.ratio_step
+  class 3 | rewrite   | div_zero | lean/OAI/NumberTheory/BSD/RADCOM/C05/Grid/Profile.lean:441 | OAI.NumberTheory.BSD.RADCOM.C05.Shape.CapProfile.ratio_mono
+  class 3 | term      | div_zero | lean/OAI/NumberTheory/HeckeWeil/Flats/Oom/Arithmetic.lean:42 | OAI.NumberTheory.HeckeWeil.Flats.Binary.div
+  class 3 | rewrite   | div_zero | lean/OAI/NumberTheory/HeckeWeil/Flats/Oom/Arithmetic.lean:382 | OAI.NumberTheory.HeckeWeil.Flats.Oom.Laws.L_div_up
+  class 3 | rewrite   | div_zero | lean/OAI/NumberTheory/HeckeWeil/Flats/Oom/Engine.lean:80 | OAI.NumberTheory.HeckeWeil.Flats.Oom.divZero
+  class 3 | term      | inv_zero | lean/OAI/NumberTheory/HeckeWeil/Money/Arena.lean:109 | OAI.NumberTheory.HeckeWeil.Money.NormLemma.iv0
+  class 3 | rewrite   | div_zero | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Proper.lean:75 | OAI.NumberTheory.RankCircuits.XL.Analytic.Horiz.unit_ne
+  class 3 | rewrite   | div_zero | lean/OAI/NumberTheory/RankCircuits/XL/GK/Tack.lean:75 | OAI.NumberTheory.RankCircuits.XL.GK.tack
+  class 3 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Rays/Calibrate.lean:46 | OAI.NumberTheory.BSD.RADCOM.Rays.Vox.slip_origin
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/Warmup.lean:52 | OAI.NumberTheory.BSD.RADCOM.TPM.Bid.cold_nonpos
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C03/Slope/FlagRules.lean:149 | OAI.NumberTheory.BSD.RADCOM.Coh.Place.flagMod_indic
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/Contacts.lean:121 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.anchor_gap
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Exact/Proof/Rates.lean:31 | OAI.NumberTheory.BSD.RADCOM.Coh.Rates.exists_of_SD
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Recovery/Petal.lean:122 | OAI.NumberTheory.BSD.RADCOM.C04.Recovery.Deck.Ordinary.petal_codim
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C05/Coupling/InputProof.lean:182 | OAI.NumberTheory.BSD.RADCOM.C05.MakeInput.Sites.sigma_zero
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C05/Perm/Mixing.lean:188 | OAI.NumberTheory.BSD.RADCOM.Permutations.cost_copy
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C07/A/Single/Rank.lean:135 | OAI.NumberTheory.BSD.RADCOM.Cones.Single.Frame.Regular.lower_aux
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C09/Matrix/Leaves.lean:202 | OAI.NumberTheory.BSD.RADCOM.C09.Sky.eventually_leaves_pos
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C09/Matrix/Pivot.lean:233 | OAI.NumberTheory.BSD.RADCOM.C09.Sky.center_pivot
+  class 3 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C11/Cal/Planes/Fee.lean:129 | OAI.NumberTheory.BSD.RADCOM.C11.CAL.Pair.Sequence.fee
+  class 3 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C14/Folding/HN.lean:95 | OAI.NumberTheory.BSD.RADCOM.Coh.Folding.Capped.cut_hn
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/ST/Germ.lean:264 | OAI.NumberTheory.BSD.RADCOM.Rotation.Germ.tendsto_zero
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Ambient/Offers/Masks.lean:32 | OAI.NumberTheory.EllipticRank.Casting.Advert.free
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Smelt.lean:77 | OAI.NumberTheory.EllipticRank.Forge.Batch.line_ok
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Kiln/Glass.lean:66 | OAI.NumberTheory.EllipticRank.Forge.Batch.pane_roll
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Kiln/Sing.lean:57 | OAI.NumberTheory.EllipticRank.Forge.Batch.Clear.sings
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Flux/Cap.lean:41 | OAI.NumberTheory.EllipticRank.Flux.Job.Seat.Rated.kernel_bound
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Gate/Bridge/Link.lean:115 | OAI.NumberTheory.EllipticRank.Gate.Theater.fountain_ht
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Gate/Cash/Pad.lean:57 | OAI.NumberTheory.EllipticRank.Gate.Supplier.pad_toll
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Rebase/Balance.lean:36 | OAI.NumberTheory.RankCircuits.Square.Sync.small_heat
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/XTR/Reef/Drag.lean:29 | OAI.NumberTheory.RankCircuits.XTR.Reef.gate_of_focus
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/XTR/Reef/Shoal.lean:45 | OAI.NumberTheory.RankCircuits.XTR.Reef.Fish.mono
+  class 3 | offered   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/DirichletAPI.lean:67 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.HasResidues.congr_cofinite
+  class 3 | term      | zero_div | lean/OAI/NumberTheory/HeckeWeil/Flats/Oom/Arithmetic.lean:40 | OAI.NumberTheory.HeckeWeil.Flats.Binary.div
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/HeckeWeil/Flats/Oom/Arithmetic.lean:412 | OAI.NumberTheory.HeckeWeil.Flats.Oom.Laws.L_div_exact
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/HeckeWeil/Money/Translate.lean:30 | OAI.NumberTheory.HeckeWeil.Money.Translate.nsub
+  class 3 | term      | zero_rpow | lean/OAI/NumberTheory/HeckeWeil/T/Exact/Convert.lean:117 | OAI.NumberTheory.HeckeWeil.T.Convert.soft_eq
+  class 3 | offered   | zero_cpow | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/BasicMoment.lean:103 | OAI.NumberTheory.RankCircuits.Zeta.Moments.cpow
+  class 3 | offered   | zero_cpow | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/BasicMoment.lean:104 | OAI.NumberTheory.RankCircuits.Zeta.Moments.cpow
+  class 3 | rewrite   | zero_cpow | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/BasicMoment.lean:110 | OAI.NumberTheory.RankCircuits.Zeta.Moments.cpow
+  class 3 | rewrite   | zero_cpow | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Explicit.lean:30 | OAI.NumberTheory.RankCircuits.Zeta.cpow_le
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Partial.lean:27 | OAI.NumberTheory.RankCircuits.Zeta.anchored
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Assembly/Dialer.lean:77 | OAI.NumberTheory.RankCircuits.Assembly.Strip.curve_zero
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Receipt.lean:141 | OAI.NumberTheory.RankCircuits.SQ.Setup.body_floor
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Receipt.lean:145 | OAI.NumberTheory.RankCircuits.SQ.Setup.body_floor
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Ski.lean:44 | OAI.NumberTheory.RankCircuits.Assembly.Cab.ski_cost
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Ski.lean:68 | OAI.NumberTheory.RankCircuits.Assembly.Cab.ski_eq
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Ski.lean:81 | OAI.NumberTheory.RankCircuits.Assembly.Cab.ski_le
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Ski.lean:89 | OAI.NumberTheory.RankCircuits.Assembly.Cab.ski_upper
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Strut.lean:125 | OAI.NumberTheory.RankCircuits.Assembly.Cab.brace_pole
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Strut.lean:126 | OAI.NumberTheory.RankCircuits.Assembly.Cab.brace_pole
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Assembly/Tow.lean:59 | OAI.NumberTheory.RankCircuits.Assembly.Cab.Flight.tow
+  class 3 | rewrite   | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Collision/Dye/Dye.lean:57 | OAI.NumberTheory.RankCircuits.Collision.Dye.Ok.branch_ht
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Collision/Ink.lean:60 | OAI.NumberTheory.RankCircuits.Assembly.Cab.batonOk
+  class 3 | rewrite   | zero_cpow | lean/OAI/NumberTheory/RankCircuits/Crystal/Occlusion.lean:115 | OAI.NumberTheory.RankCircuits.Crystal.Deck.tulle_v
+  class 3 | rewrite   | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/EC/Coord.lean:71 | OAI.NumberTheory.RankCircuits.EC.Theta.y_eq_zero
+  class 3 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/EC/Section.lean:150 | OAI.NumberTheory.RankCircuits.EC.Theta.sec_zero
+  class 3 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/EC/Zeta.lean:32 | OAI.NumberTheory.RankCircuits.EC.Theta.zeta_near
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Chart.lean:65 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.fits_zero
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Code.lean:155 | OAI.NumberTheory.RankCircuits.HX.Obj.Frame.Code.res_scale
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Code.lean:156 | OAI.NumberTheory.RankCircuits.HX.Obj.Frame.Code.res_scale
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Cone.lean:27 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.scale
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Pi.lean:58 | OAI.NumberTheory.RankCircuits.NSA.Grain.gather
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Receipt.lean:121 | OAI.NumberTheory.RankCircuits.HX.Chart.Displays.smul
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Receipt.lean:123 | OAI.NumberTheory.RankCircuits.HX.Chart.Displays.smul
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Receipt.lean:124 | OAI.NumberTheory.RankCircuits.HX.Chart.Displays.smul
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Receipt.lean:147 | OAI.NumberTheory.RankCircuits.HX.Chart.Displays.le
+  class 3 | offered   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Receipt.lean:148 | OAI.NumberTheory.RankCircuits.HX.Chart.Displays.le
+  class 3 | offered   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Receipt.lean:149 | OAI.NumberTheory.RankCircuits.HX.Chart.Displays.le
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Score.lean:75 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.const_scale
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Score.lean:77 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.const_scale
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/View.lean:107 | OAI.NumberTheory.RankCircuits.Arena.Obj.project_zero
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/View.lean:134 | OAI.NumberTheory.RankCircuits.Arena.Obj.project_seg
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/View.lean:138 | OAI.NumberTheory.RankCircuits.Arena.Obj.project_seg
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/View.lean:139 | OAI.NumberTheory.RankCircuits.Arena.Obj.project_seg
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Harp/CacheTuned.lean:38 | OAI.NumberTheory.RankCircuits.Archive.cache_tuned
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Harp/Channel.lean:126 | OAI.NumberTheory.RankCircuits.Archive.volume_chord_value
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Marker/Score.lean:103 | OAI.NumberTheory.RankCircuits.Igneous.ScoreOK.dil_det
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/NSA/Mix.lean:139 | OAI.NumberTheory.RankCircuits.NSA.Mix.scale_eval
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/NSA/Mix.lean:140 | OAI.NumberTheory.RankCircuits.NSA.Mix.scale_eval
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/NSA/ResidueLaw.lean:165 | OAI.NumberTheory.RankCircuits.NSA.Scale.res_sqrt_props
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/NSA/ResidueLaw.lean:166 | OAI.NumberTheory.RankCircuits.NSA.Scale.res_sqrt_props
+  class 3 | offered   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Pas/Pond.lean:21 | OAI.NumberTheory.RankCircuits.NSA.Piece.slope
+  class 3 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Pas/Pond.lean:36 | OAI.NumberTheory.RankCircuits.NSA.Piece.integral_slope
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Pas/Pond.lean:37 | OAI.NumberTheory.RankCircuits.NSA.Piece.integral_slope
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Pas/Span/Stride.lean:79 | OAI.NumberTheory.RankCircuits.Pas.seek_bar
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Dock/Fares.lean:69 | OAI.NumberTheory.RankCircuits.Square.Params.debt_ballast
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Engine/Volume.lean:74 | OAI.NumberTheory.RankCircuits.Square.Params.vol_zero
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/RankCircuits/Rectangle/Lens/Lock.lean:52 | OAI.NumberTheory.RankCircuits.Square.Cabin.slit_lower
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Lens/Spark.lean:39 | OAI.NumberTheory.RankCircuits.Square.Boat.tiny_power
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Tariff.lean:92 | OAI.NumberTheory.RankCircuits.Square.Params.ht_zero
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Tariff.lean:104 | OAI.NumberTheory.RankCircuits.Square.Params.ht_one
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Book/Quote.lean:53 | OAI.NumberTheory.RankCircuits.SQ.Setup.enter_bill
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Optics.lean:101 | OAI.NumberTheory.RankCircuits.SQ.Setup.Paid.base
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Optics.lean:104 | OAI.NumberTheory.RankCircuits.SQ.Setup.Paid.stable
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Relay/Bound.lean:29 | OAI.NumberTheory.RankCircuits.SQ.Setup.body_volume_mod
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Relay/Bound.lean:42 | OAI.NumberTheory.RankCircuits.SQ.Setup.degree_positive
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Transfer/Close.lean:28 | OAI.NumberTheory.RankCircuits.SQ.Setup.Sail.density
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Sharp/Payload/Supply.lean:22 | OAI.NumberTheory.RankCircuits.Sharp.Encoder.Payload.geometric
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Tunnel/Stub.lean:35 | OAI.NumberTheory.RankCircuits.Square.Station.panel_lower
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Tunnel/Stub.lean:49 | OAI.NumberTheory.RankCircuits.Square.Station.panel_charge
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Tunnel/Stub.lean:52 | OAI.NumberTheory.RankCircuits.Square.Station.panel_charge
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Entry.lean:21 | OAI.NumberTheory.RankCircuits.SQ.Fixture.sec_base
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Entry.lean:31 | OAI.NumberTheory.RankCircuits.SQ.Fixture.base_sec
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Entry.lean:32 | OAI.NumberTheory.RankCircuits.SQ.Fixture.base_sec
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Forge/Pocket.lean:107 | OAI.NumberTheory.RankCircuits.VF.Forge.Kindled.budget_pair
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Post.lean:68 | OAI.NumberTheory.RankCircuits.VF.Dawn.base_budget
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Post.lean:77 | OAI.NumberTheory.RankCircuits.VF.Dawn.base_mod
+  class 3 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Post.lean:92 | OAI.NumberTheory.RankCircuits.VF.Dawn.post_budget_eq
+  class 3 | rewrite   | integral_undef | lean/OAI/NumberTheory/RankCircuits/Window/Heat/Gauss.lean:33 | OAI.NumberTheory.RankCircuits.Window.gauss_intable_sq
+  class 3 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Near.lean:105 | OAI.NumberTheory.RankCircuits.XL.Analytic.FieldChart.spot_range
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Gal/Lode/Eigen.lean:81 | OAI.NumberTheory.RankCircuits.XL.Gal.Lode.Two.t_sum
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/ShaFiniteness/Thermal/Budget/Raw.lean:121 | OAI.NumberTheory.ShaFiniteness.Thermal.Bin.cash_eq
+  class 3 | term      | integral_undef | lean/OAI/NumberTheory/ShaFiniteness/Thermal/Game/Tent.lean:78 | OAI.NumberTheory.ShaFiniteness.Thermal.integrable_tent
+  class 3 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Arith/Thesis/Standard.lean:180 | OAI.NumberTheory.Transcendence.Arith.CFT.Hecke.invArch_one_zero
+  class 3 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Arith/Thesis/Standard.lean:194 | OAI.NumberTheory.Transcendence.Arith.CFT.Hecke.invArch_ne_int
+  class 3 | rewrite   | log_zero | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean:253 | OAI.NumberTheory.Transcendence.PeriodRelations.Score.logρ_const
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean:375 | OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion.neg_contractionPolynomial_reverse
+  class 3 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Shared/Wave.lean:397 | OAI.NumberTheory.Transcendence.Wave.Par.gamma
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Tensor/Tropical/Trajectory.lean:509 | OAI.NumberTheory.Transcendence.Tensor.Tropical.Basket.split_budget
+  class 3 | offered   | zero_rpow | lean/OAI/NumberTheory/Transcendence/TensorRate/FullWidth.lean:120 | OAI.NumberTheory.Transcendence.TensorRate.Full.scale
+  class 3 | offered   | zero_rpow | lean/OAI/NumberTheory/Transcendence/TensorRate/PlaneProfile.lean:67 | OAI.NumberTheory.Transcendence.TensorRate.ProfileLaws.settings
+  class 3 | offered   | zero_rpow | lean/OAI/NumberTheory/Transcendence/TensorRate/PlaneProfile.lean:76 | OAI.NumberTheory.Transcendence.TensorRate.ProfileLaws.settings
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/BSD/RADCOM/C02/Witt/Scalar.lean:86 | OAI.NumberTheory.BSD.RADCOM.Witt.Attain.div_nat
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/BSD/RADCOM/C05/Perm/Restrict.lean:86 | OAI.NumberTheory.BSD.RADCOM.PermObj.loss_bound
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/BSD/RADCOM/C09/Chart/ColumnMaps.lean:69 | OAI.NumberTheory.BSD.RADCOM.Chart.Law.integralScalars
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/BSD/RADCOM/HMat/DetBasic.lean:185 | OAI.NumberTheory.BSD.RADCOM.HMat.detP_inv
+  class 4 | offered   | inv_zero | lean/OAI/NumberTheory/BSD/RADCOM/HMat/SpanBasic.lean:127 | OAI.NumberTheory.BSD.RADCOM.QMat.inv_smul
+  class 4 | term      | inv_zero | lean/OAI/NumberTheory/BSD/RADCOM/QMat/Tactic/Support.lean:285 | OAI.NumberTheory.BSD.RADCOM.QMatTac.Prf.useInvZero
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/EllipticRank/Housing/Ratio.lean:137 | OAI.NumberTheory.EllipticRank.Housing.Close.inv
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Hecke.lean:160 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.HeckePrimeAux.analytic_regular_sub
+  class 4 | term      | div_zero | lean/OAI/NumberTheory/RankCircuits/Cash/Field.lean:147 | OAI.NumberTheory.RankCircuits.Cash.Rules.castNatDiv
+  class 4 | term      | inv_zero | lean/OAI/NumberTheory/RankCircuits/Cash/ParseLemmas.lean:125 | OAI.NumberTheory.RankCircuits.Cash.Proof.invZero
+  class 4 | term      | inv_zero | lean/OAI/NumberTheory/RankCircuits/NSA/Algebra.lean:131 | (instance)
+  class 4 | offered   | div_zero | lean/OAI/NumberTheory/RankCircuits/Pas/Recurrence/Basic.lean:196 | OAI.NumberTheory.RankCircuits.Pas.Roll.formula
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/RankCircuits/Sharp/Half.lean:73 | OAI.NumberTheory.RankCircuits.Sharp.Encoder.Half.inv_two
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/RankCircuits/Spectral/Test.lean:36 | OAI.NumberTheory.RankCircuits.Spectral.Test.reads
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/RankCircuits/Tally/FoamRules.lean:103 | OAI.NumberTheory.RankCircuits.Foam.Matches.inv
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Glimmer.lean:72 | OAI.NumberTheory.RankCircuits.XL.Analytic.FieldChart.tendsto_of_pow
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Thread.lean:201 | OAI.NumberTheory.RankCircuits.XL.Analytic.FieldChart.horizontal_value
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/RankCircuits/XL/North/Drip.lean:144 | OAI.NumberTheory.RankCircuits.XL.North.Over.rem_inv
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/RankCircuits/XL/Silk/OnRing.lean:285 | OAI.NumberTheory.RankCircuits.XL.Silk.OnRing.safe_send
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/RankCircuits/XL/Silk/Pins.lean:69 | OAI.NumberTheory.RankCircuits.XL.Silk.Weave.invVan
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/Transcendence/MumfordTate/Laurent/Complex.lean:386 | LaurentSeries.AtZero.inv
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Compare/Produce.lean:183 | OAI.NumberTheory.BSD.RADCOM.CT.Pass.lane
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Deliver/Slot.lean:171 | OAI.NumberTheory.BSD.RADCOM.CT.Deliver.Slot.light
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Graph/Song/Format.lean:100 | OAI.NumberTheory.BSD.RADCOM.Graph.Song.Format.tiny
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Moment/Fair.lean:299 | OAI.NumberTheory.BSD.RADCOM.Moment.Desk.Control.T_sub
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Panorama.lean:100 | OAI.NumberTheory.BSD.RADCOM.Rostrum.Bureau.tendsto_overhead
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Rays/Cross.lean:120 | OAI.NumberTheory.BSD.RADCOM.Rays.Vox.cross_origin
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Rays/Crossing.lean:121 | OAI.NumberTheory.BSD.RADCOM.Rays.Side.Runs.tendsto
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Rays/Hold.lean:178 | OAI.NumberTheory.BSD.RADCOM.Rays.Bell.sparse
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Rays/Setlist.lean:109 | OAI.NumberTheory.BSD.RADCOM.Rays.Setlist.song_zero
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Sep/CrossUpper.lean:112 | OAI.NumberTheory.BSD.RADCOM.Sep.Fare.aligned
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/BSD/RADCOM/C02/Sep/Leads.lean:280 | OAI.NumberTheory.BSD.RADCOM.Sep.Fare.gain_big_swap
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/Sep/Trim.lean:134 | OAI.NumberTheory.BSD.RADCOM.Sep.trim_close
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/Cloud.lean:83 | OAI.NumberTheory.BSD.RADCOM.TPM.Typical.rate
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/Cloud.lean:122 | OAI.NumberTheory.BSD.RADCOM.TPM.Typical.rate_step
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/Fast.lean:47 | OAI.NumberTheory.BSD.RADCOM.TPM.Sample.width_rate
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/IceLimits.lean:119 | OAI.NumberTheory.BSD.RADCOM.TPM.Quote.ice
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C02/TPM/IceLimits.lean:125 | OAI.NumberTheory.BSD.RADCOM.TPM.Frost.quote
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C03/Carpet/Win/Lens.lean:151 | (instance)
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C03/Carpet/Win/Spectator.lean:56 | OAI.NumberTheory.BSD.RADCOM.Carpet.Lens.Spectator.price
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/Bridge.lean:116 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.light
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/Estimate.lean:99 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.Geometry.triangle_area
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/Geometry.lean:131 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.Duo.geometry
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/OneBand.lean:102 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.Kite.oneBand
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/Subdivide.lean:142 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.Series.allDepth
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Diagonal/ThreeMath.lean:126 | OAI.NumberTheory.BSD.RADCOM.C04.Diagonal.Step.error_scale
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Fan/Rank.lean:217 | OAI.NumberTheory.BSD.RADCOM.IsStrictOn.fan
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Join/Basic.lean:171 | OAI.NumberTheory.BSD.RADCOM.C04.Join.Trial.Sound.call_bound
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Lift/Cross.lean:112 | OAI.NumberTheory.BSD.RADCOM.C04.Lift.cross_cut
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Lift/Drop.lean:70 | OAI.NumberTheory.BSD.RADCOM.C04.Lift.IsWide.change
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Lift/Drop.lean:86 | OAI.NumberTheory.BSD.RADCOM.C04.Lift.IsWide.change
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Lift/Local.lean:256 | OAI.NumberTheory.BSD.RADCOM.C04.Lift.IsCharge.transverse
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Search/Sensor.lean:114 | OAI.NumberTheory.BSD.RADCOM.Find.Search.Sensor.OnTape.dark
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Seek/BinProof.lean:127 | OAI.NumberTheory.BSD.RADCOM.Find.Play.Ready.packed
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Seek/Moments.lean:91 | OAI.NumberTheory.BSD.RADCOM.Find.Cube.pos_pow_left
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Seek/Road.lean:233 | OAI.NumberTheory.BSD.RADCOM.Find.Play.Ready.zero_of_dom
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C04/Seek/Smooth.lean:124 | OAI.NumberTheory.BSD.RADCOM.Find.sweep_exp
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C05/Couple/Asymptotic.lean:51 | OAI.NumberTheory.BSD.RADCOM.C05.Couple.vol_limit
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/BSD/RADCOM/C05/Frames/Line.lean:151 | OAI.NumberTheory.BSD.RADCOM.Frames.Line.sqrt_spec
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/BSD/RADCOM/C05/Gauss/Pleasant.lean:277 | OAI.NumberTheory.BSD.RADCOM.Gauss.Pleasant.sqrt
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C05/Law/Polarize.lean:90 | OAI.NumberTheory.BSD.RADCOM.C05.Deck.prod_limit
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C05/Realize/Spectator.lean:208 | OAI.NumberTheory.BSD.RADCOM.C05.Realize.Spectator.vanish
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/BSD/RADCOM/C06/EPoly/Homog.lean:156 | OAI.NumberTheory.BSD.RADCOM.Eul.Poly.Homog.prod_d_zero
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C06/Paired/Stage/Rank.lean:154 | OAI.NumberTheory.BSD.RADCOM.Paired.Stage.product_region
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C07/A/Single/Basic.lean:240 | OAI.NumberTheory.BSD.RADCOM.Cones.Single.Frame.Regular.amount_pack
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C07/A/Single/Rank.lean:36 | OAI.NumberTheory.BSD.RADCOM.Cones.Single.Frame.Regular.fill
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C07/E/Cost.lean:180 | OAI.NumberTheory.BSD.RADCOM.PhaseRF.Basis.cost_full
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C07/E/InputProof.lean:206 | OAI.NumberTheory.BSD.RADCOM.PhaseRF.Prefull.fusion_of_nonpos
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C07/E/Trials/Rate.lean:90 | OAI.NumberTheory.BSD.RADCOM.Trials.Cell.Realizes.cost
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C08/Diagonal/Star.lean:157 | OAI.NumberTheory.BSD.RADCOM.Kernel.Normal.spec
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C09/Center/Moving.lean:50 | OAI.NumberTheory.BSD.RADCOM.C09.Sky.iterLoss
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C10/Kernel/Pivot.lean:162 | OAI.NumberTheory.BSD.RADCOM.C10.pivots_smul_one
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C10/Spectator/Quad.lean:173 | OAI.NumberTheory.BSD.RADCOM.C10.Quad.Mesh.split
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C11/Build/Stage/Drift.lean:33 | OAI.NumberTheory.BSD.RADCOM.C11.Sample.tail_term
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C11/Build/Stage/Zero.lean:36 | OAI.NumberTheory.BSD.RADCOM.C11.tight_trace_zero
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C11/Build/Stage/Zero.lean:62 | OAI.NumberTheory.BSD.RADCOM.C11.Sample.ValidSeq.tendsto_ce
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C11/Sec/Surface/Lower.lean:113 | OAI.NumberTheory.BSD.RADCOM.C11.SitePlane.netOn_lower
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C13/DefectLimit.lean:322 | OAI.NumberTheory.BSD.RADCOM.C13.Conservation.Squeeze.q_eq
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C14/Crash/Cluster.lean:79 | OAI.NumberTheory.BSD.RADCOM.C14.Crash.Arena.Good.test
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/C14/Terrain/Prices.lean:174 | OAI.NumberTheory.BSD.RADCOM.C14.Terrain.slab
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/Cat/ArrCont.lean:218 | OAI.NumberTheory.BSD.RADCOM.Sheet.Arr.tendsto_iff
+  class 4 | offered   | sub_eq_zero_of_le | lean/OAI/NumberTheory/BSD/RADCOM/EC/Local/Adapted.lean:141 | OAI.NumberTheory.BSD.RADCOM.Curve.LocalFlag.dvd
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/BSD/RADCOM/MRP/Record/Price.lean:94 | OAI.NumberTheory.BSD.RADCOM.Sheet.Weave.Good.price_local
+  class 4 | offered   | log_zero | lean/OAI/NumberTheory/EllipticRank/ANG/Mask/Source.lean:46 | OAI.NumberTheory.EllipticRank.ANG.Mask.source
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/ANG/Mask/Takeoff.lean:79 | OAI.NumberTheory.EllipticRank.ANG.Mask.Flight.ht
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Ambient/Sections/NightSky.lean:51 | OAI.NumberTheory.EllipticRank.Casting.Run.axis_widen
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Ambient/Sections/NightSky.lean:59 | OAI.NumberTheory.EllipticRank.Casting.Run.star_on
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Apex/Relay/Bid.lean:70 | OAI.NumberTheory.EllipticRank.Apex.Beacon.Cabin.report_held
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/Brief/Def.lean:57 | OAI.NumberTheory.RankCircuits.NSA.Budget.small_zero
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Dense/Race.lean:230 | OAI.NumberTheory.RankCircuits.HX.Dense.Runner.advance
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Exchange.lean:50 | OAI.NumberTheory.EllipticRank.Forge.Firing.Ok.cross
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Motor.lean:34 | OAI.NumberTheory.EllipticRank.Forge.Firing.close
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Motor.lean:83 | OAI.NumberTheory.EllipticRank.Forge.Lab.market
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Motor.lean:111 | OAI.NumberTheory.EllipticRank.Forge.Lab.motor
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Roots.lean:74 | OAI.NumberTheory.EllipticRank.Forge.Firing.Ok.inside
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Forge/Roots.lean:80 | OAI.NumberTheory.EllipticRank.Forge.Firing.Ok.outside
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Press/Fare.lean:103 | OAI.NumberTheory.EllipticRank.Press.Reel.reads_zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Press/Record.lean:81 | OAI.NumberTheory.EllipticRank.Press.Stage.Sound.zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FQ/Press/Song.lean:61 | OAI.NumberTheory.EllipticRank.Press.Song.good_zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/FineBooth/Toll.lean:44 | OAI.NumberTheory.RankCircuits.Igneous.Freeze.Film.shift_deg
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Gate/Move/Machine.lean:41 | OAI.NumberTheory.EllipticRank.Gate.Theater.works
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Gate/Ord/Pile.lean:61 | OAI.NumberTheory.EllipticRank.Gate.Pile.nil_e
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Gate/Ord/Pile.lean:65 | OAI.NumberTheory.EllipticRank.Gate.Pile.nil_ht
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Gate/Wave/Basic.lean:31 | OAI.NumberTheory.EllipticRank.Gate.Theater.pump_height
+  class 4 | rewrite   | mod_zero | lean/OAI/NumberTheory/EllipticRank/Geo/Attic.lean:98 | OAI.NumberTheory.EllipticRank.Geo.Console.bounded
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/LEX/Deploy.lean:166 | OAI.NumberTheory.EllipticRank.LEX.Env.Batch.price_taps
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/EllipticRank/Low/Advance.lean:105 | OAI.NumberTheory.EllipticRank.Low.Booth.beat_zero
+  class 4 | term      | card_eq_zero_of_infinite | lean/OAI/NumberTheory/EllipticRank/SAM/Bits.lean:26 | OAI.NumberTheory.EllipticRank.SAM.Bits.finite
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/SAM/Paint.lean:55 | OAI.NumberTheory.EllipticRank.SAM.Screen.paint_flag
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/SAM/Walls.lean:46 | OAI.NumberTheory.EllipticRank.SAM.Screen.Paint.unit_wall
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/EllipticRank/Star/Power/Punch.lean:152 | OAI.NumberTheory.EllipticRank.Star.Pump.slot
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/XTR/Grade/Loss.lean:68 | OAI.NumberTheory.RankCircuits.HX.Obj.Slices.charge_zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/XTR/Grade/Loss.lean:77 | OAI.NumberTheory.RankCircuits.HX.Obj.Slices.loss_bound_zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/XTR/Grade/Moment.lean:30 | OAI.NumberTheory.RankCircuits.HX.Obj.Stage.Eval.moment
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/XTR/Lab/Bend.lean:97 | OAI.NumberTheory.RankCircuits.XTR.Lab.Ray.Mild.bend
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/XTR/Stage/Core.lean:80 | OAI.NumberTheory.RankCircuits.HX.Obj.Stage.zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/EllipticRank/XTR/Stage/Rules.lean:147 | OAI.NumberTheory.RankCircuits.HX.Obj.Stage.Mark.dim
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Pressure/Measure/Hyperbolic.lean:115 | OAI.NumberTheory.ExtendedRiemannHypothesis.BoseMeasure.mul_cosh_le
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/TensorPrice.lean:135 | OAI.NumberTheory.ExtendedRiemannHypothesis.Price.quoteVal_isRates
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/TensorPrice.lean:137 | OAI.NumberTheory.ExtendedRiemannHypothesis.Price.quoteVal_isRates
+  class 4 | offered   | zero_rpow | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/FullWidth.lean:115 | OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.Full.scale
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/HeckeWeil/Flats/Wire/Arith.lean:100 | OAI.NumberTheory.HeckeWeil.Flats.Cost.qrNat
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/HeckeWeil/Interp/Rect.lean:179 | OAI.NumberTheory.HeckeWeil.Interp.Regular.le
+  class 4 | term      | log_neg_eq_log | lean/OAI/NumberTheory/HeckeWeil/Money/Bridge.lean:38 | OAI.NumberTheory.HeckeWeil.Money.Bridge.left
+  class 4 | rewrite   | zero_rpow | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:94 | OAI.NumberTheory.HeckeWeil.Money.DB.rpZeroPos
+  class 4 | rewrite   | zero_rpow | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:97 | OAI.NumberTheory.HeckeWeil.Money.DB.rpZeroNeg
+  class 4 | offered   | zero_rpow | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:104 | OAI.NumberTheory.HeckeWeil.Money.DB.log_rp
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:120 | OAI.NumberTheory.HeckeWeil.Money.DB.sqrtB
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:126 | OAI.NumberTheory.HeckeWeil.Money.DB.logZero
+  class 4 | term      | log_neg_eq_log | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:243 | OAI.NumberTheory.HeckeWeil.Money.DB.termRules
+  class 4 | term      | log_zero | lean/OAI/NumberTheory/HeckeWeil/Money/Products.lean:267 | OAI.NumberTheory.HeckeWeil.Money.DB.basic
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/HeckeWeil/Prism/Wire/Ideal.lean:27 | OAI.NumberTheory.HeckeWeil.Prism.Wire.Studio.ideal_eval
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/HeckeWeil/T/Bridge/Rebate.lean:116 | OAI.NumberTheory.HeckeWeil.T.Shuttle.soft_binary
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/HeckeWeil/T/Strip/Archipelago.lean:56 | OAI.NumberTheory.HeckeWeil.T.Strip.fog_log
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/HeckeWeil/T/Volume/Determinant.lean:164 | OAI.NumberTheory.HeckeWeil.T.Price.balance_det_le
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/HeckeWeil/Window/Density.lean:112 | OAI.NumberTheory.HeckeWeil.Win.Phys.integrable_density
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/Aero/Copy.lean:66 | OAI.NumberTheory.RankCircuits.Aero.strip_read
+  class 4 | offered   | inv_eq_zero | lean/OAI/NumberTheory/RankCircuits/Aero/Newton.lean:73 | OAI.NumberTheory.RankCircuits.Aero.code_coeff
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Analytic/DES/Trace.lean:53 | OAI.NumberTheory.RankCircuits.DES.diagonal
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/Analytic/ExpAvg.lean:41 | OAI.NumberTheory.RankCircuits.GScan.Mean.of_ne_zero
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Euler.lean:106 | OAI.NumberTheory.RankCircuits.Zeta.atom_logits
+  class 4 | term      | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Analytic/Zeta/Peel.lean:55 | OAI.NumberTheory.RankCircuits.Zeta.Spectrum.root
+  class 4 | rewrite   | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Assembly/BarRefund.lean:88 | OAI.NumberTheory.RankCircuits.Square.Curve.Bundle.dg_eq_unitPt
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Bookend.lean:105 | OAI.NumberTheory.RankCircuits.Assembly.Cab.binderFolio
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/ExchangeCost.lean:65 | OAI.NumberTheory.RankCircuits.Square.Curve.Bundle.dg_exchange_iso
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Perch.lean:91 | OAI.NumberTheory.RankCircuits.Assembly.Gentle.quiet
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Perch.lean:92 | OAI.NumberTheory.RankCircuits.Assembly.Gentle.quiet
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Perch.lean:107 | OAI.NumberTheory.RankCircuits.Assembly.Gentle.safe
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Receipt.lean:114 | OAI.NumberTheory.RankCircuits.SQ.Setup.Receipt.issue
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Receipt.lean:123 | OAI.NumberTheory.RankCircuits.SQ.Setup.Receipt.delta
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/Assembly/Residual.lean:173 | OAI.NumberTheory.RankCircuits.Assembly.Picture.stake_le
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Assembly/Tilt.lean:112 | OAI.NumberTheory.RankCircuits.Assembly.Exchange.good
+  class 4 | term      | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Assembly/VolMap.lean:38 | OAI.NumberTheory.RankCircuits.HX.CutMap.Homothetic.unit_descends
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Assembly/VolMap.lean:41 | OAI.NumberTheory.RankCircuits.HX.CutMap.Homothetic.unit_descends
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/Bard/Trine.lean:97 | OAI.NumberTheory.RankCircuits.MW.Rotor.Trine.draw
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/Bard/Trine.lean:103 | OAI.NumberTheory.RankCircuits.MW.Rotor.Trine.draw
+  class 4 | term      | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/RankCircuits/Cash.lean:21 | OAI.NumberTheory.RankCircuits.Cash.Rules.realSqrt
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/RankCircuits/Cash/Field.lean:80 | OAI.NumberTheory.RankCircuits.Cash.Rules.castNatSub
+  class 4 | term      | log_zero | lean/OAI/NumberTheory/RankCircuits/Cash/L.lean:13 | OAI.NumberTheory.RankCircuits.Cash.L.Rules.realLaw
+  class 4 | term      | log_neg_eq_log | lean/OAI/NumberTheory/RankCircuits/Cash/L.lean:15 | OAI.NumberTheory.RankCircuits.Cash.L.Rules.realLaw
+  class 4 | term      | inv_eq_zero | lean/OAI/NumberTheory/RankCircuits/Cash/L.lean:30 | OAI.NumberTheory.RankCircuits.Cash.L.Rules.inv
+  class 4 | term      | zero_rpow | lean/OAI/NumberTheory/RankCircuits/Cash/L.lean:55 | OAI.NumberTheory.RankCircuits.Cash.L.Rules.rpow
+  class 4 | rewrite   | log_zero zero_rpow | lean/OAI/NumberTheory/RankCircuits/Cash/L.lean:61 | OAI.NumberTheory.RankCircuits.Cash.L.Rules.rpow
+  class 4 | term      | log_zero | lean/OAI/NumberTheory/RankCircuits/Cash/L/NSA.lean:17 | OAI.NumberTheory.RankCircuits.Cash.L.HRules.hyperLaw
+  class 4 | term      | log_neg_eq_log | lean/OAI/NumberTheory/RankCircuits/Cash/L/NSA.lean:19 | OAI.NumberTheory.RankCircuits.Cash.L.HRules.hyperLaw
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Collision/Incline.lean:40 | OAI.NumberTheory.RankCircuits.Collision.Slope.ntr
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Collision/Unison.lean:27 | OAI.NumberTheory.RankCircuits.Collision.tail_le
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Collision/Unison.lean:132 | OAI.NumberTheory.RankCircuits.Collision.Audible.shift_left
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/Crystal/Crease.lean:31 | OAI.NumberTheory.RankCircuits.Crystal.Rain.root_sep
+  class 4 | outside a | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/EC/Monomial.lean:124 | (none)
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/EC/Paint.lean:187 | OAI.NumberTheory.RankCircuits.EC.Job.Palette.letter_blue
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/EC/Sampling.lean:67 | OAI.NumberTheory.RankCircuits.EC.Geo.sample_bound
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/EC/Section.lean:292 | OAI.NumberTheory.RankCircuits.EC.Theta.sec_of_pull
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Chart.lean:35 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.Fits.bound
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Chart.lean:71 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.Fits.scale
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Flag.lean:189 | (instance)
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Piece.lean:180 | (instance)
+  class 4 | rewrite   | mod_zero | lean/OAI/NumberTheory/RankCircuits/Flags/Piece.lean:187 | OAI.NumberTheory.RankCircuits.NSA.Piece.integral_zero
+  class 4 | term      | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Harp/Distant.lean:50 | OAI.NumberTheory.RankCircuits.Archive.packed_selected
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Harp/Mouthpiece.lean:115 | OAI.NumberTheory.RankCircuits.Archive.static_erosion
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Harp/Quote.lean:38 | OAI.NumberTheory.RankCircuits.Archive.Bid.meter
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Harp/Thermal.lean:99 | OAI.NumberTheory.RankCircuits.Archive.Heat.cool
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/LT/Arch/Tune.lean:165 | OAI.NumberTheory.RankCircuits.LT.Arch.Profile.exists_complex_knob
+  class 4 | rewrite   | integral_undef | lean/OAI/NumberTheory/RankCircuits/LT/Theta/Clarina/Oval.lean:86 | OAI.NumberTheory.RankCircuits.LT.Theta.Clarina.oval_integrable
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/LT/Theta/Shawm/Wail.lean:145 | OAI.NumberTheory.RankCircuits.LT.Theta.Duet.wail_flip_aux
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/MW/Kite/Quad.lean:36 | OAI.NumberTheory.RankCircuits.MW.Quad.weight_eq
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/MW/Kite/Quad.lean:43 | OAI.NumberTheory.RankCircuits.MW.Quad.weight_eq
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/MW/Kite/Quad.lean:83 | OAI.NumberTheory.RankCircuits.MW.Quad.norm
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/MW/Kite/Quad.lean:85 | OAI.NumberTheory.RankCircuits.MW.Quad.norm
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/MW/Kite/Quad.lean:86 | OAI.NumberTheory.RankCircuits.MW.Quad.norm
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/MW/Kite/Stair.lean:229 | OAI.NumberTheory.RankCircuits.MW.Mill.Code.wins
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/MW/Rotor/Runs.lean:68 | OAI.NumberTheory.RankCircuits.MW.Rotor.Pack.Run.fence
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/MW/Wheel/Sale.lean:53 | OAI.NumberTheory.RankCircuits.MW.Palette.Surf.terms
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Marker/Dilation.lean:64 | OAI.NumberTheory.RankCircuits.NSA.dil_off
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Marker/Shear.lean:84 | OAI.NumberTheory.RankCircuits.NSA.slider_factors
+  class 4 | rewrite   | log_neg_eq_log | lean/OAI/NumberTheory/RankCircuits/Mist/Rule.lean:33 | OAI.NumberTheory.RankCircuits.Mist.Rule.bridge_l
+  class 4 | rewrite   | log_neg_eq_log | lean/OAI/NumberTheory/RankCircuits/Mist/Rule.lean:39 | OAI.NumberTheory.RankCircuits.Mist.Rule.bridge_s
+  class 4 | term      | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/RankCircuits/Mist/Rule.lean:70 | OAI.NumberTheory.RankCircuits.Mist.Rule.sqrtz
+  class 4 | term      | log_neg_eq_log | lean/OAI/NumberTheory/RankCircuits/Mist/Rule.lean:74 | OAI.NumberTheory.RankCircuits.Mist.Rule.log_neg
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/NSA/Coefficient.lean:87 | OAI.NumberTheory.RankCircuits.NSA.Scale.shift
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/PF/Menu.lean:130 | OAI.NumberTheory.RankCircuits.PF.Mode.zoom
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/Pas/Delta/Spill.lean:55 | OAI.NumberTheory.RankCircuits.Pas.Spill.ntail_sq
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Pas/Delta/Spill.lean:57 | OAI.NumberTheory.RankCircuits.Pas.Spill.ntail_sq
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Pas/Delta/Spill.lean:95 | OAI.NumberTheory.RankCircuits.Pas.Spill.nowe
+  class 4 | rewrite   | log_neg_eq_log | lean/OAI/NumberTheory/RankCircuits/Place/Divisor.lean:372 | OAI.NumberTheory.RankCircuits.ht_intCast
+  class 4 | rewrite   | zero_rpow | lean/OAI/NumberTheory/RankCircuits/QPrice/Complex.lean:31 | OAI.NumberTheory.RankCircuits.QPrice.soft_charge
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Deck/BowGrid.lean:77 | OAI.NumberTheory.RankCircuits.Square.Params.density_prune_off
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Rectangle/Dock/Debt.lean:47 | OAI.NumberTheory.RankCircuits.Square.Params.delta_eq
+  class 4 | term      | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Rectangle/Engine/MarksRoll.lean:41 | OAI.NumberTheory.RankCircuits.Square.Boat.Model.mark_image
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Book/Currency.lean:56 | OAI.NumberTheory.RankCircuits.SQ.Setup.body_cap
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Command.lean:57 | OAI.NumberTheory.RankCircuits.SQ.Setup.paid_ver_iff
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Command.lean:84 | OAI.NumberTheory.RankCircuits.SQ.Setup.read_ver
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/SQ/Endgame/Reference.lean:104 | OAI.NumberTheory.RankCircuits.SQ.Eng.Tableau.price_zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Eng/ShiftLens.lean:128 | OAI.NumberTheory.RankCircuits.Square.Station.shift_cost_tiny
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Eng/Transport.lean:63 | OAI.NumberTheory.RankCircuits.SQ.Eng.Marker.energy_move
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/SQ/Meter/Strip.lean:72 | OAI.NumberTheory.RankCircuits.SQ.Meter.Span.moment
+  class 4 | outside a | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Net.lean:107 | (none)
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Optics.lean:53 | OAI.NumberTheory.RankCircuits.SQ.Setup.mod_body_pos
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Optics.lean:57 | OAI.NumberTheory.RankCircuits.SQ.Setup.paid_top
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Relay/Bound.lean:33 | OAI.NumberTheory.RankCircuits.SQ.Setup.body_positive
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Sweep/Euler.lean:120 | OAI.NumberTheory.RankCircuits.SQ.Setup.Sweep.Run.euler
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/SQ/Transfer/Score.lean:90 | OAI.NumberTheory.RankCircuits.SQ.Setup.Sail.paid
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/Spectral/Kernel.lean:78 | OAI.NumberTheory.RankCircuits.Spectral.kern_char
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Torque/Biscuit/Sale.lean:39 | OAI.NumberTheory.RankCircuits.Ink.Cheap.zero
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Torque/Keel/Ballast.lean:110 | OAI.NumberTheory.RankCircuits.Ink.Fly.gauge
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Torque/Keel/Ballast.lean:111 | OAI.NumberTheory.RankCircuits.Ink.Fly.gauge
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/Torque/Relay/Cost.lean:67 | OAI.NumberTheory.RankCircuits.Ink.price_leg
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Torque/Relay/Cost.lean:72 | OAI.NumberTheory.RankCircuits.Ink.raw_leg
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Torque/Relay/Cost.lean:78 | OAI.NumberTheory.RankCircuits.Ink.fixed_leg
+  class 4 | term      | div_eq_zero_iff | lean/OAI/NumberTheory/RankCircuits/Torque/Rotor/Pigment.lean:84 | OAI.NumberTheory.RankCircuits.Prism.Rotor.Valid.brush_mean
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Torque/Spar/Dinghy.lean:94 | OAI.NumberTheory.RankCircuits.Ink.Rig.budget
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Torque/Spar/Dinghy.lean:102 | OAI.NumberTheory.RankCircuits.Ink.Rig.cheap
+  class 4 | term      | inv_eq_zero | lean/OAI/NumberTheory/RankCircuits/Trop/Steps.lean:57 | OAI.NumberTheory.RankCircuits.Tropic.Step.inv_good
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/RankCircuits/Ukulele/Spool.lean:59 | OAI.NumberTheory.RankCircuits.Square.Uke.Spool.back
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Bridge.lean:52 | OAI.NumberTheory.RankCircuits.VF.Dawn.sec_degree
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/VF/Forge/Crossing.lean:55 | OAI.NumberTheory.RankCircuits.VF.Forge.crossing
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/VF/Forge/Crossing.lean:57 | OAI.NumberTheory.RankCircuits.VF.Forge.crossing
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Forge/Spun.lean:46 | OAI.NumberTheory.RankCircuits.VF.Forge.Spin.low_cost
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Forge/Up.lean:86 | OAI.NumberTheory.RankCircuits.VF.Forge.Kindled.high_global
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/VF/Moreau.lean:33 | OAI.NumberTheory.RankCircuits.VF.Dawn.prologue_bound
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/VF/Moreau.lean:48 | OAI.NumberTheory.RankCircuits.VF.Dawn.prologue_bound
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/VF/Recenter.lean:30 | OAI.NumberTheory.RankCircuits.VF.Inspection.recenter
+  class 4 | term      | mod_zero | lean/OAI/NumberTheory/RankCircuits/Weave/Soft.lean:63 | OAI.NumberTheory.RankCircuits.HX.Obj.Flag.SoftVia.zero
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/Window/Heat/Gauss.lean:62 | OAI.NumberTheory.RankCircuits.Window.gauss_intable_exp
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/Window/Lap/Cut.lean:22 | OAI.NumberTheory.RankCircuits.Window.Lap.mgf_int
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Analytic/Inflame.lean:45 | OAI.NumberTheory.RankCircuits.XL.Analytic.candles
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Classic/Primitive.lean:78 | OAI.NumberTheory.RankCircuits.XL.Classic.Tone.Cusp.based
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/GK/Ink.lean:324 | OAI.NumberTheory.RankCircuits.XL.GK.Fleck.scaled_root
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/GK/Separation.lean:58 | OAI.NumberTheory.RankCircuits.XL.GK.separate
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/GK/Wick.lean:37 | OAI.NumberTheory.RankCircuits.XL.GK.puff_zero
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/RankCircuits/XL/Iw/Grade.lean:84 | OAI.NumberTheory.RankCircuits.XL.Iw.Grade.agree
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Drip.lean:20 | OAI.NumberTheory.RankCircuits.XL.Seed.sweep_zero_real
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Drip.lean:46 | OAI.NumberTheory.RankCircuits.XL.Seed.sweep_zero
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Drip.lean:109 | OAI.NumberTheory.RankCircuits.XL.Seed.Hecke.cancel
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Grid.lean:57 | OAI.NumberTheory.RankCircuits.XL.Seed.Lining.zero
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Leaf.lean:88 | OAI.NumberTheory.RankCircuits.XL.Seed.Leaf.hasSum
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Pivot.lean:160 | OAI.NumberTheory.RankCircuits.XL.Seed.vanish_step
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Scarf.lean:43 | OAI.NumberTheory.RankCircuits.XL.Seed.Hecke.Dry.denom
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Shine.lean:76 | OAI.NumberTheory.RankCircuits.XL.Seed.radiance
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Spray.lean:118 | OAI.NumberTheory.RankCircuits.XL.Seed.dial_spray
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/RankCircuits/XL/Seed/Total.lean:90 | OAI.NumberTheory.RankCircuits.XL.Seed.Hecke.total
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/ShaFiniteness/Thermal/Budget/Free.lean:80 | OAI.NumberTheory.ShaFiniteness.Thermal.Frame.lim_free
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/ShaFiniteness/Thermal/Budget/Minimum.lean:68 | OAI.NumberTheory.ShaFiniteness.Thermal.Bin.best_nonpos
+  class 4 | offered   | log_zero | lean/OAI/NumberTheory/Transcendence/Arith/Place/Log.lean:283 | OAI.NumberTheory.Transcendence.Arith.PPlace.log_norm_formula
+  class 4 | rewrite   | zero_zpow | lean/OAI/NumberTheory/Transcendence/MumfordTate/Laurent/Complex.lean:263 | LaurentSeries.hasSumAt_zero
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/MumfordTate/Laurent/Complex.lean:536 | LaurentSeries.eulerPrim
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Series.lean:87 | PadicComplex.LogTheory.choose_limit
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean:223 | OAI.NumberTheory.Transcendence.PeriodRelations.Score.fee_zero
+  class 4 | offered   | div_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Shared/TaylorSeries.lean:196 | OAI.NumberTheory.Transcendence.natCast_le_analyticOrderAt_iff_coeff_taylorSeries
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/Transcendence/Shared/Wave.lean:272 | OAI.NumberTheory.Transcendence.Wave.even_integral
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/Transcendence/Shared/Wave.lean:274 | OAI.NumberTheory.Transcendence.Wave.even_integral
+  class 5 | sets a fi | mod_zero | lean/OAI/NumberTheory/RankCircuits/Collision/Unison.lean:31 | OAI.NumberTheory.RankCircuits.Collision.tail_zero
+  class 5 | states a  | mod_zero | lean/OAI/NumberTheory/RankCircuits/NSA/Scale.lean:164 | OAI.NumberTheory.RankCircuits.NSA.Scale.mod_zero
+  class 5 | states a  | log_zero | lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:146 | PadicComplex.log_zero
+  class 5 | states a  | log_zero | lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:175 | Padic.log_zero

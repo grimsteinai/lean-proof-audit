@@ -1,0 +1,184 @@
+{
+ "key": "sutherland-edition-02",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 02",
+ "commit": "91ea0fd9",
+ "scope": "11457 of the 11459 Lean files of the folder projects/02-sharp-mordell-faltings-bmy, the ones the main theorems' files import",
+ "seconds": 81,
+ "ok": true,
+ "files": 11457,
+ "lines": 1654076,
+ "declarations": 116359,
+ "mains_found": 17,
+ "mains_missing": 0,
+ "rule_lines": 681,
+ "by_class": {
+  "1": {
+   "lines": 328,
+   "division": 93,
+   "kindA": 125
+  },
+  "2": {
+   "lines": 49,
+   "division": 3,
+   "kindA": 6
+  },
+  "3": {
+   "lines": 70,
+   "division": 17,
+   "kindA": 27
+  },
+  "4": {
+   "lines": 233,
+   "division": 34,
+   "kindA": 74
+  },
+  "5": {
+   "lines": 1,
+   "division": 1,
+   "kindA": 1
+  }
+ },
+ "class_2a": {
+  "lines": 47,
+  "division": 3,
+  "kindA": 4
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 3,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/PointedCurveHeights/DiscFormComparison/FMemSubalgebra.lean",
+   "line": 111,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 6,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/EffectiveFunctionFields/BirationalPresentations/ValuationConditionMvPolynomial.lean",
+   "line": 61,
+   "form": "rewrite"
+  },
+  {
+   "rule": "nonsing_inv_apply_not_isUnit",
+   "kindA": true,
+   "links": 6,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/VojtaSharpForm/JacobianHeightDescent/DimDimBound2.lean",
+   "line": 245,
+   "form": "term"
+  },
+  {
+   "rule": "sSup_of_not_bddAbove",
+   "kindA": true,
+   "links": 7,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/ArithmeticMiyaokaYau/FunctionDegrees/OrderIdentity.lean",
+   "line": 20,
+   "form": "rewrite"
+  },
+  {
+   "rule": "csSup_of_not_bddAbove",
+   "kindA": true,
+   "links": 8,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/CurvesOverFunctionFields/AdelicNormedSpaces/Frame.lean",
+   "line": 16,
+   "form": "rewrite"
+  },
+  {
+   "rule": "fderiv_zero_of_not_differentiableAt",
+   "kindA": true,
+   "links": 8,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/MilnorWoodMethod/L2SliceExtension/HcoordEachAddIdentity.lean",
+   "line": 103,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero zero_div",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/ArithmeticMiyaokaYau/FrameNormalForms/NegFilterUpwards.lean",
+   "line": 32,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 3,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/EffectiveFaltingsCosets/ExplicitCosetBounds/HcardElim.lean",
+   "line": 207,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 3,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/NumberFieldHouses/SlopeTwoReduction/LogHLdef.lean",
+   "line": 353,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_zpow",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/EffectiveFunctionFields/SpecialisationHeights/ValuationConditionXBound.lean",
+   "line": 222,
+   "form": "rewrite"
+  },
+  {
+   "rule": "inv_eq_zero",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/PointedCurveHeights/CurvesAndFunctionFields/SupIdentity.lean",
+   "line": 460,
+   "form": "term"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 5,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/MilnorWoodMethod/NormalCrossingCharts/BGtPoint.lean",
+   "line": 275,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean",
+   "line": 38,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff zero_div",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean",
+   "line": 187,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 9,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 13,
+   "path": "projects/02-sharp-mordell-faltings-bmy/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

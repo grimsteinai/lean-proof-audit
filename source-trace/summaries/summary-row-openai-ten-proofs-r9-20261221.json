@@ -1,0 +1,88 @@
+{
+ "key": "openai-ten-proofs",
+ "label": "OpenAI, ten-proofs",
+ "commit": "94bc0feb",
+ "scope": "10 of the 23 Lean files of the folder (the whole repository), the ones the main theorems' files import",
+ "seconds": 15,
+ "ok": true,
+ "files": 10,
+ "lines": 548215,
+ "declarations": 27720,
+ "mains_found": 37,
+ "mains_missing": 1,
+ "rule_lines": 59,
+ "by_class": {
+  "1": {
+   "lines": 26,
+   "division": 0,
+   "kindA": 17
+  },
+  "2": {
+   "lines": 24,
+   "division": 1,
+   "kindA": 4
+  },
+  "3": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "4": {
+   "lines": 6,
+   "division": 0,
+   "kindA": 1
+  },
+  "5": {
+   "lines": 2,
+   "division": 0,
+   "kindA": 2
+  }
+ },
+ "class_2a": {
+  "lines": 20,
+  "division": 1,
+  "kindA": 3
+ },
+ "certain_chains": [
+  {
+   "rule": "Gamma_zero",
+   "kindA": true,
+   "links": 4,
+   "path": "MetricCodes.lean",
+   "line": 42942,
+   "form": "rewrite"
+  },
+  {
+   "rule": "fderiv_zero_of_not_differentiableAt",
+   "kindA": true,
+   "links": 12,
+   "path": "EhrhartVolumeInequality.lean",
+   "line": 9564,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sSup_empty",
+   "kindA": false,
+   "links": 4,
+   "path": "QuantumParallelRepetition.lean",
+   "line": 249,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 10,
+   "path": "QuantumParallelRepetition.lean",
+   "line": 51160,
+   "form": "term"
+  },
+  {
+   "rule": "zero_cpow",
+   "kindA": false,
+   "links": 11,
+   "path": "SpherePacking.lean",
+   "line": 11020,
+   "form": "rewrite"
+  }
+ ]
+}

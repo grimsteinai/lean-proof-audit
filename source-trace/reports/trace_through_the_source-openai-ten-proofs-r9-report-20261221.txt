@@ -1,0 +1,299 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, ten-proofs
+version: commit 94bc0feb; folder: the 10 files listed in openai-ten-proofs.txt; Lean files read: 10; lines read: 548,215; declarations found: 27,720 (with a name 27,220; examples and unnamed instances 500)
+seconds: reading the declarations 3; tying the names 11; walking 0
+main theorems: 38 names, the first PackingBounds.FullMain.exact_limit, PackingBounds.FullMain.exact_binary_exponent, PackingBounds.PackingBridge.sphere_packing_sharp_asymptotic_upper, PackingBounds.sharpFullCohnElkiesManuscriptConclusions; found: 37 of 38; NOT FOUND: ConnesRigidity.exists_infinite_pairwise_nonisomorphic_propertyT_icc_groups_with_isomorphic_factors
+ties between declarations: 135,614; of them sure and a step 119,022; sure and only offered 4,162; not sure 12,430
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 17,813; along sure names in any form 20,454; along every tie 21,770
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 59 (naming div_zero or inv_zero: 1; naming a rule of kind A: 24)
+  class 1: 26 lines (division 0; kind A 17). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 24 lines (division 1; kind A 4). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 1 lines (division 0; kind A 0). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 6 lines (division 0; kind A 1). not reached by name from a main theorem
+  class 5: 2 lines (division 0; kind A 2). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: Gamma_zero (kind A). Links: 4.
+   [0] MetricCodes.Spherical.HigherHierarchy.main_general
+        calls MetricCodes.Spherical.HigherHierarchy.main_general_of_actualCodeBound
+        at MetricCodes.lean, line 114334:  main_general_of_actualCodeBound fixedLevelHierarchyCodeBound hs hs'
+   [1] MetricCodes.Spherical.HigherHierarchy.main_general_of_actualCodeBound
+        calls MetricCodes.Spherical.HigherHierarchy.sphericalCodeRate_le_closedHierarchyVariationalRate_of_code_bound
+        at MetricCodes.lean, line 43494:  · exact sphericalCodeRate_le_closedHierarchyVariationalRate_of_code_bound
+   [2] MetricCodes.Spherical.HigherHierarchy.sphericalCodeRate_le_closedHierarchyVariationalRate_of_code_bound
+        calls MetricCodes.Spherical.HigherHierarchy.closedHierarchyVariationalRate_eq_hierarchyVariationalRate
+        at MetricCodes.lean, line 43043:  rw [closedHierarchyVariationalRate_eq_hierarchyVariationalRate hs hs']
+   [3] MetricCodes.Spherical.HigherHierarchy.closedHierarchyVariationalRate_eq_hierarchyVariationalRate
+        calls MetricCodes.Spherical.HigherHierarchy.exists_strict_hierarchy_refinement_of_closed
+        at MetricCodes.lean, line 42964:  exists_strict_hierarchy_refinement_of_closed
+   [4] MetricCodes.Spherical.HigherHierarchy.exists_strict_hierarchy_refinement_of_closed
+        applies the rule (a rewrite list) at MetricCodes.lean, line 42942:  rw [Gamma_zero, ha0]
+
+RULE: fderiv_zero_of_not_differentiableAt (kind A). Links: 12.
+   [0] Ehrhart.Volume.ehrhart_volume_inequality_for_sets
+        calls Ehrhart.Volume.momentBodyBergmanWeakProbabilityConvergence_unconditional
+        at EhrhartVolumeInequality.lean, line 55748:  (momentBodyBergmanWeakProbabilityConvergence_unconditional
+   [1] Ehrhart.Volume.momentBodyBergmanWeakProbabilityConvergence_unconditional
+        calls Ehrhart.Volume.momentNormalizedDiagonalRadialWeakTests_unconditional
+        at EhrhartVolumeInequality.lean, line 55729:  (momentNormalizedDiagonalRadialWeakTests_unconditional
+   [2] Ehrhart.Volume.momentNormalizedDiagonalRadialWeakTests_unconditional
+        calls Ehrhart.BergmanJetUpperTaggedMonomialObservableConvergence.ae_tendsto_momentTaggedLaurentObservable_interior_unitPartition_tag
+        at EhrhartVolumeInequality.lean, line 55640:  ae_tendsto_momentTaggedLaurentObservable_interior_unitPartition_tag
+   [3] Ehrhart.BergmanJetUpperTaggedMonomialObservableConvergence.ae_tendsto_momentTaggedLaurentObservable_interior_unitPartition_tag
+        calls Ehrhart.BergmanJetDualGradientConcentration.ae_differentiableAt_finiteEnergySourceLegendre_interior
+        at EhrhartVolumeInequality.lean, line 55500:  ae_differentiableAt_finiteEnergySourceLegendre_interior
+   [4] Ehrhart.BergmanJetDualGradientConcentration.ae_differentiableAt_finiteEnergySourceLegendre_interior
+        calls Ehrhart.MomentInteriorLegendre.locallyLipschitzOn_finiteEnergySourceLegendre_interior
+        at EhrhartVolumeInequality.lean, line 53681:  (locallyLipschitzOn_finiteEnergySourceLegendre_interior
+   [5] Ehrhart.MomentInteriorLegendre.locallyLipschitzOn_finiteEnergySourceLegendre_interior
+        calls Ehrhart.MomentInteriorLegendre.convexOn_finiteEnergySourceLegendre_interior
+        at EhrhartVolumeInequality.lean, line 10039:  (convexOn_finiteEnergySourceLegendre_interior F htransport)
+   [6] Ehrhart.MomentInteriorLegendre.convexOn_finiteEnergySourceLegendre_interior
+        calls Ehrhart.MomentInteriorLegendre.finiteEnergySourcePhase_bddAbove_of_mem_interior
+        at EhrhartVolumeInequality.lean, line 10015:  (finiteEnergySourcePhase_bddAbove_of_mem_interior
+   [7] Ehrhart.MomentInteriorLegendre.finiteEnergySourcePhase_bddAbove_of_mem_interior
+        calls Ehrhart.MomentInteriorLegendre.finiteEnergySourceExtendedLegendre_ne_top_of_mem_interior
+        at EhrhartVolumeInequality.lean, line 9990:  exact finiteEnergySourceExtendedLegendre_ne_top_of_mem_interior
+   [8] Ehrhart.MomentInteriorLegendre.finiteEnergySourceExtendedLegendre_ne_top_of_mem_interior
+        calls Ehrhart.MomentInteriorLegendre.interior_finiteEnergyFiniteTargetSet_eq
+        at EhrhartVolumeInequality.lean, line 9976:  rw [interior_finiteEnergyFiniteTargetSet_eq F htransport]
+   [9] Ehrhart.MomentInteriorLegendre.interior_finiteEnergyFiniteTargetSet_eq
+        calls Ehrhart.MomentInteriorLegendre.closure_finiteEnergyFiniteTargetSet_eq_carrier
+        at EhrhartVolumeInequality.lean, line 9962:  rw [closure_finiteEnergyFiniteTargetSet_eq_carrier
+   [10] Ehrhart.MomentInteriorLegendre.closure_finiteEnergyFiniteTargetSet_eq_carrier
+        calls Ehrhart.MomentMonotoneTransport.closure_finiteEnergyDifferentiableGradientImage_eq_carrier
+        at EhrhartVolumeInequality.lean, line 9920:  rw [closure_finiteEnergyDifferentiableGradientImage_eq_carrier
+   [11] Ehrhart.MomentMonotoneTransport.closure_finiteEnergyDifferentiableGradientImage_eq_carrier
+        calls Ehrhart.MomentRegularity.finiteEnergySourceGradient_mem_carrier_everywhere
+        at EhrhartVolumeInequality.lean, line 9830:  exact finiteEnergySourceGradient_mem_carrier_everywhere F x
+   [12] Ehrhart.MomentRegularity.finiteEnergySourceGradient_mem_carrier_everywhere
+        applies the rule (a rewrite list) at EhrhartVolumeInequality.lean, line 9564:  rw [fderiv_zero_of_not_differentiableAt hx]
+
+RULE: sSup_empty (kind B). Links: 4.
+   [0] QuantumParallelRepetition.distributionUniformExponential
+        calls QuantumParallelRepetition.pdf_distributionUniformExponential_unconditional
+        at QuantumParallelRepetition.lean, line 70969:  pdf_distributionUniformExponential_unconditional
+   [1] QuantumParallelRepetition.pdf_distributionUniformExponential_unconditional
+        calls QuantumParallelRepetition.pdf_distributionUniformExponential_of_uniform_source_rounding
+        at QuantumParallelRepetition.lean, line 70932:  pdf_distributionUniformExponential_of_uniform_source_rounding
+   [2] QuantumParallelRepetition.pdf_distributionUniformExponential_of_uniform_source_rounding
+        calls QuantumParallelRepetition.pdfGap_le_one
+        at QuantumParallelRepetition.lean, line 67816:  simpa [ε] using pdfGap_le_one G
+   [3] QuantumParallelRepetition.pdfGap_le_one
+        calls QuantumParallelRepetition.entangledValue_nonneg
+        at QuantumParallelRepetition.lean, line 67654:  have nonnegative := entangledValue_nonneg G
+   [4] QuantumParallelRepetition.entangledValue_nonneg
+        applies the rule (a rewrite list) at QuantumParallelRepetition.lean, line 249:  · rw [Set.not_nonempty_iff_eq_empty.mp h, Real.sSup_empty]
+
+RULE: div_eq_zero_iff (kind B). Links: 10.
+   [0] QuantumParallelRepetition.distributionUniformExponential
+        calls QuantumParallelRepetition.pdf_distributionUniformExponential_unconditional
+        at QuantumParallelRepetition.lean, line 70969:  pdf_distributionUniformExponential_unconditional
+   [1] QuantumParallelRepetition.pdf_distributionUniformExponential_unconditional
+        calls QuantumParallelRepetition.unconditionalSourceOneGameRounding_uniform
+        at QuantumParallelRepetition.lean, line 70933:  unconditionalSourceOneGameRounding_uniform
+   [2] QuantumParallelRepetition.unconditionalSourceOneGameRounding_uniform
+        calls QuantumParallelRepetition.unconditionalSourcePhysicalRounding_exists_small
+        at QuantumParallelRepetition.lean, line 70910:  unconditionalSourcePhysicalRounding_exists_small
+   [3] QuantumParallelRepetition.unconditionalSourcePhysicalRounding_exists_small
+        calls QuantumParallelRepetition.unconditionalActualFairSourceRoundingData_exists_stoppedVerifier
+        at QuantumParallelRepetition.lean, line 70879:  unconditionalActualFairSourceRoundingData_exists_stoppedVerifier
+   [4] QuantumParallelRepetition.unconditionalActualFairSourceRoundingData_exists_stoppedVerifier
+        calls QuantumParallelRepetition.unconditionalActualFairSourceRoundingContext_stoppedVerifier
+        at QuantumParallelRepetition.lean, line 70839:  unconditionalActualFairSourceRoundingContext_stoppedVerifier context⟩
+   [5] QuantumParallelRepetition.unconditionalActualFairSourceRoundingContext_stoppedVerifier
+        calls QuantumParallelRepetition.unconditionalActualFairCachedLedgerStoppingTransfer
+        at QuantumParallelRepetition.lean, line 70747:  unconditionalActualFairCachedLedgerStoppingTransfer
+   [6] QuantumParallelRepetition.unconditionalActualFairCachedLedgerStoppingTransfer
+        calls QuantumParallelRepetition.unconditionalFairPhysicalFlaggedStoppingTransfer
+        at QuantumParallelRepetition.lean, line 70064:  exact unconditionalFairPhysicalFlaggedStoppingTransfer
+   [7] QuantumParallelRepetition.unconditionalFairPhysicalFlaggedStoppingTransfer
+        calls QuantumParallelRepetition.exactSourceAliceFlagCoupling_expectation
+        at QuantumParallelRepetition.lean, line 65404:  (exactSourceAliceFlagCoupling_expectation
+   [8] QuantumParallelRepetition.exactSourceAliceFlagCoupling_expectation
+        calls QuantumParallelRepetition.exactSourceAliceFlagCoupling_supported
+        at QuantumParallelRepetition.lean, line 51875:  (exactSourceAliceFlagCoupling_supported
+   [9] QuantumParallelRepetition.exactSourceAliceFlagCoupling_supported
+        calls QuantumParallelRepetition.exactLocallySampleableLaw_absolute_continuous_roundedJA
+        at QuantumParallelRepetition.lean, line 51838:  exact exactLocallySampleableLaw_absolute_continuous_roundedJA
+   [10] QuantumParallelRepetition.exactLocallySampleableLaw_absolute_continuous_roundedJA
+        applies the rule (a term) at QuantumParallelRepetition.lean, line 51160:  (div_eq_zero_iff.mp rounded_zero).resolve_right card_nonzero
+
+RULE: zero_cpow (kind B). Links: 11.
+   [0] PackingBounds.FullMain.exact_limit
+        calls PackingBounds.RadialMain.exact_limit
+        at SpherePacking.lean, line 55390:  RadialMain.exact_limit
+   [1] PackingBounds.RadialMain.exact_limit
+        calls CohnElkies.sharpPackingRootAsymptotic
+        at SpherePacking.lean, line 53305:  CohnElkies.sharpPackingRootAsymptotic
+   [2] CohnElkies.sharpPackingRootAsymptotic
+        calls CohnElkies.sharpAsymptotics
+        at SpherePacking.lean, line 47663:  sharpAsymptotics.2.1
+   [3] CohnElkies.sharpAsymptotics
+        calls CohnElkies.sharpAsymptotics_of_saddleSourceEventualSigns
+        at SpherePacking.lean, line 47657:  sharpAsymptotics_of_saddleSourceEventualSigns saddleSourceEventualSigns
+   [4] CohnElkies.sharpAsymptotics_of_saddleSourceEventualSigns
+        calls CohnElkies.uniformAntiFourierSignRadius
+        at SpherePacking.lean, line 47279:  uniformAntiFourierSignRadius
+   [5] CohnElkies.uniformAntiFourierSignRadius
+        calls CohnElkies.exists_antiFourierWitness_capped_poisson_majorization
+        at SpherePacking.lean, line 46277:  exact exists_antiFourierWitness_capped_poisson_majorization
+   [6] CohnElkies.exists_antiFourierWitness_capped_poisson_majorization
+        calls CohnElkies.antiFourierWitness_capped_poisson_majorization_of_real_extension
+        at SpherePacking.lean, line 43387:  apply antiFourierWitness_capped_poisson_majorization_of_real_extension
+   [7] CohnElkies.antiFourierWitness_capped_poisson_majorization_of_real_extension
+        calls CohnElkies.antiFourierWitness_normalizedMellinStrip_top_norm_le_one
+        at SpherePacking.lean, line 43307:  exact antiFourierWitness_normalizedMellinStrip_top_norm_le_one
+   [8] CohnElkies.antiFourierWitness_normalizedMellinStrip_top_norm_le_one
+        calls CohnElkies.normalizedRadialMellinStrip_top_norm_le_one
+        at SpherePacking.lean, line 13824:  normalizedRadialMellinStrip_top_norm_le_one
+   [9] CohnElkies.normalizedRadialMellinStrip_top_norm_le_one
+        calls CohnElkies.norm_schwartz_imaginaryRiesz_integral_le_L1
+        at SpherePacking.lean, line 11114:  norm_schwartz_imaginaryRiesz_integral_le_L1 hd f y
+   [10] CohnElkies.norm_schwartz_imaginaryRiesz_integral_le_L1
+        calls CohnElkies.norm_nonnegative_imaginary_cpow_le_one
+        at SpherePacking.lean, line 11059:  (norm_nonnegative_imaginary_cpow_le_one
+   [11] CohnElkies.norm_nonnegative_imaginary_cpow_le_one
+        applies the rule (a rewrite list) at SpherePacking.lean, line 11020:  rw [Complex.zero_cpow hexponent]
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 3 (division 1).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: inv_zero at MetricCodes.lean, line 12668. Links above it: 8.
+   [0] MetricCodes.Johnson.binaryRate_le_combinedVariationalRate
+        calls MetricCodes.Johnson.eventually_projectionGram
+        at MetricCodes.lean, line 20795:  exact eventually_projectionGram hfeasible
+   [1] MetricCodes.Johnson.eventually_projectionGram
+        calls MetricCodes.Johnson.johnsonProjectionGram
+        at MetricCodes.lean, line 20785:  refine ⟨johnsonProjectionGram hadmissible hstrict ?_⟩
+   [2] MetricCodes.Johnson.johnsonProjectionGram
+        calls MetricCodes.Johnson.johnsonProjectionGram_of_axis
+        at MetricCodes.lean, line 19159:  johnsonProjectionGram_of_axis h hstrict hwindow
+   [3] MetricCodes.Johnson.johnsonProjectionGram_of_axis
+        calls MetricCodes.Johnson.johnsonProjectionGramFeature
+        at MetricCodes.lean, line 19146:  feature := johnsonProjectionGramFeature
+   [4] MetricCodes.Johnson.johnsonProjectionGramFeature
+        calls MetricCodes.Johnson.johnsonChannelMatrix
+        at MetricCodes.lean, line 19044:  (johnsonChannelMatrix h hstrict v lam)
+   [5] MetricCodes.Johnson.johnsonChannelMatrix
+        calls MetricCodes.Johnson.johnsonWindowChannelMatrix
+        at MetricCodes.lean, line 18635:  johnsonWindowChannelMatrix h hstrict v lam
+   [6] MetricCodes.Johnson.johnsonWindowChannelMatrix
+        calls MetricCodes.Johnson.johnsonAdjacentChannel_isHarmonic
+        at MetricCodes.lean, line 18449:  (johnsonAdjacentChannel_isHarmonic h hstrict T.2.1 Q.1
+   [7] MetricCodes.Johnson.johnsonAdjacentChannel_isHarmonic
+        calls MetricCodes.Johnson.johnsonMiddleChannel_isHarmonic
+        at MetricCodes.lean, line 12843:  (johnsonMiddleChannel_isHarmonic f hf hhalf a)
+   [8] MetricCodes.Johnson.johnsonMiddleChannel_isHarmonic
+        offers the rule (the list of a tactic that may leave it unused) at MetricCodes.lean, line 12668:  simp only [Real.sqrt_zero, inv_zero, zero_smul]
+
+RULE LINE: Gamma_zero at MetricCodes.lean, line 42137. Links above it: 4.
+   [0] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy
+        calls MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_actualCodeBound
+        at MetricCodes.lean, line 114345:  strict_hierarchy_of_actualCodeBound fixedLevelHierarchyCodeBound hs hs'
+   [1] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_actualCodeBound
+        calls MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_fixedLevelCodeBound
+        at MetricCodes.lean, line 43508:  strict_hierarchy_of_fixedLevelCodeBound hcode hs hs'
+   [2] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_fixedLevelCodeBound
+        calls MetricCodes.Spherical.HigherHierarchy.levelRate_succ_lt
+        at MetricCodes.lean, line 43472:  hcode (fun r {t} ht ht' => levelRate_succ_lt (r := r) (s := t) ht ht')
+   [3] MetricCodes.Spherical.HigherHierarchy.levelRate_succ_lt
+        calls MetricCodes.Spherical.HigherHierarchy.exists_compactified_positive_levelRate_minimizer
+        at MetricCodes.lean, line 42174:  exists_compactified_positive_levelRate_minimizer (r := r) hs hs'
+   [4] MetricCodes.Spherical.HigherHierarchy.exists_compactified_positive_levelRate_minimizer
+        offers the rule (the list of a tactic that may leave it unused) at MetricCodes.lean, line 42137:  simp [Gamma_zero, ha, spectralAtom, quadraticCoordinate]
+
+RULE LINE: Gamma_zero at MetricCodes.lean, line 38388. Links above it: 9.
+   [0] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy
+        calls MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_actualCodeBound
+        at MetricCodes.lean, line 114345:  strict_hierarchy_of_actualCodeBound fixedLevelHierarchyCodeBound hs hs'
+   [1] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_actualCodeBound
+        calls MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_fixedLevelCodeBound
+        at MetricCodes.lean, line 43508:  strict_hierarchy_of_fixedLevelCodeBound hcode hs hs'
+   [2] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_fixedLevelCodeBound
+        calls MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_codeBound_strictLevelRates_and_compactifiedClosure
+        at MetricCodes.lean, line 43471:  exact strict_hierarchy_of_codeBound_strictLevelRates_and_compactifiedClosure
+   [3] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_codeBound_strictLevelRates_and_compactifiedClosure
+        calls MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_codeBound_pointwiseStrict_and_compactifiedClosure
+        at MetricCodes.lean, line 43455:  apply strict_hierarchy_of_codeBound_pointwiseStrict_and_compactifiedClosure
+   [4] MetricCodes.Spherical.HigherHierarchy.strict_hierarchy_of_codeBound_pointwiseStrict_and_compactifiedClosure
+        calls MetricCodes.Spherical.HigherHierarchy.localizedLevelRate_succ_lt_of_compactifiedCertificateClosure
+        at MetricCodes.lean, line 43434:  exact localizedLevelRate_succ_lt_of_compactifiedCertificateClosure
+   [5] MetricCodes.Spherical.HigherHierarchy.localizedLevelRate_succ_lt_of_compactifiedCertificateClosure
+        calls MetricCodes.Spherical.HigherHierarchy.levelRate_lowerSemicontinuousOn_of_compactifiedCertificateClosure
+        at MetricCodes.lean, line 43412:  (levelRate_lowerSemicontinuousOn_of_compactifiedCertificateClosure
+   [6] MetricCodes.Spherical.HigherHierarchy.levelRate_lowerSemicontinuousOn_of_compactifiedCertificateClosure
+        calls MetricCodes.Spherical.HigherHierarchy.levelRate_at_zero
+        at MetricCodes.lean, line 39133:  · rw [hxzero, levelRate_at_zero]
+   [7] MetricCodes.Spherical.HigherHierarchy.levelRate_at_zero
+        calls MetricCodes.Spherical.HigherHierarchy.eventually_levelRate_zero_le_squared_entropy
+        at MetricCodes.lean, line 38499:  filter_upwards [eventually_levelRate_zero_le_squared_entropy,
+   [8] MetricCodes.Spherical.HigherHierarchy.eventually_levelRate_zero_le_squared_entropy
+        calls MetricCodes.Spherical.HigherHierarchy.levelRate_zero_le_squared_entropy_of_spectral
+        at MetricCodes.lean, line 38408:  exact levelRate_zero_le_squared_entropy_of_spectral ht hspec
+   [9] MetricCodes.Spherical.HigherHierarchy.levelRate_zero_le_squared_entropy_of_spectral
+        offers the rule (the list of a tactic that may leave it unused) at MetricCodes.lean, line 38388:  levelRate_le ha (by simpa [Gamma_zero, a] using hspectral)
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | fderiv_zero_of_not_differentiableAt | EhrhartVolumeInequality.lean:9564 | Ehrhart.MomentRegularity.finiteEnergySourceGradient_mem_carrier_everywhere
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:21365 | MetricCodes.Spherical.classicalThreshold_spectral
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:21508 | MetricCodes.Spherical.eventually_Gamma_improvement
+  class 1 | term      | Gamma_zero | MetricCodes.lean:36426 | MetricCodes.Spherical.HigherHierarchy.exists_oneRow_certificate_better_than_levelZero
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:36460 | MetricCodes.Spherical.HigherHierarchy.eventually_sphericalCode_card_lt_levelZero
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:36463 | MetricCodes.Spherical.HigherHierarchy.eventually_sphericalCode_card_lt_levelZero
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:36493 | MetricCodes.Spherical.zero_fibre_spectral_iff_classicalThreshold_lt
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:37538 | MetricCodes.Spherical.HigherHierarchy.classical_le_levelRate_zero
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:37542 | MetricCodes.Spherical.HigherHierarchy.classical_le_levelRate_zero
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:37552 | MetricCodes.Spherical.HigherHierarchy.classical_le_levelRate_zero
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:38176 | MetricCodes.Spherical.HigherHierarchy.exists_nextLevel_feasible_lt
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:38220 | MetricCodes.Spherical.HigherHierarchy.levelRateSet_zero_nonempty_of_interior
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:38224 | MetricCodes.Spherical.HigherHierarchy.levelRateSet_zero_nonempty_of_interior
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:39736 | MetricCodes.Spherical.HigherHierarchy.levelRate_le_of_non_strict_spectral
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:42045 | MetricCodes.Spherical.HigherHierarchy.levelRate_zero_le_entropy_of_classicalThreshold_lt
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:42051 | MetricCodes.Spherical.HigherHierarchy.levelRate_zero_le_entropy_of_classicalThreshold_lt
+  class 1 | rewrite   | Gamma_zero | MetricCodes.lean:42942 | MetricCodes.Spherical.HigherHierarchy.exists_strict_hierarchy_refinement_of_closed
+  class 1 | rewrite   | sSup_empty | QuantumParallelRepetition.lean:238 | QuantumParallelRepetition.entangledValue_le_one
+  class 1 | rewrite   | sSup_empty | QuantumParallelRepetition.lean:249 | QuantumParallelRepetition.entangledValue_nonneg
+  class 1 | rewrite   | sSup_empty | QuantumParallelRepetition.lean:24469 | QuantumParallelRepetition.exists_repeatedStrategy_of_lt_entangledValue
+  class 1 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:27070 | QuantumParallelRepetition.exactAliceLocalConditional_zero_apply
+  class 1 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:27289 | QuantumParallelRepetition.exactLocallySampleableLaw_absolute_continuous_JA
+  class 1 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:51160 | QuantumParallelRepetition.exactLocallySampleableLaw_absolute_continuous_roundedJA
+  class 1 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:51171 | QuantumParallelRepetition.exactLocallySampleableLaw_absolute_continuous_roundedJA
+  class 1 | rewrite   | sSup_empty | QuantumParallelRepetition.lean:67474 | QuantumParallelRepetition.entangledValue_eq_zero_of_strategyWinProbability_eq_zero
+  class 1 | rewrite   | zero_cpow | SpherePacking.lean:11020 | CohnElkies.norm_nonnegative_imaginary_cpow_le_one
+  class 2a | offered   | inv_zero | MetricCodes.lean:12668 | MetricCodes.Johnson.johnsonMiddleChannel_isHarmonic
+  class 2a | offered   | zero_div | EhrhartVolumeInequality.lean:14331 | Ehrhart.JointHolomorphicLaurentFourierCompatibility.mFourier_neg_coe_eq_exp
+  class 2 | term      | div_eq_zero_iff | EhrhartVolumeInequality.lean:15099 | Ehrhart.DolbeaultRegularity.differentiableAt_complex_of_barPartialCoordinate_eq_zero
+  class 2a | offered   | sub_eq_zero_of_le | MetricCodes.lean:28219 | SpherePacking.polynomialLaplacian_eq_zero_of_isHomogeneous_le_one
+  class 2a | offered   | Gamma_zero | MetricCodes.lean:38388 | MetricCodes.Spherical.HigherHierarchy.levelRate_zero_le_squared_entropy_of_spectral
+  class 2a | offered   | Gamma_zero | MetricCodes.lean:42137 | MetricCodes.Spherical.HigherHierarchy.exists_compactified_positive_levelRate_minimizer
+  class 2 | rewrite   | Gamma_zero | MetricCodes.lean:42209 | MetricCodes.Spherical.HigherHierarchy.boundaryQuadratic_classicalThreshold_eq_zero
+  class 2a | offered   | zero_div | MetricCodes.lean:45536 | MetricCodes.Spherical.HigherHierarchy.Weyl.tendsto_log_dimension_div
+  class 2a | offered   | zero_div | NonSoficGroup.lean:24804 | SoficGroups.CompletedSourceFinalGeneratorTransfer.deleted_density_relative_survivors
+  class 2a | offered   | zero_div | NonSoficGroup.lean:33154 | SoficGroups.KunActualCanonicalSelectedPruning.exists_actual_uniformly_expanding_pruned_selected_components
+  class 2a | offered   | zero_div | NonSoficGroup.lean:33495 | SoficGroups.KunActualTwicePrunedFirstFactorRootBad.density_relative_survivors
+  class 2a | offered   | zero_div | SpherePacking.lean:12549 | CohnElkies.stripPoissonPrimitive_zero
+  class 2a | offered   | zero_div | SpherePacking.lean:16307 | CohnElkies.integral_lowerRiemannLog
+  class 2a | offered   | zero_div | SpherePacking.lean:17017 | CohnElkies.stripNormalizedPoissonExtension_one
+  class 2a | offered   | zero_div | SpherePacking.lean:17031 | CohnElkies.stripNormalizedPoissonExtension_continuousAt_one
+  class 2a | offered   | zero_cpow | SpherePacking.lean:27751 | CohnElkies.saddleRealCpow_hasDerivAt_zero
+  class 2a | offered   | zero_cpow | SpherePacking.lean:27777 | CohnElkies.saddleRealCpow_hasDerivAt
+  class 2 | offered   | zero_cpow | SpherePacking.lean:27815 | CohnElkies.saddlePositiveCpow_hasDerivAt_zero
+  class 2 | offered   | zero_cpow | SpherePacking.lean:27824 | CohnElkies.saddlePositiveCpow_hasDerivAt_zero
+  class 2a | offered   | zero_cpow | SpherePacking.lean:27852 | CohnElkies.saddlePositiveCpow_hasDerivAt
+  class 2a | offered   | zero_cpow | SpherePacking.lean:27855 | CohnElkies.saddlePositiveCpow_hasDerivAt
+  class 2a | offered   | zero_cpow | SpherePacking.lean:27860 | CohnElkies.saddlePositiveCpow_hasDerivAt
+  class 2a | offered   | zero_div | SpherePacking.lean:44314 | CohnElkies.lowerStripPoissonMajorant_dimension_centered_max
+  class 2a | offered   | zero_div | SpherePacking.lean:45041 | CohnElkies.lowerStripPoissonMajorant_dimension_central_bound
+  class 3 | offered   | div_eq_zero_iff | SpherePacking.lean:49528 | PeriodicSpherePacking.packing_density_zero_of_empty_centers
+  class 4 | term      | integral_undef | MetricCodes.lean:23916 | MetricCodes.Spherical.HigherHierarchy.Entropy.comparison_log_integrable_of_logMoment
+  class 4 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:11066 | QuantumParallelRepetition.ClassicalInformation.finite_relative_entropy_joint_chain_rule
+  class 4 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:27090 | QuantumParallelRepetition.exactBobLocalConditional_zero_apply
+  class 4 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:27322 | QuantumParallelRepetition.exactLocallySampleableLaw_absolute_continuous_JB
+  class 4 | term      | div_eq_zero_iff | QuantumParallelRepetition.lean:48176 | QuantumParallelRepetition.finiteConditionalHistoryRelativeEntropy_eq
+  class 4 | offered   | zero_cpow | SpherePacking.lean:28201 | CohnElkies.saddlePositiveContourMoment_zero
+  class 5 | states a  | Gamma_zero | MetricCodes.lean:21313 | MetricCodes.Spherical.Gamma_zero
+  class 5 | states a  | Gamma_zero | MetricCodes.lean:29294 | MetricCodes.Spherical.HigherHierarchy.Gamma_zero

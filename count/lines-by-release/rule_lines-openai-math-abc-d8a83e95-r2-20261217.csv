@@ -1,0 +1,5 @@
+path,line,names,kinds,text
+lean/OAI/NumberTheory/ABC/Cost/UpperLift.lean,147,log_zero,A,"· rw [hz, Nat.cast_zero, Real.log_zero]; exact Real.log_natCast_nonneg _"
+lean/OAI/NumberTheory/ABC/Cost/UpperMatrix.lean,81,log_zero,A,"· rw [h, Nat.cast_zero, Real.log_zero, mul_zero, eq_zero_of_rank_eq_zero h]"
+lean/OAI/NumberTheory/ABC/Polar/RetractionDigit.lean,32,zero_div,B,d.mapRange (· / t) (Nat.zero_div t)
+lean/OAI/NumberTheory/ABC/Rational/CoefficientBound.lean,140,sub_eq_zero_of_le,B,"rw [Nat.sub_eq_zero_of_le (le_of_not_ge h), Nat.cast_zero, zero_mul, mul_zero]"

@@ -1,0 +1,131 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, math repository: extended Riemann hypothesis
+version: commit d8a83e95; folder: the 1081 files listed in openai-math-extended-riemann.txt; Lean files read: 1,081; lines read: 200,865; declarations found: 18,841 (with a name 18,437; examples and unnamed instances 404)
+seconds: reading the declarations 3; tying the names 9; walking 0
+main theorems: OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis, OAI.NumberTheory.GRH.generalized_riemann_hypothesis, OAI.NumberTheory.ERH.extended_riemann_hypothesis; found: 3 of 3
+ties between declarations: 98,602; of them sure and a step 46,068; sure and only offered 2,287; not sure 50,247
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 2,461; along sure names in any form 2,647; along every tie 8,852
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 49 (naming div_zero or inv_zero: 1; naming a rule of kind A: 19)
+  class 1: 9 lines (division 0; kind A 2). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 2 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 18 lines (division 0; kind A 5). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 18 lines (division 1; kind A 10). not reached by name from a main theorem
+  class 5: 2 lines (division 0; kind A 2). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: riemannZeta_one_ne_zero (kind A). Links: 0.
+   The rule line stands in the main theorem itself: OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+   [0] OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+        applies the rule (a term) at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean, line 186:  refine riemannHypothesis s hs ?_ (by rintro rfl; exact riemannZeta_one_ne_zero hs)
+
+RULE: Gammaℝ_eq_zero_iff (kind A). Links: 2.
+   [0] OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.CriticalLine.riemannHypothesis
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean, line 25:  CriticalLine.riemannHypothesis dedekindZeta_criticalLine
+   [1] OAI.NumberTheory.ExtendedRiemannHypothesis.CriticalLine.riemannHypothesis
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean, line 89:  obtain ⟨h0, h1⟩ := nontrivial_zero_in_strip hz hnt
+   [2] OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+        applies the rule (a term) at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean, line 75:  obtain ⟨_ | n, heq⟩ := Complex.Gammaℝ_eq_zero_iff.mp hbad
+
+RULE: div_eq_zero_iff (kind B). Links: 0.
+   The rule line stands in the main theorem itself: OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+   [0] OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean, line 205:  rw [LFunction_eq_completed_div_gammaFactor _ _ (.inr hq), div_eq_zero_iff] at hs
+
+RULE: zero_div (kind B). Links: 0.
+   The rule line stands in the main theorem itself: OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+   [0] OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean, line 206:  rw [hs.resolve_right (gamma_ne_zero hq hs_nontrivial), mul_zero, zero_div]
+
+RULE: riemannZeta_ne_zero_of_one_le_re (kind B). Links: 2.
+   [0] OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.CriticalLine.riemannHypothesis
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean, line 25:  CriticalLine.riemannHypothesis dedekindZeta_criticalLine
+   [1] OAI.NumberTheory.ExtendedRiemannHypothesis.CriticalLine.riemannHypothesis
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean, line 89:  obtain ⟨h0, h1⟩ := nontrivial_zero_in_strip hz hnt
+   [2] OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+        applies the rule (a term) at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean, line 66:  lt_of_not_ge fun h ↦ riemannZeta_ne_zero_of_one_le_re h hz
+
+RULE: zero_rpow (kind B). Links: 8.
+   [0] OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean, line 25:  CriticalLine.riemannHypothesis dedekindZeta_criticalLine
+   [1] OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.gainLowerBound
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean, line 21:  critical_line_of_comparison Primes.primeTarget hasDigitPrimes arithmeticBound gainLowerBound
+   [2] OAI.NumberTheory.ExtendedRiemannHypothesis.gainLowerBound
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.hasDigitCircuits
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/UnboundedGain.lean, line 34:  exact DigitSum.unboundedGain_of_digitCircuits (hasDigitCircuits Q hq sa H J)
+   [3] OAI.NumberTheory.ExtendedRiemannHypothesis.hasDigitCircuits
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.pulse
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/UnboundedGain.lean, line 27:  Clock.digit Fan.splitting Resonance.pulse Q hq sa H J
+   [4] OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.pulse
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.Reflection.Mirror.mirrorBound
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Pulse.lean, line 36:  obtain ⟨low, high⟩ := digits mirrorBound hc lowPropagation hs Q hq sa H J
+   [5] OAI.NumberTheory.ExtendedRiemannHypothesis.Reflection.Mirror.mirrorBound
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.spectralPrice
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Mirror/Main.lean, line 21:  have := OAI.NumberTheory.ExtendedRiemannHypothesis.spectralPrice
+   [6] OAI.NumberTheory.ExtendedRiemannHypothesis.spectralPrice
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.entropyCopyLaw
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/Existence.lean, line 25:  copy := entropyCopyLaw
+   [7] OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.entropyCopyLaw
+        calls OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.Reader.entropy
+        at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/Entropy.lean, line 248:  exact Reader.entropy q L _ a (fun i => (r i).field σ) w nn one
+   [8] OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.Reader.entropy
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/Entropy.lean, line 226:  · rw [z,p.ρ_zero, zero_rpow (by positivity)]; positivity
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | term      | riemannZeta_one_ne_zero | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean:186 | OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+  class 1 | rewrite   | div_eq_zero_iff | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean:205 | OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean:206 | OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean:66 | OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+  class 1 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean:75 | OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+  class 1 | rewrite   | div_eq_zero_iff | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean:78 | OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean:79 | OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean:81 | OAI.NumberTheory.ExtendedRiemannHypothesis.nontrivial_zero_in_strip
+  class 1 | rewrite   | zero_rpow | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/Entropy.lean:226 | OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.Reader.entropy
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/ChebotarevProof.lean:128 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.ChebAux.densityOne
+  class 2 | offered   | zero_rpow | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/FullWidth.lean:115 | OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.Full.scale
+  class 3 | offered   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/DirichletAPI.lean:67 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.HasResidues.congr_cofinite
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/TensorPrice.lean:135 | OAI.NumberTheory.ExtendedRiemannHypothesis.Price.quoteVal_isRates
+  class 3 | term      | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/SpectralPrice/TensorPrice.lean:137 | OAI.NumberTheory.ExtendedRiemannHypothesis.Price.quoteVal_isRates
+  class 3 | offered   | zero_cpow | lean/OAI/NumberTheory/Transcendence/Arith/Artin/AnalyticDedekind.lean:55 | OAI.NumberTheory.Transcendence.Artin.Dedekind.weight_sum
+  class 3 | offered   | log_zero | lean/OAI/NumberTheory/Transcendence/Arith/Gauge/Basic.lean:385 | OAI.NumberTheory.Transcendence.Arith.Gauge.Good.light_log
+  class 3 | rewrite   | sInf_empty | lean/OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean:405 | OAI.NumberTheory.Transcendence.Arith.GoN.min_nonneg
+  class 3 | rewrite   | log_neg_eq_log | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:40 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.L_neg
+  class 3 | rewrite   | zero_rpow | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:448 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.rpow_rules
+  class 3 | rewrite   | zero_rpow | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:449 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.rpow_rules
+  class 3 | offered   | zero_rpow | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:454 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.rpow_rules
+  class 3 | rewrite   | zero_zpow | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:501 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.zpow_rules
+  class 3 | rewrite   | zero_zpow | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:502 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.zpow_rules
+  class 3 | rewrite   | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:547 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.sqrt_rule
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:559 | OAI.NumberTheory.Transcendence.Arith.Scl.Rules.nat_sub
+  class 3 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Arith/Thesis/Standard.lean:180 | OAI.NumberTheory.Transcendence.Arith.CFT.Hecke.invArch_one_zero
+  class 3 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Arith/Thesis/Standard.lean:194 | OAI.NumberTheory.Transcendence.Arith.CFT.Hecke.invArch_ne_int
+  class 3 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Shared/Wave.lean:397 | OAI.NumberTheory.Transcendence.Wave.Par.gamma
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Tensor/Tropical/Trajectory.lean:509 | OAI.NumberTheory.Transcendence.Tensor.Tropical.Basket.split_budget
+  class 4 | rewrite   | div_zero | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Hecke.lean:160 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.HeckePrimeAux.analytic_regular_sub
+  class 4 | rewrite   | toReal_top | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Angular/Radial.lean:42 | OAI.NumberTheory.ExtendedRiemannHypothesis.rayMeasure_Ioi
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Angular/Radial.lean:57 | OAI.NumberTheory.ExtendedRiemannHypothesis.radial_tail
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/LowBudget.lean:45 | OAI.NumberTheory.ExtendedRiemannHypothesis.Low.integrand_zero
+  class 4 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean:165 | OAI.NumberTheory.GRH.gamma_ne_zero
+  class 4 | term      | Gammaℝ_eq_zero_iff | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean:171 | OAI.NumberTheory.GRH.gamma_ne_zero
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Pressure/Measure/Hyperbolic.lean:115 | OAI.NumberTheory.ExtendedRiemannHypothesis.BoseMeasure.mul_cosh_le
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Gaussian/Kernel.lean:44 | OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.Gaussian.integrable_density
+  class 4 | term      | zero_div | lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Proof.lean:82 | OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.Secant.probe_wave
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/Arith/Artin/BrauerParity.lean:78 | OAI.NumberTheory.Transcendence.Artin.Brauer.span_neg
+  class 4 | offered   | log_zero | lean/OAI/NumberTheory/Transcendence/Arith/Place/Log.lean:283 | OAI.NumberTheory.Transcendence.Arith.PPlace.log_norm_formula
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Series.lean:87 | PadicComplex.LogTheory.choose_limit
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean:223 | OAI.NumberTheory.Transcendence.PeriodRelations.Score.fee_zero
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean:253 | OAI.NumberTheory.Transcendence.PeriodRelations.Score.logρ_const
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean:375 | OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion.neg_contractionPolynomial_reverse
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/Transcendence/Shared/Wave.lean:272 | OAI.NumberTheory.Transcendence.Wave.even_integral
+  class 4 | term      | integral_undef | lean/OAI/NumberTheory/Transcendence/Shared/Wave.lean:274 | OAI.NumberTheory.Transcendence.Wave.even_integral
+  class 4 | offered   | zero_rpow | lean/OAI/Probability/Perceptron/Cascade/StableCascade.lean:214 | OAI.SphericalPerceptronFreeEnergy.lintegral_rpow_unit
+  class 5 | states a  | log_zero | lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:146 | PadicComplex.log_zero
+  class 5 | states a  | log_zero | lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean:175 | Padic.log_zero

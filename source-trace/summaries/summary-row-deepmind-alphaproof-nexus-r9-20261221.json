@@ -1,0 +1,72 @@
+{
+ "key": "deepmind-alphaproof-nexus",
+ "label": "Google DeepMind, AlphaProof Nexus results",
+ "commit": "0647711a",
+ "scope": "every Lean file of the folder . (71)",
+ "seconds": 2,
+ "ok": true,
+ "files": 71,
+ "lines": 44928,
+ "declarations": 3334,
+ "mains_found": 391,
+ "mains_missing": 0,
+ "rule_lines": 14,
+ "by_class": {
+  "1": {
+   "lines": 3,
+   "division": 0,
+   "kindA": 1
+  },
+  "2": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 4,
+   "division": 1,
+   "kindA": 1
+  },
+  "4": {
+   "lines": 6,
+   "division": 1,
+   "kindA": 1
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "sSup_of_not_bddAbove",
+   "kindA": true,
+   "links": 1,
+   "path": "APNOutputs/AICollaborator/AdditiveCombinatorics/57.lean",
+   "line": 100,
+   "form": "term"
+  },
+  {
+   "rule": "tsub_eq_zero_of_le",
+   "kindA": false,
+   "links": 0,
+   "path": "APNOutputs/OEIS/oeis_A258667_conjecture_0.lean",
+   "line": 142,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 0,
+   "path": "APNOutputs/OEIS/oeis_A258667_conjecture_0.lean",
+   "line": 138,
+   "form": "term"
+  }
+ ]
+}

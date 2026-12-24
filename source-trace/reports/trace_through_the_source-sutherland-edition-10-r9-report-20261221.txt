@@ -1,0 +1,488 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 10
+version: commit 91ea0fd9; folder: the 4076 files listed in sutherland-edition-10.txt; Lean files read: 4,076; lines read: 551,487; declarations found: 50,140 (with a name 49,980; examples and unnamed instances 160)
+seconds: reading the declarations 3; tying the names 24; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (26): SzpiroConjectureProofB.szpiroConjectureEqRoot_2, SzpiroConjectureProofB.definitions_agree, SzpiroConjectureProofB.szpiroConjectureEqRoot_3, SzpiroConjectureProofB.szpiroConjectureEqRoot_4, SzpiroConjectureProofB.szpiroConjectureEqRoot_6, SzpiroConjectureProofB.szpiroConjectureEqRoot_5, SzpiroConjectureProofB.szpiroConjectureEqRoot, SzpiroConjectureProofB.szpiroConjectureEqRoot_7, SzpiroConjectureProofB.statement_eq_proof_type, SzpiroConjectureProofB.theoremProved, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot_2, SzpiroConjectureSharpProofQ.definitions_agree, SzpiroConjectureSharpProofQ.szpiroConjectureSharpEqRoot, SzpiroConjectureSharpProofQ.szpiroConjectureSharpEqRoot_5, SzpiroConjectureSharpProofQ.szpiroConjectureSharpEqRoot_2, SzpiroConjectureSharpProofQ.szpiroConjectureSharpEqRoot_8, SzpiroConjectureSharpProofQ.szpiroConjectureSharpEqRoot_7, SzpiroConjectureSharpProofQ.szpiroConjectureSharpEqRoot_4, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot_3, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot_4, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot_6, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot_5, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot, SzpiroConjectureSharpProofQ.szpiroConjectureEqRoot_7, SzpiroConjectureSharpProofQ.statement_eq_proof_type, SzpiroConjectureSharpProofQ.theoremProved; found: 26 of those
+ties between declarations: 304,875; of them sure and a step 184,592; sure and only offered 7,367; not sure 112,916
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 11,356; along sure names in any form 12,054; along every tie 25,683
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 228 (naming div_zero or inv_zero: 24; naming a rule of kind A: 65)
+  class 1: 24 lines (division 0; kind A 8). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 6 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 43 lines (division 3; kind A 12). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 155 lines (division 21; kind A 45). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: log_zero (kind A). Links: 8.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        calls Arithmetic.abcInequalityRationals
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/IntegerConstant.lean, line 18:  theorem naturalInequalityAtIntegerConstant (n : ℕ) : NaturalInequalityAt (1 / (n + 1)) (integerConstant n) := abcInequalityRationals n
+   [3] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [4] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.E.WidthExponentTheory.arithmeticInProof_60
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 26:  AbcPolynomialMethod.abcStatementAbcInequality @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60
+   [5] Arithmetic.E.WidthExponentTheory.arithmeticInProof_60
+        calls Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl_3
+        at projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ResidueBoundAssembly/Arithmetic.lean, line 34:  have nameInProof : SubringArithmeticCondition_4 := arithmeticLeRfl_3 ihxInProof rpowNonneg_2 uXYInProof (locHat uXYInProof)
+   [6] Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl_3
+        calls Arithmetic.ScaleRegime.coordBound
+        at projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ResidueApproximation/ArithmeticLeRfl3.lean, line 91:  have elimSym_2 := (Arithmetic.ScaleRegime.iffSubIffSubring.1 (Arithmetic.ScaleRegime.coordBound (C₀ := 10) n le_rfl)) s ok k 0 hk1Impl
+   [7] Arithmetic.ScaleRegime.coordBound
+        calls Arithmetic.ScaleRegime.oneBound_31
+        at projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ScaleRegimes/MatrixDerivationCondition.lean, line 43:  Arithmetic.ScaleRegime.oneBound_31 n (C₀ := C₀) (by omega)] with s elimSym_2 hb k l hk
+   [8] Arithmetic.ScaleRegime.oneBound_31
+        applies the rule (a rewrite list) at projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe2.lean, line 88:  rw [Sc.logSubIff, h0, Nat.cast_zero, Real.log_zero] at this
+
+RULE: of_integral_ne_zero (kind A). Links: 13.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        calls Arithmetic.abcInequalityRationals
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/IntegerConstant.lean, line 18:  theorem naturalInequalityAtIntegerConstant (n : ℕ) : NaturalInequalityAt (1 / (n + 1)) (integerConstant n) := abcInequalityRationals n
+   [3] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [4] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 26:  AbcPolynomialMethod.abcStatementAbcInequality @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60
+   [5] Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        calls Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 25:  have above := idealMembership _ (uniformPrimeVanishing_of_lifting_inputs @subfieldIff @lifts)
+   [6] Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        calls Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 19:  (arithmeticCondition_19 maxUnfold (arithmeticCondition_10 @lifts))
+   [7] Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 31:  obtain ⟨s₁, s₂⟩ := filterInProof_2.liouvilleInProof_18 varArithmetic T.n _ _ _ _ J t (containsSpecialLinearMax hT hK (logLeT_2 n0 hT hK depth)) hQ hMulLeQ elimInProof_170
+   [8] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/10-szpiro-over-rationals/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [9] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        at projects/10-szpiro-over-rationals/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 18:  hnLog logLogNatCastNonneg_2 valueNonnegDegBound subBoundSub hUUnfold unfoldBoundCondition submonoidInProof_19
+   [10] Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        at projects/10-szpiro-over-rationals/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/LogLogNatCastNonneg.lean, line 38:  · have h := ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit (T := (A.pl q).T) (A.isPure_and_localRank_eq_rank q T).1 n n'
+   [11] ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        at projects/10-szpiro-over-rationals/src/P/Framework/GaussianModels/StepRankIntegrals/GrpOverStep.lean, line 30:  have h₃ := relLeDist_2 F G
+   [12] ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        calls ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        at projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/BoundedDegree.lean, line 170:  theorem relLeDist_2 (x x' : T.toLatticeSystem.X) : (T.rel x.pt.1 x'.pt.1).toReal ≤ dist x x' := ZeroNeTopSupMemTheory.relLeDist_2 x x'
+   [13] ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        applies the rule (a term) at projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean, line 72:  have hint : Integrable (fun a => a ^ 2) μ := Integrable.of_integral_ne_zero (hd ▸ (pow_pos h 2).ne')
+
+RULE: zero_rpow (kind B). Links: 6.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.h2Prime_4
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.h2Prime_4
+        calls Corollaries.corollariesInProof_209
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 10:  corollariesInProof_209 h2Prime_3 primeHsuppH2Prime
+   [3] Corollaries.corollariesInProof_209
+        calls Corollaries.leOfDvdPosOfDvdOfPos
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/Corollaries.lean, line 11:  leOfDvdPosOfDvdOfPos hdvd argumentInProof_118
+   [4] Corollaries.leOfDvdPosOfDvdOfPos
+        calls Corollaries.corollariesInProof_113
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/LeOfDvdPosOfDvdOfPos.lean, line 77:  · refine (corollariesInProof_113 ε K hε hε' hK naturalInequalityAt_7 W hΔ hminImpl).trans ?_
+   [5] Corollaries.corollariesInProof_113
+        calls Corollaries.castRingHomHsize
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/HComp2.lean, line 60:  subNeZeroOneLeIffNeZero cRelationKey onePosFindGreatest castRingHomHsize
+   [6] Corollaries.castRingHomHsize
+        applies the rule (a rewrite list) at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CastRingHomHsize.lean, line 61:  rw [← h, mul_zero, zero_rpow (by linarith), mul_zero,
+
+RULE: zero_div (kind B). Links: 7.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        calls Arithmetic.abcInequalityRationals
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/IntegerConstant.lean, line 18:  theorem naturalInequalityAtIntegerConstant (n : ℕ) : NaturalInequalityAt (1 / (n + 1)) (integerConstant n) := abcInequalityRationals n
+   [3] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [4] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.WittCoordinateVanishing.elim
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 27:  (logRadicalBound_of_uniform_budget expIdentityLogBound depthBoundDepth (sizeValue ChartVanishingPolynomial.primeCharP_7 WittCoordinateVanishing.elim)
+   [5] Arithmetic.WittCoordinateVanishing.elim
+        calls Arithmetic.WittCoordinateVanishing.factorialConditionMonicCondition
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Elim.lean, line 42:  theorem elim : MvPolynomialCertIsHomogeneousData := factorialConditionMonicCondition.2.1
+   [6] Arithmetic.WittCoordinateVanishing.factorialConditionMonicCondition
+        calls Arithmetic.WittCoordinateVanishing.primeOut
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Elim.lean, line 36:  cardinalMkLeTrdegMvPolynomial finiteDimensionalIffFg mvPolynomialMvPolynomial asSumSumMembership leftNeZeroOfMulRightNeZeroOfMul_2 idealSubsetSpan hnormHcomapEq mvPolynomialPolynomial_6 varArithmeticHouse primeOut
+   [7] Arithmetic.WittCoordinateVanishing.primeOut
+        applies the rule (a term) at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Slice.lean, line 181:  set a₀ : σ →₀ ℕ := m.mapRange (· / q) (Nat.zero_div q)
+
+RULE: sub_eq_zero_of_le (kind B). Links: 11.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        calls Arithmetic.abcInequalityRationals
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/IntegerConstant.lean, line 18:  theorem naturalInequalityAtIntegerConstant (n : ℕ) : NaturalInequalityAt (1 / (n + 1)) (integerConstant n) := abcInequalityRationals n
+   [3] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [4] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.WittCoordinateVanishing.elim
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 27:  (logRadicalBound_of_uniform_budget expIdentityLogBound depthBoundDepth (sizeValue ChartVanishingPolynomial.primeCharP_7 WittCoordinateVanishing.elim)
+   [5] Arithmetic.WittCoordinateVanishing.elim
+        calls Arithmetic.WittCoordinateVanishing.factorialConditionMonicCondition
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Elim.lean, line 42:  theorem elim : MvPolynomialCertIsHomogeneousData := factorialConditionMonicCondition.2.1
+   [6] Arithmetic.WittCoordinateVanishing.factorialConditionMonicCondition
+        calls Arithmetic.WittCoordinateVanishing.monicConditionInl
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Elim.lean, line 38:  elimInrPolynomial addMonoidAlgebraCoeffLinearEquiv leRflCastNonneg wittVectorSupport hGGHspan evalGtLow algebraicClosureCharP submoduleDistinctSupportNonempty monicConditionInl
+   [7] Arithmetic.WittCoordinateVanishing.monicConditionInl
+        calls Arithmetic.E.MonicCondition.filterInProof.mulLeMulRightMatrix
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/MonicConditionInl.lean, line 12:  E.MonicCondition.filterInProof.mulLeMulRightMatrix _ _ _ (E.MonicCondition.filterInProof.outPrime_3 2 3 _ _ _ (E.MonicCondition.filterInProof.arithmeticBoundedDegree 2 4 E.MonicCondition.boundedDegreeMvPolynomial_6 E.Mon
+   [8] Arithmetic.E.MonicCondition.filterInProof.mulLeMulRightMatrix
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcNullCertificates/MulLeMulRightMatrix.lean, line 54:  have h := XNeZeroWeightTheory.addLeSuccPos hP v (Nat.not_dvd_of_pos_of_lt he (torsionPoints_2.trans_lt hr)) I ha
+   [9] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/PolynomialMapAlgHom.lean, line 101:  refine polynomialDvdArithmeticAction hP v (matrixEqOne_39 _ v) he ?_ ?_ ?_ I
+   [10] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 101:  have hdvd := polynomialDvdArithmeticAction_2 hP b hB he hu hu' hl (ε := ε) fun i j => by
+   [11] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        applies the rule (a rewrite list) at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 38:  · rw [Nat.sub_eq_zero_of_le (by omega), pow_zero]; exact one_dvd _
+
+RULE: sqrt_eq_zero' (kind B). Links: 11.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        calls Arithmetic.abcInequalityRationals
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/IntegerConstant.lean, line 18:  theorem naturalInequalityAtIntegerConstant (n : ℕ) : NaturalInequalityAt (1 / (n + 1)) (integerConstant n) := abcInequalityRationals n
+   [3] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [4] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 26:  AbcPolynomialMethod.abcStatementAbcInequality @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60
+   [5] Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        calls Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 25:  have above := idealMembership _ (uniformPrimeVanishing_of_lifting_inputs @subfieldIff @lifts)
+   [6] Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        calls Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 19:  (arithmeticCondition_19 maxUnfold (arithmeticCondition_10 @lifts))
+   [7] Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 31:  obtain ⟨s₁, s₂⟩ := filterInProof_2.liouvilleInProof_18 varArithmetic T.n _ _ _ _ J t (containsSpecialLinearMax hT hK (logLeT_2 n0 hT hK depth)) hQ hMulLeQ elimInProof_170
+   [8] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.InlCondition.arithmeticFilter_2
+        at projects/10-szpiro-over-rationals/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 16:  rep := InlCondition.arithmeticFilter_2
+   [9] Arithmetic.E.InlCondition.arithmeticFilter_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        at projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/ArithmeticArithmeticFilter.lean, line 33:  filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+   [10] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        at projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 96:  theorem keyUnfold_2 : HeightTransferCondition_35 := fun _ _ => keyUnfold
+   [11] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        applies the rule (a rewrite list) at projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 93:  · rw [Real.sqrt_eq_zero'.mpr (not_le.mp h0).le]; simpa using hR
+
+RULE: sInf_empty (kind B). Links: 15.
+   [0] SzpiroConjectureProofB.statement_eq_proof_type
+        calls Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        at projects/10-szpiro-over-rationals/src/Statements/SzpiroConjectureProvedB.lean, line 71:  (type_of% fun n W hΔ hW B hB => (@Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals n W hΔ hW B hB).1) := by
+   [1] Arithmetic.SubTranscendentalCondition.IntermediateFieldAdjoinCondition_5.szpiroConjectureSharpOverRationals
+        calls Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/SzpiroOverRationals.lean, line 21:  refine h2Prime_4 _ _ (by positivity) ?_ ?_ (Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant (n + 5)) W hΔ hW _ rfl
+   [2] Arithmetic.ExplicitConstantsForm.naturalInequalityAtIntegerConstant
+        calls Arithmetic.abcInequalityRationals
+        at projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ExplicitConstants/IntegerConstant.lean, line 18:  theorem naturalInequalityAtIntegerConstant (n : ℕ) : NaturalInequalityAt (1 / (n + 1)) (integerConstant n) := abcInequalityRationals n
+   [3] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [4] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 26:  AbcPolynomialMethod.abcStatementAbcInequality @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60
+   [5] Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        calls Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 25:  have above := idealMembership _ (uniformPrimeVanishing_of_lifting_inputs @subfieldIff @lifts)
+   [6] Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        calls Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 19:  (arithmeticCondition_19 maxUnfold (arithmeticCondition_10 @lifts))
+   [7] Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        calls ArithmeticProofFramework.nonempty_arakelovDegree
+        at projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 12:  obtain ⟨d⟩ := nonempty_arakelovDegree A
+   [8] ArithmeticProofFramework.nonempty_arakelovDegree
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.aevalIdentity_30
+        at projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/NonemptyArakelovDegree.lean, line 16:  obtain ⟨f, hG, φ, hφ, mulLeAdd⟩ := aevalIdentity_30 A
+   [9] ArithmeticProofFramework.WordSumSumSumCommTheory.aevalIdentity_30
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48.eNonpos
+        at projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/FinsuppLinearCombinationsInCompletion.lean, line 136:  (fun n hn => SubmoduleCondition_48.eNonpos (A := A) (by simpa only [hn, map_zero] using matrixGtMul_3 n))
+   [10] ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48.eNonpos
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48
+        at projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 102:  theorem SubmoduleCondition_48.eNonpos {γ : ℝ} (h : SubmoduleCondition_48 (0 : submoduleCompletion A) γ) : γ ≤ 0 := by
+   [11] ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.DependsOnMeasureCondition
+        at projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 78:  ∃ a b u t v h, submoduleInProof_28 a b v ∧ DependsOnMeasureCondition u h ∧ x = grImpl b + grImpl u - (grImpl a + grImpl t) ∧ γ ≤ v - h
+   [12] ArithmeticProofFramework.WordSumSumSumCommTheory.DependsOnMeasureCondition
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        at projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 16:  idealInclusion (BinaryForms.piSubspace U) (submoduleSystem fun j => submoduleSystemGen (hU j)) = u ∧ ∑ j, Real.binEntropy (FiniteMassSubmoduleSystem.rank (U j)) = h
+   [13] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        at projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 37:  submoduleSystemSub fun j => comapSubmoduleSub _ (h j)
+   [14] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        calls ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        at projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 35:  FiniteMassSubmoduleSystem.submoduleSystemSInf (Set.finite_range _) (Set.forall_mem_range.2 h)
+   [15] ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        applies the rule (a rewrite list) at projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean, line 24:  | empty => rw [sInf_empty]; exact .top ι
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Slice.lean:181 | Arithmetic.WittCoordinateVanishing.primeOut
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean:38 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/BoundedStepFiltrations/ToTowerConstantsImpl.lean:73 | ArithmeticProofFramework.IsCoprimePadicValIntTheory.stepBoundInProof_45
+  class 1 | term      | of_integral_ne_zero | projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean:72 | ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:114 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:46 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:17 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:165 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 1 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Slice.lean:31 | ArithmeticProofFramework.FlatRealization.SumFiberwiseProdNeZeroIffTheory.nonemptyIffNeEmptyNe
+  class 1 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/HUIoo.lean:128 | ArithmeticProofFramework.PrimePowerModules.SubalgebraEndIdemSupportIdentityData_3.tendstoAtTop_9
+  class 1 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/CAT0Geometry/HstTendstoCoeAtTop.lean:26 | ArithmeticProofFramework.IsCompleteCAT0.lamEqZero
+  class 1 | rewrite   | sInf_empty | projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:24 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:89 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:95 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean:93 | Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean:139 | Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe2.lean:88 | Arithmetic.ScaleRegime.oneBound_31
+  class 1 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:58 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2
+  class 1 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/UnipotentAveraging/OneBound.lean:51 | Arithmetic.AbsoluteValueCastCondition.oneBound_31
+  class 1 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CastRingHomHsize.lean:61 | Corollaries.castRingHomHsize
+  class 1 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CastRingHomHsize.lean:62 | Corollaries.castRingHomHsize
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/Loc.lean:174 | WittVectorDegrees.finsuppDvdCoeff
+  class 1 | term      | zero_div | projects/10-szpiro-over-rationals/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:318 | WittVectorDegrees.notIrreducible
+  class 1 | term      | zero_div | projects/10-szpiro-over-rationals/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:324 | WittVectorDegrees.notIrreducible
+  class 2a | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixEqZero.lean:40 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq
+  class 2a | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:29 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2a | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/GaussianModels/Step.lean:69 | ArithmeticProofFramework.FlatRealization.BotSupEqIntegrableOnExpMulIicTheory.submoduleMatrixIdentity_2
+  class 2a | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/ProjectiveLineConfigurations/TendstoGtNatAbs.lean:34 | ArithmeticProofFramework.L2Filtration.stepBoundInProof_40
+  class 2a | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/FinrankBoundIffToSubring.lean:33 | ArithmeticProofFramework.MemExpCondition.aEqZero
+  class 2a | offered   | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/LiftingModels/Subfield.lean:31 | Arithmetic.E.DenseGeometryEstimates.CutOutInWeightImpl.aevalIdentityIdentity_17
+  class 3 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:81 | Arithmetic.ConstantTuple.DivLeOneDualAnnihilatorInfEqTheory.div_le_one'
+  class 3 | offered   | div_zero | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IntegrableOnLim.lean:154 | ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist
+  class 3 | offered   | div_zero | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:132 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/ArtinHasseExponentials/AffineHeightCondition.lean:131 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ProdEqOneDepTheory.DepConditionDegreeCondition.finsuppSingle_18
+  class 3 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/ArtinHasseExponentials/MvPolynomialElimInr.lean:112 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ConstantCoeffEqCoeffPderivTheory.expandEqT
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:112 | Arithmetic.ConstantTuple.coeffEqConstantCoeff
+  class 3 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:81 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PairIdentity.lean:234 | Arithmetic.pairIdentity_10
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/FixedDegreeWittMethod/CharacteristicPElimination/ClsFactorization.lean:248 | Arithmetic.WittVectorMethod.IntegerPointTransfer.ProdPowFactorizationEqSelfTheory.depBound_2
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/DegBound2.lean:41 | ArithmeticProofFramework.MatrixDegreeCalculus.logBound_122
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:98 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:55 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:159 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:169 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:77 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:85 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 3 | term      | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:176 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 3 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:121 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:139 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:75 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:86 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:89 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:90 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:131 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/FlatTsubAddMin.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModIdentity_44
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/IInfCongrConeEq.lean:38 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:165 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/SpanRange.lean:36 | ArithmeticProofFramework.ResidueGeometry.IsDenseHjTheory.indicatorBaseEqZero_2
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean:55 | ArithmeticProofFramework.HasDyadicCycleApproximation.accInProof_6
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:59 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:81 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:141 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:204 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:227 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 3 | offered   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:66 | ArithmeticProofFramework.logBound_165
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:69 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/Ultralimits/Continuous.lean:69 | ArithmeticProofFramework.Ultralimits.IndepCondition.InlCondition.lamIdentity_17
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/Ultralimits/Forms.lean:46 | ArithmeticProofFramework.Ultralimits.UltrafilterFilterAtTopUniformOnData.logBound_14
+  class 3 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/Ultralimits/PowLeDist.lean:60 | ArithmeticProofFramework.Ultralimits.PrimesMassTheory.filterIdentity_36
+  class 3 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/Ultralimits/XIdentity.lean:36 | ArithmeticProofFramework.Ultralimits.OfBoundTransIsLittleOTheory.xIdentity_115
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/AdaptedBases/Box.lean:30 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 3 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/FiltrationSystems/HasDerivAtBddEvalBoundCosData.lean:167 | ArithmeticProofFramework.gaussianRealIdentity_6
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/MinimalPolynomialModels/Factorial.lean:136 | Arithmetic.WittVectorMethod.NumberFieldSide.FractionDerivTheory.invZeroHf
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/EffectiveFunctionFields/PlaceDeterminants/SubmoduleDerivation.lean:57 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.EtaleCoordinatesDerivationCondition_4.valueEqZero_411
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/Derivation.lean:137 | Arithmetic.V.DerivationCharZeroTheory.cNotMemSubalgebra
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/HeightBounds/Aeval.lean:63 | Arithmetic.V.valuationInProof.FramesImpl.FramesCondition.fderivIdentity
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/IteratedDerivatives/SumSmulDerivationApply.lean:44 | Arithmetic.V.UltrafilterLogDerivatives.DerivationCondition_2.AlgebraicIndependentOfFiniteTypeTheory.algebraicIndependent_22
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/AdjoinRange.lean:47 | Arithmetic.V.PairForm.addBound_668
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/RangeAlgebraicIndependent.lean:14 | Arithmetic.V.CharZeroCondition.isAlgebraicAdjoin_28
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/SimpleMatrix.lean:71 | Arithmetic.V.SpaceAnalyticAtCondition.strictCoeff
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/SumBoundUniv.lean:101 | Arithmetic.V.CharZeroCondition.eqOrNeInvZeroEq
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/ValuationIdentity.lean:130 | Arithmetic.V.CharZeroCondition.dualHaveI
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HquotAtTop.lean:122 | Arithmetic.V.EffectiveForm.isAlgebraicAdjoin_12
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HquotAtTop2.lean:111 | Arithmetic.V.EffectiveForm.LangImpl.isAlgebraicAdjoin_12
+  class 4 | offered   | div_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/SuccTranscendentalMap.lean:131 | AbcStatement.succTranscendentalMap
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/EllipticGaloisImages/WeierstrassAffinePoints/Corollaries2.lean:55 | Corollaries.latticeInjectiveLe
+  class 4 | offered   | div_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/WeierstrassCurveMapC.lean:433 | Corollaries.weierstrassCurveMapC
+  class 4 | rewrite   | inv_zero sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/HcontContinuous.lean:175 | Corollaries.hcontContinuous
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/ToAffinePoint.lean:248 | Corollaries.AddPolynomialLinePolynomialTheory.pEqZero_9
+  class 4 | offered   | div_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/CastNonnegDivLeOne.lean:34 | Corollaries.expLeDivisors
+  class 4 | rewrite   | div_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/CastNonnegLtOrEq.lean:115 | Corollaries.castNonnegLtOrEq
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/UnfoldAbsNonneg.lean:54 | Corollaries.gammaBound_2
+  class 4 | rewrite   | inv_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/UnfoldAbsNonneg2.lean:60 | Corollaries.gammaBound_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/ArtinHasseExponentials/DepLiftIdentity.lean:316 | Arithmetic.AbcPolynomialMethod.supportEqPow_2
+  class 4 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/PushNot.lean:12 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/PushNot.lean:17 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/GeneralPosition/DepDepth.lean:149 | Arithmetic.G.PosMulAtTopSingleInductionTheory.DataImpl.distBound_6
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/GeneralPosition/DepHalfPos.lean:45 | Arithmetic.G.AllMapTheory.depthInProof_9
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/GradedOperatorSlices/ScaleDep.lean:21 | Arithmetic.AbcPolynomialMethod.gaussianPDFRealBound_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/PrimitiveElementConstants/HVIh.lean:115 | ArithmeticProofFramework.PrimePowerModules.DataImpl.distBound_6
+  class 4 | rewrite   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/MinimalPolynomialModels/AevalDerivation.lean:30 | Arithmetic.WittVectorMethod.NumberFieldSide.ArithmeticSubmoduleMatrixCondition_19.sumIdentity_252
+  class 4 | term      | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/MinimalPolynomialModels/ArithmeticExplicitInequalities.lean:160 | Arithmetic.WittVectorMethod.NumberFieldSide.SelfMemRangeSuccConsValTwoTheory.finsuppMembershipDistinct
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/PadicValuations/FalseEqTrueReduceIte.lean:25 | Arithmetic.WittVectorMethod.NumberFieldSide.rangeIdentity_235
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/PadicValuations/NormNormNeZeroIff.lean:61 | Arithmetic.WittVectorMethod.NumberFieldSide.normNormNeZeroIff_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/PadicValuations/PowIdentityHcoord.lean:79 | Arithmetic.WittVectorMethod.NumberFieldSide.valuationEqOne_56
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/PadicValuations/Range.lean:34 | Arithmetic.WittVectorMethod.NumberFieldSide.valuationLeOne_48
+  class 4 | rewrite   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/AbcRelativeForms/PadicValuations/ValuationIdentityCastPos.lean:122 | Arithmetic.WittVectorMethod.BlowupSubstitution.valuationIdentityCastPos
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/CellFunctionalCalculus/CellStabilisers/TorCell.lean:27 | ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.zeroDivStab
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveFunctionFields/PlaceDeterminants/Arithmetic2.lean:107 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.ComputableFactorialCondition.inrLeMul_4
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveFunctionFields/PlaceDeterminants/Arithmetic2.lean:150 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.ComputableFactorialCondition.matrixLeCard_11
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:21 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:23 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.singleIdentity_7
+  class 4 | offered   | log_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/DegreeOneTransfer/BGtRoot.lean:107 | Arithmetic.Variants.DegreeOneTransferLemmas.NumberFieldFinrankCondition_10.ArithmeticVariantsCondition_88.mvPolynomialDistinct_2
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/DegreeOneTransfer/EqOrNeAbsNormBot.lean:49 | Arithmetic.Variants.DegreeOneTransferLemmas.NumberFieldFinrankCondition_10.eqOrNeAbsNormBot
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/DegreeOneTransfer/IndepPowBound.lean:183 | Arithmetic.V.EffectiveForm.ModelProximityRelations.matrixNeLog
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/DegreeOneTransfer/OfCoords.lean:270 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.addSubgroupResidue
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/HunitNotLt.lean:28 | Arithmetic.V.DerivationCharZeroTheory.invNeZeroMulInvCancelEq
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/HeightBounds/CastSuccSuccLast.lean:144 | Arithmetic.V.LastSumUnivCastSuccTheory.matrixEqLast_2
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/HeightBounds/LiftCondition.lean:178 | Arithmetic.V.EffectiveForm.HeightBounds.matrixEqLast
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/IteratedDerivatives/FinrankFinrankPos.lean:20 | Arithmetic.V.UltrafilterLogDerivatives.ContinuousDifferentiableAtCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/IteratedDerivatives/FinrankFinrankPos.lean:22 | Arithmetic.V.UltrafilterLogDerivatives.ContinuousDifferentiableAtCondition.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/ModelProximityRelations/AddBoundInr.lean:127 | Arithmetic.V.EffectiveForm.HeightBounds.addBoundInr
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/ModelProximityRelations/FamilyCover.lean:155 | Arithmetic.V.FinitePlaceCoreTheory.familyCover
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/ModelProximityRelations/LiftCondition.lean:229 | Arithmetic.V.EffectiveForm.ModelProximityRelations.liftCondition_27
+  class 4 | offered   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:28 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.valueEqZero_807
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:116 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.sumDistinct_3
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/SizeCalculusRules/LiftCondition.lean:91 | Arithmetic.V.EffectiveForm.SizeCalculus.rangeIdentity_268
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/AdjoinRange.lean:32 | Arithmetic.V.PairForm.adjoinRangeErr
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:199 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:210 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | term      | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:223 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:258 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinitePlaceUniv.lean:12 | Arithmetic.V.CharZeroCondition.logBound_565
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply.lean:175 | Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logLeAbcStatement
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply2.lean:64 | Arithmetic.V.SpaceAnalyticAtCondition.existsMaxImageUniv_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/SimpleMatrix.lean:68 | Arithmetic.V.SpaceAnalyticAtCondition.strictCoeff
+  class 4 | rewrite   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean:52 | Arithmetic.V.SpaceAnalyticAtCondition.rangeIdentity_284
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/SumBoundUniv.lean:20 | Arithmetic.V.CharZeroCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/SumBoundUniv.lean:22 | Arithmetic.V.CharZeroCondition.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/UltrafilterFrames/Valuation.lean:399 | Arithmetic.V.SpaceAnalyticAtCondition.dualIntermediateField
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HliftHquot.lean:39 | Arithmetic.V.EffectiveForm.LangImpl.hliftHquot
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim.lean:149 | Arithmetic.V.UniformlyEncardCondition.etaleLamElim_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim2.lean:106 | Arithmetic.V.EffectiveForm.ModelProximityRelations.etaleLamElim
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/EffectiveVojtaInequality/WittTaylorExpansion/Submodule.lean:77 | Arithmetic.V.UniformlyEncardCondition.wittVector_40
+  class 4 | rewrite   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/EllipticGaloisImages/WeierstrassAffinePoints/PeriodPairPeriodPair.lean:14 | Corollaries.periodPair_38
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/FixedDegreeWittMethod/LocalValuationBounds/DualNumber.lean:380 | Arithmetic.WittVectorMethod.Loc.infinitePlaceMvPolynomial
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/FixedDegreeWittMethod/LocalValuationBounds/Factorial.lean:135 | Arithmetic.WittVectorMethod.Loc.SizedImpl.infinitePlaceInProof_32
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/FixedDegreeWittMethod/LocalValuationBounds/MonicMvPolynomial.lean:311 | Arithmetic.WittVectorMethod.Loc.monicMvPolynomial_2
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/FixedDegreeWittMethod/LocalValuationBounds/ScaleRootsDen.lean:55 | Arithmetic.WittVectorMethod.Loc.isIntegralInProof_60
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/FixedDegreeWittMethod/LocalValuationBounds/Subring.lean:184 | Arithmetic.WittVectorMethod.Loc.SizedImpl.sizeField
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:38 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/10-szpiro-over-rationals/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixIdentity.lean:54 | ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeGam
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:139 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/NodeMulSingle.lean:268 | ArithmeticProofFramework.FlatRealization.TensorFamilyValuation.posBound_3
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:16 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/LogCard.lean:65 | ArithmeticProofFramework.FlatRealization.IntegralFlatTheory.polynomialInProof_30
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/Pattern.lean:89 | ArithmeticProofFramework.FlatRealization.ProdSumUnusedSectionVarsTheory.flatIdentity_15
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:27 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:266 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean:43 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.tendstoGtAevalIff
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:99 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IocEvalIffCondition.lean:110 | ArithmeticProofFramework.FlatRealization.tendstoGt_38
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:265 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:271 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:143 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:18 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:96 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | offered   | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:26 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/10-szpiro-over-rationals/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:74 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:94 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | sSup_empty | projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:17 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSSup
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:100 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:137 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:115 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/LabelSpaceGeometry/YSub2.lean:138 | ArithmeticProofFramework.SubIntegralTheory.IndepCondition.oneIdentity_60
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/Ultralimits/SubfieldLam2.lean:68 | ArithmeticProofFramework.Ultralimits.OfDistEqIsIsometricSMulTheory.lamEqZero
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/GaussianGeometryMethod/DependencyMatrices/DepMatrix.lean:16 | Arithmetic.E.RuleSystemTransfer.sLeStep_4
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ContinuousGtSupIdentity.lean:119 | ArithmeticProofFramework.Ultralimits.IndepCondition.CondSuccCondition.tendstoGtRel_4
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/NumberFieldHouses/IdealNormBounds/FinrankFinrankPos.lean:90 | Arithmetic.F.finrankFinrankPos_37
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe.lean:82 | ArithmeticProofFramework.ResidueGeometry.MvPolynomialReflMoveIntegerCases.oneBound_58
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/CanonicalHeightBounds/LogMaxHstep.lean:113 | Corollaries.logNonneg_43
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/CanonicalHeightBounds/MaxLogMax.lean:235 | Corollaries.maxLogMax
+  class 4 | offered   | log_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/CanonicalHeightBounds/NotIsCoprimeZeroZero.lean:192 | Corollaries.logLeMul_23
+  class 4 | rewrite   | toReal_top | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ConductorCounting/CardConditionHm.lean:56 | Corollaries.ConductorCount.volumeToReal_3
+  class 4 | rewrite   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ConductorCounting/PowIdentitySqrtEqRpow.lean:60 | Corollaries.ConductorCount.mulBoundInProof_261
+  class 4 | offered   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ConductorCounting/PowIdentitySqrtEqRpow.lean:71 | Corollaries.ConductorCount.monotoneOnIic_2
+  class 4 | rewrite   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/HmonoHanti.lean:60 | Corollaries.ConductorCountBounds.mulBoundInProof_261
+  class 4 | offered   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/HmonoHanti.lean:71 | Corollaries.ConductorCountBounds.monotoneOnIic_2
+  class 4 | rewrite   | toReal_top | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/HtailENNReal.lean:41 | Corollaries.ConductorCountBounds.ncardVolume_2
+  class 4 | rewrite   | log_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/MaxOneLeMulOfOneLeOfOneLe.lean:125 | Corollaries.ConductorCountBounds.logLePow_122
+  class 4 | term      | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/ToFinsetFilter.lean:13 | Corollaries.ConductorCountBounds.powIff_56
+  class 4 | rewrite   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/VolumeNeTopOfLeNeTop.lean:68 | Corollaries.ConductorCountBounds.addBound_520
+  class 4 | rewrite   | sqrt_eq_zero' | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/DiscriminantVolumes/VolumeNeTopOfLeNeTop.lean:71 | Corollaries.ConductorCountBounds.addBound_520
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/FixedLocusForms/RangeEqPeriodicQParam.lean:44 | Corollaries.rangeEqPeriodicQParam
+  class 4 | rewrite   | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/FixedLocusForms/RangeEqZero.lean:56 | Corollaries.rangeEqZero_9
+  class 4 | rewrite   | card_eq_zero_of_infinite | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/HCoeff.lean:53 | Corollaries.nBound_4
+  class 4 | rewrite   | card_eq_zero_of_infinite | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/HCoeffHCmax.lean:53 | Corollaries.nBound_4
+  class 4 | rewrite   | card_eq_zero_of_infinite | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/HcentHconv.lean:173 | Corollaries.nBound_4
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/LogLogNonneg.lean:101 | Corollaries.mellinLeMul
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/MinLtMin.lean:50 | Corollaries.normLePow_23
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/MinLtMin.lean:196 | Corollaries.mellinLeMul
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/ModularGroupLIdentity.lean:64 | Corollaries.rangeEqPeriodic_2
+  class 4 | offered   | zero_cpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/LSeriesBounds/NeZeroDifferentiable.lean:32 | Corollaries.lSeriesEqModularForm
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ManinConstantBounds/HCMax.lean:419 | Corollaries.hCMax
+  class 4 | rewrite   | log_zero zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ManinConstantBounds/PowLeLog.lean:84 | Corollaries.aevalIdentityLeMax
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CRelationLinearCombination.lean:109 | Corollaries.modularFormEqZero_2
+  class 4 | term      | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CRelationLinearCombination.lean:128 | Corollaries.modularFormEqZero_2
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CRelationLinearCombination.lean:183 | Corollaries.cRelationLinearCombination
+  class 4 | offered   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/MaxEqZeroOrPos.lean:49 | Corollaries.maxEqZeroOrPos
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/MaxLeMaxOfLeLeft.lean:146 | Corollaries.maxLeMaxOfLeLeft
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/AnalyticAtAnalyticAt.lean:255 | Corollaries.powIdentity_750
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/AnalyticAtAnalyticAt.lean:267 | Corollaries.powIdentity_1003
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/CoeffMkZeroDiv.lean:64 | Corollaries.coeffMkZeroDiv
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/HstabCoeff.lean:54 | Corollaries.coeffEqC
+  class 4 | rewrite   | log_zero zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/LogCondition.lean:85 | Corollaries.aevalIdentityLeMax
+  class 4 | offered   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/MaxMaxEqLeft.lean:34 | Corollaries.maxMaxEqLeft
+  class 4 | term      | div_eq_zero_iff | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/ModularParametrization/ToAffinePoint.lean:264 | Corollaries.AddPolynomialLinePolynomialTheory.pEqZero_10
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/CastNonnegOneDivLeOneDivOfLe.lean:50 | Corollaries.normLePow_23
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/CastNonnegOneDivLeOneDivOfLe.lean:179 | Corollaries.mellinLeMul
+  class 4 | rewrite   | zero_rpow | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/CastNonnegOneDivLeOneDivOfLe.lean:231 | Corollaries.normLePow_51
+  class 4 | rewrite   | card_eq_zero_of_infinite | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/HCoeffHcent.lean:53 | Corollaries.nBound_4
+  class 4 | rewrite   | card_eq_zero_of_infinite | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/HCoeffUnfold.lean:52 | Corollaries.nBound_4
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/PosOfNeZeroDvdMulRight.lean:64 | Corollaries.rangeIdentity_264
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/PosPowTwo.lean:57 | Corollaries.rangeEqPeriodic
+  class 4 | offered   | Gamma_zero | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/UnfoldAbsNonneg2.lean:204 | Corollaries.gammaLeOne
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/NewformLevels/UnfoldReduceIte.lean:76 | Corollaries.rangeIdentity_217
+  class 4 | rewrite   | zero_div | projects/10-szpiro-over-rationals/src/P/VarietiesOverNumberFields/LogWronskianCovers/UnfoldPoints.lean:175 | Arithmetic.V.PairForm.unfoldPoints

@@ -1,0 +1,19 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Anthropic, formal-math: isp-hilbert-spaces
+version: commit 6bb031d7; folder: the 13 files listed in anthropic-isp-hilbert-spaces.txt; Lean files read: 13; lines read: 3,726; declarations found: 287 (with a name 286; examples and unnamed instances 1)
+seconds: reading the declarations 0; tying the names 0; walking 0
+main theorems: Solution.onL2, Solution.not_ISP, Solution.hilbert_space_form; found: 3 of 3
+ties between declarations: 693; of them sure and a step 592; sure and only offered 19; not sure 82
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 28; along sure names in any form 28; along every tie 94
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 1 (naming div_zero or inv_zero: 0; naming a rule of kind A: 0)
+  class 1: 0 lines (division 0; kind A 0). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 0 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 0 lines (division 0; kind A 0). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 1 lines (division 0; kind A 0). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 4 | offered   | zero_div | isp-hilbert-spaces/Minimal/Tower.lean:491 | IspMinimal.Tower.fibers

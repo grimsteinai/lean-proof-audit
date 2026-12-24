@@ -1,0 +1,64 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, math repository: Beal and Fermat
+version: commit d8a83e95; folder: the 925 files listed in openai-math-beal-fermat.txt; Lean files read: 925; lines read: 177,143; declarations found: 19,211 (with a name 18,858; examples and unnamed instances 353)
+seconds: reading the declarations 35; tying the names 9; walking 0
+main theorems: BealConjecture.beal_conjecture, OAI.NumberTheory.Beal.fermatLastTheorem; found: 2 of 2
+ties between declarations: 100,625; of them sure and a step 46,042; sure and only offered 2,947; not sure 51,636
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 3,325; along sure names in any form 3,513; along every tie 9,064
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 32 (naming div_zero or inv_zero: 0; naming a rule of kind A: 7)
+  class 1: 1 lines (division 0; kind A 0). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 2 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 11 lines (division 0; kind A 4). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 18 lines (division 0; kind A 3). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: zero_div (kind B). Links: 3.
+   [0] BealConjecture.beal_conjecture
+        calls OAI.NumberTheory.Beal.conjecture
+        at lean/OAI/NumberTheory/Beal/GCD.lean, line 40:  obtain ⟨p, hp, hpA, hpB, hpC⟩ := OAI.NumberTheory.Beal.conjecture A B C x y z
+   [1] OAI.NumberTheory.Beal.conjecture
+        calls OAI.NumberTheory.Beal.Cyclic.localBridge
+        at lean/OAI/NumberTheory/Beal/Main.lean, line 36:  have height := global_of_spectral @Spectral.inequality localBridge
+   [2] OAI.NumberTheory.Beal.Cyclic.localBridge
+        calls OAI.NumberTheory.Beal.Cyclic.Shape.Witness.zero
+        at lean/OAI/NumberTheory/Beal/Cyclic/LocalEstimate.lean, line 103:  exact Witness.zero hq hcorr (s.vf_le p.val b) F hp hg.1
+   [3] OAI.NumberTheory.Beal.Cyclic.Shape.Witness.zero
+        applies the rule (a rewrite list) at lean/OAI/NumberTheory/Beal/Cyclic/LocalWitness.lean, line 88:  rwa [zero_div, mul_div_cancel_right₀ _ hl.ne']
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Cyclic/LocalWitness.lean:88 | OAI.NumberTheory.Beal.Cyclic.Shape.Witness.zero
+  class 2 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/IntegerDifference.lean:121 | OAI.NumberTheory.Beal.Diff.part_div
+  class 2a | offered   | zero_div | lean/OAI/NumberTheory/Beal/Profile/RasterBasic.lean:46 | OAI.NumberTheory.Beal.LocalModel.G.radial_bend
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Cyclic/FiberLocal.lean:103 | OAI.NumberTheory.Beal.Cyclic.Fiber.Input.padMin
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/JetBounds/Separation.lean:103 | OAI.NumberTheory.Beal.Jets.Frame.additive_unram
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/JetBounds/Strip.lean:394 | OAI.NumberTheory.Beal.Jets.Strip.reflect
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/JetBounds/Strip.lean:407 | OAI.NumberTheory.Beal.Jets.Strip.reflect
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Profile/Band.lean:82 | OAI.NumberTheory.Beal.Band.lid_zero
+  class 3 | rewrite   | log_zero | lean/OAI/NumberTheory/Beal/Rate/Upper.lean:364 | OAI.NumberTheory.Beal.Rate.Ladder.U.logU_B
+  class 3 | rewrite   | log_zero | lean/OAI/NumberTheory/Beal/Rate/Upper.lean:374 | OAI.NumberTheory.Beal.Rate.Ladder.U.logU_B
+  class 3 | offered   | log_zero | lean/OAI/NumberTheory/Beal/Rate/Upper.lean:390 | OAI.NumberTheory.Beal.Rate.Ladder.U.logL_B
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Sensor/Reduction.lean:43 | OAI.NumberTheory.Beal.Sensor.Trajectory.line_shift
+  class 3 | offered   | log_zero | lean/OAI/NumberTheory/Transcendence/Arith/Gauge/Basic.lean:385 | OAI.NumberTheory.Transcendence.Arith.Gauge.Good.light_log
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Tensor/Tropical/Trajectory.lean:509 | OAI.NumberTheory.Transcendence.Tensor.Tropical.Basket.split_budget
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/Beal/Calibration/TaperRamp.lean:99 | OAI.NumberTheory.Beal.Calibration.Taper.ramp_sum
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/Beal/Calibration/TaperReadings.lean:99 | OAI.NumberTheory.Beal.Calibration.Taper.tint_ub
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Cyclic/BridgeMetric.lean:187 | OAI.NumberTheory.Beal.Cyclic.Shape.tendsto_fees
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Cyclic/LocalNearest.lean:30 | OAI.NumberTheory.Beal.Cyclic.Shape.exact_target
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Cyclic/LocalNearest.lean:39 | OAI.NumberTheory.Beal.Cyclic.Shape.nearest
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Degree/Determinant.lean:218 | OAI.NumberTheory.Beal.Degree.near_center
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/Beal/Gauss/Coefficients.lean:59 | OAI.NumberTheory.Beal.Gauss.small_overhead
+  class 4 | offered   | zero_rpow | lean/OAI/NumberTheory/Beal/Gauss/PriceAt.lean:59 | OAI.NumberTheory.Beal.logBot_pow
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/JetBounds/Strip.lean:262 | OAI.NumberTheory.Beal.Jets.Strip.tilt_zero
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Beal/Klein/PhysicalPackPositive.lean:55 | OAI.NumberTheory.Beal.Klein.Pack.digit_region
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Beal/Rate/Pair.lean:297 | OAI.NumberTheory.Beal.Rate.Ladder.Fits.natSub
+  class 4 | term      | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/Beal/Rate/Upper.lean:265 | OAI.NumberTheory.Beal.Rate.Ladder.U.B.sqrtU
+  class 4 | term      | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/Beal/Rate/Upper.lean:268 | OAI.NumberTheory.Beal.Rate.Ladder.U.B.sqrtU
+  class 4 | offered   | zero_div | lean/OAI/NumberTheory/Beal/TwoCubes/Height.lean:181 | OAI.NumberTheory.Beal.TwoCubes.Solution.paid
+  class 4 | rewrite   | sInf_empty | lean/OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean:405 | OAI.NumberTheory.Transcendence.Arith.GoN.min_nonneg
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean:223 | OAI.NumberTheory.Transcendence.PeriodRelations.Score.fee_zero
+  class 4 | rewrite   | log_zero | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean:253 | OAI.NumberTheory.Transcendence.PeriodRelations.Score.logρ_const
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean:375 | OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion.neg_contractionPolynomial_reverse

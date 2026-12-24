@@ -1,0 +1,46 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, Euler (repository NavierStokesAndEuler, folder Euler)
+version: commit f9e8bc5b; folder: the 1829 files listed in openai-euler.txt; Lean files read: 1,829; lines read: 212,155; declarations found: 16,216 (with a name 14,862; examples and unnamed instances 1,354)
+seconds: reading the declarations 1; tying the names 6; walking 0
+main theorems: Euler.euler_breakdown_R3, Euler.exists_compact_smooth_euler_singularity; found: 2 of 2
+ties between declarations: 78,824; of them sure and a step 43,575; sure and only offered 1,525; not sure 33,724
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 638; along sure names in any form 676; along every tie 4,979
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 28 (naming div_zero or inv_zero: 11; naming a rule of kind A: 11)
+  class 1: 0 lines (division 0; kind A 0). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 1 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 13 lines (division 3; kind A 3). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 14 lines (division 8; kind A 8). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 2a | offered   | zero_div | Euler/PacketBaseGuardScales.lean:58 | EulerPacketBaseGuardScales.baseGuardCost_tendsto_zero
+  class 3 | offered   | div_zero | Euler/PacketPhysicalFrameRenewal.lean:141 | EulerPacketMovingFrame.physical_frame_formulas
+  class 3 | offered   | inv_zero | Euler/SmoothPathSuperposition.lean:81 | EulerMeanCoefficients.SmoothCoefficientPath.superposition_hasFDerivAt
+  class 3 | offered   | inv_zero | Euler/SmoothTimeSuperposition.lean:105 | SmoothTimeField.superposition_hasFDerivAt
+  class 3 | rewrite   | zero_div | Euler/EulerProof.lean:11006 | EulerVectorCalculus.curl_linearPotential_of_trace_zero
+  class 3 | rewrite   | zero_div | Euler/GevreyGeneratingDerivatives.lean:75 | EulerGevreyGeneratingDerivatives.derivativeSum_id_le
+  class 3 | offered   | zero_div | Euler/PacketActualFrameEstimates.lean:63 | EulerPacketMovingFrame.physical_frame_renewal_order40
+  class 3 | rewrite   | zero_div | Euler/PacketPhysicalFrameRenewal.lean:140 | EulerPacketMovingFrame.physical_frame_formulas
+  class 3 | offered   | zero_div | Euler/PacketPhysicalNeighbor.lean:136 | EulerPacketMovingFrame.physical_neighbor_stage_references
+  class 3 | offered   | zero_div | Euler/PacketPhysicalPropagator.lean:120 | EulerPacketMovingFrame.physical_tangent_propagator
+  class 3 | offered   | zero_div | Euler/PacketShortTimePhysicalGrowth.lean:18 | EulerPacketSourcePropagator.normal_reflection_norm
+  class 3 | offered   | zero_div | Euler/SourceCylinderPressureField.lean:119 | EulerSourceCylinderClassical.normalResidual_zero_outside
+  class 3 | offered   | zero_div | Euler/TransversePacketHistoryPressure.lean:155 | EulerTransversePacketProvider.HistoryData.normalResidual_zero_outside
+  class 3 | offered   | zero_div | Euler/TransversePacketPrimaryPressure.lean:158 | EulerTransversePacketPrimary.normalResidual_zero_outside
+  class 4 | offered   | inv_zero | Euler/ContinuousSpatialFamily.lean:181 | EulerContinuousSpatialFamily.SpatialFamily.hasFDerivAt_field
+  class 4 | offered   | inv_zero | Euler/LpDominatedDerivative.lean:46 | EulerLpDerivative.hasFDerivAt_of_dominated
+  class 4 | offered   | inv_zero | Euler/MeanBoundaryFrechet.lean:95 | EulerMeanBoundary.cutoffOperation_hasFDerivAt
+  class 4 | offered   | inv_zero | Euler/MeanCoefficientPath.lean:110 | EulerMeanCoefficients.translateCoefficientPath_hasFDerivAt
+  class 4 | offered   | inv_zero | Euler/MeanCoefficientSpatial.lean:105 | EulerMeanCoefficients.translated_hasFDerivAt
+  class 4 | offered   | inv_zero | Euler/MeanCutoffDifferenceBound.lean:44 | EulerMeanBoundary.norm_differenceQuotient_le
+  class 4 | offered   | div_zero toReal_top | Euler/MeanCutoffDifferenceBound.lean:124 | EulerMeanBoundary.cutoffBound_differenceQuotient
+  class 4 | offered   | div_zero toReal_top | Euler/MeanCutoffTaylor.lean:97 | EulerMeanBoundary.cutoffBound_le_of_support
+  class 4 | offered   | zero_div | Euler/EulerProof.lean:20404 | EulerPacketUniformScaleSums.source_exponential_bound_tendsto_zero
+  class 4 | term      | zero_div | Euler/EulerTimeRescaling.lean:81 | EulerTimeRescaling.timeMap_initial
+  class 4 | rewrite   | zero_div | Euler/MovingNormalProjection.lean:45 | EulerMovingNormalProjection.normalProjection_fixed
+  class 4 | offered   | zero_div | Euler/PacketForwardGeometryData.lean:149 | EulerPacketSourceGeometry.ForwardGuards.scaled_velocity_initial
+  class 4 | offered   | zero_div | Euler/PacketPhysicalStage.lean:131 | EulerPacketMovingFrame.physical_stage_references
+  class 4 | rewrite   | zero_rpow | Euler/WholeSpaceGaussianHigh.lean:49 | EulerWholeSpaceGaussian.derivative_high_remainder

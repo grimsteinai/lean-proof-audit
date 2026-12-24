@@ -1,0 +1,160 @@
+{
+ "key": "alpoge-buckmaster-navier-stokes",
+ "label": "Alpoge and Buckmaster, Navier-Stokes",
+ "commit": "ad53419d",
+ "scope": "2257 of the 2271 Lean files of the folder lean, the ones the main theorems' files import",
+ "seconds": 27,
+ "ok": true,
+ "files": 2257,
+ "lines": 603571,
+ "declarations": 36851,
+ "mains_found": 19,
+ "mains_missing": 0,
+ "rule_lines": 299,
+ "by_class": {
+  "1": {
+   "lines": 166,
+   "division": 6,
+   "kindA": 64
+  },
+  "2": {
+   "lines": 31,
+   "division": 1,
+   "kindA": 3
+  },
+  "3": {
+   "lines": 5,
+   "division": 1,
+   "kindA": 3
+  },
+  "4": {
+   "lines": 97,
+   "division": 6,
+   "kindA": 53
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 28,
+  "division": 1,
+  "kindA": 3
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 5,
+   "path": "lean/Breakdown/CellReduction/InstPressureRegular.lean",
+   "line": 236,
+   "form": "rewrite"
+  },
+  {
+   "rule": "toReal_top",
+   "kindA": true,
+   "links": 2,
+   "path": "lean/Breakdown/Cert/ExtendedHeldNonzero.lean",
+   "line": 26,
+   "form": "rewrite"
+  },
+  {
+   "rule": "integral_undef",
+   "kindA": true,
+   "links": 3,
+   "path": "lean/Breakdown/CellReduction/AdjointFreeShift.lean",
+   "line": 206,
+   "form": "rewrite"
+  },
+  {
+   "rule": "nonsing_inv_apply_not_isUnit",
+   "kindA": true,
+   "links": 5,
+   "path": "lean/Breakdown/CertCell/AssemblyEliminationStage.lean",
+   "line": 146,
+   "form": "rewrite"
+  },
+  {
+   "rule": "tsum_eq_zero_of_not_summable",
+   "kindA": true,
+   "links": 6,
+   "path": "lean/Breakdown/Cert/CoerciveSmoothPieceEpsNeg.lean",
+   "line": 70,
+   "form": "rewrite"
+  },
+  {
+   "rule": "fderiv_zero_of_not_differentiableAt",
+   "kindA": true,
+   "links": 10,
+   "path": "lean/Breakdown/CertCell/ShapeSecondSymmetricProof.lean",
+   "line": 18,
+   "form": "rewrite"
+  },
+  {
+   "rule": "integral_non_aestronglyMeasurable",
+   "kindA": true,
+   "links": 10,
+   "path": "lean/Breakdown/FracCell/ModeGradSquare.lean",
+   "line": 35,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 11,
+   "path": "lean/Breakdown/FracCell/SpectralBlocksField.lean",
+   "line": 182,
+   "form": "term"
+  },
+  {
+   "rule": "deriv_zero_of_not_differentiableAt",
+   "kindA": true,
+   "links": 13,
+   "path": "lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean",
+   "line": 402,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 2,
+   "path": "lean/Breakdown/Cert/ContractionFixedPoint.lean",
+   "line": 78,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 3,
+   "path": "lean/Breakdown/CellReduction/AdjointTestDensityLimits.lean",
+   "line": 98,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 3,
+   "path": "lean/Breakdown/Cert/BorderedInvertible.lean",
+   "line": 89,
+   "form": "term"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 3,
+   "path": "lean/Breakdown/Held/TestSetZero.lean",
+   "line": 128,
+   "form": "term"
+  },
+  {
+   "rule": "sqrt_eq_zero_of_nonpos",
+   "kindA": false,
+   "links": 7,
+   "path": "lean/Breakdown/Uniqueness/RegLocalAuxLimit.lean",
+   "line": 199,
+   "form": "rewrite"
+  }
+ ]
+}

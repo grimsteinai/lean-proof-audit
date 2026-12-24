@@ -1,0 +1,224 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Anthropic, formal-math: zeta23
+version: commit 6bb031d7; folder: the 304 files listed in anthropic-zeta23.txt; Lean files read: 304; lines read: 95,889; declarations found: 5,104 (with a name 5,090; examples and unnamed instances 14)
+seconds: reading the declarations 1; tying the names 2; walking 0
+main theorems: 23 names, the first two_thirds_on_critical_line, two_thirds_on_critical_line_cumulative, two_thirds_simple_on_critical_line, two_thirds_simple_on_critical_line_cumulative; found: 23 of 23
+ties between declarations: 24,951; of them sure and a step 16,766; sure and only offered 437; not sure 7,748
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 3,046; along sure names in any form 3,183; along every tie 3,528
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 64 (naming div_zero or inv_zero: 5; naming a rule of kind A: 16)
+  class 1: 19 lines (division 0; kind A 1). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 7 lines (division 1; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 3 lines (division 1; kind A 2). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 34 lines (division 3; kind A 12). not reached by name from a main theorem
+  class 5: 1 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: log_zero (kind A). Links: 10.
+   [0] dirichlet_two_thirds_on_critical_line
+        calls Zeta23.ThmE.thmE_A₀
+        at zeta23/Solution.lean, line 109:  Zeta23.ThmE.thmE_A₀ hq hχ
+   [1] Zeta23.ThmE.thmE_A₀
+        calls Zeta23.ThmE.paperInputsChi_L
+        at zeta23/Zeta23/ThmE/Final.lean, line 96:  thmE_A (LSeam_of hq hprim) hprim hq (paperInputsChi_L hq hprim)
+   [2] Zeta23.ThmE.paperInputsChi_L
+        calls Zeta23.ThmE.EF_lit_chi_L
+        at zeta23/Zeta23/ThmE/Final.lean, line 86:  (explicitFormulaPaperChi_of_lit (EF_lit_chi_L hq hprim)
+   [3] Zeta23.ThmE.EF_lit_chi_L
+        calls Zeta23.ThmE.full_line_identity_chi'
+        at zeta23/Zeta23/ThmE/MainChi.lean, line 48:  have hfull := full_line_identity_chi' hq hprim hk hkc h54a h54b
+   [4] Zeta23.ThmE.full_line_identity_chi'
+        calls Zeta23.ThmE.exists_heights_chi
+        at zeta23/Zeta23/ThmE/FullLineChiAssembly.lean, line 160:  obtain ⟨Cg, hCg, R, hR⟩ := exists_heights_chi hq hprim
+   [5] Zeta23.ThmE.exists_heights_chi
+        calls Zeta23.ThmE.good_heights_chi
+        at zeta23/Zeta23/ThmE/FullLineChiAssembly.lean, line 39:  obtain ⟨C, hC, h⟩ := good_heights_chi hq hprim
+   [6] Zeta23.ThmE.good_heights_chi
+        calls Zeta23.ThmE.L_logDeriv_partial_fraction
+        at zeta23/Zeta23/ThmE/FullLineChi.lean, line 114:  obtain ⟨C, hC, hpf⟩ := L_logDeriv_partial_fraction hχ1
+   [7] Zeta23.ThmE.L_logDeriv_partial_fraction
+        calls Zeta23.WeilEF.logDeriv_partial_fraction_disk
+        at zeta23/Zeta23/ThmE/LandauChi.lean, line 81:  obtain ⟨Z, hZset, hZcount, hZpf⟩ := Zeta23.WeilEF.logDeriv_partial_fraction_disk
+   [8] Zeta23.WeilEF.logDeriv_partial_fraction_disk
+        calls Zeta23.WeilEF.logDeriv_partial_fraction_unit
+        at zeta23/Zeta23/WeilEF/Landau.lean, line 473:  have hunit := logDeriv_partial_fraction_unit hga hg0 hfin hB2 hgB hwn hgw
+   [9] Zeta23.WeilEF.logDeriv_partial_fraction_unit
+        calls Zeta23.WeilEF.norm_logDeriv_Cf_le
+        at zeta23/Zeta23/WeilEF/Landau.lean, line 311:  exact norm_logDeriv_Cf_le hfa hf0 hfin hB2 hfB hz
+   [10] Zeta23.WeilEF.norm_logDeriv_Cf_le
+        applies the rule (a rewrite list) at zeta23/Zeta23/WeilEF/Landau.lean, line 235:  · rw [h, norm_zero, Real.log_zero]
+
+RULE: zero_div (kind B). Links: 2.
+   [0] xiPrime_zeros_in_open_critical_strip
+        calls Zeta23.XiPrime.xiDerivZerosInStrip_holds
+        at zeta23/Solution/XiPrime.lean, line 15:  Zeta23.XiPrime.xiDerivZerosInStrip_holds
+   [1] Zeta23.XiPrime.xiDerivZerosInStrip_holds
+        calls Zeta23.XiPrime.xiDeriv_ne_zero_of_one_le_re
+        at zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean, line 1406:  · exact xiDeriv_ne_zero_of_one_le_re (not_lt.mp h1) hρ
+   [2] Zeta23.XiPrime.xiDeriv_ne_zero_of_one_le_re
+        applies the rule (a rewrite list) at zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean, line 1390:  rw [logDeriv_apply, show deriv xi s = xiDeriv s from rfl, h0, zero_div]
+
+RULE: riemannZeta_conj (kind B). Links: 3.
+   [0] two_thirds_simple_on_critical_line_cumulative
+        calls Zeta23.thmB₀_mult_cumulative
+        at zeta23/Solution.lean, line 66:  Zeta23.thmB₀_mult_cumulative
+   [1] Zeta23.thmB₀_mult_cumulative
+        calls Zeta23.zetaSeam
+        at zeta23/Zeta23/FinalMult.lean, line 367:  cumulative_of_dyadic zetaSeam paperInputs_zeta.RvM (fun _ _ _ => N0simple_add' zetaSeam) thmB₀_mult
+   [2] Zeta23.zetaSeam
+        calls Zeta23.zeta_reflect_zero
+        at zeta23/Zeta23/Statement/SeamClosed.lean, line 22:  theorem zetaSeam : ZetaSeam := ZetaSeam.of_reflect zeta_reflect_zero zeta_mult_reflect
+   [3] Zeta23.zeta_reflect_zero
+        applies the rule (a rewrite list) at zeta23/Zeta23/ZetaReflect.lean, line 301:  rw [hrefl_eq, riemannZeta_conj h1subne, riemannZeta_one_sub hρne hρne1, hzero]
+
+RULE: div_eq_zero_iff (kind B). Links: 6.
+   [0] dirichlet_two_thirds_simple_on_critical_line
+        calls Zeta23.ThmE.thmE_B₀_mult
+        at zeta23/Solution.lean, line 114:  Zeta23.ThmE.thmE_B₀_mult hq hχ
+   [1] Zeta23.ThmE.thmE_B₀_mult
+        calls Zeta23.ThmE.thmE_B_mult_lam
+        at zeta23/Zeta23/ThmE/Mult.lean, line 329:  fun lam hl1 hl2 => thmE_B_mult_lam hq hprim (by linarith) hl2
+   [2] Zeta23.ThmE.thmE_B_mult_lam
+        calls Zeta23.ThmE.thm_traces_chi
+        at zeta23/Zeta23/ThmE/Mult.lean, line 303:  have hTr := thm_traces_chi hP (by omega) (coeffUnimodular_of_primitive hq hprim) H
+   [3] Zeta23.ThmE.thm_traces_chi
+        calls Zeta23.ThmE.concreteFactsChi
+        at zeta23/Zeta23/ThmE/TracesChi.lean, line 465:  tracesBoundsChi_of_factsChi (concreteFactsChi hP hq hcu inp hLoc)
+   [4] Zeta23.ThmE.concreteFactsChi
+        calls Zeta23.ThmE.lem_ends_chi
+        at zeta23/Zeta23/ThmE/TracesChi.lean, line 361:  ((lem_ends_chi (κ := κ) (q := q) (c := c) (cϱ := cϱ) (lam := P.lam) hΓq hcheb hc hlam hq).imp
+   [5] Zeta23.ThmE.lem_ends_chi
+        calls Zeta23.ThmE.muq_nuBound
+        at zeta23/Zeta23/ThmE/PrimeSideChi.lean, line 1381:  obtain ⟨C₀, T₀μ, hC₀1, hμB⟩ := muq_nuBound (κ := κ) (q := q) hΓq hq
+   [6] Zeta23.ThmE.muq_nuBound
+        applies the rule (a rewrite list) at zeta23/Zeta23/ThmE/PrimeSideChi.lean, line 1279:  have := div_eq_zero_iff.1 h0
+
+RULE: riemannZeta_ne_zero_of_one_le_re (kind B). Links: 7.
+   [0] two_thirds_on_critical_line
+        calls Zeta23.thmA₀
+        at zeta23/Solution.lean, line 54:  Zeta23.thmA₀
+   [1] Zeta23.thmA₀
+        calls Zeta23.zetaEF
+        at zeta23/Zeta23/Final.lean, line 298:  thmA₁ zetaEF
+   [2] Zeta23.zetaEF
+        calls Zeta23.WeilEF.EF_lit_zetaZeroConfig
+        at zeta23/Zeta23/Final.lean, line 288:  theorem zetaEF : EF.EF_lit zetaZeroConfig := WeilEF.EF_lit_zetaZeroConfig
+   [3] Zeta23.WeilEF.EF_lit_zetaZeroConfig
+        calls Zeta23.WeilEF.EF_lit_zeta
+        at zeta23/Zeta23/WeilEF/Main.lean, line 270:  theorem EF_lit_zetaZeroConfig : Zeta23.EF.EF_lit zetaZeroConfig := EF_lit_zeta zetaSeam
+   [4] Zeta23.WeilEF.EF_lit_zeta
+        calls Zeta23.WeilEF.full_line_identity
+        at zeta23/Zeta23/WeilEF/Main.lean, line 61:  have hfull := full_line_identity hs hk hkc h54a h54b
+   [5] Zeta23.WeilEF.full_line_identity
+        calls Zeta23.WeilEF.rectangle_identity
+        at zeta23/Zeta23/WeilEF/FullLineAssembly.lean, line 54:  exact rectangle_identity hk hkc hc1 hc2 (R := R j) (by linarith)
+   [6] Zeta23.WeilEF.rectangle_identity
+        calls Zeta23.RvM.completedRiemannZeta_ne_zero_of_one_le_re
+        at zeta23/Zeta23/WeilEF/Contour.lean, line 132:  · exact Zeta23.RvM.completedRiemannZeta_ne_zero_of_one_le_re (by rw [h']; linarith) h0
+   [7] Zeta23.RvM.completedRiemannZeta_ne_zero_of_one_le_re
+        applies the rule (a term) at zeta23/Zeta23/RvM/CountByIntegral.lean, line 56:  exact riemannZeta_ne_zero_of_one_le_re hs
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 1).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero zero_cpow at zeta23/Zeta23/RvM/ZetaGrowth.lean, line 64. Links above it: 10.
+   [0] two_thirds_on_critical_line
+        calls Zeta23.thmA₀
+        at zeta23/Solution.lean, line 54:  Zeta23.thmA₀
+   [1] Zeta23.thmA₀
+        calls Zeta23.thmA₁
+        at zeta23/Zeta23/Final.lean, line 298:  thmA₁ zetaEF
+   [2] Zeta23.thmA₁
+        calls Zeta23.riemannVonMangoldt_zeta
+        at zeta23/Zeta23/Final.lean, line 251:  thmA₂ hEF riemannVonMangoldt_zeta
+   [3] Zeta23.riemannVonMangoldt_zeta
+        calls Zeta23.RvM.riemannVonMangoldt
+        at zeta23/Zeta23/Final.lean, line 236:  RvM.riemannVonMangoldt gammaFacts
+   [4] Zeta23.RvM.riemannVonMangoldt
+        calls Zeta23.RvM.zetaZeroConfig_local_count
+        at zeta23/Zeta23/RvM/Statement.lean, line 21:  ⟨rvM_main hΓ, zetaZeroConfig_local_count⟩
+   [5] Zeta23.RvM.zetaZeroConfig_local_count
+        calls Zeta23.RvM.zeta_local_zero_count
+        at zeta23/Zeta23/RvM/LocalCount.lean, line 296:  simpa only [zetaZeroConfig_N] using zeta_local_zero_count
+   [6] Zeta23.RvM.zeta_local_zero_count
+        calls Zeta23.RvM.half_count_large
+        at zeta23/Zeta23/RvM/LocalCount.lean, line 268:  obtain ⟨A₁, hA₁⟩ := half_count_large
+   [7] Zeta23.RvM.half_count_large
+        calls Zeta23.RvM.zeta_growth_right
+        at zeta23/Zeta23/RvM/LocalCount.lean, line 98:  obtain ⟨A, C, hC, hgrowth⟩ := zeta_growth_right
+   [8] Zeta23.RvM.zeta_growth_right
+        calls Zeta23.RvM.zeta_growth_right_at
+        at zeta23/Zeta23/RvM/ZetaGrowth.lean, line 146:  ⟨1, 20 / 3, by norm_num, zeta_growth_right_at⟩
+   [9] Zeta23.RvM.zeta_growth_right_at
+        calls Zeta23.RvM.norm_riemannZeta_le_of_re_pos
+        at zeta23/Zeta23/RvM/ZetaGrowth.lean, line 126:  have h := norm_riemannZeta_le_of_re_pos hσpos hs1
+   [10] Zeta23.RvM.norm_riemannZeta_le_of_re_pos
+        offers the rule (the list of a tactic that may leave it unused) at zeta23/Zeta23/RvM/ZetaGrowth.lean, line 64:  Complex.zero_cpow hs0, Nat.cast_one, Complex.one_cpow, div_one, div_zero, zero_add]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_eq_zero_iff | zeta23/Zeta23/MV.lean:130 | Zeta23.MV.eq_zero_of_N2_eq_zero
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/Backlund.lean:294 | Zeta23.RvM.riemannZeta_ne_zero_on_segment
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/CountByIntegral.lean:56 | Zeta23.RvM.completedRiemannZeta_ne_zero_of_one_le_re
+  class 1 | rewrite   | riemannZeta_conj | zeta23/Zeta23/RvM/Fold.lean:69 | Zeta23.RvM.logDeriv_completedZeta_conj
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/Fold.lean:96 | Zeta23.RvM.path_point_facts
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/Fold.lean:156 | Zeta23.RvM.vertical_fold
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/MainTerm.lean:109 | Zeta23.RvM.halfContour_completedZeta_split
+  class 1 | term      | riemannZeta_conj | zeta23/Zeta23/RvM/ReZeroCount.lean:89 | Zeta23.RvM.symZeta_ofReal
+  class 1 | rewrite   | div_eq_zero_iff | zeta23/Zeta23/ThmE/PrimeSideChi.lean:1279 | Zeta23.ThmE.muq_nuBound
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/WeilEF/GoodHeights.lean:91 | Zeta23.WeilEF.isNontrivialZero_of_mem_closedBall
+  class 1 | rewrite   | log_zero | zeta23/Zeta23/WeilEF/Landau.lean:235 | Zeta23.WeilEF.norm_logDeriv_Cf_le
+  class 1 | rewrite   | zero_div | zeta23/Zeta23/XiPrime/Coeff/DiagLaw.lean:184 | Zeta23.XiPrime.bPart_le
+  class 1 | rewrite   | zero_div | zeta23/Zeta23/XiPrime/Coeff/MainTerm/Asymp.lean:381 | Zeta23.XiPrime.Wk_asymp
+  class 1 | rewrite   | zero_div | zeta23/Zeta23/XiPrime/Coeff/NonSquarefree.lean:266 | Zeta23.XiPrime.sum_dvd_vonMangoldt_div_le
+  class 1 | rewrite   | zero_div | zeta23/Zeta23/XiPrime/ExplicitFormula/PrimeTermJ.lean:118 | Zeta23.XiPrime.complex_summand_eq_zero
+  class 1 | rewrite   | zero_div | zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean:1390 | Zeta23.XiPrime.xiDeriv_ne_zero_of_one_le_re
+  class 1 | rewrite   | div_eq_zero_iff | zeta23/Zeta23/XiPrime/Seam.lean:341 | Zeta23.XiPrime.Yfn_eq_zero_iff
+  class 1 | rewrite   | riemannZeta_conj | zeta23/Zeta23/ZetaReflect.lean:154 | Zeta23.analyticOrderAt_zeta_conj
+  class 1 | rewrite   | riemannZeta_conj | zeta23/Zeta23/ZetaReflect.lean:301 | Zeta23.zeta_reflect_zero
+  class 2a | offered   | div_zero zero_cpow | zeta23/Zeta23/RvM/ZetaGrowth.lean:64 | Zeta23.RvM.norm_riemannZeta_le_of_re_pos
+  class 2a | offered   | zero_div | zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:348 | BlaschkeOfZero
+  class 2a | offered   | riemannZeta_conj | zeta23/Zeta23/FromPNTPlus/ZetaConj.lean:32 | logDerivZeta_conj
+  class 2a | offered   | zero_div | zeta23/Zeta23/RvM/GammaSide.lean:134 | Zeta23.RvM.gamma_side
+  class 2a | offered   | zero_div | zeta23/Zeta23/ThmE/GammaSideChi.lean:160 | Zeta23.ThmE.gammaSideChi
+  class 2a | offered   | zero_rpow | zeta23/Zeta23/XiPrime/Coeff/LSeries.lean:137 | Zeta23.XiPrime.summable_lam_rpow_of_gt_one
+  class 2a | offered   | zero_rpow | zeta23/Zeta23/XiPrime/Coeff/LSeries.lean:256 | Zeta23.XiPrime.summable_norm_xiCoeffJ_rpow_gen
+  class 3 | offered   | div_zero zero_cpow | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:598 | ZetaSum_aux1φderiv
+  class 3 | rewrite   | deriv_zero_of_not_differentiableAt | zeta23/Zeta23/FromPNTPlus/Auxiliary.lean:87 | deriv.ofReal_comp
+  class 3 | offered   | zero_div | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:599 | ZetaSum_aux1φderiv
+  class 4 | offered   | inv_zero | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:1219 | ZetaBnd_aux2
+  class 4 | offered   | inv_zero | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:1440 | harmonic_eq_sum_Icc0_aux
+  class 4 | offered   | div_zero | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2283 | ZetaInvBnd
+  class 4 | offered   | inv_eq_zero | zeta23/Zeta23/FromPNTPlus/Sobolev.lean:359 | W21_approximation
+  class 4 | rewrite   | zero_cpow | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:1220 | ZetaBnd_aux2
+  class 4 | offered   | log_zero | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:1423 | Real.log_natCast_monotone
+  class 4 | offered   | log_zero | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:1461 | DerivUpperBnd_aux1
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2079 | ZetaInvBound1
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2132 | ZetaInvBound2
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2542 | ZetaNoZerosOn1Line
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2605 | ZetaNoZerosInBox
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2658 | ZetaNoZerosInBox
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean:2726 | LogDerivZetaHolcLargeT
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/MainTerm.lean:69 | Zeta23.RvM.contour_point_facts
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/RvM/ZetaGrowth.lean:224 | Zeta23.RvM.riemannZeta_ne_zero_of_two_le_re
+  class 4 | offered   | div_eq_zero_iff | zeta23/Zeta23/WeilEF/Effective.lean:771 | Zeta23.WeilEF.zeta_local_count_box
+  class 4 | rewrite   | log_zero | zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean:475 | Zeta23.XiPrime.ZeroFree.norm_digamma_le
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean:570 | Zeta23.XiPrime.ZeroFree.norm_logDeriv_xi_le_far
+  class 4 | rewrite   | Gammaℝ_eq_zero_iff | zeta23/Zeta23/XiPrime/Hardy/Basic.lean:55 | Zeta23.XiPrime.Hardy.Gammaℝ_ne_zero_of_im_ne_zero
+  class 4 | term      | riemannZeta_conj | zeta23/Zeta23/XiPrime/Hardy/Basic.lean:192 | Zeta23.XiPrime.Hardy.deriv_riemannZeta_conj
+  class 4 | rewrite   | riemannZeta_conj | zeta23/Zeta23/XiPrime/Hardy/Basic.lean:198 | Zeta23.XiPrime.Hardy.hardyW_conj
+  class 4 | rewrite   | Gammaℝ_eq_zero_iff | zeta23/Zeta23/XiPrime/Hardy/EFBasic.lean:73 | Zeta23.XiPrime.Gammaℝ_ne_zero_of_ne
+  class 4 | rewrite   | riemannZeta_conj | zeta23/Zeta23/XiPrime/Hardy/EFBasic.lean:183 | Zeta23.XiPrime.logDeriv_riemannZeta_conj
+  class 4 | rewrite   | inv_eq_zero | zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean:65 | Zeta23.XiPrime.Hardy.EFContour.invGammaℝ_ne_zero_iff
+  class 4 | rewrite   | inv_eq_zero | zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean:68 | Zeta23.XiPrime.Hardy.EFContour.invGammaℝ_eq_zero_iff
+  class 4 | rewrite   | Gammaℝ_eq_zero_iff | zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean:80 | Zeta23.XiPrime.Hardy.EFContour.Gammaℝ_ne_zero_of_re
+  class 4 | offered   | Gammaℝ_eq_zero_iff | zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean:104 | Zeta23.XiPrime.Hardy.EFContour.invGammaℝ_eq_mul
+  class 4 | offered   | Gammaℝ_eq_zero_iff | zeta23/Zeta23/XiPrime/Hardy/EFContour/Rectangle.lean:124 | Zeta23.XiPrime.Hardy.EFContour.rect_invGammaℝ
+  class 4 | offered   | Gammaℝ_eq_zero_iff | zeta23/Zeta23/XiPrime/Hardy/EFContour/Rectangle.lean:144 | Zeta23.XiPrime.Hardy.EFContour.rect_invGammaℝ_one_sub
+  class 4 | offered   | zero_div | zeta23/Zeta23/XiPrime/Hardy/TwoLine.lean:114 | Zeta23.XiPrime.Hardy.re_L2_two_ge
+  class 4 | rewrite   | riemannZeta_conj | zeta23/Zeta23/XiPrime/Hardy/ZFunction.lean:103 | Zeta23.XiPrime.conj_ZC
+  class 4 | rewrite   | riemannZeta_conj | zeta23/Zeta23/XiPrime/Hardy/ZFunction.lean:105 | Zeta23.XiPrime.conj_ZC
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | zeta23/Zeta23/XiPrime/Hardy/ZeroFree.lean:531 | Zeta23.XiPrime.Hardy.ZeroFree.hardyW_ne_zero_of_one_le_re
+  class 4 | rewrite   | riemannZeta_conj | zeta23/Zeta23/XiPrime/Seam.lean:72 | Zeta23.XiPrime.xi_conj_of_one_lt_re
+  class 5 | states a  | riemannZeta_conj | zeta23/Zeta23/ZetaReflect.lean:62 | Zeta23.riemannZeta_conj

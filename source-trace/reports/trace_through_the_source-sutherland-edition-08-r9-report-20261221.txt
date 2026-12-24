@@ -1,0 +1,732 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 08
+version: commit 91ea0fd9; folder: the 4666 files listed in sutherland-edition-08.txt; Lean files read: 4,666; lines read: 656,273; declarations found: 56,329 (with a name 56,151; examples and unnamed instances 178)
+seconds: reading the declarations 3; tying the names 29; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (14): SerreUniformityQuestionProofWC.definitions_agree, SerreUniformityQuestionProofWC.statement_eq_proof_type, SerreUniformityQuestionProofWC.theoremProved, UniformMordellCountProof.bound, UniformMordellCountProof.statement_eq_proof_type, UniformMordellCountProof.theoremProved, UniformMordellCountSharpProofM.definitions_agree, UniformMordellCountSharpProofM.inverse, UniformMordellCountSharpProofM.points, UniformMordellCountSharpProofM.uniformMordellCountSharpEqRoot, UniformMordellCountSharpProofM.uniformMordellCountSharpIffRoot, UniformMordellCountSharpProofM.model, UniformMordellCountSharpProofM.statement_eq_proof_type, UniformMordellCountSharpProofM.theoremProved; found: 14 of those
+ties between declarations: 329,073; of them sure and a step 195,485; sure and only offered 7,413; not sure 126,175
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 20,225; along sure names in any form 21,133; along every tie 33,408
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 272 (naming div_zero or inv_zero: 39; naming a rule of kind A: 74)
+  class 1: 87 lines (division 17; kind A 28). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 16 lines (division 1; kind A 3). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 44 lines (division 3; kind A 12). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 125 lines (division 18; kind A 31). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 5.
+   [0] UniformMordellCountProof.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountProved.lean, line 14:  theorem statement_eq_proof_type : UniformMordellCount.Statement ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformPoints_degreeBound) := by
+   [1] Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        calls Arithmetic.SmoothCurve.functionFieldGenusAndPoints
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 7:  theorem uniformPoints_degreeBound : UniformPoints degreeBound := uniformPoints_111 functionFieldGenusAndPoints ackGt_7
+   [2] Arithmetic.SmoothCurve.functionFieldGenusAndPoints
+        calls Arithmetic.SmoothCurve.szpiroCount
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SzpiroCount.lean, line 183:  theorem functionFieldGenusAndPoints : FunctionFieldGenusAndPoints := szpiroCount.uniformMordellCountSharpEqRoot
+   [3] Arithmetic.SmoothCurve.szpiroCount
+        calls Arithmetic.SmoothCurve.filterInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SzpiroCount.lean, line 181:  theorem szpiroCount : EffectiveCaseTorsionCondition := filterInProof_2.top coreInProof_3
+   [4] Arithmetic.SmoothCurve.filterInProof_2
+        calls Arithmetic.SmoothCurve.ackBoundComap
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SzpiroCount.lean, line 118:  dimensionInProof_108 := ackBoundComap
+   [5] Arithmetic.SmoothCurve.ackBoundComap
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/AckBoundComap.lean, line 157:  · rw [h, inv_zero]; exact zero_mem _
+
+RULE: nonsing_inv_apply_not_isUnit (kind A). Links: 6.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Arithmetic.CurveBounds.curvesIntegral
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Arithmetic.CurveBounds.curvesIntegral
+        calls Corollaries.Curves.integralInProof_6
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 39:  (Curves.integralInProof_6 _ _ h).1 fibre
+   [4] Corollaries.Curves.integralInProof_6
+        calls Corollaries.Curves.hfactHgauge
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/Integral.lean, line 281:  have h := hfactHgauge
+   [5] Corollaries.Curves.hfactHgauge
+        calls Corollaries.Curves.EncardOneLeTwoPowTheory.corollariesCurves_13
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/HfactHgauge.lean, line 195:  have hHsizeIdentity := EncardOneLeTwoPowTheory.corollariesCurves_13 hbl cardUnionLe hgvImpl hJImpl hrep P j o a₀ a₁ heightLeFinrank hHH hM ho ha hg2 memSpanPair hH hDerivativeIdentity_2
+   [6] Corollaries.Curves.EncardOneLeTwoPowTheory.corollariesCurves_13
+        applies the rule (a term) at projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/CorollariesCurves.lean, line 181:  Matrix.nonsing_inv_apply_not_isUnit _
+
+RULE: tsum_eq_zero_of_not_summable (kind A). Links: 8.
+   [0] SerreUniformityQuestionProofWC.statement_eq_proof_type
+        calls serreUniformityQuestionSerreUniformity
+        at projects/08-uniform-mordell-count/src/Statements/SerreUniformityQuestionProvedWC.lean, line 10:  theorem SerreUniformityQuestionProofWC.statement_eq_proof_type : SerreUniformityQuestion.SerreUniformity = (type_of% @serreUniformityQuestionSerreUniformity) :=
+   [1] serreUniformityQuestionSerreUniformity
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/SerreUniformityQuestionSerreUniformity.lean, line 4:  theorem serreUniformityQuestionSerreUniformity : SerreUniformity := Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+   [2] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/Arithmetic.lean, line 58:  boundInProof_6 F W p hΔ hValueNonneg_31 hp ((boundLeLog _ _).trans_lt hB) hD
+   [3] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.subgroupCenter_2
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/Bound.lean, line 142:  (boundInProof_4 hmainHdisc subgroupCenter_4 evenZModArithmeticVariants subgroupCenter_2).1
+   [4] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.subgroupCenter_2
+        calls Corollaries.EllipticTranscendence.normBoundInProof_46
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/LogBound.lean, line 11:  normBoundInProof_46 cRelationLinearCombination hderivHP_3 hevenLatticeHdescHbasis corollariesInProof_34
+   [5] Corollaries.EllipticTranscendence.normBoundInProof_46
+        calls Corollaries.EllipticTranscendence.hmultEvalIff
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/NormBound.lean, line 58:  hmultEvalIff hBallMembership hSP hDL (pushNotAlgebraicZMod hSSup hDL)
+   [6] Corollaries.EllipticTranscendence.hmultEvalIff
+        calls Corollaries.EllipticTranscendence.CorollariesCondition_220.normBoundInProof_125
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/AddSubgroupMatrix.lean, line 403:  (fun i m => (normBoundInProof_125 argumentInProof_13 hΛ (S i m) (h0 i m)).trans
+   [7] Corollaries.EllipticTranscendence.CorollariesCondition_220.normBoundInProof_125
+        calls Corollaries.EllipticTranscendence.CorollariesCondition_220.normBoundInProof_136
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/AddSubgroupMatrix.lean, line 251:  have h2 := normBoundInProof_136 hS hΛ
+   [8] Corollaries.EllipticTranscendence.CorollariesCondition_220.normBoundInProof_136
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/AddSubgroupMatrix.lean, line 225:  · rw [tsum_eq_zero_of_not_summable (summable_norm_iff.not.1 hs), tsum_eq_zero_of_not_summable hs]
+
+RULE: log_zero (kind A). Links: 9.
+   [0] UniformMordellCountProof.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountProved.lean, line 14:  theorem statement_eq_proof_type : UniformMordellCount.Statement ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformPoints_degreeBound) := by
+   [1] Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        calls Arithmetic.CurveBounds.ackGt_7
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 7:  theorem uniformPoints_degreeBound : UniformPoints degreeBound := uniformPoints_111 functionFieldGenusAndPoints ackGt_7
+   [2] Arithmetic.CurveBounds.ackGt_7
+        calls Arithmetic.CurveBounds.elimInProof_3
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 70:  theorem ackGt_7 : NumberFieldGenusCondition_2 degreeBound := elimInProof_3.degree
+   [3] Arithmetic.CurveBounds.elimInProof_3
+        calls Arithmetic.jumpInProof_45.arithmeticFinrankBound
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 68:  framesAll degreeBoundEqJump ComputableAckLeAckTheory.valuationConditionFinrankBound jumpInProof_45.arithmeticFinrankBound
+   [4] Arithmetic.jumpInProof_45.arithmeticFinrankBound
+        calls Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.finrankBound_29
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/ArithmeticFinrankBound.lean, line 7:  Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.finrankBound_29 Arithmetic.VojtaEffective.ClosedImpl.jumpLiftMvPolynomial
+   [5] Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.finrankBound_29
+        calls Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.levelAdjoin
+        at projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/IteratedJumpBounds/FinrankBound.lean, line 95:  finrankBound_33 locInProof_2 monoHGHsize levelAdjoin Arithmetic.V.EffectiveForm.blockSizeAddLeAdd (jumpValuationCondition gate) constantZeroInProof
+   [6] Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.levelAdjoin
+        calls Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.liftCondition_65
+        at projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/IteratedJumpBounds/FinrankBound.lean, line 82:  pole := mvPolynomialMatrix.liftCondition_65
+   [7] Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.liftCondition_65
+        calls Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logBound_196
+        at projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/TangentVectorBounds/SurjectiveIffValuation.lean, line 268:  obtain ⟨u, B, hu, hB⟩ := logBound_196 (4 * g * (g + 1) * G g + 1) fun f : Φ => X.z.val f
+   [8] Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logBound_196
+        calls Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logLeAbcStatement
+        at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply.lean, line 300:  exact Finset.sum_le_sum fun φ _ => logLeAbcStatement _
+   [9] Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logLeAbcStatement
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply.lean, line 175:  rw [h0, zero_mul, Nat.cast_zero, Real.log_zero]
+
+RULE: of_integral_ne_zero (kind A). Links: 13.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Corollaries.ModelValuationSubringFieldAdjoinData.jumpArithmetic
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Corollaries.ModelValuationSubringFieldAdjoinData.jumpArithmetic
+        calls Corollaries.ModelValuationSubringFieldAdjoinData.valuationConditionVojtaConst
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/JumpArithmetic.lean, line 23:  ⟨valuationConditionVojtaConst, fun b => by rw [Function.iterate_one]; exact le_of_eq rfl⟩
+   [4] Corollaries.ModelValuationSubringFieldAdjoinData.valuationConditionVojtaConst
+        calls Arithmetic.constantZeroInProof
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/JumpArithmetic.lean, line 14:  have base := (blockSizeAddLeAdd E.constantZero blockSize constantZeroInProof blockSizeInProof).1
+   [5] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [6] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [7] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [8] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [9] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        at projects/08-uniform-mordell-count/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 18:  hnLog logLogNatCastNonneg_2 valueNonnegDegBound subBoundSub hUUnfold unfoldBoundCondition submonoidInProof_19
+   [10] Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        at projects/08-uniform-mordell-count/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/LogLogNatCastNonneg.lean, line 38:  · have h := ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit (T := (A.pl q).T) (A.isPure_and_localRank_eq_rank q T).1 n n'
+   [11] ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        at projects/08-uniform-mordell-count/src/P/Framework/GaussianModels/StepRankIntegrals/GrpOverStep.lean, line 30:  have h₃ := relLeDist_2 F G
+   [12] ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        calls ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        at projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/BoundedDegree.lean, line 170:  theorem relLeDist_2 (x x' : T.toLatticeSystem.X) : (T.rel x.pt.1 x'.pt.1).toReal ≤ dist x x' := ZeroNeTopSupMemTheory.relLeDist_2 x x'
+   [13] ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        applies the rule (a term) at projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean, line 72:  have hint : Integrable (fun a => a ^ 2) μ := Integrable.of_integral_ne_zero (hd ▸ (pow_pos h 2).ne')
+
+RULE: zero_div (kind B). Links: 5.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Arithmetic.CurveBounds.curvesIntegral
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Arithmetic.CurveBounds.curvesIntegral
+        calls Corollaries.Curves.integralInProof_6
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 39:  (Curves.integralInProof_6 _ _ h).1 fibre
+   [4] Corollaries.Curves.integralInProof_6
+        calls Corollaries.Curves.linearOrderLift
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/Integral.lean, line 226:  have hFrame_23 : DerivationPointCondition_2 := linearOrderLift
+   [5] Corollaries.Curves.linearOrderLift
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/LinearOrderLift.lean, line 43:  rw [Matrix.of_apply, hzeroImpl, valueEqZero_112, zero_div]
+
+RULE: inv_eq_zero (kind B). Links: 5.
+   [0] UniformMordellCountProof.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountProved.lean, line 14:  theorem statement_eq_proof_type : UniformMordellCount.Statement ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformPoints_degreeBound) := by
+   [1] Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        calls Arithmetic.SmoothCurve.functionFieldGenusAndPoints
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 7:  theorem uniformPoints_degreeBound : UniformPoints degreeBound := uniformPoints_111 functionFieldGenusAndPoints ackGt_7
+   [2] Arithmetic.SmoothCurve.functionFieldGenusAndPoints
+        calls Arithmetic.SmoothCurve.szpiroCount
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SzpiroCount.lean, line 183:  theorem functionFieldGenusAndPoints : FunctionFieldGenusAndPoints := szpiroCount.uniformMordellCountSharpEqRoot
+   [3] Arithmetic.SmoothCurve.szpiroCount
+        calls Arithmetic.SmoothCurve.filterInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SzpiroCount.lean, line 181:  theorem szpiroCount : EffectiveCaseTorsionCondition := filterInProof_2.top coreInProof_3
+   [4] Arithmetic.SmoothCurve.filterInProof_2
+        calls Arithmetic.SmoothCurve.specIdentityIsDiscreteValuation
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SzpiroCount.lean, line 128:  dimensionInProof_51 := specIdentityIsDiscreteValuation
+   [5] Arithmetic.SmoothCurve.specIdentityIsDiscreteValuation
+        applies the rule (a term) at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SupIdentity.lean, line 460:  · obtain ⟨n, hn⟩ := hpowImpl ⟨f⁻¹, h⟩ fun h0 => rEqZero (inv_eq_zero.1 (congrArg Subtype.val h0))
+
+RULE: div_eq_zero_iff (kind B). Links: 6.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Arithmetic.CurveBounds.curvesIntegral
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Arithmetic.CurveBounds.curvesIntegral
+        calls Corollaries.Curves.integralInProof_6
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 39:  (Curves.integralInProof_6 _ _ h).1 fibre
+   [4] Corollaries.Curves.integralInProof_6
+        calls Arithmetic.V.SpaceAnalyticAtCondition.strictValuation
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/Integral.lean, line 165:  Arithmetic.V.SpaceAnalyticAtCondition.simpleMatrix Arithmetic.V.SpaceAnalyticAtCondition.strictValuation Arithmetic.V.SpaceAnalyticAtCondition.valuationMapMul Arithmetic.V.SpaceAnalyticAtCondition.derivationEqn
+   [5] Arithmetic.V.SpaceAnalyticAtCondition.strictValuation
+        calls Arithmetic.V.SpaceAnalyticAtCondition.rangeIdentity_284
+        at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean, line 75:  have hsum := rangeIdentity_284 D f x hf hW k hak
+   [6] Arithmetic.V.SpaceAnalyticAtCondition.rangeIdentity_284
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean, line 52:  rw [eq_neg_iff_add_eq_zero, div_add_div _ _ hx hW, div_eq_zero_iff]
+
+RULE: zero_rpow (kind B). Links: 6.
+   [0] SerreUniformityQuestionProofWC.statement_eq_proof_type
+        calls serreUniformityQuestionSerreUniformity
+        at projects/08-uniform-mordell-count/src/Statements/SerreUniformityQuestionProvedWC.lean, line 10:  theorem SerreUniformityQuestionProofWC.statement_eq_proof_type : SerreUniformityQuestion.SerreUniformity = (type_of% @serreUniformityQuestionSerreUniformity) :=
+   [1] serreUniformityQuestionSerreUniformity
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/SerreUniformityQuestionSerreUniformity.lean, line 4:  theorem serreUniformityQuestionSerreUniformity : SerreUniformity := Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+   [2] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/Arithmetic.lean, line 58:  boundInProof_6 F W p hΔ hValueNonneg_31 hp ((boundLeLog _ _).trans_lt hB) hD
+   [3] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.subgroupCenter_2
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/Bound.lean, line 142:  (boundInProof_4 hmainHdisc subgroupCenter_4 evenZModArithmeticVariants subgroupCenter_2).1
+   [4] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.subgroupCenter_2
+        calls Corollaries.WeierstrassCurveBaseChangeTheory.corollariesInProof_34
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/LogBound.lean, line 11:  normBoundInProof_46 cRelationLinearCombination hderivHP_3 hevenLatticeHdescHbasis corollariesInProof_34
+   [5] Corollaries.WeierstrassCurveBaseChangeTheory.corollariesInProof_34
+        calls Corollaries.maxLeMaxOfLeLeft
+        at projects/08-uniform-mordell-count/src/P/SzpiroConjecture/MinimalDiscriminants/OneBound.lean, line 23:  maxLeMaxOfLeLeft weierstrassPExceptAnalyticAt
+   [6] Corollaries.maxLeMaxOfLeLeft
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/SzpiroConjecture/MinimalDiscriminants/MaxLeMaxOfLeLeft.lean, line 146:  · rw [← hS, Real.zero_rpow (by norm_num)]
+
+RULE: div_eq_zero_iff zero_div (kind B). Links: 7.
+   [0] UniformMordellCountProof.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountProved.lean, line 14:  theorem statement_eq_proof_type : UniformMordellCount.Statement ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformPoints_degreeBound) := by
+   [1] Arithmetic.SmoothCurve.uniformPoints_degreeBound
+        calls Arithmetic.CurveBounds.ackGt_7
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 7:  theorem uniformPoints_degreeBound : UniformPoints degreeBound := uniformPoints_111 functionFieldGenusAndPoints ackGt_7
+   [2] Arithmetic.CurveBounds.ackGt_7
+        calls Arithmetic.CurveBounds.elimInProof_3
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 70:  theorem ackGt_7 : NumberFieldGenusCondition_2 degreeBound := elimInProof_3.degree
+   [3] Arithmetic.CurveBounds.elimInProof_3
+        calls Arithmetic.jumpInProof_45.arithmeticFinrankBound
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 68:  framesAll degreeBoundEqJump ComputableAckLeAckTheory.valuationConditionFinrankBound jumpInProof_45.arithmeticFinrankBound
+   [4] Arithmetic.jumpInProof_45.arithmeticFinrankBound
+        calls Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.finrankBound_29
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/ArithmeticFinrankBound.lean, line 7:  Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.finrankBound_29 Arithmetic.VojtaEffective.ClosedImpl.jumpLiftMvPolynomial
+   [5] Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.finrankBound_29
+        calls Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.monoHGHsize
+        at projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/IteratedJumpBounds/FinrankBound.lean, line 95:  finrankBound_33 locInProof_2 monoHGHsize levelAdjoin Arithmetic.V.EffectiveForm.blockSizeAddLeAdd (jumpValuationCondition gate) constantZeroInProof
+   [6] Arithmetic.Variants.LogDerivativeLemmas.WronskianSimpleTheory.monoHGHsize
+        calls Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.liftCondition_63
+        at projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/IteratedJumpBounds/FinrankBound.lean, line 40:  residueNeEval := HeightTransferImpl.liftCondition_63
+   [7] Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.liftCondition_63
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean, line 187:  rw [hz, zero_div, div_eq_zero_iff] at h
+
+RULE: sqrt_eq_zero' (kind B). Links: 11.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Corollaries.ModelValuationSubringFieldAdjoinData.jumpArithmetic
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Corollaries.ModelValuationSubringFieldAdjoinData.jumpArithmetic
+        calls Corollaries.ModelValuationSubringFieldAdjoinData.valuationConditionVojtaConst
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/JumpArithmetic.lean, line 23:  ⟨valuationConditionVojtaConst, fun b => by rw [Function.iterate_one]; exact le_of_eq rfl⟩
+   [4] Corollaries.ModelValuationSubringFieldAdjoinData.valuationConditionVojtaConst
+        calls Arithmetic.constantZeroInProof
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/JumpArithmetic.lean, line 14:  have base := (blockSizeAddLeAdd E.constantZero blockSize constantZeroInProof blockSizeInProof).1
+   [5] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [6] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [7] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [8] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.InlCondition.arithmeticFilter_2
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 16:  rep := InlCondition.arithmeticFilter_2
+   [9] Arithmetic.E.InlCondition.arithmeticFilter_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/ArithmeticArithmeticFilter.lean, line 33:  filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+   [10] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 96:  theorem keyUnfold_2 : HeightTransferCondition_35 := fun _ _ => keyUnfold
+   [11] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 93:  · rw [Real.sqrt_eq_zero'.mpr (not_le.mp h0).le]; simpa using hR
+
+RULE: sub_eq_zero_of_le (kind B). Links: 15.
+   [0] SerreUniformityQuestionProofWC.statement_eq_proof_type
+        calls serreUniformityQuestionSerreUniformity
+        at projects/08-uniform-mordell-count/src/Statements/SerreUniformityQuestionProvedWC.lean, line 10:  theorem SerreUniformityQuestionProofWC.statement_eq_proof_type : SerreUniformityQuestion.SerreUniformity = (type_of% @serreUniformityQuestionSerreUniformity) :=
+   [1] serreUniformityQuestionSerreUniformity
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/SerreUniformityQuestionSerreUniformity.lean, line 4:  theorem serreUniformityQuestionSerreUniformity : SerreUniformity := Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+   [2] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/Arithmetic.lean, line 58:  boundInProof_6 F W p hΔ hValueNonneg_31 hp ((boundLeLog _ _).trans_lt hB) hD
+   [3] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_4
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/Bound.lean, line 142:  (boundInProof_4 hmainHdisc subgroupCenter_4 evenZModArithmeticVariants subgroupCenter_2).1
+   [4] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_4
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.relativeInequalityAt_36
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/Bound.lean, line 39:  powGt_38 hS hI hF hE _ relativeInequalityAt_36
+   [5] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.relativeInequalityAt_36
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.relativeInequalityAt_8
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/Bound.lean, line 31:  have h := relativeInequalityAt_8 d 99
+   [6] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.relativeInequalityAt_8
+        calls Arithmetic.explicitRelativeAbc
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/Bound.lean, line 28:  theorem relativeInequalityAt_8 (d n : ℕ) : RelativeInequalityAt d (1 / (n + 1)) (arithmeticInProof_156 d n) := Arithmetic.explicitRelativeAbc d n
+   [7] Arithmetic.explicitRelativeAbc
+        calls Arithmetic.AbcPolynomialMethod.abcStatementExplicitRelativeAbc
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 40:  AbcPolynomialMethod.abcStatementExplicitRelativeAbc @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60 AbcPolynomialMethod.lamIdentityMulComm
+   [8] Arithmetic.AbcPolynomialMethod.abcStatementExplicitRelativeAbc
+        calls Arithmetic.WittCoordinateVanishing.elim
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 30:  (abcStatementRelativeInequalityAt (ChartVanishingPolynomial.detRemMap WittCoordinateVanishing.elim) (uniformPrimeVanishing_of_lifting_inputs @subfieldIff @lifts) d t F hF x h0
+   [9] Arithmetic.WittCoordinateVanishing.elim
+        calls Arithmetic.WittCoordinateVanishing.factorialConditionMonicCondition
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Elim.lean, line 42:  theorem elim : MvPolynomialCertIsHomogeneousData := factorialConditionMonicCondition.2.1
+   [10] Arithmetic.WittCoordinateVanishing.factorialConditionMonicCondition
+        calls Arithmetic.WittCoordinateVanishing.monicConditionInl
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Elim.lean, line 38:  elimInrPolynomial addMonoidAlgebraCoeffLinearEquiv leRflCastNonneg wittVectorSupport hGGHspan evalGtLow algebraicClosureCharP submoduleDistinctSupportNonempty monicConditionInl
+   [11] Arithmetic.WittCoordinateVanishing.monicConditionInl
+        calls Arithmetic.E.MonicCondition.filterInProof.mulLeMulRightMatrix
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/DerivativeIdealElimination/MonicConditionInl.lean, line 12:  E.MonicCondition.filterInProof.mulLeMulRightMatrix _ _ _ (E.MonicCondition.filterInProof.outPrime_3 2 3 _ _ _ (E.MonicCondition.filterInProof.arithmeticBoundedDegree 2 4 E.MonicCondition.boundedDegreeMvPolynomial_6 E.Mon
+   [12] Arithmetic.E.MonicCondition.filterInProof.mulLeMulRightMatrix
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/AbcNullCertificates/MulLeMulRightMatrix.lean, line 54:  have h := XNeZeroWeightTheory.addLeSuccPos hP v (Nat.not_dvd_of_pos_of_lt he (torsionPoints_2.trans_lt hr)) I ha
+   [13] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/PolynomialMapAlgHom.lean, line 101:  refine polynomialDvdArithmeticAction hP v (matrixEqOne_39 _ v) he ?_ ?_ ?_ I
+   [14] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 101:  have hdvd := polynomialDvdArithmeticAction_2 hP b hB he hu hu' hl (ε := ε) fun i j => by
+   [15] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 38:  · rw [Nat.sub_eq_zero_of_le (by omega), pow_zero]; exact one_dvd _
+
+RULE: sInf_empty (kind B). Links: 16.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Corollaries.ModelValuationSubringFieldAdjoinData.jumpArithmetic
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Corollaries.ModelValuationSubringFieldAdjoinData.jumpArithmetic
+        calls Corollaries.ModelValuationSubringFieldAdjoinData.valuationConditionVojtaConst
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/JumpArithmetic.lean, line 23:  ⟨valuationConditionVojtaConst, fun b => by rw [Function.iterate_one]; exact le_of_eq rfl⟩
+   [4] Corollaries.ModelValuationSubringFieldAdjoinData.valuationConditionVojtaConst
+        calls Arithmetic.constantZeroInProof
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/JumpArithmetic.lean, line 14:  have base := (blockSizeAddLeAdd E.constantZero blockSize constantZeroInProof blockSizeInProof).1
+   [5] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [6] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [7] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [8] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [9] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.wordFin
+        at projects/08-uniform-mordell-count/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 17:  postCarrier_2 wordFin matrixDet_16 hsSub_2 boundConditionLogRel unfoldAct
+   [10] Arithmetic.E.ValuationSubringMvPolynomial.wordFin
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg
+        at projects/08-uniform-mordell-count/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/WordFin.lean, line 95:  have gam := RedDisjointEmptyLeftTheory.logLeDeg E d hR (e := 2 * E.sumR) (by omega) ∅
+   [11] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctBound
+        at projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean, line 91:  have law := evalDistinctBound E d (CharZeroInjectiveCondition.triv A) (e := e) hR (by omega) le_rfl s (Finset.disjoint_empty_right _)
+   [12] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctBound
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.lamInProof_20
+        at projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean, line 72:  have law := evalDistinctLeComapSubmodule (co E.existsIsUnitFactorial E.R e) d ν (lamInProof_20 E) one (adjAdjugate E e) s hs
+   [13] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.lamInProof_20
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        at projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/TruncTerm.lean, line 124:  theorem lamInProof_20 : A.IsStepGenerated (lam E.z E.R) := submoduleSystem fun i => (E.fin i.1).2 _
+   [14] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        at projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 37:  submoduleSystemSub fun j => comapSubmoduleSub _ (h j)
+   [15] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        calls ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        at projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 35:  FiniteMassSubmoduleSystem.submoduleSystemSInf (Set.finite_range _) (Set.forall_mem_range.2 h)
+   [16] ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        applies the rule (a rewrite list) at projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean, line 24:  | empty => rw [sInf_empty]; exact .top ι
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 2 (division 1).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/ComputableGtTail.lean, line 390. Links above it: 7.
+   [0] SerreUniformityQuestionProofWC.statement_eq_proof_type
+        calls serreUniformityQuestionSerreUniformity
+        at projects/08-uniform-mordell-count/src/Statements/SerreUniformityQuestionProvedWC.lean, line 10:  theorem SerreUniformityQuestionProofWC.statement_eq_proof_type : SerreUniformityQuestion.SerreUniformity = (type_of% @serreUniformityQuestionSerreUniformity) :=
+   [1] serreUniformityQuestionSerreUniformity
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/SerreUniformityQuestionSerreUniformity.lean, line 4:  theorem serreUniformityQuestionSerreUniformity : SerreUniformity := Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+   [2] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.logInProof_103
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        at projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/Arithmetic.lean, line 58:  boundInProof_6 F W p hΔ hValueNonneg_31 hp ((boundLeLog _ _).trans_lt hB) hD
+   [3] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.boundInProof_6
+        calls Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.subgroupCenter_2
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/Bound.lean, line 142:  (boundInProof_4 hmainHdisc subgroupCenter_4 evenZModArithmeticVariants subgroupCenter_2).1
+   [4] Arithmetic.SubTranscendentalCondition.GroundNumberFieldCondition_7.subgroupCenter_2
+        calls Corollaries.EllipticTranscendence.normBoundInProof_46
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/LogBound.lean, line 11:  normBoundInProof_46 cRelationLinearCombination hderivHP_3 hevenLatticeHdescHbasis corollariesInProof_34
+   [5] Corollaries.EllipticTranscendence.normBoundInProof_46
+        calls Corollaries.EllipticTranscendence.normBoundInProof_96
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/NormBound.lean, line 40:  have hBallMembership : PeriodPairLatticeCondition_6 := normBoundInProof_96
+   [6] Corollaries.EllipticTranscendence.normBoundInProof_96
+        calls Corollaries.EllipticTranscendence.PeriodPairLatticeCondition_6.weierstrassPLeNorm_4
+        at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/ComputableGtTail.lean, line 426:  ⟨fun z δ hδ hz => PeriodPairLatticeCondition_6.weierstrassPLeNorm_4 hΛ z δ hδ hz,
+   [7] Corollaries.EllipticTranscendence.PeriodPairLatticeCondition_6.weierstrassPLeNorm_4
+        offers the rule (the list of a tactic that may leave it unused) at projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/ComputableGtTail.lean, line 390:  not_false_eq_true, zero_pow, div_zero, ite_true, hn, ite_false, mul_zero, norm_div, norm_one,
+
+RULE LINE: log_zero at projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/SumMonomial.lean, line 177. Links above it: 7.
+   [0] UniformMordellCountSharpProofM.statement_eq_proof_type
+        calls Arithmetic.SmoothCurve.uniformModel_strongBound
+        at projects/08-uniform-mordell-count/src/Statements/UniformMordellCountSharpProvedM.lean, line 53:  theorem statement_eq_proof_type : UniformMordellCountSharp.Model ↔ (type_of% @_root_.Arithmetic.SmoothCurve.uniformModel_strongBound) := by
+   [1] Arithmetic.SmoothCurve.uniformModel_strongBound
+        calls Arithmetic.CurveBounds.strongBoundInProof_2
+        at projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesDiscsAndForms/UniformModelStrongBound.lean, line 9:  theorem uniformModel_strongBound : UniformModel strongBound := twoMany functionFieldGenusAndPoints strongBoundInProof_2
+   [2] Arithmetic.CurveBounds.strongBoundInProof_2
+        calls Arithmetic.CurveBounds.curvesIntegral
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 41:  theorem strongBoundInProof_2 : NumberFieldGenusCondition_4 strongBound := curvesIntegral jumpArithmeticStrongBound jumpArithmetic
+   [3] Arithmetic.CurveBounds.curvesIntegral
+        calls Corollaries.Curves.integralInProof_6
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/DegreeBound.lean, line 39:  (Curves.integralInProof_6 _ _ h).1 fibre
+   [4] Corollaries.Curves.integralInProof_6
+        calls Corollaries.Curves.hGGMono
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/Integral.lean, line 182:  have hHGGMonoIdentity : LiftLiftConditionCondition_4 := hGGMono
+   [5] Corollaries.Curves.hGGMono
+        calls Corollaries.Curves.TranscendentalCardAntidiagonalTheory.repIdentity_6
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/HGGMono.lean, line 25:  · exact inlCondition (repIdentity_6 hG hM hP coeffInProof_61 ha) (mono 4 (by norm_num))
+   [6] Corollaries.Curves.TranscendentalCardAntidiagonalTheory.repIdentity_6
+        calls Corollaries.Curves.TranscendentalCardAntidiagonalTheory.leTransPowLePowRight
+        at projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/SumMonomial.lean, line 238:  have key := leTransPowLePowRight hG hH (mono 0 3 (by norm_num)) hBd coeffInProof_57 hV
+   [7] Corollaries.Curves.TranscendentalCardAntidiagonalTheory.leTransPowLePowRight
+        offers the rule (the list of a tactic that may leave it unused) at projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/SumMonomial.lean, line 177:  simp only [Nat.cast_zero, Real.log_zero] at this
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean:226 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.liftCondition_63
+  class 1 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/ValuationStrictBound.lean:60 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.EtaleCoordinatesDerivationCondition_6.FramesImpl.eqOrNeInvZeroEq
+  class 1 | rewrite   | div_zero zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/BoundedHeightCurvePoints/SpecAdjoinRoot.lean:166 | Corollaries.Curves.AdjoinRootEquivAdjoinSymmApplyGenTheory.evalDistinct_3
+  class 1 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/HprimEval2.lean:192 | Arithmetic.CurveFunctionFields.hprimEval
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/HprimEval2.lean:223 | Arithmetic.CurveFunctionFields.hprimEval
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/MvPolynomialAeval.lean:92 | Arithmetic.CurveFunctionFields.CharZeroValuationSubringCondition_15.oneLeValuation_7
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/Submodule.lean:211 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_7.kaehlerDifferentialMemSubmodule_7
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/Specialises.lean:250 | Arithmetic.CurveFunctionFields.CharZeroPointCondition_9.exists_mem_mul_algebraMap_eq_of_mem_map
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/ValueAlgebraMapMem.lean:224 | Corollaries.Curves.TranscendentalCardAntidiagonalTheory.valueAlgebraMapMem
+  class 1 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/TangentVectorBounds/MvPolynomial.lean:42 | Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.MvPolynomialCardCondition_13.eqOrNeInvZeroEq
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/Derivation.lean:137 | Arithmetic.V.DerivationCharZeroTheory.cNotMemSubalgebra
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/IteratedDerivatives/DualIndep.lean:141 | Arithmetic.V.EffectiveLogDerivatives.IteratedDerivatives.dualIndep_2
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/IteratedDerivatives/SumSmulDerivationApply.lean:44 | Arithmetic.V.UltrafilterLogDerivatives.DerivationCondition_2.AlgebraicIndependentOfFiniteTypeTheory.algebraicIndependent_22
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/SimpleMatrix.lean:71 | Arithmetic.V.SpaceAnalyticAtCondition.strictCoeff
+  class 1 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/AckBoundComap.lean:157 | Arithmetic.SmoothCurve.ackBoundComap
+  class 1 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/LaurentPolynomialTranscendental.lean:326 | Arithmetic.SmoothCurve.zeroLeOneOneBound.dNeAeval_2
+  class 1 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/FormHeightHlead.lean:118 | Corollaries.formHeightHlead
+  class 1 | term      | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Slice.lean:181 | Arithmetic.WittCoordinateVanishing.primeOut
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:112 | Arithmetic.ConstantTuple.coeffEqConstantCoeff
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean:38 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+  class 1 | rewrite   | div_eq_zero_iff zero_div | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean:187 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.liftCondition_63
+  class 1 | term      | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/ValuationStrictBound.lean:126 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.EtaleCoordinatesDerivationCondition_6.FramesImpl.algebraMapIdentity_63
+  class 1 | term      | zero_div | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/ValuationStrictBound.lean:185 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.EtaleCoordinatesDerivationCondition_6.FramesImpl.valuationStrictBound_5
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/AlgebraMapLeTotalDegree.lean:119 | Corollaries.Curves.HabcdZsmulOneTheory.unfoldHeightEq
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/LinearOrderLift.lean:43 | Corollaries.Curves.linearOrderLift
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/MemOrInvMemHt.lean:96 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_11.aevalAevalEqA
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/MvPolynomialAeval.lean:93 | Arithmetic.CurveFunctionFields.CharZeroValuationSubringCondition_15.oneLeValuation_7
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/Submodule.lean:208 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_7.kaehlerDifferentialMemSubmodule_7
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/UnfoldHpreimageSub.lean:379 | Corollaries.Curves.unfoldHpreimageSub
+  class 1 | term      | nonsing_inv_apply_not_isUnit | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/CorollariesCurves.lean:181 | Corollaries.Curves.EncardOneLeTwoPowTheory.corollariesCurves_13
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/Hcover.lean:204 | Corollaries.Curves.EncardOneLeTwoPowTheory.abcStatementEqZero
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/Hcover.lean:208 | Corollaries.Curves.EncardOneLeTwoPowTheory.abcStatementEqZero_2
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/MemUnionElim.lean:196 | Corollaries.Curves.memUnionElim
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/PlaneModelHeights/LiftCondition10.lean:283 | Corollaries.Curves.liftCondition_158
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/PowerSeriesAtPoints/LocalRing.lean:121 | Corollaries.Curves.DerivMulNotMemTheory.linearIndependentPairIffNe
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveFunctionFields/IntegralPointCorollaries/SubIdentity.lean:100 | Corollaries.Integral.subIdentity_184
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveFunctionFields/PlaceDeterminants/Arithmetic2.lean:107 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.ComputableFactorialCondition.inrLeMul_4
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveFunctionFields/PlaceDeterminants/Arithmetic2.lean:150 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.ComputableFactorialCondition.matrixLeCard_11
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/TangentVectorBounds/AddBoundInr.lean:77 | Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.PairMvPolynomialCondition_4.logHeightBound_14
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveLogDerivatives/TangentVectorBounds/SurjectiveIffValuation.lean:198 | Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.EtaleCoordinatesPrimesCondition.rowIdentity_15
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/HunitNotLt.lean:28 | Arithmetic.V.DerivationCharZeroTheory.invNeZeroMulInvCancelEq
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/LiftCondition10.lean:356 | Arithmetic.V.EffectiveForm.Field.liftCondition_7
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/HeightBounds/AddBoundInr.lean:189 | Arithmetic.V.EffectiveForm.HeightBounds.PairMvPolynomialCondition_2.logHeightBound_14
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/ModelProximityRelations/LiftCondition.lean:229 | Arithmetic.V.EffectiveForm.ModelProximityRelations.liftCondition_27
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PairIdentity.lean:234 | Arithmetic.pairIdentity_10
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply.lean:175 | Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logLeAbcStatement
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/SimpleMatrix.lean:68 | Arithmetic.V.SpaceAnalyticAtCondition.strictCoeff
+  class 1 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean:52 | Arithmetic.V.SpaceAnalyticAtCondition.rangeIdentity_284
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim2.lean:106 | Arithmetic.V.EffectiveForm.ModelProximityRelations.etaleLamElim
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/WittTaylorExpansion/Submodule.lean:77 | Arithmetic.V.UniformlyEncardCondition.wittVector_40
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/BoundedStepFiltrations/ToTowerConstantsImpl.lean:73 | ArithmeticProofFramework.IsCoprimePadicValIntTheory.stepBoundInProof_45
+  class 1 | term      | of_integral_ne_zero | projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean:72 | ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:114 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | zero_rpow | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:46 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:17 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:165 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Slice.lean:31 | ArithmeticProofFramework.FlatRealization.SumFiberwiseProdNeZeroIffTheory.nonemptyIffNeEmptyNe
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/HUIoo.lean:128 | ArithmeticProofFramework.PrimePowerModules.SubalgebraEndIdemSupportIdentityData_3.tendstoAtTop_9
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/CAT0Geometry/HstTendstoCoeAtTop.lean:26 | ArithmeticProofFramework.IsCompleteCAT0.lamEqZero
+  class 1 | rewrite   | sInf_empty | projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:24 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:89 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:95 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | sqrt_eq_zero' | projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean:93 | Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean:139 | Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/NumberFieldHouses/IdealNormBounds/FinrankFinrankPos.lean:90 | Arithmetic.F.finrankFinrankPos_37
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/CenterInvariant.lean:53 | Arithmetic.SmoothCurve.isCoatomCenterInvariant.sNotMemMul
+  class 1 | term      | inv_eq_zero | projects/08-uniform-mordell-count/src/P/PointedCurveHeights/CurvesAndFunctionFields/SupIdentity.lean:460 | Arithmetic.SmoothCurve.specIdentityIsDiscreteValuation
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe2.lean:88 | Arithmetic.ScaleRegime.oneBound_31
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:58 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2
+  class 1 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/ResidueGeometry/UnipotentAveraging/OneBound.lean:51 | Arithmetic.AbsoluteValueCastCondition.oneBound_31
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/Arithmetic.lean:45 | Corollaries.AddOrderOfEqPrimeZmultiplesTheory.jInvLeLog_2
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/HdiscHunit.lean:98 | Arithmetic.Variants.ModularFormHeights.hdiscHunit
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/HdiscHunit.lean:102 | Arithmetic.Variants.ModularFormHeights.hdiscHunit
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/LogLogLeLog.lean:196 | Arithmetic.Variants.ModularFormHeights.ArithmeticVariantsCondition_92.logarithmicRadicalEqZero
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/ModularFormValueBounds/NeZeroOut.lean:125 | Arithmetic.Variants.ModularFormHeights.neZeroOut_7
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/ModularFormValueBounds/NeZeroOut2.lean:125 | Arithmetic.Variants.ModularFormHeights.neZeroOut_8
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/MultiplicityEstimates/LinearIndependentPairIff.lean:80 | Corollaries.EllipticTranscendence.linearIndependentPairIff
+  class 1 | rewrite   | tsum_eq_zero_of_not_summable | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/AddSubgroupMatrix.lean:225 | Corollaries.EllipticTranscendence.CorollariesCondition_220.normBoundInProof_136
+  class 1 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/ArithmeticAbelianHeights.lean:147 | Corollaries.EllipticTranscendence.PeriodPairWeierstrassPTheory_2.zModIndep_2
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/PowIdentityAffine.lean:45 | Corollaries.EllipticTranscendence.PeriodPairWeierstrassPTheory_3.powIdentityAffine
+  class 1 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeilRepresentationForms/HgRoot.lean:45 | Arithmetic.Variants.ModularFormHeights.hgRoot
+  class 1 | term      | inv_eq_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeilRepresentationForms/SubringMvPolynomial.lean:449 | Arithmetic.Variants.ModularFormHeights.corollariesLeTrans
+  class 1 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SzpiroConjecture/MinimalDiscriminants/CRelationLinearCombination.lean:183 | Corollaries.cRelationLinearCombination
+  class 1 | rewrite   | zero_rpow | projects/08-uniform-mordell-count/src/P/SzpiroConjecture/MinimalDiscriminants/MaxLeMaxOfLeLeft.lean:146 | Corollaries.maxLeMaxOfLeLeft
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/Loc.lean:174 | WittVectorDegrees.finsuppDvdCoeff
+  class 1 | term      | zero_div | projects/08-uniform-mordell-count/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:318 | WittVectorDegrees.notIrreducible
+  class 1 | term      | zero_div | projects/08-uniform-mordell-count/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:324 | WittVectorDegrees.notIrreducible
+  class 2a | offered   | div_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/ComputableGtTail.lean:390 | Corollaries.EllipticTranscendence.PeriodPairLatticeCondition_6.weierstrassPLeNorm_4
+  class 2a | offered   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/ToAlgebra.lean:142 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_8.injectiveInProof_130
+  class 2a | offered   | log_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/SumMonomial.lean:177 | Corollaries.Curves.TranscendentalCardAntidiagonalTheory.leTransPowLePowRight
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/CorollariesCurves.lean:309 | Corollaries.Curves.EncardOneLeTwoPowTheory.corollariesCurves_13
+  class 2 | rewrite   | nonsing_inv_apply_not_isUnit | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/ValuationIdentityEqEqn.lean:44 | Arithmetic.CurveFunctionFields.CoeffWeightedHomogeneousComponent.NonsingInvApplyNotIsUnitLeibnizDivTheory.inrEqZero_9
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/PlaneModelHeights/LeadingCoeffAntidiagonal.lean:69 | Corollaries.Curves.TranscendentalCardAntidiagonalTheory.logBound_77
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixEqZero.lean:40 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:29 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/GaussianModels/Step.lean:69 | ArithmeticProofFramework.FlatRealization.BotSupEqIntegrableOnExpMulIicTheory.submoduleMatrixIdentity_2
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/ProjectiveLineConfigurations/TendstoGtNatAbs.lean:34 | ArithmeticProofFramework.L2Filtration.stepBoundInProof_40
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/FinrankBoundIffToSubring.lean:33 | ArithmeticProofFramework.MemExpCondition.aEqZero
+  class 2a | offered   | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/ResidueGeometry/LiftingModels/Subfield.lean:31 | Arithmetic.E.DenseGeometryEstimates.CutOutInWeightImpl.aevalIdentityIdentity_17
+  class 2a | offered   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/ModularForm.lean:337 | Corollaries.CuspFunctionAddCuspFunctionSmulTheory.powerSeriesIdentity_77
+  class 2 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/AdjoinRootMaximalIdeal.lean:60 | Corollaries.EllipticTranscendence.OddAnalyticOnNhdCondition.cardIdentityIdentity_13
+  class 2a | offered   | zero_cpow | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/AnalyticAtEqDeriv.lean:102 | Corollaries.analyticAtEqDeriv
+  class 2 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeilRepresentationForms/MulApply.lean:277 | Corollaries.NumberFieldIdealSheafDataCondition.matrixZModIdentity_51
+  class 3 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:81 | Arithmetic.ConstantTuple.DivLeOneDualAnnihilatorInfEqTheory.div_le_one'
+  class 3 | offered   | div_zero | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IntegrableOnLim.lean:154 | ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist
+  class 3 | offered   | div_zero | projects/08-uniform-mordell-count/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:132 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/ArtinHasseExponentials/AffineHeightCondition.lean:131 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ProdEqOneDepTheory.DepConditionDegreeCondition.finsuppSingle_18
+  class 3 | term      | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/ArtinHasseExponentials/MvPolynomialElimInr.lean:112 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ConstantCoeffEqCoeffPderivTheory.expandEqT
+  class 3 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/PointFractionRing.lean:84 | Arithmetic.Variants.LogDerivativeLemmas.RenameSubfieldTheory.CharZeroPointCondition_2.ringHomBound_3
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/PointFractionRing.lean:89 | Arithmetic.Variants.LogDerivativeLemmas.RenameSubfieldTheory.CharZeroPointCondition_2.ringHomBound_3
+  class 3 | term      | zero_div | projects/08-uniform-mordell-count/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:81 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 3 | term      | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/DiophantineApplications/SuperellipticHeights/LeTransHeightLe.lean:53 | Corollaries.Curves.MatrixIsSymmHermiteHermiteData.valueEqZero_988
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/DegBound2.lean:41 | ArithmeticProofFramework.MatrixDegreeCalculus.logBound_122
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:98 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:55 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:159 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:169 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:77 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:85 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 3 | term      | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:176 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 3 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:121 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:139 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:75 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:86 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:89 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:90 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:131 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/FlatTsubAddMin.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModIdentity_44
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/IInfCongrConeEq.lean:38 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:165 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/SpanRange.lean:36 | ArithmeticProofFramework.ResidueGeometry.IsDenseHjTheory.indicatorBaseEqZero_2
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean:55 | ArithmeticProofFramework.HasDyadicCycleApproximation.accInProof_6
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:141 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:204 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:227 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 3 | offered   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:66 | ArithmeticProofFramework.logBound_165
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:69 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/Ultralimits/Continuous.lean:69 | ArithmeticProofFramework.Ultralimits.IndepCondition.InlCondition.lamIdentity_17
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/Ultralimits/Forms.lean:46 | ArithmeticProofFramework.Ultralimits.UltrafilterFilterAtTopUniformOnData.logBound_14
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/Ultralimits/PowLeDist.lean:60 | ArithmeticProofFramework.Ultralimits.PrimesMassTheory.filterIdentity_36
+  class 3 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/Ultralimits/XIdentity.lean:36 | ArithmeticProofFramework.Ultralimits.OfBoundTransIsLittleOTheory.xIdentity_115
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/ResidueGeometry/AdaptedBases/Box.lean:30 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 3 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/ResidueGeometry/FiltrationSystems/HasDerivAtBddEvalBoundCosData.lean:167 | ArithmeticProofFramework.gaussianRealIdentity_6
+  class 3 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe.lean:82 | ArithmeticProofFramework.ResidueGeometry.MvPolynomialReflMoveIntegerCases.oneBound_58
+  class 3 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/RangeEqPow.lean:60 | Corollaries.EllipticTranscendence.NormApplyEqNormCoefMemEballTheory.rangeEqPow_22
+  class 3 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/Subring.lean:74 | Corollaries.IteratedDerivFunIdZeroIteratedTheory.fIdentity_26
+  class 4 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/ArithmeticVariants/EtaleCoordinateSystems/HbestAlgOfSize.lean:34 | Arithmetic.Variants.LogDerivativeLemmas.StrictDerivationTheory.eqOrNeInvZeroEq
+  class 4 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/LinearOrderLift.lean:27 | Corollaries.Curves.mulIdentityHaNe
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/HdiscValuationIdentity.lean:235 | Corollaries.Curves.DivEqOfEqMulMemToSubalgebraTheory.bNeAeval_2
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/PowBoundZeroLe.lean:49 | Corollaries.Curves.inlConditionAeval
+  class 4 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/Place.lean:57 | Arithmetic.CurveFunctionFields.CoeffWeightedHomogeneousComponent.MemOfSubringOfSubringTheory.eqOrNeInvZeroEq
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/PlaneModelHeights/Constants.lean:275 | Corollaries.Curves.InjectiveConstrOfLinearIndependentTheory.finrankIdentity_3
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/PowerSeriesAtPoints/ExistsLift2.lean:76 | Arithmetic.CurveFunctionFields.IdealIsPrimeCondition_2.aevalIdentity_49
+  class 4 | offered   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/RationalDistanceSets/InjOnHa.lean:37 | Corollaries.RationalDistanceSets.eqOrNeHabEq
+  class 4 | offered   | div_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/RationalDistanceSets/InjOnHa.lean:39 | Corollaries.RationalDistanceSets.eqOrNeHabEq
+  class 4 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/EffectiveFunctionFields/PlaceDeterminants/SubmoduleDerivation.lean:57 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.EtaleCoordinatesDerivationCondition_4.valueEqZero_411
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HquotAtTop.lean:122 | Arithmetic.V.EffectiveForm.isAlgebraicAdjoin_12
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HquotAtTop2.lean:111 | Arithmetic.V.EffectiveForm.LangImpl.isAlgebraicAdjoin_12
+  class 4 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/NonSurjectiveHeightBounds/TsumNonneg.lean:58 | Corollaries.WeierstrassCurveBaseChangeTheory.latticeInjectiveLe
+  class 4 | rewrite   | inv_zero | projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/WeierstrassAffinePoints/Corollaries2.lean:55 | Corollaries.latticeInjectiveLe
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/LaurentSeriesIsogenies/CharZeroLaurentSeries.lean:69 | Corollaries.icoIdentity_31
+  class 4 | rewrite   | div_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/TorsionPointValuations/Corollaries.lean:108 | Corollaries.weierstrassPLeNorm
+  class 4 | offered   | div_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/TorsionPointValuations/MaxLeNorm.lean:178 | Corollaries.weierstrassPBound
+  class 4 | offered   | div_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/EisensteinSeriesLatticeEquivProd.lean:215 | Corollaries.neInProof
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/ArtinHasseExponentials/DepLiftIdentity.lean:316 | Arithmetic.AbcPolynomialMethod.supportEqPow_2
+  class 4 | term      | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/DerivativeIdealElimination/PushNot.lean:12 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | term      | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/DerivativeIdealElimination/PushNot.lean:17 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/GeneralPosition/DepDepth.lean:149 | Arithmetic.G.PosMulAtTopSingleInductionTheory.DataImpl.distBound_6
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/GeneralPosition/DepHalfPos.lean:45 | Arithmetic.G.AllMapTheory.depthInProof_9
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/GradedOperatorSlices/ScaleDep.lean:21 | Arithmetic.AbcPolynomialMethod.gaussianPDFRealBound_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/AbcPolynomialMethod/PrimitiveElementConstants/HVIh.lean:115 | ArithmeticProofFramework.PrimePowerModules.DataImpl.distBound_6
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/CellFunctionalCalculus/CellStabilisers/TorCell.lean:27 | ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.zeroDivStab
+  class 4 | offered   | log_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/CardCardCarrier.lean:168 | Corollaries.Curves.inlCondition_28
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveDerivativeSizes/CardCardCarrier.lean:185 | Corollaries.Curves.inlCondition_34
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/HdiscValuationIdentity.lean:76 | Corollaries.Curves.DivEqOfEqMulMemToSubalgebraTheory.valuationIdentity_237
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/LiftCondition.lean:77 | Corollaries.Curves.genusLePow_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/CurveFunctionFields/RangeNatDegree.lean:369 | Arithmetic.CurveFunctionFields.charZeroCharZeroOfInjectiveAlgebra_2
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/InlConditionExpSym.lean:58 | Corollaries.Curves.NatDegreeProdLeTotalWeightEqTheory.logBound_601
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/LeTransUnfold.lean:19 | Corollaries.Curves.abcStatementEqZero
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/LiftCondition4.lean:122 | Corollaries.Curves.LiftCondition_63.powerSeries_35
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/FunctionSizeBounds/LiftCondition4.lean:130 | Corollaries.Curves.LiftCondition_63.powerSeries_35
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/LiftCondition2.lean:363 | Corollaries.Curves.matrixNeInsert
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/LiftCondition2.lean:373 | Corollaries.Curves.matrixNeInsert
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/LiftCondition2.lean:376 | Corollaries.Curves.matrixNeInsert
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/LiftCondition4.lean:30 | Corollaries.Curves.hNonneg_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/LiftCondition4.lean:64 | Corollaries.Curves.inlCondition_4
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/LiftCondition4.lean:94 | Corollaries.Curves.fMembership_29
+  class 4 | outside a | log_zero | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/MinLeMaxHcases.lean:137 | (none)
+  class 4 | term      | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/LocalHeightEstimates/Place.lean:153 | Arithmetic.CurveFunctionFields.CoeffWeightedHomogeneousComponent.MemOfSubringOfSubringTheory.placeEqZero_3
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/PlaneModelHeights/LiftCondition10.lean:129 | Corollaries.Curves.ProductMapRangeNegMemClassTheory.localRingInProof_3
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/RationalDistanceSets/AevalLeadingCoeff.lean:26 | Corollaries.RationalDistanceSets.isIntegralAeval_3
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/RationalDistanceSets/ConjNormSq.lean:42 | Corollaries.RationalDistanceSets.collinearEqCospherical
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/DiophantineApplications/SuperellipticHeights/LogBound.lean:218 | Corollaries.logBound_60
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveFunctionFields/IntegralPointCorollaries/SumLeAdd.lean:15 | Corollaries.Integral.valueEqZero_220
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveFunctionFields/IntegralPointCorollaries/SumLeAdd.lean:37 | Corollaries.Integral.logBound_77
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:21 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:23 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.singleIdentity_7
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/DegreeOneTransfer/IndepPowBound.lean:183 | Arithmetic.V.EffectiveForm.ModelProximityRelations.matrixNeLog
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/DegreeOneTransfer/OfCoords.lean:270 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.addSubgroupResidue
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/EffectiveDependence/LiftCondition2.lean:86 | Arithmetic.V.EffectiveForm.SizeCalculus.sumIdentity_579
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/HeightBounds/CastSuccSuccLast.lean:144 | Arithmetic.V.LastSumUnivCastSuccTheory.matrixEqLast_2
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/HeightBounds/LiftCondition.lean:178 | Arithmetic.V.EffectiveForm.HeightBounds.matrixEqLast
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/IteratedDerivatives/FinrankFinrankPos.lean:20 | Arithmetic.V.UltrafilterLogDerivatives.ContinuousDifferentiableAtCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/IteratedDerivatives/FinrankFinrankPos.lean:22 | Arithmetic.V.UltrafilterLogDerivatives.ContinuousDifferentiableAtCondition.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/ModelProximityRelations/FamilyCover.lean:155 | Arithmetic.V.FinitePlaceCoreTheory.familyCover
+  class 4 | offered   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:28 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.valueEqZero_807
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:116 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.sumDistinct_3
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:199 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:210 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | term      | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:223 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | term      | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:258 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinitePlaceUniv.lean:12 | Arithmetic.V.CharZeroCondition.logBound_565
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply2.lean:64 | Arithmetic.V.SpaceAnalyticAtCondition.existsMaxImageUniv_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/UltrafilterFrames/Valuation.lean:399 | Arithmetic.V.SpaceAnalyticAtCondition.dualIntermediateField
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/FinrankFinrankPos.lean:73 | Arithmetic.V.EffectiveForm.LiftCardConditionCondition_2.logHeightLeFinrank_7
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HliftHquot.lean:39 | Arithmetic.V.EffectiveForm.LangImpl.hliftHquot
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim.lean:149 | Arithmetic.V.UniformlyEncardCondition.etaleLamElim_2
+  class 4 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/LargeImageFrames/NotWeierstrassCurve.lean:14 | Corollaries.modularFormEqZero_3
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/ModularPolynomials/OfComplexDistinct.lean:44 | UpperHalfPlaneMatrixGroupsTheory_2.ofComplexDistinct
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/ModularPolynomials/SumMemDiscriminant.lean:59 | UpperHalfPlaneMatrixGroupsTheory_2.rangeIdentity_173
+  class 4 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/EllipticGaloisImages/WeierstrassAffinePoints/PeriodPairPeriodPair.lean:14 | Corollaries.periodPair_38
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:38 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/08-uniform-mordell-count/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixIdentity.lean:54 | ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeGam
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:139 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/NodeMulSingle.lean:268 | ArithmeticProofFramework.FlatRealization.TensorFamilyValuation.posBound_3
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:16 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/LogCard.lean:65 | ArithmeticProofFramework.FlatRealization.IntegralFlatTheory.polynomialInProof_30
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/Pattern.lean:89 | ArithmeticProofFramework.FlatRealization.ProdSumUnusedSectionVarsTheory.flatIdentity_15
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:27 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:266 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean:43 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.tendstoGtAevalIff
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:99 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IocEvalIffCondition.lean:110 | ArithmeticProofFramework.FlatRealization.tendstoGt_38
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:265 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:271 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:143 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:18 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:96 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | offered   | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:26 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/08-uniform-mordell-count/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:74 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:94 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | sSup_empty | projects/08-uniform-mordell-count/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:17 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSSup
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:100 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:137 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:59 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:81 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:115 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/LabelSpaceGeometry/YSub2.lean:138 | ArithmeticProofFramework.SubIntegralTheory.IndepCondition.oneIdentity_60
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/GaussianGeometryEstimates/Ultralimits/SubfieldLam2.lean:68 | ArithmeticProofFramework.Ultralimits.OfDistEqIsIsometricSMulTheory.lamEqZero
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/GaussianGeometryMethod/DependencyMatrices/DepMatrix.lean:16 | Arithmetic.E.RuleSystemTransfer.sLeStep_4
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ContinuousGtSupIdentity.lean:119 | ArithmeticProofFramework.Ultralimits.IndepCondition.CondSuccCondition.tendstoGtRel_4
+  class 4 | rewrite   | log_zero | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/HdiscHunit.lean:31 | Arithmetic.Variants.ModularFormHeights.vAddEqZero_16
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/HdiscHunit.lean:67 | Arithmetic.Variants.ModularFormHeights.vAddIdentity_49
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/JInvariantValuations/HdiscHunit.lean:75 | Arithmetic.Variants.ModularFormHeights.vAddIdentity_49
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/MultiplicityEstimates/LeOrGtCard.lean:143 | Corollaries.EllipticTranscendence.gEqZero_13
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/ZModMatrixZMod.lean:274 | Corollaries.matrixZModIdentity_48
+  class 4 | offered   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/NonarchimedeanTorsion/ZModMatrixZMod.lean:286 | Corollaries.matrixZModIdentity_48
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/PeriodLatticeEstimates/Integral.lean:121 | Corollaries.EllipticTranscendence.powEqZero_30
+  class 4 | term      | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/TorsionPointValuations/NormEDSIdentity.lean:145 | Corollaries.xRepConditionAffine_2
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/AnalyticAtAnalyticAt.lean:42 | Corollaries.modularFormNeZero
+  class 4 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/AnalyticAtAnalyticAtConst.lean:60 | Corollaries.fIdentity_26
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/Corollaries3.lean:225 | Corollaries.icoXRepIdentity
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/DerivEqZero2.lean:67 | Corollaries.powNeZero_23
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/IsPrimitiveRootEqAnalyticAt.lean:41 | Corollaries.modularFormNeZero
+  class 4 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/MvPolynomialEqZero.lean:85 | Corollaries.fIdentity_26
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/OfComplexModularForm.lean:44 | Corollaries.modularFormNeZero_5
+  class 4 | rewrite   | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/OutPrime.lean:63 | Corollaries.cEqZero_31
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeierstrassPFunction/PrimeSelfOfNhds.lean:97 | Corollaries.modularFormNeZero_3
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SerreUniformityBounds/WeilRepresentationForms/OutPrime3.lean:56 | Arithmetic.Variants.ModularFormHeights.subEqOne_13
+  class 4 | rewrite   | zero_div | projects/08-uniform-mordell-count/src/P/SzpiroConjecture/MinimalDiscriminants/CRelationLinearCombination.lean:109 | Corollaries.modularFormEqZero_2
+  class 4 | term      | div_eq_zero_iff | projects/08-uniform-mordell-count/src/P/SzpiroConjecture/MinimalDiscriminants/CRelationLinearCombination.lean:128 | Corollaries.modularFormEqZero_2

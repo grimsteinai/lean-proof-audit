@@ -1,0 +1,26 @@
+path,line,names,kinds,text
+lean/OAI/NumberTheory/EffectiveVojta/GrowthComparison.lean,392,div_zero,A,"· rw [← h, div_zero]; exact zero zero_le_one"
+lean/OAI/NumberTheory/EffectiveVojta/GrowthComparison.lean,496,inv_eq_zero,B,"limited_of_st_ne (by rwa [st_inv, ne_eq, inv_eq_zero])"
+lean/OAI/NumberTheory/EffectiveVojta/GrowthComparison.lean,558,zero_div,B,"simpa only [zero_div, st_zero, sub_zero] using hx.st_div_le_iff .zero hH"
+lean/OAI/NumberTheory/EffectiveVojta/Jacobian/ArchimedeanGain.lean,76,log_zero,A,"· rw [h, Real.log_zero]; exact hH.le"
+lean/OAI/NumberTheory/EffectiveVojta/Jacobian/AugmentedDiscrepancy.lean,114,log_zero,A,"· rw [h0, Real.log_zero]"
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,69,inv_zero,A,inv_zero : (0 : M.ty A)⁻¹ = 0
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,97,log_zero,A,log_zero : M.log 0 = 0
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,109,log_neg_eq_log,A,"log_neg_eq_log : ∀ x, M.log (-x) = M.log x"
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,147,log_neg_eq_log log_zero,A,export LogLaws (log_zero log_one log_mul log_div log_inv log_neg_eq_log log_pow' log_le_log
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,152,log_zero,A,ofRat_zero ofRat_one ofRat_self ofRat_ofNat ofRat_ofInt log_zero log_one exp_zero log_exp
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,209,inv_zero,A,inv_zero := FieldLaws.inv_zero
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/Arithmetic.lean,457,log_neg_eq_log,A,"· rw [abs_of_nonpos h, M.log_neg_eq_log]"
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/ArithmeticTransfer.lean,68,inv_zero,A,· exact inv_zero
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/ArithmeticTransfer.lean,102,log_zero,A,· exact Real.log_zero
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/ArithmeticTransfer.lean,114,log_neg_eq_log,A,· exact Real.log_neg_eq_log
+lean/OAI/NumberTheory/EffectiveVojta/ManySortedModel/NumberFieldTransfer.lean,88,log_zero,A,"lt_of_le_of_ne (v.abv.nonneg x) fun e => h (by rw [← e, Real.log_zero])"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/ArithmeticLimit.lean,80,zero_div,B,"rw [mean_logAbs, zero_div]"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/JacobianLimit.lean,76,zero_div,B,"rw [← Real.exp_log hp, ← (ℓ.val_under σ ev h v (y i)).eq, hz, zero_div,"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/LogDerivatives.lean,175,zero_div,B,"rw [Finsupp.notMem_support_iff.mp hz', zero_div]"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/LogDerivatives.lean,181,zero_div,B,· exact zero_div _
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/LogDerivatives.lean,250,div_zero,A,"rw [← e, h, div_zero]"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/NumberFieldJacobianBound.lean,63,zero_div,B,"exact ⟨a, fun hz => ha (by rw [← (ℓ.val v _).eq, e, hz, zero_div, st_zero])⟩"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/NumberFieldJacobianBound.lean,118,zero_div,B,"exact fun hz => hi (by rw [← (ℓ.val v _).eq, hz, zero_div, st_zero])"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/PrimeMarkers.lean,55,log_zero,A,"· rw [hn, map_zero, Real.log_zero]"
+lean/OAI/NumberTheory/EffectiveVojta/Transfer/TensorValuation.lean,129,log_zero,A,"rw [← h, Real.log_zero] at he"

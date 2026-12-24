@@ -1,0 +1,176 @@
+{
+ "key": "sutherland-edition-04",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 04",
+ "commit": "91ea0fd9",
+ "scope": "7805 of the 7806 Lean files of the folder projects/04-bombieri-lang-heights-hypersurfaces, the ones the main theorems' files import",
+ "seconds": 54,
+ "ok": true,
+ "files": 7805,
+ "lines": 1185362,
+ "declarations": 89574,
+ "mains_found": 27,
+ "mains_missing": 0,
+ "rule_lines": 572,
+ "by_class": {
+  "1": {
+   "lines": 217,
+   "division": 59,
+   "kindA": 80
+  },
+  "2": {
+   "lines": 26,
+   "division": 3,
+   "kindA": 6
+  },
+  "3": {
+   "lines": 57,
+   "division": 10,
+   "kindA": 20
+  },
+  "4": {
+   "lines": 272,
+   "division": 71,
+   "kindA": 102
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 23,
+  "division": 3,
+  "kindA": 5
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/BombieriLangHeights/GeneralTypeModels/DerivationIntermediateField.lean",
+   "line": 157,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_of_not_bddBelow",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/FrameSpace.lean",
+   "line": 64,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/EllipticGaloisImages/JInvariantRadicals/AddLeLog.lean",
+   "line": 45,
+   "form": "rewrite"
+  },
+  {
+   "rule": "integral_undef",
+   "kindA": true,
+   "links": 7,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/ArithmeticHyperbolicity/FrameWeightBounds/ClosedBallLeBall.lean",
+   "line": 70,
+   "form": "rewrite"
+  },
+  {
+   "rule": "tsum_eq_zero_of_not_summable",
+   "kindA": true,
+   "links": 8,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/SerreUniformityBounds/PeriodLatticeEstimates/AddSubgroupMatrix.lean",
+   "line": 225,
+   "form": "rewrite"
+  },
+  {
+   "rule": "fderiv_zero_of_not_differentiableAt",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/MilnorWoodMethod/L2SliceExtension/HcoordEachAddIdentity.lean",
+   "line": 103,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 14,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/EllipticGaloisImages/LargeImageFrames/JInvDistinct.lean",
+   "line": 28,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 5,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/ArithmeticHyperbolicity/LogGeneralType/SubsetFiniteEmpty2.lean",
+   "line": 133,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/FderivLeToReal.lean",
+   "line": 518,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/ArithmeticHyperbolicity/HolomorphicPeakFunctions/BallLtTop.lean",
+   "line": 49,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_zpow",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/EffectiveFunctionFields/SpecialisationHeights/ValuationConditionXBound.lean",
+   "line": 222,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/EllipticGaloisImages/LargeImageFrames/DistLeMvPolynomial.lean",
+   "line": 200,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff zero_div",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean",
+   "line": 187,
+   "form": "rewrite"
+  },
+  {
+   "rule": "inv_eq_zero",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/MilnorWoodMethod/RotationNumberBounds/HballMetric.lean",
+   "line": 282,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 16,
+   "path": "projects/04-bombieri-lang-heights-hypersurfaces/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

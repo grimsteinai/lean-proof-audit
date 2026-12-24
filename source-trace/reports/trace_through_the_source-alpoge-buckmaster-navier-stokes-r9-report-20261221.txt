@@ -1,0 +1,677 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge and Buckmaster, Navier-Stokes
+version: commit ad53419d; folder: the 2257 files listed in alpoge-buckmaster-navier-stokes.txt; Lean files read: 2,257; lines read: 603,571; declarations found: 36,851 (with a name 36,818; examples and unnamed instances 33)
+seconds: reading the declarations 3; tying the names 22; walking 0
+main theorems: 19 names, the first Breakdown.breakdown_on_space, Breakdown.breakdown_on_torus, Breakdown.breakdown_on_space_of_weak, Breakdown.CellLayerSystem.breakdownOnSpace_of_cell_system_condition; found: 19 of 19
+ties between declarations: 214,612; of them sure and a step 165,016; sure and only offered 6,263; not sure 43,333
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 26,152; along sure names in any form 27,657; along every tie 28,427
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 299 (naming div_zero or inv_zero: 14; naming a rule of kind A: 123)
+  class 1: 166 lines (division 6; kind A 64). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 31 lines (division 1; kind A 3). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 5 lines (division 1; kind A 3). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 97 lines (division 6; kind A 53). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 5.
+   [0] Breakdown.CellLayerSystem.breakdownOnSpace_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.spaceBreakdown_of_cell_system_condition
+        at lean/Solution.lean, line 342:  spaceBreakdown_of_cell_system_condition D X R T Y N B h
+   [1] Breakdown.CellLayerSystem.spaceBreakdown_of_cell_system_condition
+        calls Breakdown.CellReduction.Instantiation.pressureFieldRegular_holds
+        at lean/Breakdown/CellReduction/CellLayerBreakdownClosed.lean, line 47:  (CellReduction.Instantiation.instantiation_holds_of_open CellReduction.Instantiation.stepPhase_holds CellReduction.Instantiation.movedFieldJointSmooth_holds CellReduction.Instantiation.movedFieldUniformDecay_holds CellRe
+   [2] Breakdown.CellReduction.Instantiation.pressureFieldRegular_holds
+        calls Breakdown.CellReduction.Instantiation.Internal.spaceValue_slopeBound
+        at lean/Breakdown/CellReduction/InstPressureRegular.lean, line 840:  refine Internal.spaceValue_slopeBound P hP κ (D.amp κ) (hD.amp_class κ hκ) ?_ ?_ r
+   [3] Breakdown.CellReduction.Instantiation.Internal.spaceValue_slopeBound
+        calls Breakdown.CellReduction.Instantiation.Internal.angleAxis_bound
+        at lean/Breakdown/CellReduction/InstPressureRegular.lean, line 787:  · have hslope := scaleSlope_mul hCB' hCs (M₁ := 1) (M₂ := Ms) (fun y _ => angleAxis_bound _ _ y)
+   [4] Breakdown.CellReduction.Instantiation.Internal.angleAxis_bound
+        calls Breakdown.CellReduction.Instantiation.Internal.abs_heightRatio_le_one
+        at lean/Breakdown/CellReduction/InstPressureRegular.lean, line 430:  have h1 : heightRatio y ^ 2 ≤ 1 := (sq_le_one_iff_abs_le_one _).mpr (abs_heightRatio_le_one y)
+   [5] Breakdown.CellReduction.Instantiation.Internal.abs_heightRatio_le_one
+        applies the rule (a rewrite list) at lean/Breakdown/CellReduction/InstPressureRegular.lean, line 236:  · rw [← h0, div_zero, abs_zero]; exact zero_le_one
+
+RULE: toReal_top (kind A). Links: 2.
+   [0] Breakdown.extended_certificate_orbit
+        calls Breakdown.extended_certificate_orbit_proved
+        at lean/Solution.lean, line 227:  extended_certificate_orbit_proved h
+   [1] Breakdown.extended_certificate_orbit_proved
+        calls Breakdown.Cert.extendedHeldNonzeroHolds_of
+        at lean/Breakdown/Cert/ExtendedMain.lean, line 93:  extendedHeldNonzeroHolds_of extendedSigmaProfileOfHeldHolds_of h
+   [2] Breakdown.Cert.extendedHeldNonzeroHolds_of
+        applies the rule (a rewrite list) at lean/Breakdown/Cert/ExtendedHeldNonzero.lean, line 26:  rw [hB, ENNReal.toReal_top] at h5
+
+RULE: integral_undef (kind A). Links: 3.
+   [0] Breakdown.CellLayerSystem.breakdownOnSpace_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.spaceBreakdown_of_cell_system_condition
+        at lean/Solution.lean, line 342:  spaceBreakdown_of_cell_system_condition D X R T Y N B h
+   [1] Breakdown.CellLayerSystem.spaceBreakdown_of_cell_system_condition
+        calls Breakdown.AdjointDefect.freeShiftBoundHolds_proof
+        at lean/Breakdown/CellReduction/CellLayerBreakdownClosed.lean, line 53:  (AdjointDefect.adjointDefectBridge_of_pieces (AdjointDefect.representationHolds_of_density AdjointDefect.testFieldDensityHolds_proof) AdjointDefect.potentialBoundHolds_proof (AdjointDefect.dualBoundedBound_of_parts Adjoi
+   [2] Breakdown.AdjointDefect.freeShiftBoundHolds_proof
+        calls Breakdown.AdjointDefect.Internal.FreeShift.freeShift_of_combo
+        at lean/Breakdown/CellReduction/AdjointFreeShift.lean, line 314:  exact Internal.FreeShift.freeShift_of_combo hv hζ hf hϱ hν hμ hval hdual hsum fun _ _ => rfl
+   [3] Breakdown.AdjointDefect.Internal.FreeShift.freeShift_of_combo
+        applies the rule (a rewrite list) at lean/Breakdown/CellReduction/AdjointFreeShift.lean, line 206:  · rw [integral_undef hI, abs_zero]
+
+RULE: nonsing_inv_apply_not_isUnit (kind A). Links: 5.
+   [0] Breakdown.CellLayerSystem.breakdownOnTorus_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.torusBreakdown_of_cell_system_condition
+        at lean/Solution.lean, line 348:  torusBreakdown_of_cell_system_condition D X R T Y N B h
+   [1] Breakdown.CellLayerSystem.torusBreakdown_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.isExtendedCertificate_of_parts
+        at lean/Breakdown/CertTorus/CertificateCorollary.lean, line 14:  obtain ⟨b, hb⟩ := isExtendedCertificate_of_parts
+   [2] Breakdown.CellLayerSystem.isExtendedCertificate_of_parts
+        calls Breakdown.CertCell.cellLayerParts_closed
+        at lean/Breakdown/CellReduction/CellLayerBreakdownCompose.lean, line 181:  have hIC := instanceConsequences_of_hypothesis cellLayerParts_closed.instance_parts D X R T _ h.cell hL
+   [3] Breakdown.CertCell.cellLayerParts_closed
+        calls Breakdown.CertCell.Assembly.eliminationStage_holds
+        at lean/Breakdown/CertCell/CellLayerClosed.lean, line 109:  Assembly.eliminationStage_holds bandProfileTurned_closed)
+   [4] Breakdown.CertCell.Assembly.eliminationStage_holds
+        calls Breakdown.CertCell.Assembly.TurnedBand.Internal.le_exists
+        at lean/Breakdown/CertCell/AssemblyEliminationStage.lean, line 669:  obtain ⟨y, hy⟩ := TurnedBand.Internal.le_exists (A.blocks K).rowFull
+   [5] Breakdown.CertCell.Assembly.TurnedBand.Internal.le_exists
+        applies the rule (a rewrite list) at lean/Breakdown/CertCell/AssemblyEliminationStage.lean, line 146:  rw [nonsing_inv_apply_not_isUnit F hu]
+
+RULE: tsum_eq_zero_of_not_summable (kind A). Links: 6.
+   [0] Breakdown.PieceWeights.piece_multiplier_density
+        calls Breakdown.PieceWeights.piece_multiplier_density_proved
+        at lean/Solution.lean, line 167:  piece_multiplier_density_proved m P h w Γ W act hm hW hWp hWdiv hWdecay hwb hactm hactp hact2
+   [1] Breakdown.PieceWeights.piece_multiplier_density_proved
+        calls Breakdown.Coercive.pieceMultiplierDensityHolds_proof
+        at lean/Breakdown/Cert/CoerciveMain.lean, line 221:  exact Coercive.pieceMultiplierDensityHolds_proof m P h w Γ W act hm hW hWp hWdiv hWdecay hwb hactm hactp hact2
+   [2] Breakdown.Coercive.pieceMultiplierDensityHolds_proof
+        calls Breakdown.Coercive.pieceMuEstimateSmoothHolds_of
+        at lean/Breakdown/Cert/CoerciveMain.lean, line 81:  pieceMuEstimateSmoothHolds_of
+   [3] Breakdown.Coercive.pieceMuEstimateSmoothHolds_of
+        calls Breakdown.Coercive.Internal.SmoothPieceMuNeg.negPart_finite
+        at lean/Breakdown/Cert/CoerciveSmoothPieceMu.lean, line 255:  have hN := Internal.SmoothPieceMuNeg.negPart_finite m P h w W hm hW hWp hWdiv hWdecay hwb v hv β hPars hDer hRotM hSolenoidal hSP hSsp
+   [4] Breakdown.Coercive.Internal.SmoothPieceMuNeg.negPart_finite
+        calls Breakdown.Coercive.Internal.SmoothPieceMuNeg.block_pointwise_mu
+        at lean/Breakdown/Cert/CoerciveSmoothPieceMuNeg.lean, line 309:  have hB := block_pointwise_mu m W v β hD σ y h0 h4 hg
+   [5] Breakdown.Coercive.Internal.SmoothPieceMuNeg.block_pointwise_mu
+        calls Breakdown.Coercive.Internal.SmoothPieceEps.ofReal_pieceNorm_sq_le
+        at lean/Breakdown/Cert/CoerciveSmoothPieceMuNeg.lean, line 245:  exact add_le_add (ofReal_pieceNorm_sq_le T _) (ofReal_pieceNorm_sq_le T _)
+   [6] Breakdown.Coercive.Internal.SmoothPieceEps.ofReal_pieceNorm_sq_le
+        applies the rule (a rewrite list) at lean/Breakdown/Cert/CoerciveSmoothPieceEpsNeg.lean, line 70:  · rw [tsum_eq_zero_of_not_summable hs, ENNReal.ofReal_zero]
+
+RULE: fderiv_zero_of_not_differentiableAt (kind A). Links: 10.
+   [0] Breakdown.CellLayerSystem.breakdownOnTorus_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.torusBreakdown_of_cell_system_condition
+        at lean/Solution.lean, line 348:  torusBreakdown_of_cell_system_condition D X R T Y N B h
+   [1] Breakdown.CellLayerSystem.torusBreakdown_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.isExtendedCertificate_of_parts
+        at lean/Breakdown/CertTorus/CertificateCorollary.lean, line 14:  obtain ⟨b, hb⟩ := isExtendedCertificate_of_parts
+   [2] Breakdown.CellLayerSystem.isExtendedCertificate_of_parts
+        calls Breakdown.CellLayerSystem.coerciveClause_of_parts
+        at lean/Breakdown/CellReduction/CellLayerBreakdownCompose.lean, line 290:  coercive := coerciveClause_of_parts h }⟩
+   [3] Breakdown.CellLayerSystem.coerciveClause_of_parts
+        calls Breakdown.CertCell.extendedCoerciveClause_closed
+        at lean/Breakdown/CellReduction/CellLayerBreakdownCompose.lean, line 36:  extendedCoerciveClause_closed D X R T _ h.cell h.shape_valueSets Y h.entry_conditions h.certificate.radius_nonneg
+   [4] Breakdown.CertCell.extendedCoerciveClause_closed
+        calls Breakdown.CertCell.extendedCoerciveClause_of_parts
+        at lean/Breakdown/CertCell/CellLayerClosed.lean, line 146:  extendedCoerciveClause_of_parts cellLayerParts_closed D X R T e h hT Y hY hrad hwup hnorm hm hL2 hPin
+   [5] Breakdown.CertCell.extendedCoerciveClause_of_parts
+        calls Breakdown.CertCell.cellJunctions_of_parts
+        at lean/Breakdown/CertCell/CellLayerJunctions.lean, line 316:  hW.scaled_jets hT (cellJunctions_of_parts hW D X R T e h hT Y hY) hrad hwup
+   [6] Breakdown.CertCell.cellJunctions_of_parts
+        calls Breakdown.CertCell.GivenShape.fieldSecondSymmetric_closed
+        at lean/Breakdown/CertCell/CellLayerJunctions.lean, line 204:  GivenShape.fieldSecondSymmetric_closed _ X F S.toJets hJR
+   [7] Breakdown.CertCell.GivenShape.fieldSecondSymmetric_closed
+        calls Breakdown.CertCell.GivenShape.fieldSecondSymmetric_of_smooth
+        at lean/Breakdown/CertCell/CellLayerJunctions.lean, line 161:  fieldSecondSymmetric_of_smooth typeOneKeySmooth_closed typeTwoKeySmooth_closed
+   [8] Breakdown.CertCell.GivenShape.fieldSecondSymmetric_of_smooth
+        calls Breakdown.CertCell.GivenShape.Internal.keySecondDeriv_symmetric_of_smooth
+        at lean/Breakdown/CertCell/ShapeSecondSymmetricProof.lean, line 39:  rw [Internal.keySecondDeriv_symmetric_of_smooth h1 h2 P D hP hD κ hκ σ y u w]
+   [9] Breakdown.CertCell.GivenShape.Internal.keySecondDeriv_symmetric_of_smooth
+        calls Breakdown.CertCell.GivenShape.Internal.secondDeriv_symmetric_of_contDiff_one
+        at lean/Breakdown/CertCell/ShapeSecondSymmetricProof.lean, line 29:  exact secondDeriv_symmetric_of_contDiff_one hs.smooth y u w
+   [10] Breakdown.CertCell.GivenShape.Internal.secondDeriv_symmetric_of_contDiff_one
+        applies the rule (a rewrite list) at lean/Breakdown/CertCell/ShapeSecondSymmetricProof.lean, line 18:  · rw [fderiv_zero_of_not_differentiableAt h]
+
+RULE: integral_non_aestronglyMeasurable (kind A). Links: 10.
+   [0] Breakdown.CellLayerSystem.breakdownOnTorus_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.torusBreakdown_of_cell_system_condition
+        at lean/Solution.lean, line 348:  torusBreakdown_of_cell_system_condition D X R T Y N B h
+   [1] Breakdown.CellLayerSystem.torusBreakdown_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.isExtendedCertificate_of_parts
+        at lean/Breakdown/CertTorus/CertificateCorollary.lean, line 14:  obtain ⟨b, hb⟩ := isExtendedCertificate_of_parts
+   [2] Breakdown.CellLayerSystem.isExtendedCertificate_of_parts
+        calls Breakdown.CertCell.cellLayerParts_closed
+        at lean/Breakdown/CellReduction/CellLayerBreakdownCompose.lean, line 181:  have hIC := instanceConsequences_of_hypothesis cellLayerParts_closed.instance_parts D X R T _ h.cell hL
+   [3] Breakdown.CertCell.cellLayerParts_closed
+        calls Breakdown.CertCell.cellResidualFromConditions_of
+        at lean/Breakdown/CertCell/CellLayerClosed.lean, line 108:  (cellResidualFromConditions_of potentialStage_closed rowMomentExpansion_closed pairingStage_closed
+   [4] Breakdown.CertCell.cellResidualFromConditions_of
+        calls Breakdown.CertCell.Assembly.topBound_of
+        at lean/Breakdown/CertCell/CellLayerResidualClosed.lean, line 26:  (Assembly.topBound_of velocitySixthIntegral_closed) hE hBT D R A P T W hN hc hs h hS
+   [5] Breakdown.CertCell.Assembly.topBound_of
+        calls Breakdown.CertCell.Assembly.TopBound.Internal.label_tail_bound
+        at lean/Breakdown/CertCell/AssemblyTopBound.lean, line 42:  exact TopBound.Internal.label_tail_bound hP ι hK hB hQ
+   [6] Breakdown.CertCell.Assembly.TopBound.Internal.label_tail_bound
+        calls Breakdown.CertCell.Assembly.TopBound.Internal.label_component_bound
+        at lean/Breakdown/CertCell/AssemblyTopBoundCore.lean, line 480:  have hsum := Finset.sum_le_sum fun a (_ : a ∈ Finset.univ) => label_component_bound (m := m) (B := B) hP ι hK hB hQ a
+   [7] Breakdown.CertCell.Assembly.TopBound.Internal.label_component_bound
+        calls Breakdown.CertCell.LocalField.localModeGradSquare
+        at lean/Breakdown/CertCell/AssemblyTopBoundCore.lean, line 435:  weighted_of_lift (hgl b) (LocalField.localModeGradSquare K hK m _ _ _ hc ι.1 a b).1
+   [8] Breakdown.CertCell.LocalField.localModeGradSquare
+        calls Breakdown.CellCert.CellAnalysis.ModeGradSquare.Internal.gm_sq
+        at lean/Breakdown/CertCell/LocalResolvedEnergy.lean, line 19:  ModeGradSquare.Internal.gm_sq K hK m n hs.measurable_gradient hs.gradient_two a b⟩
+   [9] Breakdown.CellCert.CellAnalysis.ModeGradSquare.Internal.gm_sq
+        calls Breakdown.CellCert.CellAnalysis.ModeGradSquare.Internal.int_sq_le
+        at lean/Breakdown/FracCell/ModeGradSquare.lean, line 113:  exact mul_le_mul' le_rfl ((int_sq_le _).trans (mul_le_mul' le_rfl hk))
+   [10] Breakdown.CellCert.CellAnalysis.ModeGradSquare.Internal.int_sq_le
+        applies the rule (a rewrite list) at lean/Breakdown/FracCell/ModeGradSquare.lean, line 35:  · rw [integral_non_aestronglyMeasurable hf, enorm_zero]
+
+RULE: of_integral_ne_zero (kind A). Links: 11.
+   [0] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system
+        calls Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        at lean/Solution.lean, line 323:  fractional_breakdown_of_cell_system_proved c D A M MD RD X h
+   [1] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        calls Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1706:  exact FinalCellSystem.fractional_breakdown_of_cell_system_of_parts c D A M MD RD X h
+   [2] Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        calls Breakdown.CellCert.FinalChain.breakdown_of_layers
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1686:  exact FinalChain.breakdown_of_layers c
+   [3] Breakdown.CellCert.FinalChain.breakdown_of_layers
+        calls Breakdown.CellCert.FinalChain.isFracCell_of_layers
+        at lean/Breakdown/FracCell/FinalChain.lean, line 325:  breakdown_of_cellHypothesis ⟨k, N, c, isFracCell_of_layers order_bounds.1 order_bounds.2 c h S
+   [4] Breakdown.CellCert.FinalChain.isFracCell_of_layers
+        calls Breakdown.CellCert.Spectral.spectral_of_blocks
+        at lean/Breakdown/FracCell/FinalChain.lean, line 278:  have hblocks := Spectral.spectral_of_blocks c sd hsd
+   [5] Breakdown.CellCert.Spectral.spectral_of_blocks
+        calls Breakdown.CellCert.Spectral.spectral_of_blocks_of_derivs
+        at lean/Breakdown/FracCell/SpectralAssembly.lean, line 119:  spectral_of_blocks_of_derivs shapeSlope_holds shapeDeriv_holds liftDeriv_holds c sd h
+   [6] Breakdown.CellCert.Spectral.spectral_of_blocks_of_derivs
+        calls Breakdown.CellCert.Spectral.spectral_of_blocks_of_cores
+        at lean/Breakdown/FracCell/SpectralAssembly.lean, line 111:  spectral_of_blocks_of_cores (offAxisCore_of_parts rectOff_holds hL hD)
+   [7] Breakdown.CellCert.Spectral.spectral_of_blocks_of_cores
+        calls Breakdown.CellCert.Spectral.blockBound_of_cores
+        at lean/Breakdown/FracCell/SpectralAssembly.lean, line 95:  spectral_of_blocks_of_bound (blockBound_of_cores hOff hOn) c sd h
+   [8] Breakdown.CellCert.Spectral.blockBound_of_cores
+        calls Breakdown.CellCert.Spectral.blockBound_of_field_cyl
+        at lean/Breakdown/FracCell/SpectralAssembly.lean, line 70:  blockBound_of_field_cyl intervalIdentity intervalMinimal_holds intervalMonotone_holds intervalClosed_holds
+   [9] Breakdown.CellCert.Spectral.blockBound_of_field_cyl
+        calls Breakdown.CellCert.Spectral.blockLocal_of_field
+        at lean/Breakdown/FracCell/BlockLocal.lean, line 111:  blockBound_of_cyl h1 h2 h3 h4 h5 (blockLocal_of_field hW) hC
+   [10] Breakdown.CellCert.Spectral.blockLocal_of_field
+        calls Breakdown.CellCert.Spectral.Internal.SpectralBlocksField.row_memLp
+        at lean/Breakdown/FracCell/BlockLocal.lean, line 78:  row_memLp (hsd.rows_in_blocks b) (by rw [hsd.rows_orthonormal b b, if_pos rfl])
+   [11] Breakdown.CellCert.Spectral.Internal.SpectralBlocksField.row_memLp
+        applies the rule (a term) at lean/Breakdown/FracCell/SpectralBlocksField.lean, line 182:  refine Integrable.of_integral_ne_zero ?_
+
+RULE: deriv_zero_of_not_differentiableAt (kind A). Links: 13.
+   [0] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system
+        calls Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        at lean/Solution.lean, line 323:  fractional_breakdown_of_cell_system_proved c D A M MD RD X h
+   [1] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        calls Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1706:  exact FinalCellSystem.fractional_breakdown_of_cell_system_of_parts c D A M MD RD X h
+   [2] Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        calls Breakdown.CellCert.FinalCellSystem.adjointDualStructureOf_holds
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1684:  exact FinalChain.isFormData_of_rest (cellRest_of_system kernelBoundOfCellSums_holds rowModeGradient_holds adjointLocalOfDual_holds rowTurnDataOf_holds sumWeightsOf_holds adjointDualStructureOf_holds centreKernelSplitOf_h
+   [3] Breakdown.CellCert.FinalCellSystem.adjointDualStructureOf_holds
+        calls Breakdown.CellCert.CellSystem.adjointDualStructure_of
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1675:  | (apply adjointDualStructure_of <;> assumption)
+   [4] Breakdown.CellCert.CellSystem.adjointDualStructure_of
+        calls Breakdown.CellCert.GivenFields.dualFields_of_given
+        at lean/Breakdown/FracCell/SystemBridgeAdjointDual.lean, line 114:  dualFields_of_given D.chart hP A hA j p
+   [5] Breakdown.CellCert.GivenFields.dualFields_of_given
+        calls Breakdown.CellCert.GivenFields.TraceRegularInternal.flux_reg
+        at lean/Breakdown/FracCell/GivenAuxDual.lean, line 459:  (fun γ hγ => TraceRegularInternal.fr_smul _ (TraceRegularInternal.flux_reg P hP _ (hA.flux_shape j γ hγ) _))
+   [6] Breakdown.CellCert.GivenFields.TraceRegularInternal.flux_reg
+        calls Breakdown.CellCert.GivenFields.fluxTerm_radialRegular
+        at lean/Breakdown/FracCell/GivenAuxDual.lean, line 339:  exact fluxTerm_radialRegular P hP j 1 _ β _ (hF.plus_shape j hj) 1 0
+   [7] Breakdown.CellCert.GivenFields.fluxTerm_radialRegular
+        calls Breakdown.CellCert.GivenFields.fluxTerm_radialDiv
+        at lean/Breakdown/FracCell/GivenAuxDualParts.lean, line 636:  obtain ⟨D, hD, hDl, hDm⟩ := fluxTerm_radialDiv P hP j a M β S hS w i
+   [8] Breakdown.CellCert.GivenFields.fluxTerm_radialDiv
+        calls Breakdown.CellCert.GivenFields.fluxScalar_radialDiv
+        at lean/Breakdown/FracCell/GivenAuxDualPartsRest.lean, line 368:  obtain ⟨d, hd, hdl, hdm⟩ := fluxScalar_radialDiv P hP j a M β S hS
+   [9] Breakdown.CellCert.GivenFields.fluxScalar_radialDiv
+        calls Breakdown.CellCert.GivenFields.fluxScalar_divBound
+        at lean/Breakdown/FracCell/GivenAuxDualPartsRestOpen.lean, line 948:  obtain ⟨hm, C, hC⟩ := fluxScalar_divBound P hP j a M β S hS
+   [10] Breakdown.CellCert.GivenFields.fluxScalar_divBound
+        calls Breakdown.CellCert.GivenFields.OpenLeavesInternal.flux_divBound
+        at lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean, line 1817:  OpenLeavesInternal.flux_divBound P hP j a M β S hS
+   [11] Breakdown.CellCert.GivenFields.OpenLeavesInternal.flux_divBound
+        calls Breakdown.CellCert.GivenFields.OpenLeavesInternal.flux_deriv_bound
+        at lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean, line 639:  · obtain ⟨C, hC0, hC⟩ := flux_deriv_bound P hP j a M β S hS
+   [12] Breakdown.CellCert.GivenFields.OpenLeavesInternal.flux_deriv_bound
+        calls Breakdown.CellCert.GivenFields.OpenLeavesInternal.deriv_norm_le_of_eq
+        at lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean, line 458:  refine (deriv_norm_le_of_eq (uniqueDiffWithinAt_Ici 1) hG ?_ ?_).trans (hGb.trans_eq (by rw [← ht0]; ring))
+   [13] Breakdown.CellCert.GivenFields.OpenLeavesInternal.deriv_norm_le_of_eq
+        applies the rule (a rewrite list) at lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean, line 402:  · rw [deriv_zero_of_not_differentiableAt hg, norm_zero]; exact norm_nonneg _
+
+RULE: zero_div (kind B). Links: 2.
+   [0] Breakdown.certificate_orbit
+        calls Breakdown.certificate_orbit_proved
+        at lean/Solution.lean, line 40:  certificate_orbit_proved h
+   [1] Breakdown.certificate_orbit_proved
+        calls Breakdown.Cert.contractionFixedPointHolds_proof
+        at lean/Breakdown/Cert/Main.lean, line 61:  translationCriterionHolds_proof contractionFixedPointHolds_proof
+   [2] Breakdown.Cert.contractionFixedPointHolds_proof
+        applies the rule (a rewrite list) at lean/Breakdown/Cert/ContractionFixedPoint.lean, line 78:  rw [zero_mul, zero_div] at h1
+
+RULE: zero_rpow (kind B). Links: 3.
+   [0] Breakdown.CellLayerSystem.breakdownOnSpace_of_cell_system_condition
+        calls Breakdown.CellLayerSystem.spaceBreakdown_of_cell_system_condition
+        at lean/Solution.lean, line 342:  spaceBreakdown_of_cell_system_condition D X R T Y N B h
+   [1] Breakdown.CellLayerSystem.spaceBreakdown_of_cell_system_condition
+        calls Breakdown.AdjointDefect.testFieldDensityHolds_proof
+        at lean/Breakdown/CellReduction/CellLayerBreakdownClosed.lean, line 53:  (AdjointDefect.adjointDefectBridge_of_pieces (AdjointDefect.representationHolds_of_density AdjointDefect.testFieldDensityHolds_proof) AdjointDefect.potentialBoundHolds_proof (AdjointDefect.dualBoundedBound_of_parts Adjoi
+   [2] Breakdown.AdjointDefect.testFieldDensityHolds_proof
+        calls Breakdown.AdjointDefect.Internal.TestDensity.mixed_tendsto
+        at lean/Breakdown/CellReduction/AdjointTestDensity.lean, line 233:  · exact mixed_tendsto (v := fun n s y => φ n s y - timeCutoff ψ ζ s y)
+   [3] Breakdown.AdjointDefect.Internal.TestDensity.mixed_tendsto
+        applies the rule (a rewrite list) at lean/Breakdown/CellReduction/AdjointTestDensityLimits.lean, line 98:  rw [norm_zero, Real.zero_rpow (by norm_num)] at h1
+
+RULE: sqrt_eq_zero' (kind B). Links: 3.
+   [0] Breakdown.certificate_orbit
+        calls Breakdown.certificate_orbit_proved
+        at lean/Solution.lean, line 40:  certificate_orbit_proved h
+   [1] Breakdown.certificate_orbit_proved
+        calls Breakdown.Cert.borderedInvertibleHolds_of
+        at lean/Breakdown/Cert/Main.lean, line 75:  borderedInvertibleHolds_of heldMetricHolds_of heldMapsToHolds_of heldContractsHolds_of
+   [2] Breakdown.Cert.borderedInvertibleHolds_of
+        calls Breakdown.Cert.Internal.BorderedInvertible.eq_zero_of_bordered_eq_zero
+        at lean/Breakdown/Cert/BorderedInvertible.lean, line 190:  x = 0 := eq_zero_of_bordered_eq_zero h2 d hd p hp
+   [3] Breakdown.Cert.Internal.BorderedInvertible.eq_zero_of_bordered_eq_zero
+        applies the rule (a term) at lean/Breakdown/Cert/BorderedInvertible.lean, line 89:  Real.sqrt_eq_zero'.1 (le_antisymm h0 (Real.sqrt_nonneg _))
+
+RULE: div_eq_zero_iff (kind B). Links: 3.
+   [0] Breakdown.extended_certificate_orbit
+        calls Breakdown.extended_certificate_orbit_proved
+        at lean/Solution.lean, line 227:  extended_certificate_orbit_proved h
+   [1] Breakdown.extended_certificate_orbit_proved
+        calls Breakdown.Held.testSetZero
+        at lean/Breakdown/Cert/ExtendedMain.lean, line 69:  Held.testSetZero Held.adjointEnclosure
+   [2] Breakdown.Held.testSetZero
+        calls Breakdown.Held.testSetZero_of
+        at lean/Breakdown/Held/Exports.lean, line 7:  theorem testSetZero : TestSetZeroStatement := testSetZero_of convexCompactFixedPoint
+   [3] Breakdown.Held.testSetZero_of
+        applies the rule (a term) at lean/Breakdown/Held/TestSetZero.lean, line 128:  rcases div_eq_zero_iff.1 h2 with h3 | h3
+
+RULE: sqrt_eq_zero_of_nonpos (kind B). Links: 7.
+   [0] Breakdown.breakdown_on_space
+        calls Breakdown.breakdownOnSpace_of_profile
+        at lean/Solution.lean, line 18:  breakdownOnSpace_of_profile h
+   [1] Breakdown.breakdownOnSpace_of_profile
+        calls Breakdown.mildRegular_realization
+        at lean/Breakdown/Uniqueness/Space.lean, line 26:  Freq.realization Freq.velocity fieldReading_realization mildRegular_realization
+   [2] Breakdown.mildRegular_realization
+        calls Breakdown.SmoothFlow.mildRegular_of_freq
+        at lean/Breakdown/Uniqueness/Space.lean, line 20:  SmoothFlow.mildRegular_of_freq Freq.realization (fun _ => rfl) (fun _ => rfl) (fun _ => rfl)
+   [3] Breakdown.SmoothFlow.mildRegular_of_freq
+        calls Breakdown.SmoothFlow.exists_symbolFlow_of_homBound
+        at lean/Breakdown/Uniqueness/RegGlue.lean, line 84:  obtain ⟨F, hF⟩ := exists_symbolFlow_of_homBound (aestronglyMeasurable_symbolOf hφ)
+   [4] Breakdown.SmoothFlow.exists_symbolFlow_of_homBound
+        calls Breakdown.SmoothFlow.exists_local_varConst
+        at lean/Breakdown/Uniqueness/RegGlueAux.lean, line 52:  obtain ⟨δ, hδ, hloc⟩ := exists_local_varConst 3 le_rfl B
+   [5] Breakdown.SmoothFlow.exists_local_varConst
+        calls Breakdown.SmoothFlow.exists_varConst_fixedPoint
+        at lean/Breakdown/Uniqueness/RegLocal.lean, line 17:  obtain ⟨δ, hδ, hfix⟩ := exists_varConst_fixedPoint m hm R
+   [6] Breakdown.SmoothFlow.exists_varConst_fixedPoint
+        calls Breakdown.SmoothFlow.hsCurve_limit
+        at lean/Breakdown/Uniqueness/RegLocalAuxFix.lean, line 141:  hsCurve_limit m a (a + δ) B K G (fun n => (hP n).1) (fun n => (hP n).2.1)
+   [7] Breakdown.SmoothFlow.hsCurve_limit
+        applies the rule (a rewrite list) at lean/Breakdown/Uniqueness/RegLocalAuxLimit.lean, line 199:  · rw [Real.sqrt_eq_zero_of_nonpos hB0.le] at hlim
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 3 (division 1).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: inv_zero at lean/Breakdown/FreqTr/VelocityInvert.lean, line 59. Links above it: 4.
+   [0] Breakdown.breakdown_on_torus
+        calls Breakdown.Periodic.breakdownOnTorus_of_profile
+        at lean/Solution.lean, line 21:  Periodic.breakdownOnTorus_of_profile h
+   [1] Breakdown.Periodic.breakdownOnTorus_of_profile
+        calls Breakdown.Freq.velocityInverts_holds
+        at lean/Breakdown/Torus/Main.lean, line 85:  (Freq.freqTrConjSym Freq.fieldOpRealized_holds) Freq.velocityInverts_holds (Freq.freqTrL1L2).2)
+   [2] Breakdown.Freq.velocityInverts_holds
+        calls Breakdown.Freq.velocityInvertsHalfSsp
+        at lean/Breakdown/FreqTr/Realization.lean, line 87:  velocityInvertsHalfSsp velocity_holds testDense_holds.2 testSpan_holds embedMem_holds
+   [3] Breakdown.Freq.velocityInvertsHalfSsp
+        calls Breakdown.Freq.Internal.VelocityInvert.memLp_thetaFun
+        at lean/Breakdown/FreqTr/VelocityInvert.lean, line 374:  inner ℝ (x : L2C) ((memLp_thetaFun t1 t2).toLp _) := by
+   [4] Breakdown.Freq.Internal.VelocityInvert.memLp_thetaFun
+        offers the rule (the list of a tactic that may leave it unused) at lean/Breakdown/FreqTr/VelocityInvert.lean, line 59:  · simp only [norm_zero, mul_zero, inv_zero, zero_mul]
+
+RULE LINE: fderiv_zero_of_not_differentiableAt at lean/Breakdown/FracCell/GivenModelRowshapeOpen.lean, line 458. Links above it: 4.
+   [0] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system
+        calls Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        at lean/Solution.lean, line 323:  fractional_breakdown_of_cell_system_proved c D A M MD RD X h
+   [1] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        calls Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1706:  exact FinalCellSystem.fractional_breakdown_of_cell_system_of_parts c D A M MD RD X h
+   [2] Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        calls Breakdown.CellCert.FinalCellSystem.rowSolenoidalOf_holds
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1690:  X.exterior (exterior_of_system ballSubsetRegion_holds c D A M MD RD X h hSE) (chainEntry X) (cellFacts_of_system (cellOfSystem_of_rest rowPolynomialOfSystem_holds rowTracesOf_holds rowNormalTracesOf_holds (cellDataRest_o
+   [3] Breakdown.CellCert.FinalCellSystem.rowSolenoidalOf_holds
+        calls Breakdown.CellCert.GivenModel.rowSolenoidal_of_mixSame
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1604:  exact rowSolenoidal_of_mixSame c M R hM hR hI (mix_clauses R c.order c.rowMax hR).2.1
+   [4] Breakdown.CellCert.GivenModel.rowSolenoidal_of_mixSame
+        offers the rule (the list of a tactic that may leave it unused) at lean/Breakdown/FracCell/GivenModelRowshapeOpen.lean, line 458:  · simp [fderiv_zero_of_not_differentiableAt hd]
+
+RULE LINE: fderiv_zero_of_not_differentiableAt at lean/Breakdown/FracCell/GivenProfileCentre.lean, line 42. Links above it: 5.
+   [0] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system
+        calls Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        at lean/Solution.lean, line 323:  fractional_breakdown_of_cell_system_proved c D A M MD RD X h
+   [1] Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system_proved
+        calls Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1706:  exact FinalCellSystem.fractional_breakdown_of_cell_system_of_parts c D A M MD RD X h
+   [2] Breakdown.CellCert.FinalCellSystem.fractional_breakdown_of_cell_system_of_parts
+        calls Breakdown.CellCert.FinalCellSystem.centreSecondSymmOf_holds
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1683:  obtain ⟨hSB, hSC, -, hSX, -⟩ := givenParts_of_system rotationRateContinuousOf_holds multiplierContinuousOf_holds profileSmoothOf_holds profileSecondOf_holds profileDivergenceOf_holds profileClassOf_holds profileBoundsOf_
+   [3] Breakdown.CellCert.FinalCellSystem.centreSecondSymmOf_holds
+        calls Breakdown.CellCert.GivenFields.centreSecond_symm_of
+        at lean/Breakdown/FracCell/FinalChain.lean, line 1235:  | (apply centreSecond_symm_of <;> assumption)
+   [4] Breakdown.CellCert.GivenFields.centreSecond_symm_of
+        calls Breakdown.CellCert.GivenFields.GivenProfileCentreInternal.second_symm_of_differentiable
+        at lean/Breakdown/FracCell/GivenProfileCentre.lean, line 91:  exact second_symm_of_differentiable (hs.differentiable one_ne_zero) y u w
+   [5] Breakdown.CellCert.GivenFields.GivenProfileCentreInternal.second_symm_of_differentiable
+        offers the rule (the list of a tactic that may leave it unused) at lean/Breakdown/FracCell/GivenProfileCentre.lean, line 42:  · simp [fderiv_zero_of_not_differentiableAt h]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | lean/Breakdown/CellReduction/InstPressureRegular.lean:236 | Breakdown.CellReduction.Instantiation.Internal.abs_heightRatio_le_one
+  class 1 | rewrite   | inv_zero | lean/Breakdown/CellReduction/InstPressureRegular.lean:276 | Breakdown.CellReduction.Instantiation.Internal.unitPlane_le
+  class 1 | rewrite   | inv_zero | lean/Breakdown/CertCell/AssemblyPiecesFinite.lean:69 | Breakdown.CertCell.Assembly.Internal.PiecesFinite.quad_gap_le
+  class 1 | rewrite   | inv_zero | lean/Breakdown/CertCell/AssemblyRowRemovalAlgebra.lean:386 | Breakdown.CertCell.Assembly.Internal.RowRemoval.lineWeight_bounds
+  class 1 | rewrite   | div_zero | lean/Breakdown/CertCell/InstanceBasic.lean:75 | Breakdown.CertCell.Instance.BasicFactsInternal.heightRatio_le_one
+  class 1 | rewrite   | div_zero | lean/Breakdown/CertCell/InstanceBasic.lean:89 | Breakdown.CertCell.Instance.BasicFactsInternal.neg_heightRatio_le_one
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CellReduction/AdjointFreeShift.lean:206 | Breakdown.AdjointDefect.Internal.FreeShift.freeShift_of_combo
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CellReduction/AdjointQuadTerm.lean:50 | Breakdown.CertReduction.AdjointQuadInternal.ofReal_integral_le
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CellReduction/AdjointRemainderAzimuthalPairing.lean:83 | Breakdown.AdjointDefect.AzimuthalParts.modePairing
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CellReduction/AdjointTestDensityLimits.lean:98 | Breakdown.AdjointDefect.Internal.TestDensity.mixed_tendsto
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CellReduction/AdjointTestDensityLimits.lean:115 | Breakdown.AdjointDefect.Internal.TestDensity.mixed_tendsto
+  class 1 | term      | integral_undef | lean/Breakdown/CellReduction/InstScalarGradient.lean:145 | Breakdown.CellReduction.Instantiation.scalarGradientOrthogonal_holds
+  class 1 | rewrite   | zero_div | lean/Breakdown/CellReduction/InstStepPhase.lean:233 | Breakdown.CellReduction.Instantiation.Internal.stepIntegrand_zero
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CellReduction/SliceSupNormMollify.lean:54 | Breakdown.CertReduction.Internal.WeakFieldMollify.kernel_pow_le
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CellReduction/StrainTerm.lean:79 | Breakdown.CertReduction.strainTerm_of
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/Cert/BorderedInvertible.lean:89 | Breakdown.Cert.Internal.BorderedInvertible.eq_zero_of_bordered_eq_zero
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Cert/CoerciveBase.lean:1059 | Breakdown.Coercive.BaseDensityInternal.integral_le_of_pointwise
+  class 1 | rewrite   | zero_div | lean/Breakdown/Cert/CoerciveFieldModes.lean:246 | Breakdown.Coercive.Internal.FieldModes.sq_sqrt_bound
+  class 1 | rewrite   | zero_div | lean/Breakdown/Cert/CoerciveModeL2.lean:468 | Breakdown.Coercive.ModeL2Internal.weightedMode_bound
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Cert/CoercivePieceFieldCurlWeight.lean:652 | Breakdown.Coercive.CurlWeight.Internal.curlWeightPairing_abs_le
+  class 1 | term      | integral_undef | lean/Breakdown/Cert/CoerciveSmoothApproxClass.lean:79 | Breakdown.Coercive.Internal.SmoothApprox.mollify_divergence_free
+  class 1 | rewrite   | sqrt_eq_zero' | lean/Breakdown/Cert/CoerciveSmoothPieceEpsBounds.lean:55 | Breakdown.Coercive.Internal.SmoothPieceEps.sqrt_cnormSq_le
+  class 1 | rewrite   | zero_div | lean/Breakdown/Cert/CoerciveSmoothPieceEpsCompressionGrid.lean:53 | Breakdown.Coercive.Internal.SmoothPieceEpsCompression.geom_phase_sum
+  class 1 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/Cert/CoerciveSmoothPieceEpsNeg.lean:70 | Breakdown.Coercive.Internal.SmoothPieceEps.ofReal_pieceNorm_sq_le
+  class 1 | rewrite   | zero_div | lean/Breakdown/Cert/ContractionFixedPoint.lean:78 | Breakdown.Cert.contractionFixedPointHolds_proof
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Cert/DenseEnergyCurveBand.lean:923 | Breakdown.Cert.Internal.DenseEnergyBand.tendsto_Lp_two_of_dominated
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Cert/DenseEnergyCurveBand.lean:928 | Breakdown.Cert.Internal.DenseEnergyBand.tendsto_Lp_two_of_dominated
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/Cert/ExtendedBorderedInvertible.lean:47 | Breakdown.Cert.Internal.ExtendedBorderedInvertible.eq_zero_of_bordered_eq_zero
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Cert/ExtendedCoerciveEnergyIdentity.lean:258 | Breakdown.CoerciveWeak.energyIdentitySmoothWeak_of_symmetric
+  class 1 | rewrite   | toReal_top | lean/Breakdown/Cert/ExtendedHeldNonzero.lean:26 | Breakdown.Cert.extendedHeldNonzeroHolds_of
+  class 1 | term      | integral_undef | lean/Breakdown/Cert/FreeEquivariant.lean:142 | Breakdown.Cert.Internal.FreeEquivariant.integral_mem
+  class 1 | rewrite   | toReal_top | lean/Breakdown/Cert/HeldNonzero.lean:157 | Breakdown.Cert.heldNonzeroHolds_of
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Cert/SupBound.lean:27 | Breakdown.Cert.Internal.SupBound.sub_le_of_identity
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/CertCell/ActuatorPairingGradientModes.lean:40 | Breakdown.CertCell.Internal.ActuatorPairingGradient.ae_off_axis
+  class 1 | rewrite   | nonsing_inv_apply_not_isUnit | lean/Breakdown/CertCell/AssemblyEliminationStage.lean:146 | Breakdown.CertCell.Assembly.TurnedBand.Internal.le_exists
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CertCell/AssemblyFlipAverage.lean:171 | Breakdown.CertCell.Assembly.Internal.FlipAverageRight.rhs_flip
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CertCell/AssemblyPotentialEpsCore.lean:45 | Breakdown.CertCell.Assembly.Internal.EpsResolved.setIntegral_add_le_of_nonneg
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CertCell/AssemblyPotentialEpsCore.lean:47 | Breakdown.CertCell.Assembly.Internal.EpsResolved.setIntegral_add_le_of_nonneg
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CertCell/AssemblyPotentialEpsCore.lean:50 | Breakdown.CertCell.Assembly.Internal.EpsResolved.setIntegral_add_le_of_nonneg
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/AssemblyPotentialModelTorusMeanFacts.lean:99 | Breakdown.CertCell.Assembly.Internal.TorusMean.integral_exp_line
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/CertCell/AssemblyRowExpansionLowLong.lean:127 | Breakdown.CertCell.Assembly.Internal.RowIdentity.aestronglyMeasurable_off_axis
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/AssemblyRowShareStacked.lean:95 | Breakdown.CertCell.Assembly.rowShareStacked_holds
+  class 1 | term      | integral_undef | lean/Breakdown/CertCell/AssemblyTopBoundCore.lean:395 | Breakdown.CertCell.Assembly.TopBound.Internal.tail_top_bound'
+  class 1 | rewrite   | integral_undef | lean/Breakdown/CertCell/CreditLeavesBound.lean:36 | Breakdown.CertCell.Internal.setIntegral_le_sum_inter_of_cover
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/CreditPatchBound.lean:74 | Breakdown.CertCell.Bridge.Internal.CreditPatchBound.toEntry_valid
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/InstanceBasic.lean:231 | Breakdown.CertCell.Instance.mirrorEval
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/CertCell/InstancePairGradModes.lean:38 | Breakdown.CertCell.InstancePair.Internal.GradientModes.off_axis_ae
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/LabelRowProfileSspParts.lean:118 | Breakdown.CertCell.CellCalculus.Internal.RowParts.radialCut_left
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/LabelRowProfileSspParts.lean:123 | Breakdown.CertCell.CellCalculus.Internal.RowParts.radialCut_right
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/LabelRowProfileSspParts.lean:128 | Breakdown.CertCell.CellCalculus.Internal.RowParts.heightCut_left
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/LabelRowProfileSspParts.lean:133 | Breakdown.CertCell.CellCalculus.Internal.RowParts.heightCut_right
+  class 1 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/Breakdown/CertCell/ShapeSecondSymmetricProof.lean:18 | Breakdown.CertCell.GivenShape.Internal.secondDeriv_symmetric_of_contDiff_one
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertCell/SmoothSixthPower.lean:111 | Breakdown.smoothSixthPowerBound_of
+  class 1 | rewrite   | zero_div | lean/Breakdown/CertCell/StripTraceParts.lean:756 | Breakdown.CertCell.StripTrace.Internal.wslice
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/CertCell/TailSquareDensity.lean:443 | Breakdown.CertCell.TailBand.squareExteriorSpaceWeak_of
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertCell/ThreeHalves.lean:125 | Breakdown.threeHalvesGradientBound_of
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertTorus/OuterFarBound.lean:91 | Breakdown.FarField.OuterFar.Internal.integral_Ioc_rpow
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertTorus/OuterNearBound.lean:84 | Breakdown.FarField.Internal.integral_Ioc_rpow_neg_half
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertTorus/PicardDerivBound.lean:187 | Breakdown.FarField.Internal.PicardDeriv.integral_rpow_sub_left
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertTorus/PicardDerivBound.lean:193 | Breakdown.FarField.Internal.PicardDeriv.integral_rpow_sub_right
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/CertTorus/RadialWeightBound.lean:98 | Breakdown.FarField.RadialWeightInternal.radial_bound
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/NNiceField.lean:146 | Breakdown.FracInternal.NiceField.continuous_fracPower
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/NNiceField.lean:147 | Breakdown.FracInternal.NiceField.continuous_fracPower
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/OpIntegrable.lean:67 | Breakdown.remainderIntegrable_of
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/OpIntegrable.lean:68 | Breakdown.remainderIntegrable_of
+  class 1 | term      | zero_rpow | lean/Breakdown/Frac/OpNormalizer.lean:46 | Breakdown.FracInternal.integrand_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/OpRemainderProduct.lean:95 | Breakdown.remainderProductIntegrable
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/OpRemainderProduct.lean:96 | Breakdown.remainderProductIntegrable
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/RegPowerHeatBasic.lean:89 | Breakdown.SmoothFlow.powerHeatBasic
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Frac/RegPowerMildMapBasic.lean:57 | Breakdown.SmoothFlow.powerMildMap_solenoidal
+  class 1 | rewrite   | zero_div | lean/Breakdown/Frac/ScaledGlue.lean:38 | Breakdown.FracInternal.scaledGlue_eq
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceDecay.lean:113 | Breakdown.fracCompactDecay
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceDecay.lean:114 | Breakdown.fracCompactDecay
+  class 1 | term      | integral_undef | lean/Breakdown/Frac/SpaceGradient.lean:117 | Breakdown.FracInternal.SpaceGradient.transform_undef
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceLocalization.lean:992 | Breakdown.FracInternal.Localization.tail_tendsto
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceLowerBound.lean:447 | Breakdown.SpaceLowerBound.Internal.integrable_nearKernel_sq
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Frac/SpaceLowerBound.lean:605 | Breakdown.SpaceLowerBound.Internal.pair_term_bound
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusApproxDatum.lean:370 | Breakdown.Periodic.TorusApproxDatum.Internal.eventually_small
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusApproxDatum.lean:374 | Breakdown.Periodic.TorusApproxDatum.Internal.eventually_small
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusApproxForced.lean:274 | Breakdown.Periodic.ApproxForced.Internal.continuousOn_fracPower
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusApproxForced.lean:275 | Breakdown.Periodic.ApproxForced.Internal.continuousOn_fracPower
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusApproxResidual.lean:48 | Breakdown.Periodic.FracApproxResidual.Internal.force_bound
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusApproxSizes.lean:317 | Breakdown.Periodic.TorusApproxSizes.Internal.cut_close
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusCutoffMass.lean:188 | Breakdown.Periodic.CutoffMass.Internal.radial_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusForce.lean:33 | Breakdown.Periodic.FracForce.Internal.sq_le_rpow
+  class 1 | rewrite   | zero_div | lean/Breakdown/Frac/TorusGlue.lean:66 | Breakdown.Periodic.FracGlue.Internal.glue_at
+  class 1 | rewrite   | zero_div | lean/Breakdown/Frac/TorusGlue.lean:158 | Breakdown.Periodic.FracGlue.Internal.piece_mildIdentity
+  class 1 | rewrite   | zero_div | lean/Breakdown/Frac/TorusGlueUnbounded.lean:27 | Breakdown.Periodic.FracInternal.GlueUnbounded.fracGluePieces_stepStart
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusPointwiseBound.lean:191 | Breakdown.Periodic.fracPointwiseBound_of
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusResidualOuterBound.lean:26 | Breakdown.Periodic.FracOuterBoundInternal.integral_singular_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusSource.lean:34 | Breakdown.Periodic.FracTorusSource.Internal.sq_le_rpow
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusSymmetry.lean:290 | Breakdown.Periodic.TorusSymmetry.Internal.rpow_mul_pow_eq
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusUnique.lean:23 | Breakdown.Periodic.FracTorusUnique.Internal.integral_sub_rpow
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/AdmissiblePotential.lean:29 | Breakdown.CellCert.CellFormula.AdmissiblePotentialInternal.right_zero_of_bad
+  class 1 | term      | integral_undef | lean/Breakdown/FracCell/CornerIndependenceParts.lean:992 | Breakdown.CellCert.CellFormula.height_tent_zero
+  class 1 | term      | integral_undef | lean/Breakdown/FracCell/ExteriorNonneg.lean:108 | Breakdown.CellCert.Exterior.exteriorNonneg_of
+  class 1 | rewrite   | deriv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean:402 | Breakdown.CellCert.GivenFields.OpenLeavesInternal.deriv_norm_le_of_eq
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/MeshFarPoly.lean:181 | Breakdown.CellCert.CellAnalysis.MeshFarPolyInternal.coef_add_poly
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/MeshSkeleton.lean:158 | Breakdown.CellCert.CellCoordinates.meshSkeletonSlot_of
+  class 1 | rewrite   | integral_non_aestronglyMeasurable | lean/Breakdown/FracCell/ModeGradSquare.lean:35 | Breakdown.CellCert.CellAnalysis.ModeGradSquare.Internal.int_sq_le
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/ModeRadialLine.lean:466 | Breakdown.CellCert.CellAnalysis.ModeRadialLineInternal.integrable_weak_integrand
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/ReductionAdjointMollifySecondApprox.lean:84 | Breakdown.CellCert.Reduction.MollifySecondApproxInternal.normPow_conv_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCell/ReductionAdjointPowerPairing.lean:267 | Breakdown.CellCert.Reduction.PowerPairingInternal.pow_near
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCell/ReductionAdjointPowerPairing.lean:337 | Breakdown.CellCert.Reduction.PowerPairingInternal.square_point_bound
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/ReductionAdjointWeightedInverseSquare.lean:735 | Breakdown.CellCert.Reduction.modePairingBound
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/RelRadialSide.lean:189 | Breakdown.CellCert.CellFormula.RadialSide.Internal.key
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/RelRadialSide.lean:193 | Breakdown.CellCert.CellFormula.RadialSide.Internal.key
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/FracCell/RowTurnPair.lean:280 | Breakdown.FracInternal.RowTurnPair.axis_null
+  class 1 | term      | integral_undef | lean/Breakdown/FracCell/SegmentIndependenceParts.lean:74 | Breakdown.FracInternal.SegmentParts.fst_slice
+  class 1 | term      | integral_undef | lean/Breakdown/FracCell/SegmentIndependenceParts.lean:124 | Breakdown.FracInternal.SegmentParts.snd_slice
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/ShapeGrad.lean:580 | Breakdown.CellCert.Spectral.Internal.ShapeDeriv.deriv_interior
+  class 1 | term      | integral_non_aestronglyMeasurable | lean/Breakdown/FracCell/SharpDensityModeSeries.lean:91 | Breakdown.CellCert.CellAnalysis.SharpDensityModeSeries.Internal.coeff_sq_sum
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/SharpEnergyVelocityCoef.lean:310 | Breakdown.CellCert.CellAnalysis.SharpEnergyVelocityCoefInternal.br_zero
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCell/SharpEnergyVelocityCoef.lean:325 | Breakdown.CellCert.CellAnalysis.SharpEnergyVelocityCoefInternal.bz_zero
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/SharpWaveSumBound.lean:533 | Breakdown.CellCert.CellAnalysis.SharpWaveSumBound.Internal.good_base_pos
+  class 1 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/FracCell/SharpYSharpEnergyTail.lean:75 | Breakdown.CellCert.CellAnalysis.SharpEnergyTailInternal.tsum_add_le
+  class 1 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/FracCell/SharpYSharpEnergyTail.lean:80 | Breakdown.CellCert.CellAnalysis.SharpEnergyTailInternal.tsum_add_le
+  class 1 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/FracCell/SharpYSharpEnergyTail.lean:94 | Breakdown.CellCert.CellAnalysis.SharpEnergyTailInternal.tsum_finset_le
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/SpectralBlocks.lean:227 | Breakdown.CellCert.Spectral.Internal.SpectralBlocks.row_memLp
+  class 1 | term      | of_integral_ne_zero | lean/Breakdown/FracCell/SpectralBlocksField.lean:182 | Breakdown.CellCert.Spectral.Internal.SpectralBlocksField.row_memLp
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCell/SystemBridgeCentreKernel.lean:243 | Breakdown.CellCert.CellSystem.CentreKernel.Internal.ofReal_setIntegral_le
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/BallShift.lean:44 | Breakdown.SteadyCert.BallShiftInternal.average_sq_le
+  class 1 | rewrite   | zero_div | lean/Breakdown/FracCert/BallShift.lean:243 | Breakdown.SteadyCert.ballShift
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/DriftPower.lean:30 | Breakdown.SteadyCert.Internal.DriftPower.freqPow_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/DriftPowerSolenoidal.lean:555 | Breakdown.SteadyCert.DriftPowerSolenoidalInternal.rpow_pow_add
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/FlowPairing.lean:125 | Breakdown.SteadyCert.Internal.FlowPairing.integrable_weight
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/FreeExists.lean:157 | Breakdown.SteadyCert.FreeExistsInternal.tendsto_of_pow
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/FreeExists.lean:259 | Breakdown.SteadyCert.FreeExistsInternal.closure_core
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/FreeSymbolExistsBasic.lean:114 | Breakdown.SteadyCert.FreeSymbolExistsInternal.divergence
+  class 1 | term      | integral_undef | lean/Breakdown/FracCert/GradientAdd.lean:90 | Breakdown.SteadyCert.GradientAddInternal.pairing_zero
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/HeldExists.lean:377 | Breakdown.FracInternal.HeldExists.pair_triangle
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/HeldStateLimitATest.lean:66 | Breakdown.SteadyCert.CrossTestInternal.strong_weak
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/HeldUnique.lean:296 | Breakdown.SteadyCert.GradientDifferenceInternal.potential_regular
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/HeldUnique.lean:315 | Breakdown.SteadyCert.GradientDifferenceInternal.potential_regular
+  class 1 | rewrite   | integral_undef | lean/Breakdown/FracCert/HeldUnique.lean:322 | Breakdown.SteadyCert.GradientDifferenceInternal.potential_regular
+  class 1 | rewrite   | sqrt_eq_zero' | lean/Breakdown/FracCert/HeldUnique.lean:504 | Breakdown.SteadyCert.heldUnique
+  class 1 | rewrite   | div_eq_zero_iff | lean/Breakdown/FracCert/HeldUnique.lean:540 | Breakdown.SteadyCert.heldUnique
+  class 1 | term      | sqrt_eq_zero' | lean/Breakdown/FracCert/LinearSolve.lean:108 | Breakdown.SteadyCert.linearKernel
+  class 1 | term      | integral_undef | lean/Breakdown/FracCert/LinearSolve.lean:162 | Breakdown.SteadyCert.linearKernel
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/LinearStateClosed.lean:589 | Breakdown.SteadyCert.linearStateClosed
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/PowerSymbolRapid.lean:103 | Breakdown.SteadyCert.PowerSymbolRapid.Internal.pointwise_bound
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/SmoothFirstGain.lean:243 | Breakdown.FracCert.SmoothFirstGain.Internal.sub_rpow_integral
+  class 1 | term      | integral_undef | lean/Breakdown/FracCert/WeakFieldSmooth.lean:53 | Breakdown.FracCert.fieldSmoothOfMoments
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FracCert/WeakRegular.lean:314 | Breakdown.FracCert.WeakRegularInternal.rpow_le_add
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/FreqTr/VelocityInvert.lean:60 | Breakdown.Freq.Internal.VelocityInvert.memLp_thetaFun
+  class 1 | term      | div_eq_zero_iff | lean/Breakdown/Held/TestSetZero.lean:128 | Breakdown.Held.testSetZero_of
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Spectral/Resolvent.lean:125 | Breakdown.Spectral.commute_circleIntegral
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Torus/ApproxResidual.lean:298 | Breakdown.Periodic.ApproxResidual.Internal.force_bound
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Torus/CompareSplit.lean:57 | Breakdown.Periodic.CompareSplit.Internal.tail_integral_le
+  class 1 | rewrite   | zero_div | lean/Breakdown/Torus/Glue.lean:106 | Breakdown.Periodic.Glue.Internal.glue_at
+  class 1 | rewrite   | zero_div | lean/Breakdown/Torus/Glue.lean:192 | Breakdown.Periodic.Glue.Internal.piece_varConst
+  class 1 | rewrite   | zero_div | lean/Breakdown/Torus/GlueUnbounded.lean:26 | Breakdown.Periodic.Internal.Unbounded.gluePieces_stepStart
+  class 1 | term      | tsum_eq_zero_of_not_summable | lean/Breakdown/Torus/HeatComparisonAssembly.lean:100 | Breakdown.Periodic.SourceComparison.Internal.continuous_latticeSum
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Torus/OpBounds.lean:294 | Breakdown.Periodic.OpBounds.Internal.norm_sum_pieceConv_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Torus/SeqOps.lean:217 | Breakdown.Periodic.SeqOps.Internal.integral_rpow_three_quarters
+  class 1 | term      | integral_undef | lean/Breakdown/Torus/StatementsForce.lean:49 | Breakdown.Periodic.Force.Internal.freqTrCoef_neg_apply
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Torus/Unique.lean:23 | Breakdown.Periodic.Unique.Internal.integral_sub_rpow
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Transfer/CompactSimple.lean:78 | Breakdown.compactSimple_of
+  class 1 | rewrite   | zero_div | lean/Breakdown/Transfer/Glue.lean:78 | Breakdown.GlueInternal.glue_eq
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Transfer/VarConstIntegral.lean:162 | Breakdown.VarConstIntegralInternal.integral_rpow_three_quarters
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Uniqueness/LocalBlowup.lean:154 | Breakdown.false_of_orbit_rate
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Uniqueness/ProductBound.lean:188 | Breakdown.lintegral_inner_kernel_le
+  class 1 | rewrite   | sqrt_eq_zero_of_nonpos | lean/Breakdown/Uniqueness/RegLocalAuxLimit.lean:199 | Breakdown.SmoothFlow.hsCurve_limit
+  class 1 | rewrite   | integral_undef | lean/Breakdown/Uniqueness/RegLocalAuxSymm.lean:170 | Breakdown.SmoothFlow.varConstMap_solenoidal
+  class 1 | term      | zero_rpow | lean/Breakdown/Weak/ContinuousVarConst.lean:31 | Breakdown.WeakProfile.Internal.ContinuousVarConst.norm_bilin_le
+  class 1 | rewrite   | zero_rpow | lean/Breakdown/Weak/ContinuousVarConst.lean:41 | Breakdown.WeakProfile.Internal.ContinuousVarConst.kernel_integral
+  class 2a | offered   | inv_zero | lean/Breakdown/FreqTr/VelocityInvert.lean:59 | Breakdown.Freq.Internal.VelocityInvert.memLp_thetaFun
+  class 2a | offered   | zero_div | lean/Breakdown/Cert/ExtendedCoercivePieceEpsStretch.lean:97 | Breakdown.CoerciveWeak.Internal.PieceEpsStretch.anti_rows_bound
+  class 2a | offered   | zero_div | lean/Breakdown/Cert/FreeTransportMild.lean:574 | Breakdown.Cert.Internal.FreePerturbation.propagator_transport_pairing
+  class 2a | offered   | zero_div | lean/Breakdown/Cert/SupBoundRadial.lean:50 | Breakdown.Internal.SupBoundRadial.integral_Ioi
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/AssemblyPotentialGroupsChargePartsCore.lean:340 | Breakdown.CertCell.Assembly.Internal.allPointwise
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/AssemblyPotentialTails.lean:66 | Breakdown.CertCell.Assembly.Internal.PotentialTails.tail_cross_main
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/AssemblyPotentialTails.lean:68 | Breakdown.CertCell.Assembly.Internal.PotentialTails.tail_cross_main
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/RowLowPartStrip.lean:79 | Breakdown.CertCell.CellCalculus.RowLow.Internal.radialStrip_of_smooth
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/RowLowPartStrip.lean:86 | Breakdown.CertCell.CellCalculus.RowLow.Internal.radialStrip_of_smooth
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/RowsMatchKeyRows.lean:538 | Breakdown.CertCell.Assembly.Internal.KeyRows.partVec_gauge_zero
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/TailExteriorLinks.lean:64 | Breakdown.CertCell.TailBand.Internal.ExteriorLinks.quad_lower
+  class 2a | offered   | zero_div | lean/Breakdown/CertCell/TailExteriorLinks.lean:68 | Breakdown.CertCell.TailBand.Internal.ExteriorLinks.quad_lower
+  class 2a | offered   | zero_div | lean/Breakdown/CertTorus/OpLinear.lean:187 | Breakdown.FarField.opLinear_of_kernel
+  class 2a | offered   | zero_rpow | lean/Breakdown/Frac/SpaceLocalization.lean:652 | Breakdown.FracInternal.Localization.kernel_le_profile
+  class 2a | offered   | zero_rpow | lean/Breakdown/Frac/SpaceLocalization.lean:654 | Breakdown.FracInternal.Localization.kernel_le_profile
+  class 2a | offered   | zero_div | lean/Breakdown/FracCell/AxisClosed.lean:236 | Breakdown.FracInternal.AxisClosedParts.grad_cont
+  class 2a | offered   | zero_div | lean/Breakdown/FracCell/CellFormBoundSharp.lean:508 | Breakdown.CellCert.CellAnalysis.CellFormBoundInternal.far_bound'
+  class 2a | offered   | zero_div | lean/Breakdown/FracCell/FormulaYLinear.lean:183 | Breakdown.CellCert.CellFormula.FormulaYLinearInternal.bd_yStrain0
+  class 2a | offered   | zero_div | lean/Breakdown/FracCell/FormulaYLinear.lean:195 | Breakdown.CellCert.CellFormula.FormulaYLinearInternal.yStrain_split
+  class 2 | offered   | zero_div | lean/Breakdown/FracCell/FormulaYLinear.lean:346 | Breakdown.CellCert.CellFormula.FormulaYLinearInternal.yStrainOf_add
+  class 2 | offered   | zero_div | lean/Breakdown/FracCell/FormulaYLinear.lean:354 | Breakdown.CellCert.CellFormula.FormulaYLinearInternal.yStrainOf_smul
+  class 2a | offered   | fderiv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenModelRowshapeOpen.lean:458 | Breakdown.CellCert.GivenModel.rowSolenoidal_of_mixSame
+  class 2a | offered   | fderiv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenProfileCentre.lean:42 | Breakdown.CellCert.GivenFields.GivenProfileCentreInternal.second_symm_of_differentiable
+  class 2a | offered   | zero_rpow | lean/Breakdown/FracCell/ReductionAdjointPowerPairing.lean:476 | Breakdown.CellCert.Reduction.PowerPairingInternal.kern_cos_integral
+  class 2a | offered   | zero_div | lean/Breakdown/FracCell/ShapeGrad.lean:450 | Breakdown.CellCert.Spectral.Internal.ShapeDeriv.turn_dir
+  class 2a | offered   | sqrt_eq_zero' | lean/Breakdown/FracCell/SystemBridgesMatrix.lean:168 | Breakdown.CellCert.CellSystem.rowMultiplier_of_test
+  class 2a | offered   | zero_rpow | lean/Breakdown/FracCert/HeldStateLimitAProfile.lean:273 | Breakdown.SteadyCert.profilePowerTestLimit
+  class 2a | offered   | zero_rpow | lean/Breakdown/FracCert/ProfileMildForm.lean:316 | Breakdown.FracCert.ProfileMildFormInternal.driftSym_orbit
+  class 2a | offered   | inv_eq_zero | lean/Breakdown/FracCert/WeakSimPair.lean:47 | Breakdown.FracCert.simAdjPairing
+  class 2 | rewrite   | zero_div | lean/Breakdown/Torus/TrigHs.lean:87 | Breakdown.Periodic.TrigHs.Internal.integral_exp_Icc
+  class 2a | offered   | zero_rpow | lean/Breakdown/Weak/ContinuousVarConst.lean:195 | Breakdown.WeakProfile.Internal.ContinuousVarConst.integral_continuousOn
+  class 3 | offered   | inv_zero | lean/Breakdown/CertCell/AssemblyPotentialStageCharge.lean:66 | Breakdown.CertCell.Assembly.Internal.inv_abs_le
+  class 3 | rewrite   | sqrt_eq_zero' | lean/Breakdown/CellReduction/PotFluxPolar.lean:297 | Breakdown.PotentialShape.Internal.PolarFlux.axisProfile_sine_eq
+  class 3 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusHeatCompareTorus.lean:64 | Breakdown.Periodic.FracTorusShellSeries.Internal.fracLatticeFactor_le_heat
+  class 3 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/FracCell/SharpSupremumRegular.lean:44 | Breakdown.CellCert.CellAnalysis.SharpSupremumRegular.Internal.tsum_eq_toReal
+  class 3 | rewrite   | toReal_top | lean/Breakdown/FracCell/SharpSupremumRegular.lean:48 | Breakdown.CellCert.CellAnalysis.SharpSupremumRegular.Internal.tsum_eq_toReal
+  class 4 | rewrite   | div_zero | lean/Breakdown/CertCell/InstanceDecay.lean:312 | Breakdown.CertCell.Instance.heightRatio_mem
+  class 4 | rewrite   | div_zero | lean/Breakdown/FracCell/GivenAuxInverseSquareModes.lean:448 | Breakdown.CellCert.GivenFields.RingModesInternal.height_abs
+  class 4 | rewrite   | div_zero | lean/Breakdown/FracCell/GivenAuxInverseSquareModes.lean:559 | Breakdown.CellCert.GivenFields.RingModesInternal.radial_bdd
+  class 4 | rewrite   | div_zero | lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:318 | Breakdown.FracInternal.LayoutRowPressureSideCore.tent_int_radial
+  class 4 | offered   | div_zero | lean/Breakdown/FracCell/ReductionLossKernelBoundParts.lean:563 | Breakdown.CellCert.Reduction.shell_pointwise
+  class 4 | rewrite   | div_zero | lean/Breakdown/FracCert/NiceClassDense.lean:641 | Breakdown.SteadyCert.classAverage
+  class 4 | rewrite   | integral_undef | lean/Breakdown/CellReduction/GapGradTerm.lean:24 | Breakdown.CertReduction.ofReal_integral_le_lintegral
+  class 4 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/Cert/CoerciveSmoothPieceEpsCore.lean:464 | Breakdown.Coercive.Internal.SmoothPieceEpsCore.gradPart_integrable
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/Breakdown/Cert/CoerciveSmoothPieceEpsCore.lean:522 | Breakdown.Coercive.Internal.SmoothPieceEpsCore.norm_fderiv_const_mul_le
+  class 4 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/Cert/CoerciveSmoothPieceMuTransport.lean:2361 | Breakdown.Coercive.Internal.SmoothPieceMuTransport.sumSecondPartials_bound
+  class 4 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/Cert/ExtendedCoercivePieceEpsSumSecondPartials.lean:134 | Breakdown.CoerciveWeak.Internal.ExtendedPieceEpsSumSecondPartials.weakGradPartIntegrable
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/Breakdown/Cert/ExtendedCoercivePieceEpsSumSecondPartials.lean:192 | Breakdown.CoerciveWeak.Internal.ExtendedPieceEpsSumSecondPartials.norm_fderiv_const_mul_le
+  class 4 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/Cert/ExtendedCoercivePieceMuTransport.lean:1802 | Breakdown.Coercive.Internal.WeakPieceMuTransport.sumSecondPartials_bound
+  class 4 | rewrite   | integral_undef | lean/Breakdown/Cert/TimeModulusTransport.lean:146 | Breakdown.Cert.Internal.TimeModulus.sq_norm_intervalIntegral_le
+  class 4 | rewrite   | nonsing_inv_apply_not_isUnit | lean/Breakdown/CertCell/AssemblyRowExpansionRestError.lean:312 | Breakdown.CertCell.Assembly.Internal.inverseWeightedSq_inv_smul
+  class 4 | term      | integral_undef | lean/Breakdown/CertCell/CornerPointTrace.lean:260 | Breakdown.CertCell.SideTrace.Internal.radial_zero_local
+  class 4 | term      | integral_undef | lean/Breakdown/CertCell/CornerPointTrace.lean:351 | Breakdown.CertCell.SideTrace.Internal.height_zero_local
+  class 4 | rewrite   | integral_undef | lean/Breakdown/CertCell/LocalModeIntegrableParts.lean:74 | Breakdown.CertCell.LocalField.Internal.normPow_conv_le_of_dom
+  class 4 | term      | integral_undef | lean/Breakdown/CertCell/LocalModeIntegrableParts.lean:86 | Breakdown.CertCell.LocalField.Internal.sum_integral_le
+  class 4 | rewrite   | integral_undef | lean/Breakdown/CertCell/ThreeHalves.lean:77 | Breakdown.ofReal_integral_le_lintegral
+  class 4 | rewrite   | zero_div | lean/Breakdown/CertCell/TraceHeight.lean:138 | Breakdown.CertCell.Bridge.upperTrace_primitive
+  class 4 | rewrite   | integral_undef | lean/Breakdown/CertTorus/DuhamelSymbolOfBilinSymbol.lean:299 | Breakdown.FarField.integral_conjVec
+  class 4 | rewrite   | integral_undef | lean/Breakdown/CertTorus/DuhamelSymbolOfBilinSymbol.lean:309 | Breakdown.FarField.lerayC_integral
+  class 4 | term      | integral_undef | lean/Breakdown/CertTorus/HeatPartVanishes.lean:32 | Breakdown.FarField.integrable_heatKernel
+  class 4 | term      | of_integral_ne_zero | lean/Breakdown/CertTorus/HeatVelocity.lean:33 | Breakdown.FarField.lintegral_heatKernel_rpow_lt_top
+  class 4 | offered   | zero_rpow | lean/Breakdown/Frac/OpSymbolScalar.lean:49 | Breakdown.FracInternal.scalarCosPart
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/OpSymmetry.lean:204 | Breakdown.FracInternal.rpow_mul_pow_eq_aux
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/OpSymmetryRapid.lean:72 | Breakdown.FracInternal.rapid_rpow_mul_pow
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/RegPowerMildGain.lean:43 | Breakdown.SmoothFlow.lintegral_Ioo_sub_rpow_le_of_lt
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceMollify.lean:104 | Breakdown.FracInternal.mollifyPairing_uniform
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceMollify.lean:105 | Breakdown.FracInternal.mollifyPairing_uniform
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceOrbitRate.lean:150 | Breakdown.limitForcesZero
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceOrbitRate.lean:154 | Breakdown.limitForcesZero
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/SpaceSolenoidal.lean:122 | Breakdown.FracInternal.rpow_mul_pow_eq_aux
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusKernel.lean:49 | Breakdown.Periodic.FracKernelInternal.sq_le_rpow
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Frac/TorusPointwiseBound.lean:65 | Breakdown.FracInternal.near_radial
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/CornerIndependenceParts.lean:1070 | Breakdown.CellCert.CellFormula.radial_pos
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/CornerIndependenceParts.lean:1160 | Breakdown.CellCert.CellFormula.radial_zero
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/GaugeInvarianceParts.lean:56 | Breakdown.CellCert.CellFormula.ftc_line
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/GaugeInvarianceParts.lean:59 | Breakdown.CellCert.CellFormula.ftc_line
+  class 4 | term      | deriv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenAuxActuator.lean:83 | Breakdown.CellCert.GivenFields.deriv_vanish
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/GivenAuxActuatorOpen.lean:1951 | Breakdown.CellCert.GivenFields.meanProfile_origin
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenAuxAtomGrad.lean:174 | Breakdown.CellCert.GivenFields.atomScalar_gradBound
+  class 4 | rewrite   | deriv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenAuxDualPartsRestOpen.lean:132 | Breakdown.CellCert.GivenFields.DualRestOpenInternal.deriv_norm_le_of_eq
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/GivenAuxInverseSquareRing.lean:41 | Breakdown.CellCert.GivenFields.integral_exp_int
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/GivenAuxPinSmoothLocalLeaves.lean:2180 | Breakdown.CellCert.GivenFields.divd_identity
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/GivenAuxRingModeWeak.lean:384 | Breakdown.FracInternal.RingModeWeak.wave_int
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/GivenModelRegular.lean:45 | Breakdown.CellCert.GivenModel.rHat_bound
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/GivenModelRowsParts.lean:489 | Breakdown.CellCert.GivenModel.RowsInternal.freqExp_integral
+  class 4 | rewrite   | deriv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenProfilePowerField.lean:318 | Breakdown.FracInternal.ProfilePower.norm_deriv_le_of_eqOn_Ici
+  class 4 | rewrite   | deriv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/GivenProfilePowerField.lean:360 | Breakdown.FracInternal.ProfilePower.norm_deriv_le_of_eqOn_Iic
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/FracCell/GivenProfilePowerModulusBound.lean:567 | Breakdown.FracInternal.ProfilePower.rpow_pow_eq
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureBoundary.lean:268 | Breakdown.FracInternal.LayoutRowPressureBoundary.radial_strip_trace
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureBoundary.lean:274 | Breakdown.FracInternal.LayoutRowPressureBoundary.radial_strip_trace
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:68 | Breakdown.FracInternal.LayoutRowPressureSideCore.tent_at_zero
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:928 | Breakdown.FracInternal.LayoutRowPressureSideCore.radial_slope_parts
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:933 | Breakdown.FracInternal.LayoutRowPressureSideCore.radial_slope_parts
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:1026 | Breakdown.FracInternal.LayoutRowPressureSideCore.height_slope_parts
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:1031 | Breakdown.FracInternal.LayoutRowPressureSideCore.height_slope_parts
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowViscousSides.lean:547 | Breakdown.FracInternal.LayoutRowViscousSides.radial_strip_trace
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/LayoutRowViscousSides.lean:553 | Breakdown.FracInternal.LayoutRowViscousSides.radial_strip_trace
+  class 4 | rewrite   | tsum_eq_zero_of_not_summable | lean/Breakdown/FracCell/MeshFar.lean:82 | Breakdown.CellCert.CellAnalysis.MeshFarInternal.tsum_le_of_le
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/ModeHeightAxis.lean:74 | Breakdown.SteadyCert.ModeHeightAxisInternal.normPow_conv_le_of_dom
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/ModeHeightAxis.lean:86 | Breakdown.SteadyCert.ModeHeightAxisInternal.sum_integral_le
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/ModeOrthSame.lean:198 | Breakdown.CellCert.Spectral.Internal.ModeOrthSame.integral_eq_zero_of_modes
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/ModeRectIntegrable.lean:71 | Breakdown.SteadyCert.ModeRectIntegrableInternal.normPow_conv_le_of_dom
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/ModeRectIntegrable.lean:83 | Breakdown.SteadyCert.ModeRectIntegrableInternal.sum_integral_le
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/RayWeak.lean:146 | Breakdown.FracInternal.RayWeakApprox.cutoffTail
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/RayWeak.lean:296 | Breakdown.FracInternal.RayWeakApprox.normPow_convolution_le
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/ReductionAdjointFrameMirrorLeaves.lean:172 | Breakdown.FracInternal.FrameMirrorLeaves.conv_pow_le
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/ReductionAdjointFrameMirrorLeaves.lean:645 | Breakdown.FracInternal.FrameMirrorLeaves.cutoff_tail
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/ReductionLossKernelBoundParts.lean:734 | Breakdown.CellCert.Reduction.KernelSectors.signedTurn_props
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/ReductionLossKernelBoundPiece.lean:72 | Breakdown.CellCert.Reduction.firstDist_le_aux
+  class 4 | offered   | zero_div | lean/Breakdown/FracCell/ReductionLossKernelBoundSheet.lean:454 | Breakdown.CellCert.Reduction.KernelSectors.signedTurn_small
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/ReductionLossKernelPotentialApprox.lean:146 | Breakdown.FracInternal.KernelPotentialApprox.cutoffTail
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/ReductionLossKernelPotentialApprox.lean:296 | Breakdown.FracInternal.KernelPotentialApprox.normPow_convolution_le
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/ReductionLossSupNorm.lean:76 | Breakdown.FracInternal.SupNormBound.normPow_conv_le
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/ReductionLossSupNorm.lean:88 | Breakdown.FracInternal.SupNormBound.sum_integral_le
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/StrainFaceHeightNormal.lean:81 | Breakdown.CellCert.CellFormula.hbase
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCell/StrainFaceHeightNormal.lean:84 | Breakdown.CellCert.CellFormula.hbase
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/StrainFaceSideStripIntegrable.lean:71 | Breakdown.SteadyCert.SideStripSixInternal.normPow_conv_le_of_dom
+  class 4 | term      | integral_undef | lean/Breakdown/FracCell/StrainFaceSideStripIntegrable.lean:83 | Breakdown.SteadyCert.SideStripSixInternal.sum_integral_le
+  class 4 | rewrite   | deriv_zero_of_not_differentiableAt | lean/Breakdown/FracCell/VelocityTail.lean:110 | Breakdown.CellCert.CellAnalysis.norm_deriv_le_of_ae_aux
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/VelocityTail.lean:240 | Breakdown.CellCert.CellAnalysis.radialTailPart_of
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCell/VelocityTail.lean:286 | Breakdown.CellCert.CellAnalysis.heightTailPart_of
+  class 4 | rewrite   | zero_div | lean/Breakdown/FracCert/InverseSquare.lean:313 | Breakdown.FracInternal.cutoffTail
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCert/InverseSquare.lean:463 | Breakdown.FracInternal.normPow_convolution_le
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCert/InverseSquare.lean:595 | Breakdown.FracInternal.partial_zero_of_not_measurable
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCert/QuadraticSquare.lean:69 | Breakdown.SteadyCert.QuadraticSquareInternal.normPow_conv_le
+  class 4 | offered   | zero_rpow | lean/Breakdown/FracCert/SecondOrderComplete.lean:310 | Breakdown.SteadyCert.exists_lim
+  class 4 | rewrite   | integral_undef | lean/Breakdown/FracCert/SixthGradientBound.lean:75 | Breakdown.SteadyCert.SixthGradientBoundInternal.normPow_conv_le_of_dom
+  class 4 | term      | integral_undef | lean/Breakdown/FracCert/SixthGradientBound.lean:87 | Breakdown.SteadyCert.SixthGradientBoundInternal.sum_integral_le
+  class 4 | term      | zero_rpow | lean/Breakdown/FracCert/SmoothMomentStep.lean:29 | Breakdown.FracCert.lintegral_rpow_sub_le
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Uniqueness/MildUnique.lean:24 | Breakdown.integral_sub_rpow_neg_three_quarters
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Uniqueness/RegAprioriAuxIntegralIneq.lean:87 | Breakdown.SmoothFlow.lintegral_kernel_eq
+  class 4 | rewrite   | zero_rpow | lean/Breakdown/Uniqueness/RegPersistAuxGain.lean:43 | Breakdown.SmoothFlow.lintegral_Ioo_sub_rpow_le
+  class 4 | rewrite   | integral_undef | lean/Breakdown/Uniqueness/SelfStress.lean:103 | Breakdown.abs_integral_add_le_of_integrable

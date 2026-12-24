@@ -1,0 +1,56 @@
+path,line,names,kinds,text
+grh/src/Lib/Adelic/Adeles/SemilocalProducts.lean,346,inv_zero,A,"prod_eq_zero (f := fun w : S ↦ ‖x w‖) (mem_univ w) (norm_eq_zero.2 hw), _root_.inv_zero]"
+grh/src/Lib/Adelic/Adeles/StrongApproximation.lean,629,of_integral_ne_zero,A,have hη_int : Integrable (fun x : 𝔸 E ↦ η x) μ := .of_integral_ne_zero (hη_pos.trans_eq hJ_eq).ne'
+grh/src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean,339,of_integral_ne_zero,A,(map_subgroupOf_eq_of_le hΓH) hF.measurable hF_inv (.of_integral_ne_zero h_ne)).2
+grh/src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean,353,of_integral_ne_zero,A,(h_identDistrib b).integrable_iff.2 (Integrable.of_integral_ne_zero hx).smul_measure_nnreal
+grh/src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean,254,of_integral_ne_zero,A,.of_integral_ne_zero (hχ.trans_ne (ofReal_ne_zero.2 (measureReal_pos_of_isLevel K).ne'))
+grh/src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean,104,zero_div,B,"rw [charMean, MulChar.sum_eq_zero_of_ne_one hχ, zero_div]"
+grh/src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean,171,zero_rpow,B,simp [Real.zero_rpow (one_pos.trans hs_one).ne']
+grh/src/Lib/Analytic/PrimeNumberTheorem/Tauberian.lean,86,of_integral_ne_zero,A,"exact ⟨.of_integral_ne_zero (h_eq.trans_ne (by positivity)), h_eq⟩"
+grh/src/Lib/Analytic/ZeroSymmetry.lean,75,div_eq_zero_iff,B,exact (div_eq_zero_iff.1 hL).resolve_right gamma_ne
+grh/src/Lib/Analytic/ZeroSymmetry.lean,81,zero_div,B,"hΛ_inv, zero_div]"
+grh/src/Lib/CM/FormalGroup/PrimeNotation.lean,235,zero_div,B,"rw [← zero_div ((p : ℝ) ^ e), ← ite_div, ← one_sub_chiK_pow_div_two, div_pow, inv_pow]"
+grh/src/Lib/CM/KroneckerLimit.lean,203,of_integral_ne_zero,A,refine .of_integral_ne_zero ((integral_shiftedTerm hy hs_half m).trans_ne ?_)
+grh/src/Lib/CM/Sigma/ThetaSections.lean,706,zero_div,B,"have hgw : g w ≠ 0 := fun h ↦ hw (by rw [h_slope hz, h, zero_div])"
+grh/src/Lib/ClassField/HeckeL/ContinuationAtOne.lean,95,of_integral_ne_zero,A,".const_mul (.of_integral_ne_zero (by simp [h_translate, hW_vol])) (c i)"
+grh/src/Lib/ClassField/HeckeL/ContinuationAtOne.lean,365,of_integral_ne_zero,A,"refine ⟨.of_integral_ne_zero ?_, h_value⟩"
+grh/src/Lib/ClassField/HeckeL/EulerProduct.lean,155,zero_rpow,B,· simp [Real.zero_rpow (neg_neg_of_pos (zero_lt_one.trans hs)).ne]
+grh/src/Lib/ClassField/HeckeL/EulerProduct.lean,554,zero_cpow,B,· simp [zero_cpow (neg_ne_zero.mpr (ofReal_ne_zero.mpr (zero_lt_one.trans hs).ne'))]
+grh/src/Lib/Cohomology/Etale/ProperFunctors.lean,311,sSup_empty,B,"rw [← sSup_empty, hU.mem_sSup_iff]"
+grh/src/Lib/Cyclotomic/Voronoi.lean,160,Gammaℝ_eq_zero_iff,A,"ite_eq_iff, Gammaℝ_eq_zero_iff]"
+grh/src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean,56,of_integral_ne_zero,A,have integrable := Integrable.of_integral_ne_zero (gauss.trans_ne (by simp))
+grh/src/Lib/DiscreteSeries/Haar/CayleyChart.lean,260,of_integral_ne_zero,A,(.of_integral_ne_zero (h_one.trans_ne one_ne_zero))]
+grh/src/Lib/DiscreteSeries/Theta/BlockRule.lean,299,sub_eq_zero_of_le,B,"simpa [hzero, Nat.sub_eq_zero_of_le hle, doubledBlock] using hentries.symm"
+grh/src/Lib/GaloisRep/Main/AllRanks.lean,145,sqrt_eq_zero',B,"Real.sqrt_eq_zero', Circle.norm_coe, zpow_ne_zero] using"
+grh/src/Lib/General/Combinatorics.lean,175,zero_div,B,"rw [S.sum_image' (fun s ↦ G s / D) fibre, ← S.sum_div, h_sum, zero_div]"
+grh/src/Lib/General/Measure/HaarNormalisation.lean,138,of_integral_ne_zero,A,"rw [← ofReal_integral_eq_lintegral_ofReal (.of_integral_ne_zero (hv.trans_ne hv_ne)) hf, hv]"
+grh/src/Lib/General/Measure/IntegralOperators.lean,84,zero_rpow,B,"simp [integral_rpow (.inl h_exp), zero_rpow hp.ne']"
+grh/src/Lib/General/NumberTheory/CoefficientRings.lean,74,card_eq_zero_of_infinite,A,exact h_card Nat.card_eq_zero_of_infinite
+grh/src/Lib/Shimura/GoodReduction/GaussSums.lean,452,of_integral_ne_zero,A,((Integrable.of_integral_ne_zero h_gauss_ne).comp_add_right z).const_mul c'
+grh/src/Lib/Shimura/Transfer/WeightOccurs.lean,256,div_eq_zero_iff,B,"← sum_div, div_eq_zero_iff, h_mult, or_false] at h_sum ⊢"
+grh/src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean,690,integral_undef,A,· simp [integral_undef h_int]
+grh/src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,567,of_integral_ne_zero,A,have p_int : Integrable p := .of_integral_ne_zero (by simpa [fourier_eq] using h_ne)
+grh/src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,813,of_integral_ne_zero,A,"have F_int : Integrable F := .of_integral_ne_zero (by simp [h_integral, x_ne])"
+grh/src/Lib/Speed.lean,57,card_eq_zero_of_infinite,A,MeasureTheory.lintegral_of_isEmpty PartialOrder.mkOfGroupCone_le_iff Nat.card_eq_zero_of_infinite
+grh/src/Lib/Speed.lean,64,sub_eq_zero_of_le,B,Submodule.smul_mem_iff' IsKleinFour.card_four' Nat.sub_eq_zero_of_le IsUnit.inv_mul_cancel
+grh/src/Lib/Weil/Fock/Basic.lean,261,of_integral_ne_zero,A,simpa using Integrable.of_integral_ne_zero (h_gauss.trans_ne (by simp))
+grh/src/Lib/Weil/Fock/Basic.lean,496,of_integral_ne_zero,A,rw [integral_prod _ (.of_integral_ne_zero (right_ne_zero_of_mul_eq_one h_gauss))] at h_gauss
+grh/src/Lib/Weil/Fock/WeightedNorms.lean,184,integral_undef,A,"· simp [fockMoment, integral_undef hF]"
+grh/src/Lib/Weil/Fock/WeightedNorms.lean,491,zero_div,B,"dotProduct_smul, smul_comm s, sub_self, zero_div, exp_zero]"
+grh/src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean,139,sub_eq_zero_of_le,B,| zero => simpa using (Nat.sub_eq_zero_of_le D.k_pos).symm
+grh/src/New/Determinant/Chain/NormOfChain.lean,326,zero_div,B,"zero_div, Real.rpow_zero, one_mul, one_mul]"
+grh/src/New/Determinant/Exchange/TheoremForPartners.lean,524,zero_div,B,"rw [mul_zero, zero_div, zero_mul]"
+grh/src/New/Main.lean,53,Gammaℝ_eq_zero_iff,A,"obtain ⟨_ | n, rfl⟩ := Gammaℝ_eq_zero_iff.1 h_pole <;> grind"
+grh/src/New/OneLift/ComparisonOperator/FirstFactors.lean,188,sqrt_eq_zero',B,"all_goals simp [log_mul, ne, log_sqrt, pos, sqrt_eq_zero', ← pow_mul,"
+grh/src/New/Reduction/Zeros/PrimeError.lean,313,of_integral_ne_zero,A,".of_integral_ne_zero (by simp [hP_val, k.factorial_ne_zero, hs_sub_ne])"
+grh/src/New/Reduction/Zeros/PrimeError.lean,438,div_zero,A,"simp only [sub_self, mul_zero, div_zero]"
+grh/src/New/Spanning/Frames/Levels.lean,509,sub_eq_zero_of_le,B,"Nat.sub_eq_zero_of_le hl,"
+grh/src/New/Spanning/Frames/Levels.lean,510,sub_eq_zero_of_le,B,"Nat.sub_eq_zero_of_le (hl.trans l.le_succ), descConv, descConv]"
+grh/src/New/Spanning/Frames/RealBandLimits.lean,137,sqrt_eq_zero',B,"simp [normalizedCellIntegral, norm_p, hF.k_eq, normalizedOrbitalIntegral, sqrt_eq_zero']"
+grh/src/New/Spanning/Frames/RealBandLimits.lean,208,sqrt_eq_zero',B,sqrt_eq_zero']
+grh/src/New/Spanning/MainTerm/KloostermanSum.lean,60,integral_undef tsum_eq_zero_of_not_summable,A,"· rw [integral_undef hf, tsum_eq_zero_of_not_summable]"
+grh/src/New/Spanning/Unfolding/TermStructure.lean,482,sub_eq_zero_of_le,B,"· rw [h_rank.linkedX₀_eq_top h_disc, Nat.sub_eq_zero_of_le"
+grh/src/New/UpperBound/Divisibility/JetExponent.lean,476,zero_div,B,"simp only [partnerTerm, he, ite_true, add_div, ite_div, zero_div, ite_mul, one_mul, zero_mul,"
+grh/src/New/UpperBound/ElementaryDivisors/Edges.lean,135,sub_eq_zero_of_le,B,· simp [Nat.sub_eq_zero_of_le hmd]
+grh/src/New/UpperBound/ElementaryDivisors/RootLemma.lean,67,card_eq_zero_of_infinite,A,| inr _ => simp [Nat.card_eq_zero_of_infinite (α := ResidueField W)]
+grh/src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean,557,of_integral_ne_zero,A,exact .of_integral_ne_zero ((integral_exp_neg_inv_mul_normalizedVolume ha).trans_ne

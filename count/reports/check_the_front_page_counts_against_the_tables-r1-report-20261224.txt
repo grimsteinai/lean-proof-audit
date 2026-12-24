@@ -1,0 +1,25 @@
+REPORT of check_the_front_page_counts_against_the_tables-r1-20261224.py
+1. DIVISION LINES, counted in the kept tables of lines
+  [SAME] OpenAI, Navier-Stokes blow-up: 7 lines in the table of 164 rows; the front page gives 7
+  [SAME] OpenAI, Euler blow-up: 11 lines in the table of 29 rows; the front page gives 11
+  [SAME] Alpöge and Buckmaster, Navier-Stokes without a force: 14 lines in the table of 299 rows; the front page gives 14
+  [SAME] Riemann proof, community repository, newest version counted: 5 lines in the table of 57 rows; the front page gives 5
+  [SAME] Anthropic, Exponential Time Hypothesis: 7 lines in the table of 17 rows; the front page gives 7
+  [SAME] Google DeepMind, AlphaProof Nexus: 2 lines in the table of 14 rows; the front page gives 2
+  [SAME] Google DeepMind, Formal Papers and PaperLib, under any name space: 1,085 lines in the table of 15,784 rows; the front page gives 1,085
+  [SAME] The 41 statements, Sutherland's edition, each distinct file once: 636 lines in the table of 2,845 rows; the front page gives 636
+2. LINES ON A CERTAIN CHAIN FROM A MAIN THEOREM, from the summaries of the trace through the source
+  [SAME] OpenAI, Birch and Swinnerton-Dyer rank conjecture, in the files its theorem imports: 32 division lines traced, 3 of them on a certain chain; the front page gives 32 and 3
+  [SAME] Alpöge and Buckmaster, Navier-Stokes without a force: 14 division lines traced, 6 of them on a certain chain; the front page gives 14 and 6
+  [SAME] Riemann proof, community repository: 5 division lines traced, 0 of them on a certain chain; the front page gives 5 and 0
+  [SAME] Anthropic, Exponential Time Hypothesis: 7 division lines traced, 3 of them on a certain chain; the front page gives 7 and 3
+  [SAME] Google DeepMind, AlphaProof Nexus: 2 division lines traced, 0 of them on a certain chain; the front page gives 2 and 0
+  [SAME] OpenAI, Euler blow-up: 11 division lines traced, 0 of them on a certain chain; the front page gives 11 and 0
+  [SAME] Riemann proof, community repository: 1 line reached by certain links that offers the rule to a tactic; the front page gives 1
+  [SAME] OpenAI, Navier-Stokes blow-up: 7 division lines traced, all 7 reached by certain links and offered to a tactic, so Lean's own record settles them; the front page gives 7
+  [SAME] The 41 statements, Sutherland's edition: 547 division lines on a certain chain, added over the 15 projects; the front page gives 547
+3. LEAN'S OWN RECORD for OpenAI's Navier-Stokes proof, from what Lean 4.34.0-rc2 printed on 21 December 2026
+  [SAME] declarations whose checked term holds div_zero or inv_zero: 51; of them the main theorems rest on: 45; the front page gives 51 and 45
+  [SAME] Lean's shortest chain from a main theorem to a use of div_zero: 12 steps; the front page gives 12
+  [SAME] that chain ends in the lemma context_angular_band
+FIGURES THAT DIFFER: 0

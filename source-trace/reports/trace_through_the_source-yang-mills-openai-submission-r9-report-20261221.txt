@@ -1,0 +1,333 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Yang-Mills, the submission of 28 October 2026
+version: commit 3456e5e7; folder: the 9467 files listed in yang-mills-openai-submission.txt; Lean files read: 9,467; lines read: 996,488; declarations found: 99,919 (with a name 99,541; examples and unnamed instances 378)
+seconds: reading the declarations 6; tying the names 186; walking 0
+main theorems: YangMills.jointExistence; found: 1 of 1
+ties between declarations: 913,816; of them sure and a step 556,572; sure and only offered 19,651; not sure 337,593
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 23,929; along sure names in any form 25,372; along every tie 62,902
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 141 (naming div_zero or inv_zero: 7; naming a rule of kind A: 36)
+  class 1: 12 lines (division 1; kind A 3). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 3 lines (division 1; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 51 lines (division 1; kind A 7). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 71 lines (division 4; kind A 22). not reached by name from a main theorem
+  class 5: 4 lines (division 0; kind A 3). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 9.
+   [0] YangMills.jointExistence
+        calls YangMills.constructed
+        at Solution.lean, line 6:  obtain ⟨C,_,_,reg,orders⟩ := YangMills.constructed.{0,0} g hg 1 zero_lt_one
+   [1] YangMills.constructed
+        calls YM.Nonperturbative.existence
+        at Construction.lean, line 32:  obtain ⟨C,penalty,makes,orders⟩ := Nonperturbative.existence.{u,v} g.core (GaugeGroup.coreSimple hg) b hb
+   [2] YM.Nonperturbative.existence
+        calls YM.Independent.fundedRun
+        at YM/Nonperturbative/Headlines.lean, line 21:  let R := Independent.fundedRun hG hb
+   [3] YM.Independent.fundedRun
+        calls YM.PhysicalNext.Repeat.Legato.Run
+        at YM/Independent/ConstructionRun.lean, line 30:  def fundedRun {G : Gauge} (hG : G.Simple) {b : ℝ} (hb : 0 < b) : Run G :=
+   [4] YM.PhysicalNext.Repeat.Legato.Run
+        calls YM.PhysicalNext.Repeat.Legato.Bandage
+        at YM/FullVolume/Cross.lean, line 37:  b : Bandage kit y w
+   [5] YM.PhysicalNext.Repeat.Legato.Bandage
+        calls YM.PhysicalNext.Repeat.Cub.MainTest
+        at YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Stage/Iris.lean, line 29:  corners : Cub.MainTest X.target X.expense X.span R X.shape prices memberB A.delay
+   [6] YM.PhysicalNext.Repeat.Cub.MainTest
+        calls YM.PhysicalNext.Repeat.Cub.Eve
+        at YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Direction.lean, line 24:  abbrev MainTest (T:Delays Θ) := ∀ j x,T.betaEntry j ≤ x →∀ i d,M.first≤ i→ StepStages j i→ d+3≤ i→ Nonempty (Eve j i d (M.profile i).order (D.L j) (M.profile i) (M.profile j) (Pressure.Testing.query M K j i) M.kernel (P 
+   [7] YM.PhysicalNext.Repeat.Cub.Eve
+        calls YM.PhysicalNext.Repeat.Cub.corn
+        at YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Chant.lean, line 47:  (let F:= (Labels.frames G).level d; let kp:=Local.testPrice F*current+Local.readPrice (hol G) F*((L₀.val:ℝ)^d*(2*marvel (Q:=v) (L:=L₀) (x:=x) Z)); Motion.orbitCost F*(Local.errorPrice (hol G) F*(corn G d*title G P*kp))≤ 
+   [8] YM.PhysicalNext.Repeat.Cub.corn
+        calls YM.MultiNext.SignedSource.Lyre.lyre
+        at YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Reroute.lean, line 30:  def corn (G:Gauge)(d:ℕ) := 1+∑ i∈range (d+1),(Lyre.lyre i G).choose
+   [9] YM.MultiNext.SignedSource.Lyre.lyre
+        applies the rule (a rewrite list) at YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Lyres.lean, line 123:  · unfold w; rw [← H,inv_zero,zero_smul,Pi.zero_apply,norm_zero]; exact (width_pos ..).le
+
+RULE: integral_undef (kind A). Links: 7.
+   [0] YangMills.jointExistence
+        calls YangMills.constructed
+        at Solution.lean, line 6:  obtain ⟨C,_,_,reg,orders⟩ := YangMills.constructed.{0,0} g hg 1 zero_lt_one
+   [1] YangMills.constructed
+        calls YM.Nonperturbative.existence
+        at Construction.lean, line 32:  obtain ⟨C,penalty,makes,orders⟩ := Nonperturbative.existence.{u,v} g.core (GaugeGroup.coreSimple hg) b hb
+   [2] YM.Nonperturbative.existence
+        calls YM.Nonperturbative.continuum_with_position_tests
+        at YM/Nonperturbative/Headlines.lean, line 22:  obtain ⟨penalty, allOrders⟩ := continuum_with_position_tests.{u,v} hG hb
+   [3] YM.Nonperturbative.continuum_with_position_tests
+        calls YM.R2IGoals.fromFunded
+        at YM/Nonperturbative/Continuum.lean, line 44:  (R2IGoals.fromFunded.{u} W hG funded).refine p
+   [4] YM.R2IGoals.fromFunded
+        calls YM.EveryPhase.all_characters
+        at YM/R2I/Campaign/Accepted.lean, line 158:  obtain ⟨L,hL⟩:= EveryPhase.all_characters F
+   [5] YM.EveryPhase.all_characters
+        calls YM.EveryPhase.inverse_square
+        at YM/EveryPhase/Extension.lean, line 77:  exact ⟨L,boundary_realizes L,reaches L,every L,boundary_zero_energy L,light_bound L,inverse_square L,
+   [6] YM.EveryPhase.inverse_square
+        calls YM.EveryPhase.decay
+        at YM/EveryPhase/Decay.lean, line 192:  Complex.real_le_real.mpr (decay _ _ hD (hI i) _ hh)⟩
+   [7] YM.EveryPhase.decay
+        applies the rule (a term) at YM/EveryPhase/Decay.lean, line 55:  have ht := integral_undef hh; dsimp only [T] at ht; rw [density_power r hr] at ht
+
+RULE: zero_div (kind B). Links: 8.
+   [0] YangMills.jointExistence
+        calls YangMills.constructed
+        at Solution.lean, line 6:  obtain ⟨C,_,_,reg,orders⟩ := YangMills.constructed.{0,0} g hg 1 zero_lt_one
+   [1] YangMills.constructed
+        calls YM.Nonperturbative.existence
+        at Construction.lean, line 32:  obtain ⟨C,penalty,makes,orders⟩ := Nonperturbative.existence.{u,v} g.core (GaugeGroup.coreSimple hg) b hb
+   [2] YM.Nonperturbative.existence
+        calls YM.Independent.fundedRun
+        at YM/Nonperturbative/Headlines.lean, line 21:  let R := Independent.fundedRun hG hb
+   [3] YM.Independent.fundedRun
+        calls YM.Independent.constructionRun
+        at YM/Independent/ConstructionRun.lean, line 31:  (constructionRun hG hb).choose
+   [4] YM.Independent.constructionRun
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+        at YM/Independent/ConstructionRun.lean, line 21:  R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+   [5] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        at YM/Integration/NativePreselectedPostnumericPeriodRun.lean, line 112:  (selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction Ω ℋ Δ b hb h hL
+   [6] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        at YM/Integration/NativePreselectedPostnumericPeriodRun.lean, line 65:  ξ,v,t,a,D,Φ,θ1,hCustody,hν,hφ,hv,hψ,UΩ,hP',hZ⟩ := allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction (Ω:=Ω) (ℋ:=ℋ) h hb Δ Q (fun i j hij=>Nat.add_le_add_right hij _) (fun _=>Nat.le_add_left ..
+   [7] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        calls YM.SharpGram.Dense.slimWindow
+        at YM/Integration/NativePreselectedPostnumericPeriodClock.lean, line 150:  let W0 : Wait D:= ⟨fun _ => 0,SharpGram.Dense.slim D,SharpGram.Dense.slimWindow hG D,0⟩
+   [8] YM.SharpGram.Dense.slimWindow
+        applies the rule (a rewrite list) at YM/SharpGram/Dense/Width.lean, line 50:  have ha := hv.div_const l; rw [zero_div] at ha; exact ha
+
+RULE: div_eq_zero_iff (kind B). Links: 15.
+   [0] YangMills.jointExistence
+        calls YangMills.constructed
+        at Solution.lean, line 6:  obtain ⟨C,_,_,reg,orders⟩ := YangMills.constructed.{0,0} g hg 1 zero_lt_one
+   [1] YangMills.constructed
+        calls YM.Nonperturbative.existence
+        at Construction.lean, line 32:  obtain ⟨C,penalty,makes,orders⟩ := Nonperturbative.existence.{u,v} g.core (GaugeGroup.coreSimple hg) b hb
+   [2] YM.Nonperturbative.existence
+        calls YM.Independent.fundedRun
+        at YM/Nonperturbative/Headlines.lean, line 21:  let R := Independent.fundedRun hG hb
+   [3] YM.Independent.fundedRun
+        calls YM.Independent.constructionRun
+        at YM/Independent/ConstructionRun.lean, line 31:  (constructionRun hG hb).choose
+   [4] YM.Independent.constructionRun
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+        at YM/Independent/ConstructionRun.lean, line 21:  R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+   [5] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        at YM/Integration/NativePreselectedPostnumericPeriodRun.lean, line 112:  (selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction Ω ℋ Δ b hb h hL
+   [6] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        at YM/Integration/NativePreselectedPostnumericPeriodRun.lean, line 65:  ξ,v,t,a,D,Φ,θ1,hCustody,hν,hφ,hv,hψ,UΩ,hP',hZ⟩ := allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction (Ω:=Ω) (ℋ:=ℋ) h hb Δ Q (fun i j hij=>Nat.add_le_add_right hij _) (fun _=>Nat.le_add_left ..
+   [7] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction
+        at YM/Integration/NativePreselectedPostnumericPeriodClock.lean, line 76:  obtain ⟨s,T,Y,K,hX,HStage,l,hL,hK⟩:= plentifulWithPrediction (Ω:=Ω) hG hp he PB hPB (fun i=> (show 1≤2 from by decide).trans (hPB2 i)) θ1 hU hPB2 hE δ (@prediction) paid
+   [8] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.plentifulWithPrediction
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction
+        at YM/Integration/RG05Preconstruction/Bardo.lean, line 29:  obtain ⟨s,T,Y,K',hs,hv,τ,hτ,hA⟩:= richFaresWithPrediction (Ω:=Ω) hG hK hp Q hQ hQ' θ1 hu he Δ (@prediction) paid
+   [9] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.richFaresWithPrediction
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.joinRadarsShipWithPrediction
+        at YM/Integration/RG05Preconstruction/Fares.lean, line 30:  obtain ⟨s,T,C,K',hP,hv,hC⟩ := joinRadarsShipWithPrediction (Ω:=Ω) hG hK v hp hu θ1 Q Δ (@prediction) paid
+   [10] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.joinRadarsShipWithPrediction
+        calls YM.PhysicalNext.ThroughLaunch.sailsW
+        at YM/Integration/RG05Preconstruction/Expenses.lean, line 139:  obtain ⟨s,O,T,t,g,W,hS,hW,H⟩:= ThroughLaunch.sailsW hG hK h p hp
+   [11] YM.PhysicalNext.ThroughLaunch.sailsW
+        calls YM.Stationary.Artes.yields
+        at YM/FullVolume/Roll/Fiscal.lean, line 156:  have hcΞ:=Stationary.Artes.yields (show Stationary.Artes.Counter A H (O:=chart G) Q X' T from ⟨hΨ₀,h₆,fun i j hx k=> h₈ _ _ _ hx, chart_ok G,Stationary.colorAvail G hG⟩) hΞ hs₀
+   [12] YM.Stationary.Artes.yields
+        calls YM.Stationary.Artes.supreme
+        at YM/FullVolume/Artes/Events.lean, line 45:  obtain ⟨A⟩:=Archive.held ht; obtain ⟨T,F,hT,hF,H⟩:=supreme h hp A
+   [13] YM.Stationary.Artes.supreme
+        calls YM.Stationary.Artes.daylight
+        at YM/FullVolume/Artes/Events.lean, line 24:  obtain ⟨h1,h2,h3,h4⟩:=daylight h hp H hP hK (u:=W) hW.tendsto_atTop hR i -- v/u id
+   [14] YM.Stationary.Artes.daylight
+        calls YM.Stationary.Artes.bud
+        at YM/FullVolume/Artes/Letters.lean, line 78:  have hb i : (B i).sold.b=(F i).sold.b:= bud h hp H hv hm hU hs C (fun _=>trivial) i
+   [15] YM.Stationary.Artes.bud
+        applies the rule (a term) at YM/FullVolume/Artes/Letters.lean, line 76:  intro i; have he:= ((div_eq_zero_iff).mp (winds_down g hp₁ hp₂ hp₃ i)).resolve_right (hx₀ i).ne'; exact sub_eq_zero.mp (money (hh₁ i) he)
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 1).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero at YM/RG08/Fields/Allure.lean, line 114. Links above it: 11.
+   [0] YangMills.jointExistence
+        calls YangMills.constructed
+        at Solution.lean, line 6:  obtain ⟨C,_,_,reg,orders⟩ := YangMills.constructed.{0,0} g hg 1 zero_lt_one
+   [1] YangMills.constructed
+        calls YM.Nonperturbative.existence
+        at Construction.lean, line 32:  obtain ⟨C,penalty,makes,orders⟩ := Nonperturbative.existence.{u,v} g.core (GaugeGroup.coreSimple hg) b hb
+   [2] YM.Nonperturbative.existence
+        calls YM.Independent.fundedRun
+        at YM/Nonperturbative/Headlines.lean, line 21:  let R := Independent.fundedRun hG hb
+   [3] YM.Independent.fundedRun
+        calls YM.Independent.constructionRun
+        at YM/Independent/ConstructionRun.lean, line 31:  (constructionRun hG hb).choose
+   [4] YM.Independent.constructionRun
+        calls YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+        at YM/Independent/ConstructionRun.lean, line 21:  R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+   [5] YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric
+        calls YM.Integration.CalendarTreasuryPurchase.TreasuryFunded
+        at YM/Integration/NativePreselectedPostnumericPeriodRun.lean, line 108:  Λ R.family.path.levels ∧ YM.Integration.CalendarTreasuryPurchase.TreasuryFunded R.family.path.levels ∧
+   [6] YM.Integration.CalendarTreasuryPurchase.TreasuryFunded
+        calls YM.Integration.CalendarTreasuryPurchase.Plan
+        at YM/Integration/CalendarTreasuryPurchase.lean, line 36:  ∃ P : Plan G a.clock.kernel,
+   [7] YM.Integration.CalendarTreasuryPurchase.Plan
+        calls YM.RG08.Admission.names
+        at YM/Integration/CalendarTreasuryPurchase.lean, line 20:  dialect (a : Ask) : Dialect (hol G) (localSection G) names a
+   [8] YM.RG08.Admission.names
+        calls YM.RG08.Drift.entrance
+        at YM/RG08/Calendar/Basis.lean, line 42:  obtain ⟨B⟩:= entrance κ.penalty_pos g.pos; let W:=fun e:ℕ=> Classical.choice (scheduled_prism G g Q e)
+   [9] YM.RG08.Drift.entrance
+        calls YM.RG08.Drift.poet_kern
+        at YM/RG08/Fields/Surge.lean, line 52:  · obtain ⟨C,hc,H⟩:=poet_kern hk h; obtain ⟨D,hd,F⟩:=poet_varies hk h (hb j)
+   [10] YM.RG08.Drift.poet_kern
+        calls YM.RG08.Drift.salary
+        at YM/RG08/Fields/Allure.lean, line 137:  rw [walks_cloud i b x hn]; exact (norm_integral_le_of_norm_le ((spike_int 3).const_mul (25*c)) (salary hc (F v i b x) n hn)).trans (le_max_right ..)
+   [11] YM.RG08.Drift.salary
+        offers the rule (the list of a tactic that may leave it unused) at YM/RG08/Fields/Allure.lean, line 114:  · simp only [hy,norm_zero,ne_eq,OfNat.ofNat_ne_zero,not_false_eq_true,zero_pow,div_zero]; positivity
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | inv_zero | YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Lyres.lean:123 | YM.MultiNext.SignedSource.Lyre.lyre
+  class 1 | term      | integral_undef | YM/EveryPhase/Decay.lean:55 | YM.EveryPhase.decay
+  class 1 | term      | div_eq_zero_iff | YM/FullVolume/Artes/Letters.lean:76 | YM.Stationary.Artes.bud
+  class 1 | rewrite   | zero_div | YM/MergeProof/Limb.lean:64 | YM.Merge.Palette.permits
+  class 1 | term      | zero_div | YM/Next/STATIONARY/Lift/Koszul.lean:198 | YM.Stationary.divisor_nonzero
+  class 1 | rewrite   | zero_div | YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Psalm/Double.lean:45 | YM.PhysicalNext.JointLoad.Psalm.Solo.transform_diff
+  class 1 | rewrite   | zero_div | YM/RG05Readout/Offsets/Torus.lean:59 | YM.RG05Readout.Offsets.arc_log
+  class 1 | rewrite   | zero_div | YM/RG08/Aura/Breaker.lean:43 | YM.RG08.Aura.sealife
+  class 1 | rewrite   | zero_div | YM/RemainderComparison/Lyric/Tactus.lean:32 | YM.RemainderComparison.Lyric.grown
+  class 1 | rewrite   | zero_div | YM/SharpGram/Dense/Width.lean:50 | YM.SharpGram.Dense.slimWindow
+  class 1 | rewrite   | integral_undef | YM/TraceExtension/Fock/Space.lean:40 | YM.TraceExtension.Photons.photon_ball
+  class 1 | rewrite   | zero_div | YM/TraceExtension/Link/Rad.lean:120 | YM.Trace.Link.disappearing
+  class 2a | offered   | div_zero | YM/RG08/Fields/Allure.lean:114 | YM.RG08.Drift.salary
+  class 2a | offered   | zero_div | YM/EveryPhase/Light.lean:219 | YM.EveryPhase.late
+  class 2a | offered   | zero_div zero_rpow | YM/RG08/Flat/Mesh.lean:127 | YM.RG08.Flat.supplies
+  class 3 | offered   | inv_zero | YM/TraceExtension/Perfect/GaugeFoot.lean:82 | YM.Trace.Perfect.wrap_pad
+  class 3 | rewrite   | nonsing_inv_apply_not_isUnit | YM/AnalyticBridge/LOCAL_GAUSSIAN_LAWS/ColourBooks.lean:131 | YM.AnalyticBridge.LocalGaussianLaws.ColorBook.skim_inv
+  class 3 | rewrite   | nonsing_inv_apply_not_isUnit | YM/AnalyticBridge/LOCAL_GAUSSIAN_LAWS/Window.lean:87 | YM.AnalyticBridge.LocalGaussianLaws.inverse_reindex
+  class 3 | rewrite   | nonsing_inv_apply_not_isUnit | YM/AnalyticBridge/NONFLAT_COVARIANCE_LOCALITY/Frozen.lean:104 | YM.AnalyticBridge.NonflatCovarianceLocality.Full.side
+  class 3 | offered   | zero_div | YM/AnalyticBridge/VERIFIED_RESET_STEP/Rows.lean:132 | YM.AnalyticBridge.VerifiedReset.Low.shapeBound
+  class 3 | term      | of_integral_ne_zero | YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/CenteredMarginal.lean:82 | YM.AnalyticNext.ConnectedActivity.Centered.heat_integrable
+  class 3 | rewrite   | zero_div | YM/AnalyticNext/CONNECTED_LOG_IDENTITY/Emitter.lean:127 | YM.Push.LogIdentity.Emit.earned_eq
+  class 3 | offered   | zero_div | YM/AnalyticNext/QUARTIC_MATCH/Estimate/Measure.lean:41 | YM.AnalyticNext.QuarticMatch.Estimate.Logfee.travel_bill
+  class 3 | offered   | zero_rpow | YM/Complex/Columns.lean:178 | YM.Holder.slogan
+  class 3 | rewrite   | zero_div | YM/FullVolume/Nectar/Fount.lean:75 | YM.PhysicalNext.Repeat.Muse.Veil.ArmadaP.fundingP
+  class 3 | rewrite   | zero_rpow | YM/FullVolume/Silent.lean:90 | YM.Push.Mark.hole
+  class 3 | offered   | zero_div | YM/FullVolume/Table/Mirth.lean:79 | YM.PhysicalNext.Repeat.Pass.snap
+  class 3 | term      | zero_cpow | YM/Heat/Rows.lean:89 | YM.OS.Semigroup.holo_root
+  class 3 | rewrite   | zero_div | YM/Next/RANK/Earth.lean:70 | YM.Next.Rank.Alarm.scenes
+  class 3 | offered   | zero_div | YM/Next/RANK/Headwater.lean:111 | YM.Next.Rank.Alarm.basin_void
+  class 3 | rewrite   | zero_div | YM/Next/RANK/Tail.lean:95 | YM.Next.Rank.Alarm.worm
+  class 3 | rewrite   | zero_div | YM/Next/SCHEDULE/Air.lean:61 | YM.Next.Scheduling.Weak.within
+  class 3 | rewrite   | zero_div | YM/Next/UV_STRESS/Limit.lean:64 | YM.Next.UVStress.subsector
+  class 3 | offered   | zero_div | YM/Pert/Bulk/Stacks.lean:42 | YM.Pert.Bulk.expense_sep
+  class 3 | offered   | zero_div | YM/Pert/Weak.lean:66 | YM.Pert.ratio
+  class 3 | rewrite   | div_eq_zero_iff | YM/PertExtension/OrbExpansion.lean:82 | YM.PertExtension.Orb.account_positive
+  class 3 | rewrite   | div_eq_zero_iff | YM/PertExtension/OrbFlat.lean:213 | YM.PertExtension.Orb.flat_unique
+  class 3 | term      | div_eq_zero_iff | YM/PertExtension/OrbHessian.lean:28 | YM.PertExtension.Orb.fiscal_zero
+  class 3 | offered   | zero_div | YM/PhysicalNext/ACTUAL_SECTOR_FACTOR_DICTIONARY/Lines.lean:134 | YM.PhysicalNext.Dictionary.Voice.thin_paid
+  class 3 | rewrite   | zero_div | YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Height/Tryouts.lean:47 | YM.PhysicalNext.Repeat.Height.excited
+  class 3 | rewrite   | zero_div | YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Meadow/Camp.lean:45 | YM.PhysicalNext.Repeat.Meadow.remnants
+  class 3 | rewrite   | fderiv_zero_of_not_differentiableAt | YM/Planned/PRIMARY_INTEGRAL_295/Mowing.lean:41 | YM.Planned.PrimaryIntegral295.Mowing.evades
+  class 3 | offered   | zero_div | YM/Push/ABSOLUTE_SUMS/Reserves.lean:187 | YM.Push.AbsoluteSums.Reserves.cluster_prices
+  class 3 | rewrite   | nonsing_inv_apply_not_isUnit | YM/Push/FREE_RESOLVENT/Focus.lean:27 | YM.FreeResolvent.resolve_equiv
+  class 3 | rewrite   | zero_div | YM/RG08/Arc/Taffeta.lean:85 | YM.RG08.Reflect.day_station
+  class 3 | rewrite   | zero_div | YM/RG08/Ducat/Coach.lean:132 | YM.RG08.Ducat.earns
+  class 3 | rewrite   | zero_div | YM/RG08/Nacre/Archer.lean:33 | YM.RG08.Nacre.torque_l
+  class 3 | offered   | inv_eq_zero | YM/RG08/Needle/Blip.lean:53 | YM.RG08.Needle.lights
+  class 3 | rewrite   | zero_div | YM/RG08/Yurt/Racks.lean:36 | YM.RG08.Yurt.length_off
+  class 3 | rewrite   | zero_div | YM/RG12/Shadows/Ice.lean:42 | YM.PhysicalNext.Repeat.Sanction.Bazaar.horizon0
+  class 3 | rewrite   | zero_div | YM/RG12/Shadows/Launch.lean:39 | YM.PhysicalNext.Repeat.Sanction.Bazaar.leases
+  class 3 | rewrite   | zero_div | YM/RG12/Shadows/Launch.lean:61 | YM.PhysicalNext.Repeat.Sanction.Bazaar.banks0
+  class 3 | rewrite   | zero_div | YM/RG12/Shadows/Snow.lean:32 | YM.PhysicalNext.Repeat.Sanction.Bazaar.trek
+  class 3 | rewrite   | zero_div | YM/RemainderComparison/Mosaic/States.lean:81 | YM.RemainderComparison.Mosaic.landscape
+  class 3 | rewrite   | zero_div | YM/TraceExtension/Chart/Orr.lean:75 | YM.Trace.Over.band_cost
+  class 3 | offered   | zero_div | YM/TraceExtension/Fen/Prune.lean:19 | YM.Trace.Fen.wing_zero
+  class 3 | rewrite   | zero_div | YM/TraceExtension/Lamp/MetaV.lean:47 | YM.Trace.Lamp.shock_up
+  class 3 | rewrite   | zero_div | YM/TraceExtension/Loft/Tips.lean:22 | YM.Trace.Loft.tipped
+  class 3 | rewrite   | sub_eq_zero_of_le | YM/TraceExtension/Perfect/GaugeFoot.lean:64 | YM.Trace.Perfect.glow_far
+  class 3 | offered   | zero_div | YM/TraceExtension/Shepherd/Stairs.lean:43 | YM.Trace.Shepherd.kube
+  class 3 | offered   | zero_div | YM/TraceExtension/Slate/Pony.lean:63 | YM.Trace.Slate.penumbra
+  class 3 | rewrite   | zero_div | YM/TraceExtension/Terrace/Annual.lean:26 | YM.Trace.Terrace.CalmsK
+  class 3 | offered   | zero_div | YM/UVExtension/Camp/Minuet.lean:81 | YM.UVExtension.Camp.Cart.gilded
+  class 3 | offered   | zero_div | YM/UVExtension/Camp/Pear.lean:64 | YM.UVExtension.Camp.climb
+  class 3 | offered   | zero_div | YM/UVExtension/Crown/Train.lean:68 | YM.UVExtension.Camp.Cart.pale
+  class 3 | rewrite   | sub_eq_zero_of_le | YM/WilsonBulk/Tickets/Issue.lean:35 | YM.WilsonBulk.Parapet.body_shift
+  class 4 | offered   | div_zero | YM/Extra/MULTISOURCE_BOUNDS/Repeated.lean:83 | YM.Extra.Multi.Repeated.fixed_parent
+  class 4 | rewrite   | inv_zero | YM/Pert/Fourier/Capacity.lean:77 | YM.Pert.Band.lattice_inv
+  class 4 | rewrite   | inv_zero | YM/Pert/Fourier/Fee.lean:33 | YM.Pert.Cellular.inv_visits
+  class 4 | offered   | inv_zero | YM/UVExtension/Concert/Stethoscope.lean:63 | YM.UVExtension.Concert.Handle.solves
+  class 4 | rewrite   | integral_undef | YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/ShiftChart.lean:179 | YM.AnalyticBridge.LocalGaussian.Curtain.cross
+  class 4 | rewrite   | nonsing_inv_apply_not_isUnit | YM/AnalyticBridge/NONFLAT_COVARIANCE_LOCALITY/Frozen.lean:125 | YM.AnalyticBridge.NonflatCovarianceLocality.Full.across
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | YM/AnalyticBridge/RELATIVE_LOGDET_TRACE/Fresco.lean:40 | YM.AnalyticBridge.RelativeLogdet.Physical.altered
+  class 4 | rewrite   | zero_div | YM/AnalyticBridge/RELATIVE_LOGDET_TRACE/Pockets.lean:143 | YM.AnalyticBridge.RelativeLogdet.Aperture.quiet
+  class 4 | offered   | zero_div | YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Chromosomes.lean:132 | YM.AnalyticNext.ConnectedActivity.Plotter.massFare
+  class 4 | offered   | zero_div | YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Throne.lean:85 | YM.AnalyticNext.ConnectedActivity.Aff.work_expandF
+  class 4 | rewrite   | zero_div | YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Street.lean:93 | YM.ConnectedActivityE6.Cash.cluster_good
+  class 4 | rewrite   | zero_div | YM/AnalyticNext/CONNECTED_LOG_IDENTITY/LogAction.lean:67 | YM.Push.LogIdentity.Restore.masked_term
+  class 4 | rewrite   | zero_div | YM/AnalyticNext/CONNECTED_LOG_IDENTITY/Merge.lean:144 | YM.Push.LogIdentity.Attach.join_charged
+  class 4 | offered   | zero_div | YM/Extension/UV/Holo.lean:229 | YM.Extension.UV.AnalyticTuning.next_contracts
+  class 4 | offered   | zero_div | YM/Extension/UV/Holo.lean:256 | YM.Extension.UV.AnalyticTuning.tour_step
+  class 4 | rewrite   | zero_div | YM/Extension/UV/Holo.lean:340 | YM.Extension.UV.AnalyticTuning.next_solution
+  class 4 | term      | log_zero | YM/Extension/UV/Station/Delta.lean:40 | YM.Extension.UV.LoopRate.pulse_smooth
+  class 4 | term      | log_zero | YM/Extension/UV/Station/Delta.lean:73 | YM.Extension.UV.LoopRate.pulse_core
+  class 4 | rewrite   | log_zero | YM/Extension/UV/Station/FlowValue.lean:37 | YM.Extension.UV.StationaryData.test_rate
+  class 4 | offered   | zero_div | YM/Extension/UV/Tail.lean:148 | YM.Extension.UV.Tail.squeezing
+  class 4 | offered   | zero_div | YM/Extension/UV/Tail.lean:200 | YM.Extension.UV.Tail.iterate_close
+  class 4 | offered   | zero_div | YM/Extension/UV/Tail.lean:334 | YM.Extension.UV.Tail.squeezing_finite
+  class 4 | offered   | zero_div | YM/Extension/UV/Tail.lean:349 | YM.Extension.UV.Tail.squeezing_finite
+  class 4 | offered   | zero_div | YM/Extra/MULTISOURCE_BOUNDS/LogTerms.lean:80 | YM.Extra.Multi.LogTerms.estimates
+  class 4 | offered   | zero_div | YM/Extra/MULTISOURCE_BOUNDS/Merger.lean:138 | YM.Extra.Multi.Merger.connected_budget
+  class 4 | offered   | zero_div | YM/Extra/WEAK_SCALING_ACTLAW/Orientation.lean:64 | YM.Extra.WeakScaling.kappa_sign
+  class 4 | rewrite   | zero_div | YM/FullVolume/Gain/Resolve.lean:41 | YM.PhysicalNext.Repeat.Muse.Contest.one
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | YM/Further/CURVED_GAUSSIAN_JETS/EchoV.lean:85 | YM.Further.CurvedGaussianJets.ChangeV.fluid_dead
+  class 4 | rewrite   | zero_div | YM/Further/CURVED_GAUSSIAN_JETS/Perturb.lean:24 | YM.Further.CurvedGaussianJets.Prices.vanishes
+  class 4 | term      | sqrt_eq_zero_of_nonpos | YM/Further/FREE_COVARIANCE_KP/KP/Gem.lean:62 | YM.Further.FreeCovariance.KP.Value.det_unit
+  class 4 | rewrite   | zero_cpow | YM/Heat/Rows.lean:117 | YM.OS.Semigroup.pairs
+  class 4 | rewrite   | zero_cpow | YM/Heat/Rows.lean:118 | YM.OS.Semigroup.pairs
+  class 4 | term      | integral_undef | YM/MultiNext/VACUUM_STABILITY/Gaussian/Laplace.lean:39 | YM.Multi.Vacuum.Gauss.viable
+  class 4 | offered   | zero_div | YM/MultipleContact/Pair/Anchor.lean:111 | YM.MultipleContact.Two.anchor_miss
+  class 4 | rewrite   | zero_div | YM/Next/MULTISOURCE/Grades.lean:72 | YM.Multi.Desk.arches
+  class 4 | term      | zero_div | YM/Next/RANK/Flux/Valor.lean:63 | YM.Next.Rank.Flux.columnK
+  class 4 | term      | of_integral_ne_zero | YM/Next/ROTATIONS/Energy.lean:62 | YM.Outer.upper
+  class 4 | term      | of_integral_ne_zero | YM/Next/ROTATIONS/GapTest.lean:150 | YM.Outer.remote_top
+  class 4 | term      | zero_div | YM/Next/STATIONARY/Lift/Koszul.lean:242 | YM.Stationary.rays_div
+  class 4 | offered   | zero_div | YM/Pert/Lattice/Action.lean:52 | YM.Pert.Orb.limit_action
+  class 4 | term      | sqrt_eq_zero_of_nonpos | YM/Pert/Spatial/CrowdPay.lean:62 | YM.MergeProof.Ribbons.wide_cost
+  class 4 | offered   | zero_div | YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Horizon.lean:63 | YM.PhysicalNext.InteractingRank.Milk.reelF
+  class 4 | rewrite   | zero_div | YM/PhysicalNext/ALL_FIELD_PRERESET_ATLAS/Scroll.lean:128 | YM.PhysicalNext.PreAtlas.Scroll.lifted
+  class 4 | rewrite   | zero_div | YM/PhysicalNext/INTERPOLATED_SECANTS_FC/Corridor.lean:102 | YM.PhysicalNext.InterpolatedSecantsFc.Content.Moving.change_tail
+  class 4 | rewrite   | zero_div | YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Pieces.lean:19 | YM.PhysicalNext.Repeat.Cub.geodes
+  class 4 | offered   | zero_div | YM/Planned/ATOM_FORCED_ESTIMATE/Bulk.lean:117 | YM.Planned.Forced.Bulk.negated_bound
+  class 4 | term      | log_zero | YM/Progress/CLASSICAL_KIN_RECURSION/WardChart.lean:32 | YM.Progress.ClassicalKin.chart_zero
+  class 4 | offered   | zero_div | YM/Progress/JOINT_CALENDAR/Germs.lean:57 | YM.Progress.Joint.jets_of_shared_limit
+  class 4 | rewrite   | integral_undef | YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Exchange.lean:78 | YM.ProofPorts.CommonComplexProduction.Pin.Clean.slice_price
+  class 4 | offered   | zero_div | YM/Push/ABSOLUTE_SUMS/Clusters.lean:96 | YM.Push.AbsoluteSums.Ursell.test_none
+  class 4 | rewrite   | zero_div | YM/Push/ABSOLUTE_SUMS/Weigh.lean:116 | YM.Push.AbsoluteSums.Trees.overlap_eq
+  class 4 | rewrite   | nonsing_inv_apply_not_isUnit | YM/Push/LOOP_COEFFICIENT/Carries.lean:84 | YM.Push.Loops.Carries.inv
+  class 4 | term      | div_eq_zero_iff | YM/Push/LOOP_COEFFICIENT/Coefficient.lean:82 | YM.Push.Loops.LoopData.split_loop
+  class 4 | term      | div_eq_zero_iff | YM/Push/LOOP_COEFFICIENT/DriftKernels.lean:79 | YM.Push.Loops.drift_probe
+  class 4 | term      | div_eq_zero_iff | YM/Push/LOOP_COEFFICIENT/ZeroLayers.lean:96 | YM.Push.Loops.Signature.mark_axis₂
+  class 4 | rewrite   | deriv_zero_of_not_differentiableAt | YM/Push/RELAY_DIFFERENCE/Rolling.lean:42 | YM.Push.RelayDifference.TwoSided.hand_deriv
+  class 4 | term      | deriv_zero_of_not_differentiableAt | YM/Push/RELAY_DIFFERENCE/Rolling.lean:43 | YM.Push.RelayDifference.TwoSided.hand_deriv
+  class 4 | offered   | zero_rpow | YM/RG08/Orison/Vale.lean:37 | YM.RG08.Orison.rate0
+  class 4 | offered   | zero_div zero_rpow | YM/RG08/Supplies/Assemble.lean:33 | YM.RG08.Supplies.hold_row
+  class 4 | rewrite   | zero_div | YM/RG12/Shadows/Snow.lean:59 | YM.PhysicalNext.Repeat.Sanction.Bazaar.prices
+  class 4 | rewrite   | zero_div | YM/RemainderComparison/Beacon/Prices.lean:130 | YM.RemainderComparison.Beacon.remains
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | YM/SectorNext/GAUSSIAN_SECTOR_CHANGE/Stencils.lean:94 | YM.Next.SectorChange.side_local
+  class 4 | rewrite   | zero_div | YM/Trace/Measuring.lean:233 | YM.Trace.exists_moneypath
+  class 4 | term      | integral_undef | YM/TraceExtension/ConeLaplace.lean:134 | YM.TraceExtension.cone_tonelli
+  class 4 | term      | integral_undef | YM/TraceExtension/Wick/Massive.lean:36 | YM.TraceExtension.Wick.mass_int
+  class 4 | offered   | zero_div | YM/UVExtension/Camp/Minuet.lean:55 | YM.UVExtension.Camp.Cart.canon
+  class 4 | rewrite   | zero_div | YM/UVExtension/Copse/Bole.lean:41 | YM.UVExtension.Copse.overlap_eq
+  class 4 | offered   | zero_div | YM/UVExtension/Copse/Spring.lean:32 | YM.UVExtension.Copse.test_none
+  class 4 | offered   | zero_div | YM/UVExtension/Crown/Top.lean:80 | YM.UVExtension.Camp.Cart.canyon
+  class 4 | offered   | zero_div zero_rpow | YM/WilsonBulk/Grid/Age.lean:38 | YM.WilsonBulk.damp_event
+  class 4 | offered   | zero_div | YM/WilsonBulk/Slice/Preserve.lean:46 | YM.WilsonBulk.Sheet.Reflects.heat
+  class 5 | states a  | log_zero | YM/Extension/UV/Station/FlowValue.lean:16 | YM.Extension.UV.StationaryData.log_zero
+  class 5 | states a  | zero_div | YM/Next/STATIONARY/Lift/Koszul.lean:174 | YM.Stationary.zero_div
+  class 5 | states a  | log_zero | YM/Progress/CLASSICAL_KIN_RECURSION/WardChart.lean:31 | YM.Progress.ClassicalKin.log_zero
+  class 5 | states a  | arg_zero | YM/Push/LOOP_COEFFICIENT/Paths/Polynomial.lean:50 | YM.Push.Loops.Paths.Square.arg_zero

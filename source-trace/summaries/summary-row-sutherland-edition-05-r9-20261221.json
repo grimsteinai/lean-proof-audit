@@ -1,0 +1,128 @@
+{
+ "key": "sutherland-edition-05",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 05",
+ "commit": "91ea0fd9",
+ "scope": "7091 of the 7093 Lean files of the folder projects/05-szpiro-fueter-polya-faltings-cosets, the ones the main theorems' files import",
+ "seconds": 47,
+ "ok": true,
+ "files": 7091,
+ "lines": 1052115,
+ "declarations": 79752,
+ "mains_found": 115,
+ "mains_missing": 0,
+ "rule_lines": 350,
+ "by_class": {
+  "1": {
+   "lines": 99,
+   "division": 21,
+   "kindA": 33
+  },
+  "2": {
+   "lines": 8,
+   "division": 0,
+   "kindA": 1
+  },
+  "3": {
+   "lines": 55,
+   "division": 4,
+   "kindA": 14
+  },
+  "4": {
+   "lines": 188,
+   "division": 25,
+   "kindA": 58
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 8,
+  "division": 0,
+  "kindA": 1
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/EffectiveHeightBounds/FueterPolyaRationalCase/HsHcard.lean",
+   "line": 47,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/EffectiveHeightBounds/KappaConstants/ISupNonnegUnfold.lean",
+   "line": 99,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 12,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 3,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/EffectiveFaltingsCosets/ExplicitCosetBounds/HcardElim.lean",
+   "line": 207,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean",
+   "line": 52,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 5,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/EffectiveHeightBounds/FueterPolyaRationalCase/ClosedCondition.lean",
+   "line": 73,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff zero_div",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean",
+   "line": 187,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 10,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 15,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean",
+   "line": 46,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 15,
+   "path": "projects/05-szpiro-fueter-polya-faltings-cosets/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

@@ -1,0 +1,996 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 12
+version: commit 91ea0fd9; folder: the 3282 files listed in sutherland-edition-12.txt; Lean files read: 3,282; lines read: 626,295; declarations found: 52,063 (with a name 51,894; examples and unnamed instances 169)
+seconds: reading the declarations 3; tying the names 25; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (5): FourTermEquationProofA.polynomialValuesEqRoot_2, FourTermEquationProofA.polynomialValuesEqRoot, FourTermEquationProofA.abcInequalityRelativeEqRoot, FourTermEquationProofA.statement_eq_proof_type, FourTermEquationProofA.theoremProved; found: 5 of those
+ties between declarations: 306,694; of them sure and a step 206,701; sure and only offered 7,931; not sure 92,062
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 23,419; along sure names in any form 24,191; along every tie 36,816
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 383 (naming div_zero or inv_zero: 100; naming a rule of kind A: 125)
+  class 1: 238 lines (division 79; kind A 87). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 28 lines (division 4; kind A 4). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 42 lines (division 4; kind A 13). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 75 lines (division 13; kind A 21). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 10.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.FourTermFunctionFields.dirPointSubmodule
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 170:  (matrixBound_214 arithmeticInProof_248 dirPointSubmodule neZeroIffExists_2 bneInProof))
+   [9] Arithmetic.FourTermFunctionFields.dirPointSubmodule
+        calls Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_24
+        at projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean, line 3067:  · exact dirPointSubmodule.pointSubmoduleIdentity_24 hu S hN hZImpl hY hM hb hmax d h3 hz hs hc ht
+   [10] Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_24
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean, line 1450:  intro h0; apply htne; rw [htdef, tA, h0, div_zero]
+
+RULE: log_zero (kind A). Links: 10.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.abcStatementRelativeInequalityAt_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.abcStatementRelativeInequalityAt_4
+        calls Arithmetic.constantZeroInProof
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 26:  abcStatementRelativeInequalityAt_3 constantZeroInProof blockSizeInProof F.arithmeticInProof_48 A.arithmeticInProof_39 MonicCondition.arithmeticInProof_153 d n
+   [6] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [7] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [8] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.filterInProof_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [9] Arithmetic.E.RuleSystemTransfer.filterInProof_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 111:  congruence := varArithmeticDep_8
+   [10] Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean, line 139:  · rw [hu0, Nat.cast_zero, Real.log_zero]
+
+RULE: of_integral_ne_zero (kind A). Links: 14.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.abcStatementRelativeInequalityAt_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.abcStatementRelativeInequalityAt_4
+        calls Arithmetic.constantZeroInProof
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 26:  abcStatementRelativeInequalityAt_3 constantZeroInProof blockSizeInProof F.arithmeticInProof_48 A.arithmeticInProof_39 MonicCondition.arithmeticInProof_153 d n
+   [6] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [7] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [8] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [9] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [10] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        at projects/12-four-term-equation/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 18:  hnLog logLogNatCastNonneg_2 valueNonnegDegBound subBoundSub hUUnfold unfoldBoundCondition submonoidInProof_19
+   [11] Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        at projects/12-four-term-equation/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/LogLogNatCastNonneg.lean, line 38:  · have h := ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit (T := (A.pl q).T) (A.isPure_and_localRank_eq_rank q T).1 n n'
+   [12] ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        at projects/12-four-term-equation/src/P/Framework/GaussianModels/StepRankIntegrals/GrpOverStep.lean, line 30:  have h₃ := relLeDist_2 F G
+   [13] ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        calls ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        at projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/BoundedDegree.lean, line 170:  theorem relLeDist_2 (x x' : T.toLatticeSystem.X) : (T.rel x.pt.1 x'.pt.1).toReal ≤ dist x x' := ZeroNeTopSupMemTheory.relLeDist_2 x x'
+   [14] ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        applies the rule (a term) at projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean, line 72:  have hint : Integrable (fun a => a ^ 2) μ := Integrable.of_integral_ne_zero (hd ▸ (pow_pos h 2).ne')
+
+RULE: zero_div (kind B). Links: 4.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.matrixIdentity_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 301:  have g := fun j => matrixIdentity_3 h7 (t := 1) (i := j) (j := k) (fun i => div_ne_zero (p.2.1 i) one_ne_zero) hvImpl
+   [4] Arithmetic.SubIffFamCondition.matrixIdentity_3
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/PowIdentity.lean, line 17:  have x0 : ∀ i, x i ≠ 0 := fun i z => h i (by rw [z, zero_pow (by omega), mul_zero, zero_div])
+
+RULE: sub_eq_zero_of_le (kind B). Links: 10.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.abcStatementRelativeInequalityAt_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.abcStatementRelativeInequalityAt_4
+        calls Arithmetic.E.MonicCondition.arithmeticInProof_153
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 26:  abcStatementRelativeInequalityAt_3 constantZeroInProof blockSizeInProof F.arithmeticInProof_48 A.arithmeticInProof_39 MonicCondition.arithmeticInProof_153 d n
+   [6] Arithmetic.E.MonicCondition.arithmeticInProof_153
+        calls Arithmetic.E.MonicCondition.filterInProof.mulLeMulRightMatrix
+        at projects/12-four-term-equation/src/P/AbcPolynomialMethod/AbcNullCertificates/ComputableCondition2.lean, line 10:  submoduleInl_2 filterInProof.arithmeticBoundedDegree filterInProof.outPrime_3 filterInProof.mulLeMulRightMatrix filterInProof.algebraicClosureCharP filterInProof.submoduleDistinctSupportNonempty_2
+   [7] Arithmetic.E.MonicCondition.filterInProof.mulLeMulRightMatrix
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        at projects/12-four-term-equation/src/P/AbcPolynomialMethod/AbcNullCertificates/MulLeMulRightMatrix.lean, line 54:  have h := XNeZeroWeightTheory.addLeSuccPos hP v (Nat.not_dvd_of_pos_of_lt he (torsionPoints_2.trans_lt hr)) I ha
+   [8] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        at projects/12-four-term-equation/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/PolynomialMapAlgHom.lean, line 101:  refine polynomialDvdArithmeticAction hP v (matrixEqOne_39 _ v) he ?_ ?_ ?_ I
+   [9] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        at projects/12-four-term-equation/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 101:  have hdvd := polynomialDvdArithmeticAction_2 hP b hB he hu hu' hl (ε := ε) fun i j => by
+   [10] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 38:  · rw [Nat.sub_eq_zero_of_le (by omega), pow_zero]; exact one_dvd _
+
+RULE: div_eq_zero_iff (kind B). Links: 10.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.SubIffFamCondition.genusRangeIcc
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 171:  LevelSeven.ExplicitInequalitiesImpl.irreducibleXPowSubCIrreducibleOf genusRangeIcc
+   [9] Arithmetic.SubIffFamCondition.genusRangeIcc
+        calls Arithmetic.FourTermEighthPowers.mulLeOne_8
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 159:  FourTermEighthPowers.mulLeOne_8 FourTermEighthPowers.arithmeticInProof_193
+   [10] Arithmetic.FourTermEighthPowers.mulLeOne_8
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLeOneMapAddLe.lean, line 491:  rw [div_eq_zero_iff] at h0
+
+RULE: inv_eq_zero (kind B). Links: 10.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.LevelSeven.Field.andAssoc
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.LevelSeven.Field.andAssoc
+        calls Arithmetic.LevelSeven.Field.andAssoc.fieldKaehlerDifferential
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean, line 4705:  · exact andAssoc.fieldKaehlerDifferential         n c f Φ x y hP T hT p t z hp hdegImpl hD hW
+   [9] Arithmetic.LevelSeven.Field.andAssoc.fieldKaehlerDifferential
+        calls Arithmetic.LevelSeven.Field.andAssoc.kaehlerDifferentialNeZero_5
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean, line 3902:  obtain ⟨hω, hValueNeZero_18⟩ := kaehlerDifferentialNeZero_5 p t z hp hdegImpl hD
+   [10] Arithmetic.LevelSeven.Field.andAssoc.kaehlerDifferentialNeZero_5
+        applies the rule (a term) at projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean, line 3765:  exact hz (inv_eq_zero.mp this)
+
+RULE: zero_zpow (kind B). Links: 11.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.SubIffFamCondition.detLog_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 169:  (haveICharZero_6 LevelSeven.levelSeven_3 haveICharZero_8 addGtCard detLog_4 (valCondition_17 addGtCard detLog_4) bneInProof
+   [9] Arithmetic.SubIffFamCondition.detLog_4
+        calls Arithmetic.LevelSeven.contInProof
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 133:  nonemptyIffNeEmpty (inlPrimrecSucc addGtCard) (contInProof addGtCard (neronKeyPerm detLog)) (arithmeticLevelSeven_3 addGtCard)
+   [10] Arithmetic.LevelSeven.contInProof
+        calls Arithmetic.LevelSeven.mulMemUnivImage
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/AnalyticAtIdentity.lean, line 122:  (univImageInclusion (by norm_num) (mulMemUnivImage (inv_ne_zero n0) (univImageMembership_2 (aMemSubring _ s.ne i j n)) (aMemSubring _ s.ne k l n)))
+   [11] Arithmetic.LevelSeven.mulMemUnivImage
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/AnalyticAtIdentity.lean, line 25:  by_contra c; exact Finset.prod_ne_zero_iff.1 g0Impl i (Finset.mem_univ i) (by rw [z, zero_zpow _ c])
+
+RULE: sqrt_eq_zero' (kind B). Links: 12.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.abcStatementRelativeInequalityAt_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.abcStatementRelativeInequalityAt_4
+        calls Arithmetic.constantZeroInProof
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 26:  abcStatementRelativeInequalityAt_3 constantZeroInProof blockSizeInProof F.arithmeticInProof_48 A.arithmeticInProof_39 MonicCondition.arithmeticInProof_153 d n
+   [6] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [7] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [8] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [9] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.InlCondition.arithmeticFilter_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 16:  rep := InlCondition.arithmeticFilter_2
+   [10] Arithmetic.E.InlCondition.arithmeticFilter_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/ArithmeticArithmeticFilter.lean, line 33:  filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+   [11] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold_2
+        calls Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        at projects/12-four-term-equation/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 96:  theorem keyUnfold_2 : HeightTransferCondition_35 := fun _ _ => keyUnfold
+   [12] Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean, line 93:  · rw [Real.sqrt_eq_zero'.mpr (not_le.mp h0).le]; simpa using hR
+
+RULE: zero_rpow (kind B). Links: 17.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.abcStatementRelativeInequalityAt_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.abcStatementRelativeInequalityAt_4
+        calls Arithmetic.constantZeroInProof
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 26:  abcStatementRelativeInequalityAt_3 constantZeroInProof blockSizeInProof F.arithmeticInProof_48 A.arithmeticInProof_39 MonicCondition.arithmeticInProof_153 d n
+   [6] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [7] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [8] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.G.nonempty_binaryGaussianModel
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [9] Arithmetic.G.nonempty_binaryGaussianModel
+        calls ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat
+        at projects/12-four-term-equation/src/P/GaussianGeometryExistence/Diophantine/BinaryGaussianModel.lean, line 11:  FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat c
+   [10] ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat
+        calls ArithmeticProofFramework.FlatRealization.moveHcolsMatrix
+        at projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/ExistsPrimeFunctionalsOfFlatRealization.lean, line 31:  let ⟨Z⟩ := moveHcolsMatrix C.F (C.homogeneous _ C.mem)
+   [11] ArithmeticProofFramework.FlatRealization.moveHcolsMatrix
+        calls ArithmeticProofFramework.FlatRealization.existsUltrafilterOfLe
+        at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/MoveHcolsMatrix.lean, line 18:  obtain ⟨r, hr, hs⟩ := existsUltrafilterOfLe F
+   [12] ArithmeticProofFramework.FlatRealization.existsUltrafilterOfLe
+        calls ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsUltrafilterOfLe
+        at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/MatrixGeneralLinearGroup.lean, line 39:  theorem existsUltrafilterOfLe (F : Flat) : ∃ r, TagMatrixCondition_4 F r ∧ r.LocSubmoduleCondition_2 := FlatRecTheory.existsUltrafilterOfLe F
+   [13] ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsUltrafilterOfLe
+        calls ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsElimDistinctFilter_2
+        at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean, line 162:  choose r hr hs using existsElimDistinctFilter_2 F
+   [14] ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsElimDistinctFilter_2
+        calls ArithmeticProofFramework.FlatRealization.existsDataAtToNNReal
+        at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean, line 100:  obtain ⟨r, hr, hr'⟩ := existsDataAtToNNReal F elimDistinct one_pos _ _ hs hs fun c k =>
+   [15] ArithmeticProofFramework.FlatRealization.existsDataAtToNNReal
+        calls ArithmeticProofFramework.FlatRealization.RpowSumBoolTheory.dataAtLeB
+        at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ComapSubmodule.lean, line 196:  obtain ⟨B, hB⟩ := RpowSumBoolTheory.dataAtLeB hs hu ht hb b a m
+   [16] ArithmeticProofFramework.FlatRealization.RpowSumBoolTheory.dataAtLeB
+        calls ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+        at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ScalarColumnImage2.lean, line 70:  rw [abs_of_nonneg (kroneckerMapTraceEnd.valueNonneg_16 ..), kroneckerMapTraceEnd.powIdentity_34 F h2 hs]
+   [17] ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean, line 46:  · rw [valueEqZero_147 F G h0, valueEqZero_147 F G' h0, Real.zero_rpow (div_pos hG hG').ne']
+
+RULE: sInf_empty (kind B). Links: 17.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.abcStatementRelativeInequalityAt_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.abcStatementRelativeInequalityAt_4
+        calls Arithmetic.constantZeroInProof
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 26:  abcStatementRelativeInequalityAt_3 constantZeroInProof blockSizeInProof F.arithmeticInProof_48 A.arithmeticInProof_39 MonicCondition.arithmeticInProof_153 d n
+   [6] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [7] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [8] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [9] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/12-four-term-equation/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [10] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.wordFin
+        at projects/12-four-term-equation/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 17:  postCarrier_2 wordFin matrixDet_16 hsSub_2 boundConditionLogRel unfoldAct
+   [11] Arithmetic.E.ValuationSubringMvPolynomial.wordFin
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg
+        at projects/12-four-term-equation/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/WordFin.lean, line 95:  have gam := RedDisjointEmptyLeftTheory.logLeDeg E d hR (e := 2 * E.sumR) (by omega) ∅
+   [12] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctBound
+        at projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean, line 91:  have law := evalDistinctBound E d (CharZeroInjectiveCondition.triv A) (e := e) hR (by omega) le_rfl s (Finset.disjoint_empty_right _)
+   [13] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctBound
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.lamInProof_20
+        at projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean, line 72:  have law := evalDistinctLeComapSubmodule (co E.existsIsUnitFactorial E.R e) d ν (lamInProof_20 E) one (adjAdjugate E e) s hs
+   [14] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.lamInProof_20
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        at projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/TruncTerm.lean, line 124:  theorem lamInProof_20 : A.IsStepGenerated (lam E.z E.R) := submoduleSystem fun i => (E.fin i.1).2 _
+   [15] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        at projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 37:  submoduleSystemSub fun j => comapSubmoduleSub _ (h j)
+   [16] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        calls ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        at projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 35:  FiniteMassSubmoduleSystem.submoduleSystemSInf (Set.finite_range _) (Set.forall_mem_range.2 h)
+   [17] ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        applies the rule (a rewrite list) at projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean, line 24:  | empty => rw [sInf_empty]; exact .top ι
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 4 (division 4).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero at projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean, line 1241. Links above it: 10.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.FourTermFunctionFields.dirPointSubmodule
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 170:  (matrixBound_214 arithmeticInProof_248 dirPointSubmodule neZeroIffExists_2 bneInProof))
+   [9] Arithmetic.FourTermFunctionFields.dirPointSubmodule
+        calls Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_9
+        at projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean, line 3069:  · exact dirPointSubmodule.pointSubmoduleIdentity_9 hu S hN hZImpl hY hM hb hmax d h3 hz valuationInProof_93 hlt hs
+   [10] Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_9
+        offers the rule (the list of a tactic that may leave it unused) at projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean, line 1241:  simp only [pointSubmodule_2, tA, h0, div_zero, map_zero, zero_mul, mul_zero, add_zero, sub_zero, hValueNonneg]
+
+RULE LINE: div_zero at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean, line 3417. Links above it: 14.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.SubIffFamCondition.genusRangeIcc
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 171:  LevelSeven.ExplicitInequalitiesImpl.irreducibleXPowSubCIrreducibleOf genusRangeIcc
+   [9] Arithmetic.SubIffFamCondition.genusRangeIcc
+        calls Arithmetic.FourTermEighthPowers.arithmeticCarrier_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 160:  (arithmeticInProof_235 FourTermEighthPowers.genSubmodule c (FourTermEighthPowers.arithmeticCarrier_2 FourTermEighthPowers.genSubmodule c) FourTermEighthPowers.mulLeOne_8 genSubmoduleSubmodule.1
+   [10] Arithmetic.FourTermEighthPowers.arithmeticCarrier_2
+        calls Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.algebraMapAlgebr
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean, line 6603:  exact arithmeticCarrier_2.detFinThree_9 arithmeticCarrier_2.zMembershipEqOrNe arithmeticCarrier_2.algebraMapAlgebr arithmeticCarrier_2.arithmeticCarrier_3
+   [11] Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.algebraMapAlgebr
+        calls Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.algebraMapIdentity_272
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean, line 6587:  · exact algebraMapIdentity_272 K F D S a z d q hz ha arithmeticAllDegreesForm pderivInProof_11 hR0Impl hq hB hE0 detFinThree_13
+   [12] Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.algebraMapIdentity_272
+        calls Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.MaxLeftCommMap'MonoTheory_2.algebraMapMapPow
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean, line 3618:  exact algebraMapIdentity_459 MaxLeftCommMap'MonoTheory_2.algebraMapMapPow K F D S a z d q hz ha arithmeticAllDegreesForm pderivInProof_11 hR0Impl hInsertNotMem hB hE0 detFinThree_13
+   [13] Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.MaxLeftCommMap'MonoTheory_2.algebraMapMapPow
+        calls Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.MaxLeftCommMap'MonoTheory_2.subLtPow_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean, line 3591:  have hch := subLtPow_4 D S.finsuppStrictBound S.δ0 (S.δ d) φ h2 hc _ hscImpl hallImpl hnb
+   [14] Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.MaxLeftCommMap'MonoTheory_2.subLtPow_4
+        offers the rule (the list of a tactic that may leave it unused) at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean, line 3417:  simp only [mul_zero, zero_mul, div_zero, map_zero]
+
+RULE LINE: div_zero at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/FiniteTypeSubalgebra.lean, line 3936. Links above it: 14.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.SubIffFamCondition.genusRangeIcc
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 171:  LevelSeven.ExplicitInequalitiesImpl.irreducibleXPowSubCIrreducibleOf genusRangeIcc
+   [9] Arithmetic.SubIffFamCondition.genusRangeIcc
+        calls Arithmetic.SubIffFamCondition.genSubmoduleSubmodule
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 160:  (arithmeticInProof_235 FourTermEighthPowers.genSubmodule c (FourTermEighthPowers.arithmeticCarrier_2 FourTermEighthPowers.genSubmodule c) FourTermEighthPowers.mulLeOne_8 genSubmoduleSubmodule.1
+   [10] Arithmetic.SubIffFamCondition.genSubmoduleSubmodule
+        calls Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 148:  ⟨inlPrimrecSucc c t subalgebraElim_2 primrecSucc_2 resolveLeft_2 e (finiteTypeSubalgebra r c t) (submoduleInProof_516 r c t)
+   [11] Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra
+        calls Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.algebraMapIdentity_579
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/FiniteTypeSubalgebra.lean, line 12969:  · have hK := finiteTypeSubalgebra.algebraMapIdentity_579 arithmeticAllDegreesForm pderivInProof_11 hAnalyticAtLeMax D S a z X hz hs ht ho hA hB hO
+   [12] Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.algebraMapIdentity_579
+        calls Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.NoncongruentCase.maxEqDerivative
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/FiniteTypeSubalgebra.lean, line 12230:  obtain ⟨pairInProof_27, hX, hjm, hnuImpl⟩ := NoncongruentCase.maxEqDerivative arithmeticAllDegreesForm pderivInProof_11 hAnalyticAtLeMax D S a z X hz hs ht ho hA hB hO
+   [13] Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.NoncongruentCase.maxEqDerivative
+        calls Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.NoncongruentCase.maxIdentity_277
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/FiniteTypeSubalgebra.lean, line 3968:  fun q => maxIdentity_277 S.finsuppStrictBound _ (hA q)
+   [14] Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.NoncongruentCase.maxIdentity_277
+        offers the rule (the list of a tactic that may leave it unused) at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/FiniteTypeSubalgebra.lean, line 3936:  simp only [firstPairValuationRatio, h0, div_zero]
+
+RULE LINE: div_zero at projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean, line 1430. Links above it: 14.
+   [0] FourTermEquationProofA.theoremProved
+        calls Arithmetic.PlaneOctic.offLines
+        at projects/12-four-term-equation/src/Statements/FourTermEquationProvedA.lean, line 16:  theorem theoremProved : FourTermEquation.Bound := Eq.mpr statement_eq_proof_type _root_.Arithmetic.PlaneOctic.offLines
+   [1] Arithmetic.PlaneOctic.offLines
+        calls Arithmetic.PlaneOctic.dualNumber_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/FourTermBoundsAndFermatCurves.lean, line 35:  theorem offLines : OffLines := inlInrMulNeZero dualNumber_3
+   [2] Arithmetic.PlaneOctic.dualNumber_3
+        calls Arithmetic.SubIffFamCondition.logHeightBound_59
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/ToSpanSingletonFiniteDimensionalOfLe.lean, line 9:  theorem dualNumber_3 : NormedAddCommGroupInnerProduct := fun _ _ _ N h7 h8Impl c x p => SubIffFamCondition.logHeightBound_59 N h7 h8Impl c x p
+   [3] Arithmetic.SubIffFamCondition.logHeightBound_59
+        calls Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 300:  refine (logHeight_mul_le _ _).trans (add_le_add le_rfl (logHeightLeAck_2 (heightOneSpectrumDistinct_4 c0) p 0 fun v hvImpl k hk => ?_))
+   [4] Arithmetic.SubIffFamCondition.logHeightLeAck_2
+        calls Arithmetic.SubIffFamCondition.boxConditionLeAck
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/LogHeightBound.lean, line 255:  refine (boxConditionLeAck F s p).elim (fun y => (logHeightLeCount_2 hS (arithmeticLevelSeven_2 (corollariesInProof_85 abcStatementRelativeInequalityAt_4)) i p.2.1 y h8Impl).trans
+   [5] Arithmetic.SubIffFamCondition.boxConditionLeAck
+        calls Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 75:  arithmeticRoth_102 F s h
+   [6] Arithmetic.SubIffFamCondition.arithmeticRoth_102
+        calls Arithmetic.SubIffFamCondition.rootIff_3
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 68:  (fun d => congrArg (ack 12) (by omega : 3 + d + 5 = d + 8)) rootIff_3
+   [7] Arithmetic.SubIffFamCondition.rootIff_3
+        calls Arithmetic.SubIffFamCondition.curvesLevelSeven
+        at projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/MixedExponentBounds.lean, line 61:  sumUnivFourInl totalDegreeSum hcountCountable localInProof_3 (andAssoc polynomialMvPolynomial_2 corollariesCurvesArithmeticHstep curvesLevelSeven) fieldInfCoeffFinsupp
+   [8] Arithmetic.SubIffFamCondition.curvesLevelSeven
+        calls Arithmetic.SubIffFamCondition.genusRangeIcc
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 171:  LevelSeven.ExplicitInequalitiesImpl.irreducibleXPowSubCIrreducibleOf genusRangeIcc
+   [9] Arithmetic.SubIffFamCondition.genusRangeIcc
+        calls Arithmetic.TwoAdicEighthPowers.padicAlgCl_5
+        at projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CurvesLevelSeven.lean, line 158:  (padicAlgCl_5 specInProof_14 baseSubalgebra LevelSeven.gIdentityValue))
+   [10] Arithmetic.TwoAdicEighthPowers.padicAlgCl_5
+        calls Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.baseAlgebraMap
+        at projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean, line 2476:  exact padicAlgCl_5.baseAlgebraMap hSp hN hSqImpl A hA hF hC
+   [11] Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.baseAlgebraMap
+        calls Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl
+        at projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean, line 2364:  if h : Transcendental (PadicAlgCl 2) t then (existsValuationPadicAlgCl hC t h).choose else ∅
+   [12] Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl
+        calls Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.linearIndependentIntermediateField_4
+        at projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean, line 1939:  have hli := existsValuationPadicAlgCl.linearIndependentIntermediateField_4 ws hws f hf1 hf2
+   [13] Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.linearIndependentIntermediateField_4
+        calls Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.iffIntermediateFieldMemAdjoinSimple
+        at projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean, line 1756:  (iffIntermediateFieldMemAdjoinSimple (hw k) (hw i0) (a i).2 (a i0).2).1 (hmax i (Finset.mem_univ _))
+   [14] Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.iffIntermediateFieldMemAdjoinSimple
+        offers the rule (the list of a tactic that may leave it unused) at projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean, line 1430:  · simp only [hS, div_zero, map_zero, le_zero_iff, Valuation.zero_iff]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/CurveFunctionFields/MvPolynomialAeval.lean:92 | Arithmetic.CurveFunctionFields.CharZeroValuationSubringCondition_15.oneLeValuation_7
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/CurveFunctionFields/Submodule.lean:211 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_7.kaehlerDifferentialMemSubmodule_7
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Below.lean:1168 | Arithmetic.LevelSeven.arithmeticLevelSeven_6.algebraMapIdentity_476
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Below.lean:1992 | Arithmetic.LevelSeven.arithmeticLevelSeven_6.lcmBound.primrecSuccEqZero_81.primrecSuccEqZero_36
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Below.lean:2872 | Arithmetic.LevelSeven.arithmeticLevelSeven_6.lcmBound.primrecSuccEqZero_81
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Below.lean:2892 | Arithmetic.LevelSeven.arithmeticLevelSeven_6.lcmBound.primrecSuccIdentity_28
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Below.lean:2949 | Arithmetic.LevelSeven.arithmeticLevelSeven_6.lcmBound.primrecSuccIdentity_122
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:540 | Arithmetic.PadicValuationGraphs.baseSubalgebra.primrecSuccNonneg_58
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1432 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.aevalNeLog
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1601 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.algebraMapNeLog
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1635 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.algebraMapNeLog
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1876 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.aevalDistinct_19
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:275 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.oneBound_480
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:1620 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.powBoundInProof_1469
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:2158 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.powBoundInProof_1265
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:5003 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.algebraMapIdentity_175
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:5645 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.maxBound_204
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:5804 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.maxLePow_22
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove2.lean:435 | Arithmetic.FourTermEighthPowers.submoduleInProof_397.primrecSuccEqZero_170
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove2.lean:3205 | Arithmetic.FourTermEighthPowers.submoduleInProof_397.primrecSuccEqZero_169
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirCondition.lean:1812 | Arithmetic.LevelSeven.smallInProof_5.HomNegDiteCondEqFalseTheory.iffZeroDivIff
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirCondition.lean:3770 | Arithmetic.LevelSeven.smallInProof_5.valuationIdentityLePrimrecSucc_3.subLeMax_43
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EpsDetFinThree.lean:905 | Arithmetic.FourTermEighthPowers.submoduleInProof_372.OfLexInjMaxMulMulLeftTheory.primrecSuccEqZero_137
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EpsDetFinThree.lean:942 | Arithmetic.FourTermEighthPowers.submoduleInProof_372.OfLexInjMaxMulMulLeftTheory.iffDivEqMulInvMulIdentity
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EpsDetFinThree.lean:3062 | Arithmetic.FourTermEighthPowers.submoduleInProof_372.OfLexInjMaxMulMulLeftTheory.oneBound_406
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EpsDetFinThree.lean:6126 | Arithmetic.FourTermEighthPowers.submoduleInProof_372.algebraMapMax
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EtaleCoordinates.lean:865 | Arithmetic.FourTermEighthPowers.primrecSucc_2.primrecSuccIdentity_75
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/HSGamIdentity.lean:338 | Arithmetic.LevelSeven.hSGamIdentity.yBound_9
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/HSGamIdentity.lean:896 | Arithmetic.LevelSeven.hSGamIdentity.subringIdentityLtArithmetic
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/HSGamIdentity.lean:900 | Arithmetic.LevelSeven.hSGamIdentity.subringIdentityLtArithmetic
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/InlPrimrecSucc.lean:503 | Arithmetic.FourTermEighthPowers.inlPrimrecSucc.iffEqOrNeZeroDiv
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MapMax.lean:131 | Arithmetic.LevelSeven.WronskianDirectionInvariance.powLeMax_17
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MapMax.lean:207 | Arithmetic.LevelSeven.WronskianDirectionInvariance.prodBound_30
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/NeZeroIffExistsDir.lean:245 | Arithmetic.FourTermEighthPowers.neZeroIffExists.primrecSuccEqZero_89
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:1739 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgClEq_2
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:3664 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.pNePolynomial_2
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PortSrc.lean:676 | Arithmetic.PadicValuationGraphs.baseSubalgebra.baseInProof_18.rootsBound
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PortSrc.lean:999 | Arithmetic.PadicValuationGraphs.baseSubalgebra.subalgebraDistinct_4.subalgebraDistinct_6
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Proved.lean:571 | Arithmetic.LevelSeven.gIdentityValue.subringCondition_47
+  class 1 | rewrite   | inv_zero zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/RingOfIntegersFunctionField.lean:1888 | Arithmetic.PadicValuationGraphs.ringOfIntegersInProof.algebraMapAeval_3
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/WithZeroMap.lean:1008 | Arithmetic.FourTermEighthPowers.IrreflCompSupEqSupCompOfIsTotalTheory.oneBound_361
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:372 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.primrecSuccEqZero_85
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:435 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleLeMax_3
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1450 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_24
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:6773 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.powBoundInProof_1771
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/MatrixBound.lean:1397 | Arithmetic.FourTermFunctionFields.LenNegNegIffPosTheory_2.LenNegNegIffPosTheory.primrecSuccIdentity_223
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/NeZeroIffExistsUnzeroCoe.lean:803 | Arithmetic.FourTermFunctionFields.neZeroIffExists_2.pointSubmoduleLtMatrix_5
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/NeZeroIffExistsUnzeroCoe.lean:1131 | Arithmetic.FourTermFunctionFields.neZeroIffExists_2.pointSubmoduleLtMatrix_3
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/Valuation.lean:241 | Arithmetic.FourTermFunctionFields.EdivSelfZmultiplesEqClosureTheory.aevalIdentity_732
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/DenomRatFunc.lean:1691 | Arithmetic.FourTermSeventhPowers.uniformCondition_3.primrecSuccIdentity_35
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/DenomRatFunc.lean:2722 | Arithmetic.FourTermSeventhPowers.uniformCondition_3.gMembership_26
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:112 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.detLogNeAlgebraMap
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:678 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.subalgebraDistinct_7
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/IooCarrierCondition.lean:97 | Arithmetic.PadicValuationGraphs.arithmeticHstep.valuationIdentity_200
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/MvPolynomialAeval.lean:1166 | Arithmetic.PadicValuationGraphs.ackBoundThin.subDistinct_3
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/MvPolynomialAeval.lean:1348 | Arithmetic.PadicValuationGraphs.ackBoundThin.intermediateFieldInProof_111
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/MvPolynomialAeval.lean:3552 | Arithmetic.PadicValuationGraphs.ackBoundThin.qNeAeval_2
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/MvPolynomialAeval.lean:7226 | Arithmetic.PadicValuationGraphs.ackBoundThin.normLtAlgebraMap_3.algebraMapLtOne_6
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:1046 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.addMemDetLog
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:1048 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.addMemDetLog
+  class 1 | rewrite   | div_zero zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:2860 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.NAddBotIsPrincipalTheory.mvPolynomialMemDetLog_3
+  class 1 | rewrite   | div_zero zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:2940 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.algebraMapMemDetLog_11
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:3160 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.algebraMapMemDetLog_3.mulMemDetLog_3
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:3163 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.algebraMapMemDetLog_3.mulMemDetLog_3
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:4556 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.algebraMapMemDetLog_3.mvPolynomialMemDetLog_5
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClIsUltrametricDist.lean:477 | Arithmetic.PadicValuationGraphs.uniformPointsCard.algebraMapPadicAlgCl_5
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClMapAddLe.lean:406 | Arithmetic.PadicValuationGraphs.padicAlgCl_8
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClNonemptySupportIff.lean:407 | Arithmetic.PadicValuationGraphs.sigmaAnd.existsVal_4
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClNonemptySupportIff.lean:639 | Arithmetic.PadicValuationGraphs.sigmaAnd.injectiveGt
+  class 1 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/RegCanon2Lam.lean:212 | Arithmetic.PadicValuationGraphs.regCanon_2.isUnitGtElim
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/RegCanon2Lam.lean:514 | Arithmetic.PadicValuationGraphs.regCanon_2.chartImpl
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/ValuationWithZero.lean:317 | Arithmetic.PadicValuationGraphs.unfoldModel.adjoinSimpleEqOne
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/ValuationWithZero.lean:743 | Arithmetic.PadicValuationGraphs.unfoldModel.valuationIdentity_173
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean:2070 | Arithmetic.LevelSeven.Field.andAssoc.primrecSuccIdentity_80
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean:4199 | Arithmetic.LevelSeven.Field.andAssoc.existsPolynomialAeval
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/Submodule.lean:2761 | Arithmetic.LevelSeven.Field.PolynomialCertificates.primrecSuccDivisibility_4
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean:1463 | Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.primrecSuccEqZero_132
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/WronskianRatioBounds/InjectiveGt.lean:139 | Arithmetic.TwoAdicEighthPowers.InvMemClassProdEqMulTheory.injectiveGt
+  class 1 | rewrite   | div_zero | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/Derivation.lean:137 | Arithmetic.V.DerivationCharZeroTheory.cNotMemSubalgebra
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:112 | Arithmetic.ConstantTuple.coeffEqConstantCoeff
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/12-four-term-equation/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean:38 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/CurveFunctionFields/MemOrInvMemHt.lean:96 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_11.aevalAevalEqA
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/CurveFunctionFields/MvPolynomialAeval.lean:93 | Arithmetic.CurveFunctionFields.CharZeroValuationSubringCondition_15.oneLeValuation_7
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/CurveFunctionFields/Submodule.lean:208 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_7.kaehlerDifferentialMemSubmodule_7
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/AnalyticAtIdentity.lean:25 | Arithmetic.LevelSeven.mulMemUnivImage
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:542 | Arithmetic.PadicValuationGraphs.baseSubalgebra.primrecSuccNonneg_58
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1428 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.aevalNeLog
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1604 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.algebraMapNeLog
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1634 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.algebraMapNeLog
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/CoeffCondition.lean:1879 | Arithmetic.PadicValuationGraphs.baseSubalgebra.polynomialGerm.aevalDistinct_19
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove2.lean:437 | Arithmetic.FourTermEighthPowers.submoduleInProof_397.primrecSuccEqZero_170
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirCondition.lean:1809 | Arithmetic.LevelSeven.smallInProof_5.HomNegDiteCondEqFalseTheory.iffZeroDivIff
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirCondition.lean:3572 | Arithmetic.LevelSeven.smallInProof_5.levelSevenEqSubringIdentity
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirMapAddEqOfLtLeft.lean:509 | Arithmetic.LevelSeven.hcontInProof.subringIdentityStrictBound_9
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirMapAddEqOfLtLeft.lean:511 | Arithmetic.LevelSeven.hcontInProof.subringIdentityStrictBound_9
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirMapAddEqOfLtLeft.lean:981 | Arithmetic.LevelSeven.hcontInProof.subringIdentityIdentity_96
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EpsDetFinThree.lean:5912 | Arithmetic.FourTermEighthPowers.submoduleInProof_372.equivPermIdentity_18
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EtaleCoordinates.lean:151 | Arithmetic.FourTermEighthPowers.primrecSucc_2.gMemUnivImage_4
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EtaleCoordinates.lean:156 | Arithmetic.FourTermEighthPowers.primrecSucc_2.gMemUnivImage_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EtaleCoordinates.lean:375 | Arithmetic.FourTermEighthPowers.primrecSucc_2.equivPerm_58
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EtaleCoordinates.lean:917 | Arithmetic.FourTermEighthPowers.primrecSucc_2.primrecSuccNonneg_55
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EtaleCoordinates.lean:919 | Arithmetic.FourTermEighthPowers.primrecSucc_2.primrecSuccNonneg_55
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/InlPrimrecSucc.lean:500 | Arithmetic.FourTermEighthPowers.inlPrimrecSucc.iffEqOrNeZeroDiv
+  class 1 | term      | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MapMax.lean:4424 | Arithmetic.LevelSeven.WronskianDirectionInvariance.valueNeZero_502
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MaxUniv.lean:3696 | Arithmetic.LevelSeven.equivSwap.subringIdentityEqZero_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MaxUniv.lean:6616 | Arithmetic.LevelSeven.equivSwap.subLePow_9.yNeMax
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MaxUniv2.lean:252 | Arithmetic.LevelSeven.MulLtMulIffOfPosRightHppTheory.inlInrNotLtOfGeLt
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLeOneMapAddLe.lean:175 | Arithmetic.FourTermEighthPowers.mulLeOne_8.aevalIdentity_8
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLeOneMapAddLe.lean:179 | Arithmetic.FourTermEighthPowers.mulLeOne_8.aevalIdentity_8
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLeOneMapAddLe.lean:491 | Arithmetic.FourTermEighthPowers.mulLeOne_8
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/NeronKeyPermChoice.lean:2773 | Arithmetic.LevelSeven.neronKeyPerm.eDistinct
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/NeronKeyPermChoice.lean:4506 | Arithmetic.LevelSeven.neronKeyPerm.mulBoundInProof_462
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/NeronKeyPermChoice.lean:4565 | Arithmetic.LevelSeven.neronKeyPerm.mvPolynomialEqAlgebraMap_30
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/NeronKeyPermChoice.lean:4717 | Arithmetic.LevelSeven.neronKeyPerm.mvPolynomialPowIdentity
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:223 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.powEqZero_28
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:370 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgCl
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:378 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgCl
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:385 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgCl
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:432 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgCl
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:449 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgCl
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:1170 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.primrecSuccIdentity_146
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:1735 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.algebraMapPadicAlgClEq_2
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:2727 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.pNePolynomial_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PortSrc.lean:433 | Arithmetic.PadicValuationGraphs.baseSubalgebra.dropBound_2.primrecSuccIdentity_32
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PortSrc.lean:677 | Arithmetic.PadicValuationGraphs.baseSubalgebra.baseInProof_18.rootsBound
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PortSrc.lean:1001 | Arithmetic.PadicValuationGraphs.baseSubalgebra.subalgebraDistinct_4.subalgebraDistinct_6
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Proved.lean:610 | Arithmetic.LevelSeven.gIdentityValue.oneBound_455
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Proved.lean:621 | Arithmetic.LevelSeven.gIdentityValue.subringCondition_26
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/RingOfIntegersFunctionField.lean:367 | Arithmetic.PadicValuationGraphs.ringOfIntegersInProof.yNeTranscendental
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/RingOfIntegersFunctionField.lean:1646 | Arithmetic.PadicValuationGraphs.ringOfIntegersInProof.algebraMapMax_5
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Submodule.lean:3866 | Arithmetic.FourTermEighthPowers.submoduleInProof_516.powIdentityHdropLe
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/SymbolAcRfl.lean:1303 | Arithmetic.FourTermEighthPowers.ofRealEqZero.lamBound_57
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/WithZeroMap.lean:228 | Arithmetic.FourTermEighthPowers.IrreflCompSupEqSupCompOfIsTotalTheory.maxIdentity_221
+  class 1 | term      | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/WithZeroMap2.lean:323 | Arithmetic.FourTermEighthPowers.submoduleInProof_378.nonnegativeLtPow_3.powLeMax_69
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/WithZeroMap2.lean:2964 | Arithmetic.FourTermEighthPowers.submoduleInProof_378.algebraMapBound_42.lamInProof_62
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/ZetaDifNeg.lean:59 | Arithmetic.FourTermEighthPowers.resolveLeft_2.mulMemUnivImage_3
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/ZetaDifNeg.lean:62 | Arithmetic.FourTermEighthPowers.resolveLeft_2.mulMemUnivImage_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:566 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleStrictBound_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:824 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_19
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1230 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_9
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1489 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_24
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1607 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.lamEqAdd_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1636 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.powIdentity_882
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1731 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_25
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1877 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleEqLam_2
+  class 1 | term      | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:2129 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.powStrictBound_60
+  class 1 | term      | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:2546 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.FinsumEqSumOfSupportSubsetOfFiniteTheory.oneBound_492
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:2153 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.placeMaxPrimrecSucc.subringIdentityIdentity_165
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:2824 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.mulEqUnivImage
+  class 1 | rewrite   | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:2827 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.mulEqUnivImage
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:6505 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.subringIdentityIdentity_142
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:8181 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.subringIdentityLeMax_14
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/MatrixBound.lean:620 | Arithmetic.FourTermFunctionFields.LenNegNegIffPosTheory_2.maxMatrixNeZero_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/MatrixBound.lean:986 | Arithmetic.FourTermFunctionFields.LenNegNegIffPosTheory_2.maxMatrixNeZero_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/MatrixBound.lean:1977 | Arithmetic.FourTermFunctionFields.LenNegNegIffPosTheory_2.LenNegNegIffPosTheory.maxMatrixNeZero
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/NeZeroIffExistsUnzeroCoe.lean:529 | Arithmetic.FourTermFunctionFields.neZeroIffExists_2.powLtLam
+  class 1 | term      | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SubringIdentity.lean:80 | Arithmetic.LevelSeven.hBLevelSeven
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:332 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.maxSubringIdentity
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:482 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.equivIdentity_56
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:522 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.equivIdentity_56
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:555 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.equivIdentity_56
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:565 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.equivIdentity_56
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:822 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.pointSubmoduleLeMax_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:837 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.pointSubmoduleLeMax_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:1012 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.pointSubmoduleEqMul_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:2410 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.mvPolynomialEqMul_30
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:2623 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.mvPolynomialLeT
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/Valuation.lean:254 | Arithmetic.FourTermFunctionFields.EdivSelfZmultiplesEqClosureTheory.aevalIdentity_732
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/Valuation.lean:726 | Arithmetic.FourTermFunctionFields.EdivSelfZmultiplesEqClosureTheory.boxConditionGt
+  class 1 | term      | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/Valuation.lean:735 | Arithmetic.FourTermFunctionFields.EdivSelfZmultiplesEqClosureTheory.boxConditionGt
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/ZeroLeDrop.lean:87 | Arithmetic.FourTermFunctionFields.DropZeroLeTheory.valuationStrictBound
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/DenomRatFunc.lean:1785 | Arithmetic.FourTermSeventhPowers.uniformCondition_3.primrecSuccEqNum
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/DenomRatFunc.lean:2067 | Arithmetic.FourTermSeventhPowers.uniformCondition_3.algebraMapLtOne_11
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/DenomRatFunc.lean:2484 | Arithmetic.FourTermSeventhPowers.uniformCondition_3.algebraMapLtOne_17
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:382 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.oneBound_414
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:680 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.subalgebraDistinct_7
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:2397 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.algebraMapMemDetLog_10.mvPolynomialMemDetLog_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:2460 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.algebraMapMemDetLog_10.mvPolynomialMemDetLog_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/Ideal.lean:2500 | Arithmetic.PadicValuationGraphs.valuationIdentityEqAlgebraMap_2.algebraMapMemDetLog_10.mvPolynomialMemDetLog_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/IooCarrierCondition.lean:98 | Arithmetic.PadicValuationGraphs.arithmeticHstep.valuationIdentity_200
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/IooCarrierCondition.lean:585 | Arithmetic.PadicValuationGraphs.arithmeticHstep.oLeP
+  class 1 | term      | inv_eq_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/IooCarrierCondition.lean:586 | Arithmetic.PadicValuationGraphs.arithmeticHstep.oLeP
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/MvPolynomialAeval.lean:116 | Arithmetic.PadicValuationGraphs.ackBoundThin.existsValuation_5.isNonarchimedeanIdentity_5
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClDenom.lean:1949 | Arithmetic.PadicValuationGraphs.singleIdentityFderiv.freeInvDiv.NAddBotIsPrincipalTheory.mvPolynomialIdentity_574
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClIsUltrametricDist.lean:473 | Arithmetic.PadicValuationGraphs.uniformPointsCard.algebraMapPadicAlgCl_5
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClIsUltrametricDist.lean:1827 | Arithmetic.PadicValuationGraphs.uniformPointsCard.padicAlgClBound_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClIsUltrametricDist.lean:1836 | Arithmetic.PadicValuationGraphs.uniformPointsCard.padicAlgClBound_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClIsUltrametricDist.lean:2296 | Arithmetic.PadicValuationGraphs.uniformPointsCard.matrixIdentityBound_10
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClMapAddLe.lean:359 | Arithmetic.PadicValuationGraphs.padicAlgCl_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClMapAddLe.lean:361 | Arithmetic.PadicValuationGraphs.padicAlgCl_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClMapAddLe.lean:363 | Arithmetic.PadicValuationGraphs.padicAlgCl_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClNonemptySupportIff.lean:412 | Arithmetic.PadicValuationGraphs.sigmaAnd.existsVal_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClNonemptySupportIff.lean:644 | Arithmetic.PadicValuationGraphs.sigmaAnd.injectiveGt
+  class 1 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/RegCanon2Lam.lean:264 | Arithmetic.PadicValuationGraphs.regCanon_2.rEqAlgebraMap
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/RegCanon2Lam.lean:490 | Arithmetic.PadicValuationGraphs.regCanon_2.chartImpl
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/ValuationWithZero.lean:744 | Arithmetic.PadicValuationGraphs.unfoldModel.valuationIdentity_173
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean:2074 | Arithmetic.LevelSeven.Field.andAssoc.primrecSuccIdentity_80
+  class 1 | term      | inv_eq_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/MultiplicativeOfAdd.lean:3765 | Arithmetic.LevelSeven.Field.andAssoc.kaehlerDifferentialNeZero_5
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/PowIdentity.lean:17 | Arithmetic.SubIffFamCondition.matrixIdentity_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/Submodule.lean:2765 | Arithmetic.LevelSeven.Field.PolynomialCertificates.primrecSuccDivisibility_4
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/Submodule.lean:3296 | Arithmetic.LevelSeven.Field.PolynomialCertificates.bEqPrimrecSucc
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/Submodule.lean:3361 | Arithmetic.LevelSeven.Field.PolynomialCertificates.bEqPrimrecSucc
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/Submodule.lean:3403 | Arithmetic.LevelSeven.Field.PolynomialCertificates.bEqPrimrecSucc
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/Submodule.lean:3406 | Arithmetic.LevelSeven.Field.PolynomialCertificates.bEqPrimrecSucc
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean:1461 | Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.primrecSuccEqZero_132
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/Term.lean:19 | Arithmetic.TwoAdicEighthPowers.ArithmeticBoundConditionCondition.submoduleLtOne_3
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/Term.lean:67 | Arithmetic.TwoAdicEighthPowers.ArithmeticBoundConditionCondition.submoduleLtOne_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/Term.lean:68 | Arithmetic.TwoAdicEighthPowers.ArithmeticBoundConditionCondition.submoduleLtOne_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/Term4.lean:288 | Arithmetic.TwoAdicEighthPowers.SupportMonomialCondition_2.completionIdentityGt
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/Term4.lean:289 | Arithmetic.TwoAdicEighthPowers.SupportMonomialCondition_2.completionIdentityGt
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/WronskianRatioBounds/InjectiveGt.lean:138 | Arithmetic.TwoAdicEighthPowers.InvMemClassProdEqMulTheory.injectiveGt
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/HunitNotLt.lean:28 | Arithmetic.V.DerivationCharZeroTheory.invNeZeroMulInvCancelEq
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/LiftCondition10.lean:356 | Arithmetic.V.EffectiveForm.Field.liftCondition_7
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/HeightBounds/AddBoundInr.lean:189 | Arithmetic.V.EffectiveForm.HeightBounds.PairMvPolynomialCondition_2.logHeightBound_14
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/ModelProximityRelations/LiftCondition.lean:229 | Arithmetic.V.EffectiveForm.ModelProximityRelations.liftCondition_27
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PairIdentity.lean:234 | Arithmetic.pairIdentity_10
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim2.lean:106 | Arithmetic.V.EffectiveForm.ModelProximityRelations.etaleLamElim
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/WittTaylorExpansion/Submodule.lean:77 | Arithmetic.V.UniformlyEncardCondition.wittVector_40
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/BoundedStepFiltrations/ToTowerConstantsImpl.lean:73 | ArithmeticProofFramework.IsCoprimePadicValIntTheory.stepBoundInProof_45
+  class 1 | term      | of_integral_ne_zero | projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean:72 | ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:114 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | zero_rpow | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:46 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:17 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:165 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Slice.lean:31 | ArithmeticProofFramework.FlatRealization.SumFiberwiseProdNeZeroIffTheory.nonemptyIffNeEmptyNe
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/HUIoo.lean:128 | ArithmeticProofFramework.PrimePowerModules.SubalgebraEndIdemSupportIdentityData_3.tendstoAtTop_9
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/CAT0Geometry/HstTendstoCoeAtTop.lean:26 | ArithmeticProofFramework.IsCompleteCAT0.lamEqZero
+  class 1 | rewrite   | sInf_empty | projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:24 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:89 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:95 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | sqrt_eq_zero' | projects/12-four-term-equation/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean:93 | Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean:139 | Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/NumberFieldHouses/IdealNormBounds/FinrankFinrankPos.lean:90 | Arithmetic.F.finrankFinrankPos_37
+  class 1 | rewrite   | zero_div | projects/12-four-term-equation/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:58 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2
+  class 1 | rewrite   | log_zero | projects/12-four-term-equation/src/P/ResidueGeometry/UnipotentAveraging/OneBound.lean:51 | Arithmetic.AbsoluteValueCastCondition.oneBound_31
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/12-four-term-equation/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/Loc.lean:174 | WittVectorDegrees.finsuppDvdCoeff
+  class 1 | term      | zero_div | projects/12-four-term-equation/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:318 | WittVectorDegrees.notIrreducible
+  class 1 | term      | zero_div | projects/12-four-term-equation/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:324 | WittVectorDegrees.notIrreducible
+  class 2a | offered   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove.lean:3417 | Arithmetic.FourTermEighthPowers.arithmeticCarrier_2.MaxLeftCommMap'MonoTheory_2.subLtPow_4
+  class 2a | offered   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/FiniteTypeSubalgebra.lean:3936 | Arithmetic.FourTermEighthPowers.finiteTypeSubalgebra.NoncongruentCase.maxIdentity_277
+  class 2a | offered   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:1241 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_9
+  class 2a | offered   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/PadicAlgClBase.lean:1430 | Arithmetic.TwoAdicEighthPowers.padicAlgCl_5.existsValuationPadicAlgCl.iffIntermediateFieldMemAdjoinSimple
+  class 2a | offered   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/CurveFunctionFields/ToAlgebra.lean:142 | Arithmetic.CurveFunctionFields.CharZeroTranscendentalCondition_8.injectiveInProof_130
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/Below.lean:2719 | Arithmetic.LevelSeven.arithmeticLevelSeven_6.lcmBound.primrecSuccEqZero_81.subringIdentityStrictBound_13
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirCondition.lean:3804 | Arithmetic.LevelSeven.smallInProof_5.valuationIdentityLePrimrecSucc_3.valueEqZero_847
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirMapEqOfSubLt.lean:180 | Arithmetic.LevelSeven.primrecSuccPush.evalLeRoots
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DirMapEqOfSubLt.lean:206 | Arithmetic.LevelSeven.primrecSuccPush.evalLeRoots
+  class 2a | offered   | inv_eq_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/EpsDetFinThree.lean:940 | Arithmetic.FourTermEighthPowers.submoduleInProof_372.OfLexInjMaxMulMulLeftTheory.iffDivEqMulInvMulIdentity
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLtMulIffOfPosLeftDir.lean:499 | Arithmetic.FourTermEighthPowers.haveIComapIdentity.mvPolynomialStrictBound
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLtMulIffOfPosLeftDir.lean:502 | Arithmetic.FourTermEighthPowers.haveIComapIdentity.mvPolynomialStrictBound
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLtMulIffOfPosLeftDir.lean:523 | Arithmetic.FourTermEighthPowers.haveIComapIdentity.analyticAtLtMvPolynomial
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/MulLtMulIffOfPosLeftDir.lean:526 | Arithmetic.FourTermEighthPowers.haveIComapIdentity.analyticAtLtMvPolynomial
+  class 2 | term      | zero_zpow | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgCl.lean:185 | Arithmetic.LevelSeven.mapOfNatAlgebraMap.monoEqSubmodule_3
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/PadicAlgClMultiplicative.lean:2232 | Arithmetic.PadicValuationGraphs.CyclicRatioAtlas.oneBound_287
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/SwapApplyDefSymbol.lean:3984 | Arithmetic.LevelSeven.SymbolDirectionBound.equivLePow_6.subringIdentityLeMax_20
+  class 2a | offered   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/SymbolAcRfl.lean:561 | Arithmetic.FourTermEighthPowers.ofRealEqZero.iffDivEqZeroIffH0
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:709 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.pointSubmoduleIdentity_22
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/DirPointSubmodule.lean:2204 | Arithmetic.FourTermFunctionFields.dirPointSubmodule.mulNeZero_14
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/NeZeroIffExistsUnzeroCoe.lean:1130 | Arithmetic.FourTermFunctionFields.neZeroIffExists_2.pointSubmoduleLtMatrix_3
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/NeZeroIffExistsUnzeroCoe.lean:1403 | Arithmetic.FourTermFunctionFields.neZeroIffExists_2.pointSubmoduleLtMatrix_2
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:621 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.pointSubmoduleLeMax_10
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/SwapApplyDefSwap.lean:641 | Arithmetic.FourTermFunctionFields.arithmeticInProof_248.pointSubmoduleLeMax_10
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PadicValuationGraphs/PadicAlgClIsUltrametricDist.lean:2018 | Arithmetic.PadicValuationGraphs.uniformPointsCard.matrixIdentityLeOne
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:29 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/GaussianModels/Step.lean:69 | ArithmeticProofFramework.FlatRealization.BotSupEqIntegrableOnExpMulIicTheory.submoduleMatrixIdentity_2
+  class 2a | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/FinrankBoundIffToSubring.lean:33 | ArithmeticProofFramework.MemExpCondition.aEqZero
+  class 3 | rewrite   | div_zero | projects/12-four-term-equation/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:81 | Arithmetic.ConstantTuple.DivLeOneDualAnnihilatorInfEqTheory.div_le_one'
+  class 3 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/TwoAdicResidueFields/SeventhPowerLevelAndCompletion.lean:107 | Arithmetic.TwoAdicEighthPowers.coeffEqSupport
+  class 3 | offered   | div_zero | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IntegrableOnLim.lean:154 | ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist
+  class 3 | offered   | div_zero | projects/12-four-term-equation/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:132 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/AbcPolynomialMethod/ArtinHasseExponentials/AffineHeightCondition.lean:131 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ProdEqOneDepTheory.DepConditionDegreeCondition.finsuppSingle_18
+  class 3 | term      | zero_div | projects/12-four-term-equation/src/P/AbcPolynomialMethod/ArtinHasseExponentials/MvPolynomialElimInr.lean:112 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ConstantCoeffEqCoeffPderivTheory.expandEqT
+  class 3 | term      | zero_div | projects/12-four-term-equation/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:81 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/DegBound2.lean:41 | ArithmeticProofFramework.MatrixDegreeCalculus.logBound_122
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:98 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:55 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixEqZero.lean:40 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:159 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:169 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:77 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:85 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 3 | term      | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:176 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 3 | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/ProjectiveLineConfigurations/TendstoGtNatAbs.lean:34 | ArithmeticProofFramework.L2Filtration.stepBoundInProof_40
+  class 3 | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:121 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:139 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:75 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:86 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:89 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:90 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:131 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/FlatTsubAddMin.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModIdentity_44
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/IInfCongrConeEq.lean:38 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:165 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/SpanRange.lean:36 | ArithmeticProofFramework.ResidueGeometry.IsDenseHjTheory.indicatorBaseEqZero_2
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean:55 | ArithmeticProofFramework.HasDyadicCycleApproximation.accInProof_6
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:141 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:204 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:227 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 3 | offered   | log_zero | projects/12-four-term-equation/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:66 | ArithmeticProofFramework.logBound_165
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:69 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | zero_div | projects/12-four-term-equation/src/P/GaussianGeometryEstimates/Ultralimits/Continuous.lean:69 | ArithmeticProofFramework.Ultralimits.IndepCondition.InlCondition.lamIdentity_17
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/GaussianGeometryEstimates/Ultralimits/Forms.lean:46 | ArithmeticProofFramework.Ultralimits.UltrafilterFilterAtTopUniformOnData.logBound_14
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/GaussianGeometryEstimates/Ultralimits/PowLeDist.lean:60 | ArithmeticProofFramework.Ultralimits.PrimesMassTheory.filterIdentity_36
+  class 3 | offered   | zero_div | projects/12-four-term-equation/src/P/GaussianGeometryEstimates/Ultralimits/XIdentity.lean:36 | ArithmeticProofFramework.Ultralimits.OfBoundTransIsLittleOTheory.xIdentity_115
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/12-four-term-equation/src/P/ResidueGeometry/AdaptedBases/Box.lean:30 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 3 | offered   | zero_div | projects/12-four-term-equation/src/P/ResidueGeometry/FiltrationSystems/HasDerivAtBddEvalBoundCosData.lean:167 | ArithmeticProofFramework.gaussianRealIdentity_6
+  class 3 | rewrite   | log_zero | projects/12-four-term-equation/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe.lean:82 | ArithmeticProofFramework.ResidueGeometry.MvPolynomialReflMoveIntegerCases.oneBound_58
+  class 4 | rewrite   | inv_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove2.lean:76 | Arithmetic.FourTermEighthPowers.submoduleInProof_397.AtTopCondition.fderivIdentity
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:1658 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.placeMaxPrimrecSucc.powLeM_17
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:2172 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.placeMaxPrimrecSucc.mvPolynomialLeOne_39
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/CharZeroCharZeroOfInjectiveAlgebra.lean:56 | Arithmetic.PlaneOctic.notIsAlgebraicApplySymmApply
+  class 4 | offered   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/Chart.lean:111 | Arithmetic.PlaneOctic.hANe.notZeroMulDivZero
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/NotOrHc.lean:32 | Arithmetic.PlaneOctic.notOrHc.notDivZeroIsAlgebraicZero
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/RevertCondition.lean:73 | Arithmetic.PlaneOctic.revertInProof.numberFieldFiniteSetOfPredLog
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/RevertCondition.lean:159 | Arithmetic.PlaneOctic.revertInProof.fullInProof_2
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/RevertCondition.lean:317 | Arithmetic.PlaneOctic.revertInProof.logHeightLeMul
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/StatementEqProofType.lean:166 | Arithmetic.PlaneOctic.powGt_43.evalIff
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/StatementEqProofType.lean:307 | Arithmetic.PlaneOctic.powGt_43.finrankEqWithTop
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/HeightOneSpectrumSupport.lean:79 | Arithmetic.LevelSeven.Field.heightOneSpectrumSupport_2
+  class 4 | rewrite   | div_zero | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HquotAtTop.lean:122 | Arithmetic.V.EffectiveForm.isAlgebraicAdjoin_12
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/AbcPolynomialMethod/GeneralPosition/DepDepth.lean:149 | Arithmetic.G.PosMulAtTopSingleInductionTheory.DataImpl.distBound_6
+  class 4 | offered   | zero_div | projects/12-four-term-equation/src/P/AbcPolynomialMethod/GeneralPosition/DepHalfPos.lean:45 | Arithmetic.G.AllMapTheory.depthInProof_9
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/AbcPolynomialMethod/PrimitiveElementConstants/HVIh.lean:115 | ArithmeticProofFramework.PrimePowerModules.DataImpl.distBound_6
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/CellFunctionalCalculus/CellStabilisers/TorCell.lean:27 | ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.zeroDivStab
+  class 4 | offered   | inv_eq_zero | projects/12-four-term-equation/src/P/DiophantineApplications/DirectionalValuations/DetFinThreeSuccAbove2.lean:74 | Arithmetic.FourTermEighthPowers.submoduleInProof_397.AtTopCondition.fderivIdentity
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:1677 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.placeMaxPrimrecSucc.powLeM_17
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:2075 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.placeMaxPrimrecSucc.mvPolynomialLeMax_10
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:3891 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.arithmeticStrictBound_18
+  class 4 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:3932 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.arithmeticStrictBound_18
+  class 4 | rewrite   | div_eq_zero_iff | projects/12-four-term-equation/src/P/DiophantineApplications/FourTermFunctionFields/GetCondition.lean:3937 | Arithmetic.FourTermFunctionFields.TwoAdicUniformBounds.arithmeticStrictBound_18
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/CharZeroCharZeroOfInjectiveAlgebra.lean:37 | Arithmetic.PlaneOctic.notZeroDivIsAlgebraicZero
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/CharZeroCharZeroOfInjectiveAlgebra.lean:278 | Arithmetic.PlaneOctic.charZeroCharZeroOfInjectiveAlgebra_27
+  class 4 | outside a | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/OfNatMemKaehlerDifferential.lean:153 | (none)
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/RevertCondition.lean:155 | Arithmetic.PlaneOctic.revertInProof.fullInProof_2
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/RevertCondition.lean:314 | Arithmetic.PlaneOctic.revertInProof.logHeightLeMul
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/HeightOneSpectrumSupport.lean:87 | Arithmetic.LevelSeven.Field.heightOneSpectrumSupport_2
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/HeightOneSpectrumSupport.lean:90 | Arithmetic.LevelSeven.Field.heightOneSpectrumSupport_2
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/PolynomialValueRadicals/PowIdentity.lean:43 | Arithmetic.SubIffFamCondition.powIdentity_291
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/DiophantineApplications/SuperellipticHeights/LogBound.lean:218 | Corollaries.logBound_60
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:21 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:23 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.singleIdentity_7
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/DegreeOneTransfer/IndepPowBound.lean:183 | Arithmetic.V.EffectiveForm.ModelProximityRelations.matrixNeLog
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/DegreeOneTransfer/OfCoords.lean:270 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.addSubgroupResidue
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/EffectiveDependence/LiftCondition2.lean:86 | Arithmetic.V.EffectiveForm.SizeCalculus.sumIdentity_579
+  class 4 | offered   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/HeightBounds/CastSuccSuccLast.lean:144 | Arithmetic.V.LastSumUnivCastSuccTheory.matrixEqLast_2
+  class 4 | offered   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/HeightBounds/LiftCondition.lean:178 | Arithmetic.V.EffectiveForm.HeightBounds.matrixEqLast
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/ModelProximityRelations/FamilyCover.lean:155 | Arithmetic.V.FinitePlaceCoreTheory.familyCover
+  class 4 | offered   | sub_eq_zero_of_le | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:28 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.valueEqZero_807
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:116 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.sumDistinct_3
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinitePlaceUniv.lean:12 | Arithmetic.V.CharZeroCondition.logBound_565
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/FinrankFinrankPos.lean:73 | Arithmetic.V.EffectiveForm.LiftCardConditionCondition_2.logHeightLeFinrank_7
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim.lean:149 | Arithmetic.V.UniformlyEncardCondition.etaleLamElim_2
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:38 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/12-four-term-equation/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixIdentity.lean:54 | ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeGam
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:139 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/NodeMulSingle.lean:268 | ArithmeticProofFramework.FlatRealization.TensorFamilyValuation.posBound_3
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:16 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/LogCard.lean:65 | ArithmeticProofFramework.FlatRealization.IntegralFlatTheory.polynomialInProof_30
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/Pattern.lean:89 | ArithmeticProofFramework.FlatRealization.ProdSumUnusedSectionVarsTheory.flatIdentity_15
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:27 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:266 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean:43 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.tendstoGtAevalIff
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:99 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | offered   | zero_div | projects/12-four-term-equation/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IocEvalIffCondition.lean:110 | ArithmeticProofFramework.FlatRealization.tendstoGt_38
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:265 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:271 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:143 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:18 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/12-four-term-equation/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:96 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | offered   | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:26 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/12-four-term-equation/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:74 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:94 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | sSup_empty | projects/12-four-term-equation/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:17 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSSup
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:100 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:137 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:59 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 4 | rewrite   | log_zero | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:81 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:115 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/Framework/TensorValuations/LabelSpaceGeometry/YSub2.lean:138 | ArithmeticProofFramework.SubIntegralTheory.IndepCondition.oneIdentity_60
+  class 4 | offered   | zero_div | projects/12-four-term-equation/src/P/GaussianGeometryEstimates/Ultralimits/SubfieldLam2.lean:68 | ArithmeticProofFramework.Ultralimits.OfDistEqIsIsometricSMulTheory.lamEqZero
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/GaussianGeometryMethod/DependencyMatrices/DepMatrix.lean:16 | Arithmetic.E.RuleSystemTransfer.sLeStep_4
+  class 4 | rewrite   | zero_div | projects/12-four-term-equation/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ContinuousGtSupIdentity.lean:119 | ArithmeticProofFramework.Ultralimits.IndepCondition.CondSuccCondition.tendstoGtRel_4

@@ -1,0 +1,29 @@
+path,line,names,kinds,text
+lean/OAI/NumberTheory/Vojta/Geometry/Arc/ArcTests.lean,45,zero_div,B,· rw [zero_div]; exact zero_mem _
+lean/OAI/NumberTheory/Vojta/Geometry/Arc/ArcTests.lean,46,zero_div,B,"· rw [zero_mul, AddMonoidAlgebra.coeff_zero, Finsupp.zero_apply, zero_div]; exact zero_mem _"
+lean/OAI/NumberTheory/Vojta/Geometry/Arc/ArcTests.lean,69,zero_div,B,· rw [zero_div]; exact zero_mem _
+lean/OAI/NumberTheory/Vojta/Geometry/Arc/HorizontalDerivations.lean,186,zero_div,B,"· rw [hp', map_zero, zero_div]; exact zero_mem _"
+lean/OAI/NumberTheory/Vojta/Geometry/Arc/PolynomialTrajectories.lean,75,zero_div,B,"· rw [map_zero, zero_div]; exact zero_mem _"
+lean/OAI/NumberTheory/Vojta/Geometry/Arc/PolynomialTrajectories.lean,159,inv_zero,A,"· rwa [hx, inv_zero, ← hx]"
+lean/OAI/NumberTheory/Vojta/Geometry/ArithmeticJacobian/LocalCost.lean,141,log_zero,A,"rw [← hw, Real.log_zero] at he"
+lean/OAI/NumberTheory/Vojta/Geometry/ArithmeticLimit/Construction.lean,95,zero_rpow,B,"rw [hz, map_zero, Real.zero_rpow (inv_ne_zero (hs z).ne')]"
+lean/OAI/NumberTheory/Vojta/Geometry/ArithmeticLimit/Construction.lean,199,zero_div,B,"rw [Place.product_formula ((φ x).rep i), zero_div])"
+lean/OAI/NumberTheory/Vojta/Geometry/ArithmeticLimit/Jacobian.lean,138,zero_div,B,"rw [ite_eq_left (fun j ↦ (hz j).mpr (hall j)), zero_div]"
+lean/OAI/NumberTheory/Vojta/Geometry/ArithmeticLimit/Jacobian.lean,148,zero_div,B,"rw [ite_eq_left hz, zero_div]"
+lean/OAI/NumberTheory/Vojta/Geometry/Boundary/AuxiliaryCoordinates.lean,197,zero_div,B,"rw [ld, hdz, zero_div]"
+lean/OAI/NumberTheory/Vojta/Geometry/Boundary/AuxiliaryCoordinates.lean,212,zero_div,B,· exact zero_div _
+lean/OAI/NumberTheory/Vojta/Geometry/Boundary/AuxiliaryCoordinates.lean,363,log_zero,A,"· simp only [h, logv, map_zero, Real.log_zero, abs_zero]; positivity"
+lean/OAI/NumberTheory/Vojta/Geometry/InvariantTheory/Matrices.lean,142,zero_div,B,"rw [h ha, zero_div, sub_zero]"
+lean/OAI/NumberTheory/Vojta/Geometry/InvariantTheory/Matrices.lean,148,zero_div,B,"rw [h hb, zero_div, sub_zero]"
+lean/OAI/NumberTheory/Vojta/Geometry/Jacobian/ObstructionBound.lean,48,log_zero,A,"· simp only [h, Int.cast_zero, log_zero]; constructor <;> positivity"
+lean/OAI/NumberTheory/Vojta/Geometry/LineBundle/RationalFunctions.lean,105,inv_zero,A,· subst f; rwa [inv_zero]
+lean/OAI/NumberTheory/Vojta/Geometry/LogDifferential/Elimination.lean,107,inv_zero,A,"· rw [h, inv_zero, hl.zero]"
+lean/OAI/NumberTheory/Vojta/Geometry/LogDifferential/Elimination.lean,168,zero_div,B,"rw [← Finset.sum_div, hp, zero_div]"
+lean/OAI/NumberTheory/Vojta/Geometry/LogDifferential/Isometry.lean,163,inv_zero,A,ho.vanishes _ P.zero_mem (by rw [inv_zero]; exact P.zero_mem)
+lean/OAI/NumberTheory/Vojta/Geometry/LogDifferential/UnitCriterion.lean,82,inv_zero,A,"rw [h, inv_zero] at hn"
+lean/OAI/NumberTheory/Vojta/Geometry/Ultrafield/Basic.lean,177,inv_zero,A,"· rw [h, inv_zero]"
+lean/OAI/NumberTheory/Vojta/Geometry/Ultrafield/Basic.lean,178,inv_eq_zero,B,"simpa only [mk_eq_zero, Pi.inv_apply, inv_eq_zero] using h"
+lean/OAI/NumberTheory/Vojta/Unbounded/Four/FunctionField/Orders.lean,330,inv_zero,A,"· rw [hx, inv_zero]"
+lean/OAI/NumberTheory/Vojta/Unbounded/Four/LowGenus/FunctionFieldWitness.lean,55,zero_div,B,"sum := by rw [← Finset.sum_div, h.sum, zero_div]"
+lean/OAI/NumberTheory/Vojta/Unbounded/Four/Necessity/ForcedCurves.lean,201,sub_eq_zero_of_le,B,"· simpa only [Nat.sub_eq_zero_of_le hh, Nat.cast_zero, mul_zero] using"
+lean/OAI/NumberTheory/Vojta/Unbounded/Transfer/LocalRamification.lean,137,log_zero,A,"rw [← hw, Real.log_zero] at he"

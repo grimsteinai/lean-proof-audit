@@ -1,0 +1,128 @@
+{
+ "key": "sutherland-edition-06",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 06",
+ "commit": "91ea0fd9",
+ "scope": "6152 of the 6154 Lean files of the folder projects/06-vojta, the ones the main theorems' files import",
+ "seconds": 41,
+ "ok": true,
+ "files": 6152,
+ "lines": 804570,
+ "declarations": 67157,
+ "mains_found": 15,
+ "mains_missing": 0,
+ "rule_lines": 322,
+ "by_class": {
+  "1": {
+   "lines": 88,
+   "division": 14,
+   "kindA": 32
+  },
+  "2": {
+   "lines": 20,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 48,
+   "division": 5,
+   "kindA": 12
+  },
+  "4": {
+   "lines": 166,
+   "division": 28,
+   "kindA": 55
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 19,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/06-vojta/src/P/NumberFieldHouses/PlaneModels/AbcStatementIdentity.lean",
+   "line": 207,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/06-vojta/src/P/NumberFieldHouses/IntegralPointsAllDegrees/MatrixLog.lean",
+   "line": 28,
+   "form": "rewrite"
+  },
+  {
+   "rule": "nonsing_inv_apply_not_isUnit",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/06-vojta/src/P/VojtaSharpForm/JacobianHeightDescent/DimDimBound2.lean",
+   "line": 245,
+   "form": "term"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 9,
+   "path": "projects/06-vojta/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/06-vojta/src/P/EffectiveVojtaInequality/SizeArithmetic/HcardDimBound.lean",
+   "line": 202,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/06-vojta/src/P/VojtaSharpForm/SizedDerivations/UniformPointsHlength.lean",
+   "line": 155,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/06-vojta/src/P/NumberFieldHouses/WeightedWittVectors/HcoeffHnorm.lean",
+   "line": 334,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/06-vojta/src/P/SzpiroConjecture/MinimalDiscriminants/MaxLeMaxOfLeLeft.lean",
+   "line": 146,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 9,
+   "path": "projects/06-vojta/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 12,
+   "path": "projects/06-vojta/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

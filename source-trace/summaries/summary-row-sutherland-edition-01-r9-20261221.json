@@ -1,0 +1,160 @@
+{
+ "key": "sutherland-edition-01",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 01",
+ "commit": "91ea0fd9",
+ "scope": "13128 of the 13129 Lean files of the folder projects/01-torsion-lang-silverman-shafarevich, the ones the main theorems' files import",
+ "seconds": 153,
+ "ok": true,
+ "files": 13128,
+ "lines": 1895329,
+ "declarations": 141494,
+ "mains_found": 38,
+ "mains_missing": 0,
+ "rule_lines": 736,
+ "by_class": {
+  "1": {
+   "lines": 263,
+   "division": 91,
+   "kindA": 114
+  },
+  "2": {
+   "lines": 57,
+   "division": 2,
+   "kindA": 6
+  },
+  "3": {
+   "lines": 60,
+   "division": 14,
+   "kindA": 21
+  },
+  "4": {
+   "lines": 356,
+   "division": 90,
+   "kindA": 139
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 52,
+  "division": 2,
+  "kindA": 6
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/EffectiveAbelianVarieties/AbelianVarietyFoundations/CanonicalHeights.lean",
+   "line": 50,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_of_not_bddBelow",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/FrameSpace.lean",
+   "line": 64,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 7,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/TranscendenceValuations/SmoothHypersurfaceCharts/Local.lean",
+   "line": 21,
+   "form": "rewrite"
+  },
+  {
+   "rule": "integral_undef",
+   "kindA": true,
+   "links": 8,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticHyperbolicity/FrameWeightBounds/ClosedBallLeBall.lean",
+   "line": 70,
+   "form": "rewrite"
+  },
+  {
+   "rule": "nonsing_inv_apply_not_isUnit",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/FaltingsHeightBounds/SiegelReduction/EqZeroOrPosOneMem.lean",
+   "line": 348,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 13,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/ShafarevichVarieties/EffectiveVarietyCounts/LevelCBMap.lean",
+   "line": 26,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 5,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/TranscendenceValuations/SmoothHypersurfaceCharts/TransitionMap3.lean",
+   "line": 141,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/FderivLeToReal.lean",
+   "line": 518,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticHyperbolicity/HolomorphicPeakFunctions/BallLtTop.lean",
+   "line": 49,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/FaltingsHeightBounds/GoodReduction/HindepHspan.lean",
+   "line": 41,
+   "form": "rewrite"
+  },
+  {
+   "rule": "inv_eq_zero",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/FaltingsHeightBounds/GoodReduction/HaveIEssFiniteType2.lean",
+   "line": 350,
+   "form": "term"
+  },
+  {
+   "rule": "zero_zpow",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/FaltingsHeightBounds/SmoothPlaceValuations/ComapApplyMemFieldRange.lean",
+   "line": 188,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/01-torsion-lang-silverman-shafarevich/src/P/TranscendenceValuations/SmoothHypersurfaceCharts/TransitionMap3.lean",
+   "line": 81,
+   "form": "rewrite"
+  }
+ ]
+}

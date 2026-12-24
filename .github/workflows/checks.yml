@@ -1,0 +1,23 @@
+# checks.yml: reads the repository on every change and on every pull request: links between its own files, matter that
+# must not reach a public repository, sentences that rest on the author's word, and files too large for GitHub.
+# The program is checks/check_before_a_pull_request-r1-20261224.py; this recipe only runs it. It takes under a minute.
+# Written by Claude Fable 5.2 (claude-fable-5-2) via claude.ai, 24 December 2026, under the direction of
+# Grimm Oracular Δαίμων. Copyright (c) 2026 Grimm Oracular Δαίμων. Licensed under the MIT License.
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    name: check before a pull request
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: This repository
+        uses: actions/checkout@v7
+      - name: Read it
+        run: python3 -I checks/check_before_a_pull_request-r1-20261224.py . --account "${{ github.repository_owner }}"

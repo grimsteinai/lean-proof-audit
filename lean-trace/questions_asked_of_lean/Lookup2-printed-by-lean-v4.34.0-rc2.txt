@@ -1,0 +1,30 @@
+Lookup2.lean:10:20: error: Type mismatch
+  foo
+has type
+  Bool
+but is expected to have type
+  String
+Lookup2.lean:11:17: error: Type mismatch
+  foo
+has type
+  Bool
+but is expected to have type
+  Nat
+Lookup2.lean:34:17: error: Type mismatch
+  bar
+has type
+  Bool
+but is expected to have type
+  Nat
+Lookup2.lean:38:14: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Lookup2.lean:41:14: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

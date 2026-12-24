@@ -1,0 +1,45 @@
+path,line,names,kinds,text
+grh-compact/src/Lib/Adelic/Adeles/OneSidedPoisson.lean,42,of_integral_ne_zero,A,(f.norm_coe_le_norm ·)))).elim fun I ↦ (integral_mono_ae (.mul_const (.of_integral_ne_zero
+grh-compact/src/Lib/Adelic/QuotientMeasure/CocompactIntegrable.lean,158,of_integral_ne_zero,A,(Subgroup.map_subgroupOf_eq_of_le le) ?_ hi (.of_integral_ne_zero ha)).2 ▸ ha)
+grh-compact/src/Lib/Adelic/QuotientMeasure/CocompactIntegrable.lean,164,of_integral_ne_zero,A,"k.norm.integral_eq, NNReal.smul_def, (Integrable.of_integral_ne_zero n).smul_measure_nnreal] |"
+grh-compact/src/Lib/Analytic/DirichletTheta/MellinTheta.lean,177,integral_undef,A,"exacts [.of_forall fun _ ↦ by positivity, i.mono_measure (by gcongr; bound)]) (integral_undef ·"
+grh-compact/src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean,134,integral_undef,A,"grw [← sum_filter_of_ne fun _ _ ↦ mt integral_undef, ← integral_finsetSum,"
+grh-compact/src/Lib/CM/KroneckerLimit/LogTheta.lean,57,of_integral_ne_zero,A,exact (a.hasSum.add (h ▸ (MeasureTheory.Integrable.of_integral_ne_zero (h.trans_ne (by
+grh-compact/src/Lib/CM/KroneckerLimit/LogTheta.lean,88,zero_rpow,B,"simp [(hZ (2 * s) (by grind)).tsum_eq]; repeat grind [(hD s).tsum_prod, zero_rpow]"
+grh-compact/src/Lib/ClassField/HeckeL/EulerProduct.lean,159,tsum_eq_zero_of_not_summable,A,k ((right_ne_zero_of_mul h).imp_symm tsum_eq_zero_of_not_summable)).norm.congr fun _ ↦ by
+grh-compact/src/Lib/ClassField/HeckeL/HeckeContinuation.lean,90,of_integral_ne_zero,A,"refine (⟨.of_integral_ne_zero (by simp [eulerProd_eq_exp, *]), ·⟩)"
+grh-compact/src/Lib/ClassField/HeckeL/HeckeContinuation.lean,95,of_integral_ne_zero,A,((hasSum_integral_of_summable_integral_norm (fun I ↦ .const_mul (.of_integral_ne_zero ?_) _) ?_
+grh-compact/src/Lib/Cyclotomic/Voronoi/StickelbergerInteger.lean,47,Gammaℝ_eq_zero_iff,A,"gammaFactor, ite_eq_iff, Gammaℝ_eq_zero_iff]"
+grh-compact/src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean,30,of_integral_ne_zero,A,have J := Integrable.of_integral_ne_zero (e.trans_ne (by simp))
+grh-compact/src/Lib/DiscreteSeries/FlenstedJensen/PsiDecay.lean,39,of_integral_ne_zero,A,"obtain ⟨I, k, z, ⟨p⟩⟩ := Integrable.of_integral_ne_zero (kTypeNormSq_pos l.lowestKType).ne',"
+grh-compact/src/Lib/DiscreteSeries/Haar/LogDerivative.lean,75,of_integral_ne_zero,A,"simp [-neg_mul, h.1 pi_pos, ← ofReal_integral_norm_eq_lintegral_enorm (.of_integral_ne_zero _)]"
+grh-compact/src/Lib/GaloisRep/Main/SphericalAllRanks.lean,33,sqrt_eq_zero',B,Real.sqrt_eq_zero'] using! congr($e / ‖$e‖)))).1 ^ n))) : γ.1 ^ _ = 1)
+grh-compact/src/Lib/GaloisRep/Pseudocharacter/FibreSum.lean,197,zero_div,B,"rw [S.sum_image', ← S.sum_div, h₀, zero_div D]"
+grh-compact/src/Lib/General/LinearAlgebra/Base.lean,80,card_eq_zero_of_infinite,A,MeasureTheory.lintegral_of_isEmpty PartialOrder.mkOfGroupCone_le_iff Nat.card_eq_zero_of_infinite
+grh-compact/src/Lib/General/LinearAlgebra/Base.lean,87,sub_eq_zero_of_le,B,Submodule.smul_mem_iff' IsKleinFour.card_four' Nat.sub_eq_zero_of_le IsUnit.inv_mul_cancel
+grh-compact/src/Lib/General/LinearAlgebra/HuaIntegral.lean,79,of_integral_ne_zero,A,e ▸ ofReal_integral_eq_lintegral_ofReal (.of_integral_ne_zero (e.trans_ne hc))
+grh-compact/src/Lib/General/NumberTheory/StableLattice.lean,33,card_eq_zero_of_infinite,A,"by by_contra! H; by_cases Finite X <;> simp_all [card_eq_zero_of_infinite,"
+grh-compact/src/Lib/LocalGL/Iwahori/HeckeCounts.lean,37,card_eq_zero_of_infinite,A,"cases fintypeOrInfinite C <;> simp [prod_eq_zero_iff, card_eq_zero_of_infinite] at c"
+grh-compact/src/Lib/LocalGL/TraceFormula/TraceComparison.lean,233,of_integral_ne_zero,A,(.of_integral_ne_zero (p.trans_ne (by simpa)))) x⁻¹) id)).2.trans ((integral_mul_left_eq_self _
+grh-compact/src/Lib/Shimura/GoodReduction/GaussUnfolding.lean,78,of_integral_ne_zero,A,((Integrable.of_integral_ne_zero (I.trans_ne (by simp_all))).comp_add_right z).const_mul
+grh-compact/src/Lib/Shimura/Transfer/PELDataExistence.lean,207,div_eq_zero_iff,B,"← sum_div, div_eq_zero_iff] at *"
+grh-compact/src/Lib/SiegelWeil/Mass/MassRatio.lean,43,integral_undef,A,"have ⟨_, _⟩ : x ≠ 0 ∧ Integrable F := by grind [Complex.ofReal_eq_zero, mass_pos, integral_undef]"
+grh-compact/src/Lib/SiegelWeil/OneVector/OneVector.lean,31,of_integral_ne_zero,A,(Integrable.fourierInv_fourier_eq (.of_integral_ne_zero (by simpa [fourier_eq] using congr($hg 0
+grh-compact/src/Lib/Weil/Fock/FockAction.lean,38,of_integral_ne_zero,A,"?P), MeasureTheory.integral_prod _ (.of_integral_ne_zero (by aesop))] at *"
+grh-compact/src/Lib/Weil/Fock/FockVacuum.lean,50,of_integral_ne_zero,A,ι) := .mono (.smul (C * C).exp (.of_integral_ne_zero ((integral_gauss (A := scalar ι 4⁻¹)
+grh-compact/src/Lib/Weil/Fock/MixedFockModel.lean,62,integral_undef,A,"integral_undef, -ofReal_norm]"
+grh-compact/src/New/Curve/FormalParameter.lean,65,tsub_eq_zero_of_le,B,"zify at *; grind⟩, fun n hn ↦ (le_total _ e).elim (tsub_eq_zero_of_le · ▸ bot_le) (by"
+grh-compact/src/New/Curve/FormalParameter.lean,123,tsub_eq_zero_of_le,B,"[add_mul, tsub_eq_zero_of_le, mul_assoc, coeff_X_pow_mul', le_of_succ_le, ← C.eq_def]; grind"
+grh-compact/src/New/Endgame/OneSidedCriterion.lean,83,of_integral_ne_zero,A,have J R o := Integrable.of_integral_ne_zero ((I R o).trans_ne (by simp; grind))
+grh-compact/src/New/Endgame/PrimeError.lean,103,of_integral_ne_zero,A,"obtain := L 0, L 1, Integrable.of_integral_ne_zero ((L 0).trans_ne (by aesop)),"
+grh-compact/src/New/Endgame/PrimeError.lean,104,of_integral_ne_zero,A,"Integrable.of_integral_ne_zero ((L 1).trans_ne (by aesop)),"
+grh-compact/src/New/Exchange/AlgebraicPartDefs.lean,35,tsub_eq_zero_of_le,B,"b.succ), ?_⟩⟩ <;> simp_intro .. [*, tsub_eq_zero_of_le, le_of_lt, columnsY, κ, keptColumns,"
+grh-compact/src/New/Filling/CrudeEnergy.lean,139,sub_eq_zero_of_le,B,"induction' j using lastCases with j <;> simp [Nat.sub_eq_zero_of_le, D, is_le, ← not_le]"
+grh-compact/src/New/Filling/FiniteSystem.lean,94,of_integral_ne_zero,A,have iF := Integrable.of_integral_ne_zero nz.2.2
+grh-compact/src/New/Filling/LinkPairing.lean,50,tsub_eq_zero_of_le,B,"simp_all [tsub_eq_zero_of_le, ← sq, minorNorm, ← conjTranspose_submatrix, j.le_last.not_gt]; ring"
+grh-compact/src/New/Heights/Heights.lean,77,zero_div,B,"simp [← sum_div, field]; rw [log_product_formula (Nat.le_add_left ..), zero_div]"
+grh-compact/src/New/Main.lean,204,Gammaℝ_eq_zero_iff,A,"grind [riemannZeta_def_of_ne_zero, completedRiemannZeta_one_sub, Complex.Gammaℝ_eq_zero_iff]"
+grh-compact/src/New/RealPlace/BandLimits.lean,21,sqrt_eq_zero',B,Unitary.map_mem cellDensity sqrt_eq_zero' abs_of_pos normCorrelation embedH_mem_floorGroup
+grh-compact/src/New/RealPlace/GramSection.lean,12,sqrt_eq_zero',B,splitGram middleGram inclMatrix cornerDefect_pos Real.sqrt_eq_zero' frameGram prod_univ_castSucc
+grh-compact/src/New/Rows/LineArithmetic.lean,72,sqrt_eq_zero',B,"all_goals simp [log_mul, ne, log_sqrt, pos, sqrt_eq_zero', ← pow_mul, twist_one_spec]"
+grh-compact/src/New/Rows/MemberKernels.lean,78,of_integral_ne_zero,A,(.const_mul (.of_integral_ne_zero ((HasGaussianIntegral.integral_exp_eq (t :=

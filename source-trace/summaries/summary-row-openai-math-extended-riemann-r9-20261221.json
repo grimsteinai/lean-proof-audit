@@ -1,0 +1,96 @@
+{
+ "key": "openai-math-extended-riemann",
+ "label": "OpenAI, math repository: extended Riemann hypothesis",
+ "commit": "d8a83e95",
+ "scope": "1081 of the 212302 Lean files of the folder lean, the ones the main theorems' files import",
+ "seconds": 18,
+ "ok": true,
+ "files": 1081,
+ "lines": 200865,
+ "declarations": 18841,
+ "mains_found": 3,
+ "mains_missing": 0,
+ "rule_lines": 49,
+ "by_class": {
+  "1": {
+   "lines": 9,
+   "division": 0,
+   "kindA": 2
+  },
+  "2": {
+   "lines": 2,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 18,
+   "division": 0,
+   "kindA": 5
+  },
+  "4": {
+   "lines": 18,
+   "division": 1,
+   "kindA": 10
+  },
+  "5": {
+   "lines": 2,
+   "division": 0,
+   "kindA": 2
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "riemannZeta_one_ne_zero",
+   "kindA": true,
+   "links": 0,
+   "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean",
+   "line": 186,
+   "form": "term"
+  },
+  {
+   "rule": "Gamma\u211d_eq_zero_iff",
+   "kindA": true,
+   "links": 2,
+   "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean",
+   "line": 75,
+   "form": "term"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 0,
+   "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean",
+   "line": 205,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 0,
+   "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean",
+   "line": 206,
+   "form": "rewrite"
+  },
+  {
+   "rule": "riemannZeta_ne_zero_of_one_le_re",
+   "kindA": false,
+   "links": 2,
+   "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Rational.lean",
+   "line": 66,
+   "form": "term"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 8,
+   "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/Entropy.lean",
+   "line": 226,
+   "form": "rewrite"
+  }
+ ]
+}

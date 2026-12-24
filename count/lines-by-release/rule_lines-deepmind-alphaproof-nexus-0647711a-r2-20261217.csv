@@ -1,0 +1,15 @@
+path,line,names,kinds,text
+APNOutputs/AICollaborator/AdditiveCombinatorics/57.lean,100,sSup_of_not_bddAbove,A,"· exact (le_csSup (by_contra (and.comp (Real.sSup_of_not_bddAbove.comp ·.comp (.mono (S.image_mono (subset_convexHull _ _)) )|>.trans ( Real.sSup_of_not_bddAbove (by valid)).symm))) ⟨·,·, rfl⟩)"
+APNOutputs/OEIS/a091669_conjecture_primitive_root.lean,170,zero_div,B,· match (n : ℕ) with|0 | (01) =>rcases(p-1).zero_div▸ and.trans_le β | S+2 => constructor
+APNOutputs/OEIS/oeis_175386_conjecture_0.lean,114,sub_eq_zero_of_le,B,"· exact (hn _) (by valid) |>.trans (congr_arg₂ _ (by zify) (.symm (( Finset.sum_Ico_succ_top (by valid) _).trans (.trans (by rw [Nat.sub_eq_zero_of_le le_self_add,Nat.choose_eq_zero_of_lt (by valid)]) (by ring)))))"
+APNOutputs/OEIS/oeis_372761_conjecture_2.lean,213,div_eq_zero_iff,B,exact (div_eq_zero_iff.mp h_zero).resolve_right (by exact_mod_cast hq2)
+APNOutputs/OEIS/oeis_372761_conjecture_2.lean,262,div_eq_zero_iff,B,have h_zero_num : Q_explicit n 2 = 0 := (div_eq_zero_iff.mp h_zero).resolve_right (by exact_mod_cast hq3_nz)
+APNOutputs/OEIS/oeis_372761_conjecture_2.lean,266,div_zero,A,"have h_eq : 1 / (2 - 3 / continued_fraction_tail n 3) = 0 := by rw [h_zero, div_zero]"
+APNOutputs/OEIS/oeis_372761_conjecture_2.lean,268,div_eq_zero_iff,B,have h_zero_num : Q_explicit n 2 = 0 := (div_eq_zero_iff.mp h_eq).resolve_right (by exact_mod_cast hq1_nz)
+APNOutputs/OEIS/oeis_51293_conjecture_0.lean,271,zero_div,B,use(((tendsto_pow_const_div_const_pow_of_one_lt 7 one_lt_two).div_const 2).congr fun and=>Nat.card_Icc _ _▸by ring!).trans (by rw [zero_div])
+APNOutputs/OEIS/oeis_A258667_conjecture_0.lean,138,sub_eq_zero_of_le,B,exact (Nat.sub_eq_zero_of_le h).symm▸.trans (add_zero _) ((congr_arg _) ((congr_arg _) (@Nat.choose_zero_right _) ) )
+APNOutputs/OEIS/oeis_A258667_conjecture_0.lean,142,tsub_eq_zero_of_le,B,"exact (.trans (by rw [tsub_eq_zero_of_le h,←Nat.range_succ_eq_Icc_zero, Finset.sum_range_succ, Finset.sum_range_one]) (.trans ( by aesop) (by valid)))"
+APNOutputs/OEIS/oeis_A258667_conjecture_0.lean,285,tsub_eq_zero_of_le,B,rw [←Filter.map_congr.comp (Filter.eventually_ge_atTop _).mono fun and β =>by rw [tsub_eq_zero_of_le β]]
+APNOutputs/OEIS/oeis_A258667_conjecture_0.lean,290,zero_div,B,"use(((bdd_le_mul_tendsto_zero' (∏ a ∈.range (k- (and + 1)), 2) (.of_forall fun and=>((abs_of_nonneg (by positivity)).trans_le) ?_) (tendsto_inverse_atTop_nhds_zero_nat.comp ?_)).div_const _).trans (by rw [zero_div]))"
+APNOutputs/OEIS/oeis_A258667_conjecture_0.lean,345,tsub_eq_zero_of_le,B,"match j with|0|1|2|3|4|5|6|7 | (8) => decide | S+9 =>push_cast [tsub_eq_zero_of_le,Nat.choose]"
+APNOutputs/OEIS/oeis_A258667_conjecture_0.lean,390,div_zero,A,"cases n with|zero=>norm_num[le_of_lt, A258667_inner_sum,k.factorial_pos]|succ=>exact (.trans (by rw [Nat.descFactorial_of_lt (by valid),Nat.cast_zero,div_zero,abs_zero]) (by positivity))"

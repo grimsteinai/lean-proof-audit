@@ -1,0 +1,192 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Anthropic, formal-math: vp-vnp
+version: commit 6bb031d7; folder: the 321 files listed in anthropic-vp-vnp.txt; Lean files read: 321; lines read: 73,179; declarations found: 4,651 (with a name 4,618; examples and unnamed instances 33)
+seconds: reading the declarations 0; tying the names 2; walking 0
+main theorems: Solution.mainTheorem, Solution.mainTheoremApprox, Solution.separation, Solution.separationClosure, Solution.permanent_over_real; found: 5 of 5
+ties between declarations: 30,387; of them sure and a step 19,759; sure and only offered 926; not sure 9,702
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 3,918; along sure names in any form 4,067; along every tie 4,427
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 7 (naming div_zero or inv_zero: 0; naming a rule of kind A: 1)
+  class 1: 3 lines (division 0; kind A 0). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 2 lines (division 0; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 0 lines (division 0; kind A 0). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 2 lines (division 0; kind A 0). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: zero_div (kind B). Links: 6.
+   [0] Solution.mainTheorem
+        calls Paper.thm_allfields
+        at vp-vnp/Solution.lean, line 27:  obtain ⟨c, hc, h⟩ := Paper.thm_allfields.{u}
+   [1] Paper.thm_allfields
+        calls Paper.thm_alt
+        at vp-vnp/Paper/Fields.lean, line 91:  rcases thm_alt K with hK | hK
+   [2] Paper.thm_alt
+        calls Paper.thm_alt_euclidean
+        at vp-vnp/Paper/Alternative.lean, line 924:  · exact Or.inl fun k V _ E => thm_alt_euclidean hK (μ := k + 3) (by omega) (by omega) V E
+   [3] Paper.thm_alt_euclidean
+        calls Paper.prop_space
+        at vp-vnp/Paper/Alternative.lean, line 860:  obtain ⟨Y, _, _, f, hY, hf⟩ := prop_space hw
+   [4] Paper.prop_space
+        calls Paper.thm_cn
+        at vp-vnp/Paper/Curvature.lean, line 230:  have h := thm_cn hd s t (Term.mid s t) z (D := d s t / 2) (hmid s t).1 (hmid s t).2 (by ring)
+   [5] Paper.thm_cn
+        calls Paper.thm_cn_fan
+        at vp-vnp/Paper/Fan.lean, line 999:  choose d hd using fun n : ℕ => thm_cn_fan hw (fun b => cond b x v) m z
+   [6] Paper.thm_cn_fan
+        applies the rule (a rewrite list) at vp-vnp/Paper/Fan.lean, line 179:  rw [Nat.cast_zero, zero_div, zero_mul] at h
+
+RULE: zero_rpow (kind B). Links: 13.
+   [0] Solution.mainTheorem
+        calls Paper.thm_allfields
+        at vp-vnp/Solution.lean, line 27:  obtain ⟨c, hc, h⟩ := Paper.thm_allfields.{u}
+   [1] Paper.thm_allfields
+        calls Paper.thm_alt
+        at vp-vnp/Paper/Fields.lean, line 91:  rcases thm_alt K with hK | hK
+   [2] Paper.thm_alt
+        calls Paper.thm_alt_euclidean
+        at vp-vnp/Paper/Alternative.lean, line 924:  · exact Or.inl fun k V _ E => thm_alt_euclidean hK (μ := k + 3) (by omega) (by omega) V E
+   [3] Paper.thm_alt_euclidean
+        calls Paper.prop_space
+        at vp-vnp/Paper/Alternative.lean, line 860:  obtain ⟨Y, _, _, f, hY, hf⟩ := prop_space hw
+   [4] Paper.prop_space
+        calls Paper.prop_space_midpoints
+        at vp-vnp/Paper/Curvature.lean, line 214:  obtain ⟨d, hd, hof, hmid⟩ := prop_space_midpoints hw
+   [5] Paper.prop_space_midpoints
+        calls Paper.prop_space_step
+        at vp-vnp/Paper/Curvature.lean, line 61:  choose! f hf1 hf2 hf3 using fun (n : ℕ) (d : Term V → Term V → ℝ) (hd : IsPrice K d) => prop_space_step hd n
+   [6] Paper.prop_space_step
+        calls Paper.prop_random_finite
+        at vp-vnp/Paper/Curvature.lean, line 37:  obtain ⟨w', h1, h2, h3⟩ := prop_random_finite hd (Q := Term V × Term V) (Λ := Fin 2) (fun _ => 1 / 2)
+   [7] Paper.prop_random_finite
+        calls Paper.prop_random
+        at vp-vnp/Paper/Prices.lean, line 423:  obtain ⟨w', h1, h2, h3⟩ := prop_random hw p.toMeasure (fun κ l => σ l κ) (fun κ => Set.toFinite _)
+   [8] Paper.prop_random
+        calls Paper.prop_random_limit
+        at vp-vnp/Paper/Prices.lean, line 391:  obtain ⟨v, hv, hv1, hv2⟩ := prop_random_limit (def_price_pullback hw (Subtype.val : R → Y)) θ hθ hθ1
+   [9] Paper.prop_random_limit
+        calls Paper.prop_random_spectral
+        at vp-vnp/Paper/Prices.lean, line 269:  choose φ' h1 h2 using fun n => prop_random_spectral (φ n) θ hθ hθ1 σ
+   [10] Paper.prop_random_spectral
+        calls Paper.prop_extend
+        at vp-vnp/Paper/Prices.lean, line 165:  obtain ⟨F', hle, hC⟩ := prop_extend (K := K) (Sum.inl : P → P ⊕ Q)
+   [11] Paper.prop_extend
+        calls Paper.prop_extend_gauge
+        at vp-vnp/Paper/Extension.lean, line 169:  obtain ⟨p, pf, pA⟩ := prop_extend_gauge ι π hπ θ hθ hθ1 φ
+   [12] Paper.prop_extend_gauge
+        calls Paper.prop_extend_upper
+        at vp-vnp/Paper/Extension.lean, line 146:  exact ⟨ofCls hpre, Pf, fun A => le_antisymm ((Pf _).trans (prop_extend_upper ι π hπ θ hθ1 φ A).le)
+   [13] Paper.prop_extend_upper
+        applies the rule (a term) at vp-vnp/Paper/Extension.lean, line 100:  exact Finset.prod_eq_zero (Finset.mem_univ l) (Real.zero_rpow hl)
+
+RULE: div_eq_zero_iff (kind B). Links: 15.
+   [0] Solution.mainTheorem
+        calls Paper.thm_allfields
+        at vp-vnp/Solution.lean, line 27:  obtain ⟨c, hc, h⟩ := Paper.thm_allfields.{u}
+   [1] Paper.thm_allfields
+        calls Paper.contracting_hc
+        at vp-vnp/Paper/Fields.lean, line 93:  · exact thm_allfields_exceeds (contracting_hc hK)
+   [2] Paper.contracting_hc
+        calls Paper.contracting_complete
+        at vp-vnp/Paper/Fields.lean, line 60:  obtain ⟨C, M₁, h⟩ := contracting_complete hK (gridComplete_hc K)
+   [3] Paper.contracting_complete
+        calls Paper.scales_setting
+        at vp-vnp/Paper/Scales.lean, line 144:  obtain ⟨A, hA, θ, h, C₀, v₀, hθ, hh, -, -, C₂, v₂, hno⟩ := scales_setting hK
+   [4] Paper.scales_setting
+        calls Paper.exists_setting
+        at vp-vnp/Paper/Scales.lean, line 137:  obtain ⟨A, hA, θ, h, C₀, v₀, hθ, hh, hcut⟩ := exists_setting hK
+   [5] Paper.exists_setting
+        calls Paper.cutHyp_of_laws
+        at vp-vnp/Paper/Cuts.lean, line 575:  obtain ⟨h, C₀, v₀, hh, hcut⟩ := cutHyp_of_laws hθ VL h3 hgain
+   [6] Paper.cutHyp_of_laws
+        calls Paper.thm_cut
+        at vp-vnp/Paper/Cuts.lean, line 563:  obtain ⟨H, C₀, v₀, hH, ⟨h, rfl⟩, hcut⟩ := thm_cut hθ VL h3 hgain
+   [7] Paper.thm_cut
+        calls Paper.thm_onecut
+        at vp-vnp/Paper/Cuts.lean, line 466:  obtain ⟨a₀, C, v₀, hv₀⟩ := thm_onecut hθ VL h3 hgain
+   [8] Paper.thm_onecut
+        calls Paper.thm_onecut_evaluator
+        at vp-vnp/Paper/Cuts.lean, line 115:  thm_onecut_evaluator hθ mu cb kinds
+   [9] Paper.thm_onecut_evaluator
+        calls Nc.Grp.exists_group
+        at vp-vnp/Paper/Cuts.lean, line 78:  obtain ⟨GROUP, κ, hG⟩ := Nc.Grp.exists_group (θ := θ) mu cb kinds (fun z q q' => hθ.2 _) (fun z _ i y h => hθ.2 _)
+   [10] Nc.Grp.exists_group
+        calls Nc.Grp.outcome_of_accept
+        at vp-vnp/Nc/Grp/GroupThm.lean, line 68:  exact ⟨fun p hp => count_of_accept hub hx hρ hne hp, fun r hr => outcome_of_accept hub hkind hne hr⟩
+   [11] Nc.Grp.outcome_of_accept
+        calls Nc.Grp.putsL_ne_nil
+        at vp-vnp/Nc/Grp/Facts.lean, line 317:  have hcnt := putsL_ne_nil hne hub hkeys hstr
+   [12] Nc.Grp.putsL_ne_nil
+        calls Nc.Grp.putsL_eq
+        at vp-vnp/Nc/Grp/Facts.lean, line 279:  rw [h1, h2, putsL_eq hub] at h
+   [13] Nc.Grp.putsL_eq
+        calls Nc.Grp.putL_eq
+        at vp-vnp/Nc/Grp/SumPut.lean, line 31:  rw [List.map_cons, List.map_cons, putsL, List.headD_cons, List.tail_cons, putL_eq hub]
+   [14] Nc.Grp.putL_eq
+        calls Nc.Grp.putL_gen
+        at vp-vnp/Nc/Grp/PutSum.lean, line 84:  rw [putL_gen hub]
+   [15] Nc.Grp.putL_gen
+        applies the rule (a rewrite list) at vp-vnp/Nc/Grp/PutSum.lean, line 50:  rw [Nat.div_eq_zero_iff, ← List.length_eq_zero_iff]
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 0).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: log_zero at vp-vnp/Nc/Price/Cross.lean, line 94. Links above it: 15.
+   [0] Solution.mainTheorem
+        calls Paper.thm_allfields
+        at vp-vnp/Solution.lean, line 27:  obtain ⟨c, hc, h⟩ := Paper.thm_allfields.{u}
+   [1] Paper.thm_allfields
+        calls Paper.thm_alt
+        at vp-vnp/Paper/Fields.lean, line 91:  rcases thm_alt K with hK | hK
+   [2] Paper.thm_alt
+        calls Paper.thm_alt_euclidean
+        at vp-vnp/Paper/Alternative.lean, line 924:  · exact Or.inl fun k V _ E => thm_alt_euclidean hK (μ := k + 3) (by omega) (by omega) V E
+   [3] Paper.thm_alt_euclidean
+        calls Paper.prop_space
+        at vp-vnp/Paper/Alternative.lean, line 860:  obtain ⟨Y, _, _, f, hY, hf⟩ := prop_space hw
+   [4] Paper.prop_space
+        calls Paper.thm_cn
+        at vp-vnp/Paper/Curvature.lean, line 230:  have h := thm_cn hd s t (Term.mid s t) z (D := d s t / 2) (hmid s t).1 (hmid s t).2 (by ring)
+   [5] Paper.thm_cn
+        calls Paper.thm_cn_end
+        at vp-vnp/Paper/Fan.lean, line 1001:  have h4 := thm_cn_end hd hT h3
+   [6] Paper.thm_cn_end
+        calls Paper.thm_cn_i
+        at vp-vnp/Paper/Fan.lean, line 935:  have s1 := thm_cn_i hd hT hxx
+   [7] Paper.thm_cn_i
+        calls Paper.fanWs_lip
+        at vp-vnp/Paper/Fan.lean, line 596:  have H := fanWs_lip hd hT0
+   [8] Paper.fanWs_lip
+        calls Paper.lem_means_lip
+        at vp-vnp/Paper/Fan.lean, line 547:  lem_means_lip (fanW_price hd) (thm_cn_lipschitz hd hT)
+   [9] Paper.lem_means_lip
+        calls Paper.eq_Q
+        at vp-vnp/Paper/Means.lean, line 80:  eq_Q (hW n) (b, x) (b, v) (b, y) (b, u) (b, o) (b, o') (b, w) (b, w') hp hq τ hτ
+   [10] Paper.eq_Q
+        calls Paper.prop_crossing
+        at vp-vnp/Paper/Crossing.lean, line 470:  (prop_crossing hd x v y u o o' w w' hp hq).2 τ hτ
+   [11] Paper.prop_crossing
+        calls Paper.prop_crossing_first
+        at vp-vnp/Paper/Crossing.lean, line 448:  refine ⟨prop_crossing_first hd x v y u o o' w w' hp hq, fun τ hτ => ?_⟩
+   [12] Paper.prop_crossing_first
+        calls Paper.prop_crossing_spectral
+        at vp-vnp/Paper/Crossing.lean, line 396:  obtain ⟨z, hz, h⟩ := prop_crossing_spectral hp hq F 0 1 2 3 4 5 6 7
+   [13] Paper.prop_crossing_spectral
+        calls Paper.prop_crossing_term
+        at vp-vnp/Paper/Crossing.lean, line 333:  obtain ⟨j, hj⟩ := prop_crossing_term F Ψ R L hR hL hΨ x y v u o o' w w'
+   [14] Paper.prop_crossing_term
+        calls Nc.Price.rpow_le_exp
+        at vp-vnp/Paper/Crossing.lean, line 153:  exact mul_le_mul_of_nonneg_left (rpow_le_exp n e) (by positivity)
+   [15] Nc.Price.rpow_le_exp
+        offers the rule (the list of a tactic that may leave it unused) at vp-vnp/Nc/Price/Cross.lean, line 94:  · simp only [Nat.cast_zero, Real.log_zero, zero_mul, Real.exp_zero]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_eq_zero_iff | vp-vnp/Nc/Grp/PutSum.lean:50 | Nc.Grp.putL_gen
+  class 1 | term      | zero_rpow | vp-vnp/Paper/Extension.lean:100 | Paper.prop_extend_upper
+  class 1 | rewrite   | zero_div | vp-vnp/Paper/Fan.lean:179 | Paper.thm_cn_fan
+  class 2a | offered   | log_zero | vp-vnp/Nc/Price/Cross.lean:94 | Nc.Price.rpow_le_exp
+  class 2 | rewrite   | zero_div | vp-vnp/Paper/Alternative.lean:233 | Paper.meanSq_zero
+  class 4 | offered   | zero_div | vp-vnp/Nc/Cat/Len.lean:56 | Cat.Len.exists_homog
+  class 4 | offered   | zero_rpow | vp-vnp/Paper/Tensors.lean:141 | Paper.powerPoint

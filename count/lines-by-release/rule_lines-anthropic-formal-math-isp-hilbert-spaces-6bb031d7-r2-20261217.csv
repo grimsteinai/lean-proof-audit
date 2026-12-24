@@ -1,0 +1,2 @@
+path,line,names,kinds,text
+isp-hilbert-spaces/Minimal/Tower.lean,491,zero_div,B,"simp only [mul_zero, zero_div, add_zero]"

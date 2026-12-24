@@ -1,0 +1,2 @@
+path,line,names,kinds,text
+ComparatorChallenges/NavierStokes.lean,90,fderiv_zero_of_not_differentiableAt,A,"simp [divergence, fderiv_zero_of_not_differentiableAt hv]"

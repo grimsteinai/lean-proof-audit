@@ -1,0 +1,56 @@
+{
+ "key": "openai-math-19dec-FunctionFieldBSD",
+ "label": "OpenAI, math repository, release of 19 December 2026: Birch and Swinnerton-Dyer over function fields",
+ "commit": "25d68c07",
+ "scope": "3587 of the 235902 Lean files of the folder lean, the ones the main theorems' files import",
+ "seconds": 40,
+ "ok": true,
+ "files": 3587,
+ "lines": 740472,
+ "declarations": 82978,
+ "mains_found": 1,
+ "mains_missing": 0,
+ "rule_lines": 29,
+ "by_class": {
+  "1": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 9,
+   "division": 0,
+   "kindA": 2
+  },
+  "4": {
+   "lines": 15,
+   "division": 3,
+   "kindA": 8
+  },
+  "5": {
+   "lines": 4,
+   "division": 1,
+   "kindA": 4
+  }
+ },
+ "class_2a": {
+  "lines": 0,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 10,
+   "path": "lean/OAI/AlgebraicGeometry/FunctionFieldBSD/RankTests/Compression/Bounds.lean",
+   "line": 105,
+   "form": "rewrite"
+  }
+ ]
+}

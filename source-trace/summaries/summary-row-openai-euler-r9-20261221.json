@@ -1,0 +1,47 @@
+{
+ "key": "openai-euler",
+ "label": "OpenAI, Euler (repository NavierStokesAndEuler, folder Euler)",
+ "commit": "f9e8bc5b",
+ "scope": "1829 of the 2659 Lean files of the folder (the whole repository), the ones the main theorems' files import",
+ "seconds": 9,
+ "ok": true,
+ "files": 1829,
+ "lines": 212155,
+ "declarations": 16216,
+ "mains_found": 2,
+ "mains_missing": 0,
+ "rule_lines": 28,
+ "by_class": {
+  "1": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 13,
+   "division": 3,
+   "kindA": 3
+  },
+  "4": {
+   "lines": 14,
+   "division": 8,
+   "kindA": 8
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": []
+}

@@ -1,0 +1,56 @@
+{
+ "key": "openai-math-beal-fermat",
+ "label": "OpenAI, math repository: Beal and Fermat",
+ "commit": "d8a83e95",
+ "scope": "925 of the 212302 Lean files of the folder lean, the ones the main theorems' files import",
+ "seconds": 69,
+ "ok": true,
+ "files": 925,
+ "lines": 177143,
+ "declarations": 19211,
+ "mains_found": 2,
+ "mains_missing": 0,
+ "rule_lines": 32,
+ "by_class": {
+  "1": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 2,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 11,
+   "division": 0,
+   "kindA": 4
+  },
+  "4": {
+   "lines": 18,
+   "division": 0,
+   "kindA": 3
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 3,
+   "path": "lean/OAI/NumberTheory/Beal/Cyclic/LocalWitness.lean",
+   "line": 88,
+   "form": "rewrite"
+  }
+ ]
+}

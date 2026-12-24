@@ -1,0 +1,17 @@
+Body.lean:5:14: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Body.lean:12:69: warning: This simp argument is unused:
+  Nat.mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+usesHave: constants in its checked term: #[Eq, Nat, OfNat.ofNat, instOfNatNat, True, H.same, True.intro]
+usesTry: constants in its checked term: #[H.same, rfl, Nat, OfNat.ofNat, instOfNatNat]
+viaSimp: constants in its checked term: #[Nat, of_eq_true, Eq, eq_self]
+afterNoGoals: constants in its checked term: #[True.intro]

@@ -1,0 +1,538 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 09
+version: commit 91ea0fd9; folder: the 4235 files listed in sutherland-edition-09.txt; Lean files read: 4,235; lines read: 643,310; declarations found: 54,899 (with a name 54,744; examples and unnamed instances 155)
+seconds: reading the declarations 4; tying the names 28; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (5): BombieriLangHeightsProofD.definitions_agree, BombieriLangHeightsProofD.bombieriLangHeightsIffRoot_2, BombieriLangHeightsProofD.bombieriLangHeightsIffRoot, BombieriLangHeightsProofD.iff, BombieriLangHeightsProofD.theoremProved; found: 5 of those
+ties between declarations: 332,909; of them sure and a step 197,643; sure and only offered 7,232; not sure 128,034
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 15,757; along sure names in any form 16,452; along every tie 31,353
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 191 (naming div_zero or inv_zero: 20; naming a rule of kind A: 52)
+  class 1: 35 lines (division 2; kind A 10). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 3 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 60 lines (division 8; kind A 18). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 93 lines (division 10; kind A 24). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 5.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.computableLePair
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.computableLePair
+        calls Arithmetic.SearchHeights.towerFactorial_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 18:  theorem computableLePair : ComputableConditionCondition := dualDim (towerFactorial_2.mono AddAddOneLeAckAckMonoRightTheory.ackBound_32) prodMembershipPowZero
+   [3] Arithmetic.SearchHeights.towerFactorial_2
+        calls Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 16:  (AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2.2.2.2.1 g P T m f ⟨⟨a, b, c, d⟩, e, i⟩ ⟨j, k⟩ l F y s).imp_right fun h => by simpa using h
+   [4] Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        calls Arithmetic.V.BoundedDegreeImpl.ExplicitInequalitiesImpl.langCondition
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/AckBound.lean, line 10:  theorem tendstoGtCompletion_2 : ArithmeticCondition_14 := computableCurves_2 HeightTransferImpl.liftCondition_24 HeightTransferImpl.liftCondition_19 V.BoundedDegreeImpl.ExplicitInequalitiesImpl.langCondition
+   [5] Arithmetic.V.BoundedDegreeImpl.ExplicitInequalitiesImpl.langCondition
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EffectiveNumberFieldBounds/LangCondition3.lean, line 160:  · rw [h0, inv_zero]
+
+RULE: sInf_of_not_bddBelow (kind A). Links: 5.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        calls Arithmetic.Hyperbolic.integralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 24:  theorem hyperbolicIntegralFilter : IntermediateFieldNumberField_2 := posHasTrdeg Hyperbolic.integralFilter arithmeticProjectiveHeights
+   [3] Arithmetic.Hyperbolic.integralFilter
+        calls Arithmetic.Hyperbolic.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 183:  theorem integralFilter : ModelMvPolynomialCondition := (integralInProof_4 filterInProof_2 relevantCoord).2
+   [4] Arithmetic.Hyperbolic.filterInProof_2
+        calls Arithmetic.Hyperbolic.frameSpace
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 156:  birationalInProof_23 := frameSpace
+   [5] Arithmetic.Hyperbolic.frameSpace
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/FrameSpace.lean, line 64:  · rw [Real.sInf_of_not_bddBelow hb]
+
+RULE: log_zero (kind A). Links: 11.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.computableLePair
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.computableLePair
+        calls Arithmetic.SearchHeights.towerFactorial_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 18:  theorem computableLePair : ComputableConditionCondition := dualDim (towerFactorial_2.mono AddAddOneLeAckAckMonoRightTheory.ackBound_32) prodMembershipPowZero
+   [3] Arithmetic.SearchHeights.towerFactorial_2
+        calls Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 16:  (AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2.2.2.2.1 g P T m f ⟨⟨a, b, c, d⟩, e, i⟩ ⟨j, k⟩ l F y s).imp_right fun h => by simpa using h
+   [4] Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        calls Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHGArithmeticVariants
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/AckBound.lean, line 11:  computableConst goodHGArithmeticVariants
+   [5] Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHGArithmeticVariants
+        calls Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHG
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/IteratedJumpBounds/HconstJumpBaseHG.lean, line 45:  goodHG arithmeticVariants_24 arithmeticVariants_30 hGJump_4 (hGJump_3 hGJump_4)
+   [6] Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHG
+        calls Arithmetic.constantZeroInProof
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/AckermannBounds/HconstJump.lean, line 27:  obtain ⟨h₀, hc⟩ := blockSizeAddLeAdd constantZero blockSize constantZeroInProof blockSizeInProof
+   [7] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [8] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [9] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [10] Arithmetic.E.RuleSystemTransfer.filterInProof_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 111:  congruence := varArithmeticDep_8
+   [11] Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean, line 139:  · rw [hu0, Nat.cast_zero, Real.log_zero]
+
+RULE: of_integral_ne_zero (kind A). Links: 15.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.computableLePair
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.computableLePair
+        calls Arithmetic.SearchHeights.towerFactorial_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 18:  theorem computableLePair : ComputableConditionCondition := dualDim (towerFactorial_2.mono AddAddOneLeAckAckMonoRightTheory.ackBound_32) prodMembershipPowZero
+   [3] Arithmetic.SearchHeights.towerFactorial_2
+        calls Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 16:  (AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2.2.2.2.1 g P T m f ⟨⟨a, b, c, d⟩, e, i⟩ ⟨j, k⟩ l F y s).imp_right fun h => by simpa using h
+   [4] Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        calls Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHGArithmeticVariants
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/AckBound.lean, line 11:  computableConst goodHGArithmeticVariants
+   [5] Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHGArithmeticVariants
+        calls Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHG
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/IteratedJumpBounds/HconstJumpBaseHG.lean, line 45:  goodHG arithmeticVariants_24 arithmeticVariants_30 hGJump_4 (hGJump_3 hGJump_4)
+   [6] Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHG
+        calls Arithmetic.constantZeroInProof
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/AckermannBounds/HconstJump.lean, line 27:  obtain ⟨h₀, hc⟩ := blockSizeAddLeAdd constantZero blockSize constantZeroInProof blockSizeInProof
+   [7] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [8] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [9] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [10] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [11] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        at projects/09-bombieri-lang-heights-explicit/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 18:  hnLog logLogNatCastNonneg_2 valueNonnegDegBound subBoundSub hUUnfold unfoldBoundCondition submonoidInProof_19
+   [12] Arithmetic.E.ValuationSubringMvPolynomial.hnLog
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        at projects/09-bombieri-lang-heights-explicit/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/LogLogNatCastNonneg.lean, line 38:  · have h := ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit (T := (A.pl q).T) (A.isPure_and_localRank_eq_rank q T).1 n n'
+   [13] ArithmeticProofFramework.ClosedSubmoduleSystem.ClosedMatrixIdentityGrpOverCmpData.distCardUnit
+        calls ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModels/StepRankIntegrals/GrpOverStep.lean, line 30:  have h₃ := relLeDist_2 F G
+   [14] ArithmeticProofFramework.ClosedSubmoduleSystem.relLeDist_2
+        calls ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/BoundedDegree.lean, line 170:  theorem relLeDist_2 (x x' : T.toLatticeSystem.X) : (T.rel x.pt.1 x'.pt.1).toReal ≤ dist x x' := ZeroNeTopSupMemTheory.relLeDist_2 x x'
+   [15] ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+        applies the rule (a term) at projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean, line 72:  have hint : Integrable (fun a => a ^ 2) μ := Integrable.of_integral_ne_zero (hd ▸ (pow_pos h 2).ne')
+
+RULE: sqrt_eq_zero' (kind B). Links: 6.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        calls Arithmetic.Hyperbolic.integralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 24:  theorem hyperbolicIntegralFilter : IntermediateFieldNumberField_2 := posHasTrdeg Hyperbolic.integralFilter arithmeticProjectiveHeights
+   [3] Arithmetic.Hyperbolic.integralFilter
+        calls Arithmetic.Hyperbolic.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 183:  theorem integralFilter : ModelMvPolynomialCondition := (integralInProof_4 filterInProof_2 relevantCoord).2
+   [4] Arithmetic.Hyperbolic.filterInProof_2
+        calls Arithmetic.Hyperbolic.differentiableOnConstHM
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 108:  birationalInProof_30 := differentiableOnConstHM
+   [5] Arithmetic.Hyperbolic.differentiableOnConstHM
+        calls Arithmetic.Hyperbolic.ContinuousOfLpLintegralMulLeLpMulTheory.fderivLeToReal
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/PlurisubharmonicWeights/DifferentiableOnConstHM.lean, line 215:  exact ContinuousOfLpLintegralMulLeLpMulTheory.fderivLeToReal hW mvPowerSeriesPderiv hD hφ hψ hBallMembership_4 η b algebraMapInProof_172 hIccMembership_2 fderivInProof_23 hf hM' θ hθ
+   [6] Arithmetic.Hyperbolic.ContinuousOfLpLintegralMulLeLpMulTheory.fderivLeToReal
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/FderivLeToReal.lean, line 518:  · rw [Real.sqrt_eq_zero'.2 hx, ENNReal.ofReal_zero, ENNReal.ofReal_of_nonpos hx,
+
+RULE: zero_div (kind B). Links: 6.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        calls Arithmetic.Hyperbolic.integralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 24:  theorem hyperbolicIntegralFilter : IntermediateFieldNumberField_2 := posHasTrdeg Hyperbolic.integralFilter arithmeticProjectiveHeights
+   [3] Arithmetic.Hyperbolic.integralFilter
+        calls Arithmetic.Hyperbolic.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 183:  theorem integralFilter : ModelMvPolynomialCondition := (integralInProof_4 filterInProof_2 relevantCoord).2
+   [4] Arithmetic.Hyperbolic.filterInProof_2
+        calls Arithmetic.Hyperbolic.brodyCondition_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 153:  brodyCondition := brodyCondition_2
+   [5] Arithmetic.Hyperbolic.brodyCondition_2
+        calls Arithmetic.Hyperbolic.ScompNonemptyClosedBallTheory.spaceEqBall
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/BrodyCondition.lean, line 97:  exact ScompNonemptyClosedBallTheory.spaceEqBall hS0 hX hBallMembership_5 (by positivity) eqnsInProof_3.le
+   [6] Arithmetic.Hyperbolic.ScompNonemptyClosedBallTheory.spaceEqBall
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/SpaceEqBall.lean, line 81:  rw [h, normIdentity_11, hHgmem, zero_div]
+
+RULE: zero_rpow (kind B). Links: 6.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        calls Arithmetic.Hyperbolic.integralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 24:  theorem hyperbolicIntegralFilter : IntermediateFieldNumberField_2 := posHasTrdeg Hyperbolic.integralFilter arithmeticProjectiveHeights
+   [3] Arithmetic.Hyperbolic.integralFilter
+        calls Arithmetic.Hyperbolic.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 183:  theorem integralFilter : ModelMvPolynomialCondition := (integralInProof_4 filterInProof_2 relevantCoord).2
+   [4] Arithmetic.Hyperbolic.filterInProof_2
+        calls Arithmetic.Hyperbolic.expENNReal
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 113:  birationalInProof_57 := expENNReal
+   [5] Arithmetic.Hyperbolic.expENNReal
+        calls Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_3.IntegrableOnBallOfNormLeRpowTheory.ballLtTop
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/ExpENNReal.lean, line 150:  exact (Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_3.IntegrableOnBallOfNormLeRpowTheory.ballLtTop (n := n)
+   [6] Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_3.IntegrableOnBallOfNormLeRpowTheory.ballLtTop
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicPeakFunctions/BallLtTop.lean, line 49:  · rw [Real.zero_rpow (by linarith), Real.zero_rpow (by linarith)]
+
+RULE: div_eq_zero_iff (kind B). Links: 8.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        calls Arithmetic.Hyperbolic.integralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 24:  theorem hyperbolicIntegralFilter : IntermediateFieldNumberField_2 := posHasTrdeg Hyperbolic.integralFilter arithmeticProjectiveHeights
+   [3] Arithmetic.Hyperbolic.integralFilter
+        calls Arithmetic.Hyperbolic.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 183:  theorem integralFilter : ModelMvPolynomialCondition := (integralInProof_4 filterInProof_2 relevantCoord).2
+   [4] Arithmetic.Hyperbolic.filterInProof_2
+        calls Arithmetic.Hyperbolic.projSpec
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 158:  birationalInProof_18 := projSpec
+   [5] Arithmetic.Hyperbolic.projSpec
+        calls Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.projSpec_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/SpecCommRingCat.lean, line 177:  ⟨_, HomogeneousLocalizationDirectSumTheory.projSpec_3 Y, HomogeneousLocalizationDirectSumTheory.projSpec_2 Y⟩
+   [6] Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.projSpec_2
+        calls Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.awayCoordGenEquivMvPolynomial
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/SpecCommRingCat.lean, line 150:  (Spec.map (CommRingCat.ofHom (awayCoordGenEquivMvPolynomial Y b).toRingHom)).homeomorph.surjective p
+   [7] Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.awayCoordGenEquivMvPolynomial
+        calls Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.injectiveInProof_49
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/ModelsAndBlowups/AwayCoordGenEquivMvPolynomial.lean, line 124:  ⟨fun _ _ h => injectiveInProof_49 Y (coord_mem Y b) _ (congrArg Subtype.val h),
+   [8] Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.injectiveInProof_49
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/ModelsAndBlowups/AwayCoordGenEquivMvPolynomial.lean, line 38:  rw [idealEqAeval, div_eq_zero_iff, or_iff_left (pow_ne_zero _ h0)] at hy
+
+RULE: sub_eq_zero_of_le (kind B). Links: 16.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.hyperbolicIntegralFilter
+        calls Arithmetic.Hyperbolic.integralFilter
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 24:  theorem hyperbolicIntegralFilter : IntermediateFieldNumberField_2 := posHasTrdeg Hyperbolic.integralFilter arithmeticProjectiveHeights
+   [3] Arithmetic.Hyperbolic.integralFilter
+        calls Arithmetic.Hyperbolic.filterInProof_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 183:  theorem integralFilter : ModelMvPolynomialCondition := (integralInProof_4 filterInProof_2 relevantCoord).2
+   [4] Arithmetic.Hyperbolic.filterInProof_2
+        calls Arithmetic.Hyperbolic.existsResolutionRuleIsStrong
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 161:  birationalInProof_66 := resolutionDenseSmoothLocusOf existsResolutionRuleIsStrong
+   [5] Arithmetic.Hyperbolic.existsResolutionRuleIsStrong
+        calls FunctorialResolution.strongResolutionOfSingularitiesCharZero
+        at projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/IntegralFilter.lean, line 92:  FunctorialResolution.strongResolutionOfSingularitiesCharZero.imp fun _ h => h.1
+   [6] FunctorialResolution.strongResolutionOfSingularitiesCharZero
+        calls FunctorialResolution.isFunctorialPrincipalization_principalizationWithRadicalCenters
+        at projects/09-bombieri-lang-heights-explicit/src/R/BlowupsOfSchemes/EmbeddedResolution/HironakaTheorem.lean, line 73:  isFunctorialPrincipalization_principalizationWithRadicalCenters
+   [7] FunctorialResolution.isFunctorialPrincipalization_principalizationWithRadicalCenters
+        calls FunctorialResolution.canonicalAlgorithmRules_isCorrect
+        at projects/09-bombieri-lang-heights-explicit/src/R/BlowupsOfSchemes/EmbeddedResolution/PrincipalizationWithRadicalCenters.lean, line 87:  isFunctorialPrincipalization_canonicalPrincipalization strictTransformIsBlowupOfClosedSubscheme canonicalAlgorithmRules_isCorrect
+   [8] FunctorialResolution.canonicalAlgorithmRules_isCorrect
+        calls FunctorialResolution.isCorrect_canonicalAlgorithmRules
+        at projects/09-bombieri-lang-heights-explicit/src/R/BlowupsOfSchemes/EmbeddedResolution/PrincipalizationWithRadicalCenters.lean, line 42:  isCorrect_canonicalAlgorithmRules strictTransformIsBlowupOfClosedSubscheme
+   [9] FunctorialResolution.isCorrect_canonicalAlgorithmRules
+        calls FunctorialResolution.principalizationGeometryHypotheses
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/MarkedBlowupSequences/IsCorrectCanonicalAlgorithmRules.lean, line 36:  principalizationGeometryHypotheses.{u}
+   [10] FunctorialResolution.principalizationGeometryHypotheses
+        calls FunctorialResolution.geometricHypotheses_of_orderReductionHypotheses
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/MonomialPrincipalization/IsMaxOrderReductionGtCanonical.lean, line 28:  geometricHypotheses_of_orderReductionHypotheses
+   [11] FunctorialResolution.geometricHypotheses_of_orderReductionHypotheses
+        calls FunctorialResolution.orderAt_comap_fieldBaseChange
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/MonomialPrincipalization/OrderReductionHypotheses.lean, line 240:  exact FunctorialResolution.orderAt_comap_fieldBaseChange T.objSpec (CommRingCat.ofHom f) I y
+   [12] FunctorialResolution.orderAt_comap_fieldBaseChange
+        calls FunctorialResolution.orderAtLeastLocus_comap_fieldBaseChange
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafFieldBaseChange.lean, line 251:  have h := orderAtLeastLocus_comap_fieldBaseChange p φ I n
+   [13] FunctorialResolution.orderAtLeastLocus_comap_fieldBaseChange
+        calls FunctorialResolution.support_derivIdealSheafIterate_eq_orderAtLeastLocus
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafFieldBaseChange.lean, line 236:  · rw [← support_derivIdealSheafIterate_eq_orderAtLeastLocus L (pullback.snd p (Spec.map φ))
+   [14] FunctorialResolution.support_derivIdealSheafIterate_eq_orderAtLeastLocus
+        calls FunctorialResolution.orderAtLeastLocus_derivIdealSheafIterate
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafOrderDecrease.lean, line 398:  have h3 := orderAtLeastLocus_derivIdealSheafIterate k p I (r := m - 1) (m := m) h1
+   [15] FunctorialResolution.orderAtLeastLocus_derivIdealSheafIterate
+        calls FunctorialResolution.orderAtLeastLocus_subset_orderAtLeastLocus_derivIdealSheafIterate
+        at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafOrderDecrease.lean, line 359:  refine Set.Subset.antisymm ?_ (orderAtLeastLocus_subset_orderAtLeastLocus_derivIdealSheafIterate k p I r m)
+   [16] FunctorialResolution.orderAtLeastLocus_subset_orderAtLeastLocus_derivIdealSheafIterate
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafOrderDecrease.lean, line 120:  · rw [show m - r = 0 from Nat.sub_eq_zero_of_le (le_of_lt h), orderAtLeastLocus_zero]
+
+RULE: sInf_empty (kind B). Links: 18.
+   [0] BombieriLangHeightsProofD.iff
+        calls Arithmetic.SearchHeights.hyperbolicAlgorithm
+        at projects/09-bombieri-lang-heights-explicit/src/Statements/BombieriLangHeightsProvedD.lean, line 30:  theorem iff : BombieriLangHeights.ExplicitlyComputed ↔ (type_of% @Arithmetic.SearchHeights.hyperbolicAlgorithm) := by
+   [1] Arithmetic.SearchHeights.hyperbolicAlgorithm
+        calls Arithmetic.SearchHeights.computableLePair
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 27:  searchProcedureGetD searchProcedureValuationBound andAll pureAndAndAll bGtSpanRange computableLePair arithmeticProjectiveHeights hyperbolicIntegralFilter
+   [2] Arithmetic.SearchHeights.computableLePair
+        calls Arithmetic.SearchHeights.towerFactorial_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 18:  theorem computableLePair : ComputableConditionCondition := dualDim (towerFactorial_2.mono AddAddOneLeAckAckMonoRightTheory.ackBound_32) prodMembershipPowZero
+   [3] Arithmetic.SearchHeights.towerFactorial_2
+        calls Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/GeneralTypeModels/AndAll.lean, line 16:  (AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2.2.2.2.1 g P T m f ⟨⟨a, b, c, d⟩, e, i⟩ ⟨j, k⟩ l F y s).imp_right fun h => by simpa using h
+   [4] Arithmetic.AddAddOneLeAckAckMonoRightTheory.tendstoGtCompletion_2
+        calls Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHGArithmeticVariants
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/AckBound.lean, line 11:  computableConst goodHGArithmeticVariants
+   [5] Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHGArithmeticVariants
+        calls Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHG
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/IteratedJumpBounds/HconstJumpBaseHG.lean, line 45:  goodHG arithmeticVariants_24 arithmeticVariants_30 hGJump_4 (hGJump_3 hGJump_4)
+   [6] Arithmetic.Variants.LogDerivativeLemmas.HGIterateSuccApplyTheory.goodHG
+        calls Arithmetic.constantZeroInProof
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/AckermannBounds/HconstJump.lean, line 27:  obtain ⟨h₀, hc⟩ := blockSizeAddLeAdd constantZero blockSize constantZeroInProof blockSizeInProof
+   [7] Arithmetic.constantZeroInProof
+        calls Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        at projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/RestrictionOfScalars/AbcStatementComputableRelativeAbc.lean, line 23:  derivativeConstantInProof ConstantFamily.arithmeticComparisonConstant RuleSystemTransfer.constantMConditionAuxiliary AtomRulesTheory.arithmeticInProof_191 E.coeffIdentity_365 ConstantHAbcStatementCondition.evalDistinct_2
+   [8] Arithmetic.E.RuleSystemTransfer.constantMConditionAuxiliary
+        calls Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 123:  theorem constantMConditionAuxiliary : ConstantMCondition auxiliaryConstant := AtomRulesTheory.cardDepRuleUnfold auxiliaryConstant arithmeticConditionAuxiliary_2
+   [9] Arithmetic.E.RuleSystemTransfer.arithmeticConditionAuxiliary_2
+        calls Arithmetic.E.RuleSystemTransfer.varArithmetic
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/ConstantMConditionAuxiliary.lean, line 121:  theorem arithmeticConditionAuxiliary_2 : AtomRulesTheory.ArithmeticCondition_266 auxiliaryConstant := arithmeticConditionAuxiliary G.nonempty_binaryGaussianModel varArithmetic filterInProof_2
+   [10] Arithmetic.E.RuleSystemTransfer.varArithmetic
+        calls Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        at projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/AllDegreesFormSteps/VarArithmetic.lean, line 24:  exact := ValuationSubringMvPolynomial.bGt
+   [11] Arithmetic.E.ValuationSubringMvPolynomial.bGt
+        calls Arithmetic.E.ValuationSubringMvPolynomial.wordFin
+        at projects/09-bombieri-lang-heights-explicit/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ValuationsLemmas.lean, line 17:  postCarrier_2 wordFin matrixDet_16 hsSub_2 boundConditionLogRel unfoldAct
+   [12] Arithmetic.E.ValuationSubringMvPolynomial.wordFin
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg
+        at projects/09-bombieri-lang-heights-explicit/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/WordFin.lean, line 95:  have gam := RedDisjointEmptyLeftTheory.logLeDeg E d hR (e := 2 * E.sumR) (by omega) ∅
+   [13] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctBound
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean, line 91:  have law := evalDistinctBound E d (CharZeroInjectiveCondition.triv A) (e := e) hR (by omega) le_rfl s (Finset.disjoint_empty_right _)
+   [14] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctBound
+        calls ArithmeticProofFramework.RedDisjointEmptyLeftTheory.lamInProof_20
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean, line 72:  have law := evalDistinctLeComapSubmodule (co E.existsIsUnitFactorial E.R e) d ν (lamInProof_20 E) one (adjAdjugate E e) s hs
+   [15] ArithmeticProofFramework.RedDisjointEmptyLeftTheory.lamInProof_20
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/TruncTerm.lean, line 124:  theorem lamInProof_20 : A.IsStepGenerated (lam E.z E.R) := submoduleSystem fun i => (E.fin i.1).2 _
+   [16] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 37:  submoduleSystemSub fun j => comapSubmoduleSub _ (h j)
+   [17] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        calls ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        at projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 35:  FiniteMassSubmoduleSystem.submoduleSystemSInf (Set.finite_range _) (Set.forall_mem_range.2 h)
+   [18] ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        applies the rule (a rewrite list) at projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean, line 24:  | empty => rw [sInf_empty]; exact .top ι
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EffectiveNumberFieldBounds/LangCondition3.lean:160 | Arithmetic.V.BoundedDegreeImpl.ExplicitInequalitiesImpl.langCondition
+  class 1 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/Derivation.lean:137 | Arithmetic.V.DerivationCharZeroTheory.cNotMemSubalgebra
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:112 | Arithmetic.ConstantTuple.coeffEqConstantCoeff
+  class 1 | rewrite   | sInf_of_not_bddBelow | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/FrameSpace.lean:64 | Arithmetic.Hyperbolic.frameSpace
+  class 1 | rewrite   | sqrt_eq_zero' | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/FderivLeToReal.lean:518 | Arithmetic.Hyperbolic.ContinuousOfLpLintegralMulLeLpMulTheory.fderivLeToReal
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/SpaceEqBall.lean:81 | Arithmetic.Hyperbolic.ScompNonemptyClosedBallTheory.spaceEqBall
+  class 1 | rewrite   | zero_rpow | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicPeakFunctions/BallLtTop.lean:49 | Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_3.IntegrableOnBallOfNormLeRpowTheory.ballLtTop
+  class 1 | rewrite   | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/ModelsAndBlowups/AwayCoordGenEquivMvPolynomial.lean:38 | Arithmetic.Hyperbolic.HomogeneousLocalizationDirectSumTheory.injectiveInProof_49
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/ModelsAndBlowups/ExistsSpanEqMaximalIdealCardEqRingKrullDim.lean:35 | Arithmetic.Hyperbolic.IsOpenImmersionIdealSheafDataTheory.exists_span_eq_maximalIdeal_card_eq_ringKrullDim
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/ModelsAndBlowups/HopenCommRingCat.lean:43 | Arithmetic.Hyperbolic.specEqChart
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/SearchProcedures/LenEq.lean:64 | Arithmetic.SearchHeights.GetDCondition.chartMembership_14
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/HunitNotLt.lean:28 | Arithmetic.V.DerivationCharZeroTheory.invNeZeroMulInvCancelEq
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/LiftCondition.lean:229 | Arithmetic.V.EffectiveForm.ModelProximityRelations.liftCondition_27
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PairIdentity.lean:234 | Arithmetic.pairIdentity_10
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim2.lean:106 | Arithmetic.V.EffectiveForm.ModelProximityRelations.etaleLamElim
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/WittTaylorExpansion/Submodule.lean:77 | Arithmetic.V.UniformlyEncardCondition.wittVector_40
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/BoundedStepFiltrations/ToTowerConstantsImpl.lean:73 | ArithmeticProofFramework.IsCoprimePadicValIntTheory.stepBoundInProof_45
+  class 1 | term      | of_integral_ne_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean:72 | ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+  class 1 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:114 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | zero_rpow | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:46 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:17 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:165 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Slice.lean:31 | ArithmeticProofFramework.FlatRealization.SumFiberwiseProdNeZeroIffTheory.nonemptyIffNeEmptyNe
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/HUIoo.lean:128 | ArithmeticProofFramework.PrimePowerModules.SubalgebraEndIdemSupportIdentityData_3.tendstoAtTop_9
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/CAT0Geometry/HstTendstoCoeAtTop.lean:26 | ArithmeticProofFramework.IsCompleteCAT0.lamEqZero
+  class 1 | rewrite   | sInf_empty | projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:24 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+  class 1 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:89 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:95 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | sqrt_eq_zero' | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean:93 | Arithmetic.E.InlCondition.filterInProof.EqSelfIffTrueSqrtEqZeroTheory.keyUnfold
+  class 1 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean:139 | Arithmetic.E.RuleSystemTransfer.varArithmeticDep_8
+  class 1 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:58 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2
+  class 1 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/ResidueGeometry/UnipotentAveraging/OneBound.lean:51 | Arithmetic.AbsoluteValueCastCondition.oneBound_31
+  class 1 | term      | zero_div | projects/09-bombieri-lang-heights-explicit/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:318 | WittVectorDegrees.notIrreducible
+  class 1 | term      | zero_div | projects/09-bombieri-lang-heights-explicit/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:324 | WittVectorDegrees.notIrreducible
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafOrderDecrease.lean:120 | FunctorialResolution.orderAtLeastLocus_subset_orderAtLeastLocus_derivIdealSheafIterate
+  class 2a | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:29 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2a | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/GaussianModels/Step.lean:69 | ArithmeticProofFramework.FlatRealization.BotSupEqIntegrableOnExpMulIicTheory.submoduleMatrixIdentity_2
+  class 2a | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/FinrankBoundIffToSubring.lean:33 | ArithmeticProofFramework.MemExpCondition.aEqZero
+  class 3 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/NullSpaceVanishing/DivLeOne.lean:81 | Arithmetic.ConstantTuple.DivLeOneDualAnnihilatorInfEqTheory.div_le_one'
+  class 3 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean:226 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.liftCondition_63
+  class 3 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/ValuationStrictBound.lean:60 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.EtaleCoordinatesDerivationCondition_6.FramesImpl.eqOrNeInvZeroEq
+  class 3 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/TangentVectorBounds/MvPolynomial.lean:43 | Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.MvPolynomialCardCondition_13.eqOrNeInvZeroEq
+  class 3 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/IteratedDerivatives/DualIndep.lean:141 | Arithmetic.V.EffectiveLogDerivatives.IteratedDerivatives.dualIndep_2
+  class 3 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/IteratedDerivatives/SumSmulDerivationApply.lean:44 | Arithmetic.V.UltrafilterLogDerivatives.DerivationCondition_2.AlgebraicIndependentOfFiniteTypeTheory.algebraicIndependent_22
+  class 3 | offered   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IntegrableOnLim.lean:154 | ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist
+  class 3 | offered   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:132 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/ArtinHasseExponentials/AffineHeightCondition.lean:131 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ProdEqOneDepTheory.DepConditionDegreeCondition.finsuppSingle_18
+  class 3 | term      | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/ArtinHasseExponentials/MvPolynomialElimInr.lean:112 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ConstantCoeffEqCoeffPderivTheory.expandEqT
+  class 3 | rewrite   | div_eq_zero_iff zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean:187 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.liftCondition_63
+  class 3 | rewrite   | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/PointFractionRing.lean:84 | Arithmetic.Variants.LogDerivativeLemmas.RenameSubfieldTheory.CharZeroPointCondition_2.ringHomBound_3
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/PointFractionRing.lean:89 | Arithmetic.Variants.LogDerivativeLemmas.RenameSubfieldTheory.CharZeroPointCondition_2.ringHomBound_3
+  class 3 | term      | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/ValuationStrictBound.lean:126 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.EtaleCoordinatesDerivationCondition_6.FramesImpl.algebraMapIdentity_63
+  class 3 | term      | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/ValuationStrictBound.lean:185 | Arithmetic.V.EffectiveLogDerivatives.HeightTransferImpl.EtaleCoordinatesDerivationCondition_6.FramesImpl.valuationStrictBound_5
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/AmpleCotangent/HcardEqZeroOrPos.lean:30 | Arithmetic.TangentFormHeights.NumberFieldMvPolynomialCondition_3.hcardEqZeroOrPos
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/AmpleCotangent/HqnHmn.lean:13 | Arithmetic.TangentFormHeights.NumberFieldMvPolynomialCondition_3.logInProof_46
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/AmpleCotangent/Matrix.lean:63 | Arithmetic.AmpleCotangent.HomogeneousSubmoduleIsHomogeneousTheory.MatrixMvPolynomialCondition_2.matrixConsIdentity
+  class 3 | term      | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:81 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveFunctionFields/PlaceDeterminants/Arithmetic2.lean:107 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.ComputableFactorialCondition.inrLeMul_4
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveFunctionFields/PlaceDeterminants/Arithmetic2.lean:150 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.ComputableFactorialCondition.matrixLeCard_11
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/TangentVectorBounds/AddBoundInr.lean:77 | Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.PairMvPolynomialCondition_4.logHeightBound_14
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveLogDerivatives/TangentVectorBounds/SurjectiveIffValuation.lean:198 | Arithmetic.V.EffectiveLogDerivatives.mvPolynomialMatrix.EtaleCoordinatesPrimesCondition.rowIdentity_15
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply.lean:175 | Arithmetic.V.UltrafilterLogDerivatives.mvPolynomialMatrix.NumNatCastDvdOfOneLePadicValNatTheory.logLeAbcStatement
+  class 3 | rewrite   | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean:52 | Arithmetic.V.SpaceAnalyticAtCondition.rangeIdentity_284
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/DegBound2.lean:41 | ArithmeticProofFramework.MatrixDegreeCalculus.logBound_122
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:98 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:55 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixEqZero.lean:40 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:159 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:169 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:77 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:85 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 3 | term      | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:176 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/ProjectiveLineConfigurations/TendstoGtNatAbs.lean:34 | ArithmeticProofFramework.L2Filtration.stepBoundInProof_40
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:121 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:139 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:75 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:86 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:89 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:90 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:131 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/FlatTsubAddMin.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModIdentity_44
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/IInfCongrConeEq.lean:38 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:165 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/SpanRange.lean:36 | ArithmeticProofFramework.ResidueGeometry.IsDenseHjTheory.indicatorBaseEqZero_2
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean:55 | ArithmeticProofFramework.HasDyadicCycleApproximation.accInProof_6
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:141 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:204 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:227 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 3 | offered   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:66 | ArithmeticProofFramework.logBound_165
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:69 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryEstimates/Ultralimits/Continuous.lean:69 | ArithmeticProofFramework.Ultralimits.IndepCondition.InlCondition.lamIdentity_17
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryEstimates/Ultralimits/Forms.lean:46 | ArithmeticProofFramework.Ultralimits.UltrafilterFilterAtTopUniformOnData.logBound_14
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryEstimates/Ultralimits/PowLeDist.lean:60 | ArithmeticProofFramework.Ultralimits.PrimesMassTheory.filterIdentity_36
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryEstimates/Ultralimits/XIdentity.lean:36 | ArithmeticProofFramework.Ultralimits.OfBoundTransIsLittleOTheory.xIdentity_115
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/ResidueGeometry/AdaptedBases/Box.lean:30 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 3 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ResidueGeometry/FiltrationSystems/HasDerivAtBddEvalBoundCosData.lean:167 | ArithmeticProofFramework.gaussianRealIdentity_6
+  class 3 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe.lean:82 | ArithmeticProofFramework.ResidueGeometry.MvPolynomialReflMoveIntegerCases.oneBound_58
+  class 4 | rewrite   | div_zero log_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/PlurisubharmonicWeights/CircleAverageEqBall.lean:75 | Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_7.CircleAverageEqCircleAverageZeroTheory.circleAverageEqBall
+  class 4 | rewrite   | div_zero log_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/PlurisubharmonicWeights/CircleAverageEqBall.lean:123 | Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_7.CircleAverageEqCircleAverageZeroTheory.circleAverageEqBall
+  class 4 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EtaleCoordinateSystems/HbestAlgOfSize.lean:34 | Arithmetic.Variants.LogDerivativeLemmas.StrictDerivationTheory.eqOrNeInvZeroEq
+  class 4 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveFunctionFields/PlaceDeterminants/SubmoduleDerivation.lean:57 | Arithmetic.V.UltrafilterLogDerivatives.PlaceDeterminants.EtaleCoordinatesDerivationCondition_4.valueEqZero_411
+  class 4 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/HeightBounds/Aeval.lean:63 | Arithmetic.V.valuationInProof.FramesImpl.FramesCondition.fderivIdentity
+  class 4 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/RangeAlgebraicIndependent.lean:14 | Arithmetic.V.CharZeroCondition.isAlgebraicAdjoin_28
+  class 4 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/SimpleMatrix.lean:71 | Arithmetic.V.SpaceAnalyticAtCondition.strictCoeff
+  class 4 | rewrite   | inv_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/SumBoundUniv.lean:101 | Arithmetic.V.CharZeroCondition.eqOrNeInvZeroEq
+  class 4 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/ValuationIdentity.lean:130 | Arithmetic.V.CharZeroCondition.dualHaveI
+  class 4 | rewrite   | div_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/VojtaBoundAssembly/HquotAtTop.lean:122 | Arithmetic.V.EffectiveForm.isAlgebraicAdjoin_12
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/GeneralPosition/DepDepth.lean:149 | Arithmetic.G.PosMulAtTopSingleInductionTheory.DataImpl.distBound_6
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/GeneralPosition/DepHalfPos.lean:45 | Arithmetic.G.AllMapTheory.depthInProof_9
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/PrimitiveElementConstants/HVIh.lean:115 | ArithmeticProofFramework.PrimePowerModules.DataImpl.distBound_6
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean:38 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+  class 4 | term      | of_integral_ne_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/DifferentiableOnConstENNReal.lean:87 | Arithmetic.Hyperbolic.bBound_42
+  class 4 | rewrite   | integral_undef | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/DifferentiableOnConstENNReal.lean:99 | Arithmetic.Hyperbolic.bBound_42
+  class 4 | term      | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/FormHeightToCone.lean:189 | Arithmetic.Hyperbolic.valueNeZero_260
+  class 4 | rewrite   | integral_undef | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/FrameWeightBounds/ClosedBallLeBall.lean:70 | Arithmetic.Hyperbolic.FderivApplyOneEqDerivIntegralUndefTheory.closedBallLeBall
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/HbasicHsupp.lean:191 | Arithmetic.Hyperbolic.fderivInlEqZero_2
+  class 4 | offered   | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/SIdentity.lean:106 | Arithmetic.Hyperbolic.EdistNeTopExistsFixedPointTheory.sIdentity_4
+  class 4 | rewrite   | zero_rpow | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/TendstoGtBallLog.lean:19 | Arithmetic.Hyperbolic.TendstoLocallyUniformlyOnIffForallTheory_2.integrableOnGtLog_4
+  class 4 | rewrite   | zero_rpow | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicPeakFunctions/DifferentiableOnLeNorm.lean:27 | Arithmetic.Hyperbolic.StepProofs.ArithmeticHyperbolicCondition_3.AddHaarBallLintegralAddRightTheory.powEqSqrt
+  class 4 | rewrite   | integral_undef | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/LogGeneralType/SpaceLeBallLog.lean:31 | Arithmetic.Hyperbolic.CircleAverageNonnegOfNonnegFderivTheory.integrableOnGtLog_3
+  class 4 | term      | of_integral_ne_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/PlurisubharmonicWeights/BallLePow.lean:112 | Arithmetic.Hyperbolic.MulContinuousOnOfSubsetTsupportTheory.integrableOnIdentity
+  class 4 | term      | of_integral_ne_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/PlurisubharmonicWeights/IndicatorClosedBall.lean:77 | Arithmetic.Hyperbolic.tendstoGtIntegral_4
+  class 4 | term      | of_integral_ne_zero | projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/PlurisubharmonicWeights/IndicatorClosedBall.lean:99 | Arithmetic.Hyperbolic.tendstoGtIndicator_2
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/ExplicitHeights/ChartValuation.lean:52 | Arithmetic.ExplicitHeights.PairLiftCondition.chartValuation
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/ExplicitHeights/ExceptionalLeLogHeight.lean:22 | Arithmetic.ExplicitHeights.LiftLangCondition.logHeightBound_70
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/ExplicitHeights/ExceptionalLeLogHeight2.lean:21 | Arithmetic.ExplicitHeights.LiftLangCondition.logHeightBound_14
+  class 4 | term      | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/ExplicitHeights/HGGHmono.lean:55 | Arithmetic.ExplicitHeights.valueEqZero_572
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/ExplicitHeights/MatrixDetDistinct3.lean:104 | Arithmetic.ExplicitHeights.LiftHeightTransferCondition.matrixDetDistinct_5
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/09-bombieri-lang-heights-explicit/src/P/BombieriLangHeights/IdealSheafHeights/DEqZero.lean:16 | Arithmetic.ExplicitHeights.PairRegularCondition.valueEqZero_1272
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/CellFunctionalCalculus/CellStabilisers/TorCell.lean:27 | ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.zeroDivStab
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:21 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/DegreeOneCharPStep/LogIdentity.lean:23 | Arithmetic.V.DegreeOneTransfer.MvPowerSeriesCondition.singleIdentity_7
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/DegreeOneTransfer/IndepPowBound.lean:183 | Arithmetic.V.EffectiveForm.ModelProximityRelations.matrixNeLog
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/DegreeOneTransfer/OfCoords.lean:270 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.addSubgroupResidue
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/HeightBounds/AddBoundInr.lean:189 | Arithmetic.V.EffectiveForm.HeightBounds.PairMvPolynomialCondition_2.logHeightBound_14
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/HeightBounds/CastSuccSuccLast.lean:144 | Arithmetic.V.LastSumUnivCastSuccTheory.matrixEqLast_2
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/HeightBounds/LiftCondition.lean:178 | Arithmetic.V.EffectiveForm.HeightBounds.matrixEqLast
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/IteratedDerivatives/FinrankFinrankPos.lean:20 | Arithmetic.V.UltrafilterLogDerivatives.ContinuousDifferentiableAtCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/IteratedDerivatives/FinrankFinrankPos.lean:22 | Arithmetic.V.UltrafilterLogDerivatives.ContinuousDifferentiableAtCondition.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/AddBoundInr.lean:127 | Arithmetic.V.EffectiveForm.HeightBounds.addBoundInr
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/ModelProximityRelations/FamilyCover.lean:155 | Arithmetic.V.FinitePlaceCoreTheory.familyCover
+  class 4 | offered   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:28 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.valueEqZero_807
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/RestrictionOfScalars/PolynomialMvPolynomial.lean:116 | Arithmetic.V.DegreeOneTransfer.NumberFieldHeightOneSpectrum_3.sumDistinct_3
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/SizeCalculusRules/LiftCondition.lean:91 | Arithmetic.V.EffectiveForm.SizeCalculus.rangeIdentity_268
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:199 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | rewrite   | div_eq_zero_iff zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:210 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | term      | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:223 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | term      | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/DualLift.lean:258 | Arithmetic.V.SpaceAnalyticAtCondition.dualLiftInProof_4
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinitePlaceUniv.lean:12 | Arithmetic.V.CharZeroCondition.logBound_565
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/FinsetSumDerivationApply2.lean:64 | Arithmetic.V.SpaceAnalyticAtCondition.existsMaxImageUniv_2
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/SimpleMatrix.lean:68 | Arithmetic.V.SpaceAnalyticAtCondition.strictCoeff
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/SumBoundUniv.lean:20 | Arithmetic.V.CharZeroCondition.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/SumBoundUniv.lean:22 | Arithmetic.V.CharZeroCondition.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/UltrafilterFrames/Valuation.lean:399 | Arithmetic.V.SpaceAnalyticAtCondition.dualIntermediateField
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/EffectiveVojtaInequality/WittTaylorExpansion/EtaleLamElim.lean:149 | Arithmetic.V.UniformlyEncardCondition.etaleLamElim_2
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:38 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/09-bombieri-lang-heights-explicit/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixIdentity.lean:54 | ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeGam
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:139 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/NodeMulSingle.lean:268 | ArithmeticProofFramework.FlatRealization.TensorFamilyValuation.posBound_3
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:16 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/LogCard.lean:65 | ArithmeticProofFramework.FlatRealization.IntegralFlatTheory.polynomialInProof_30
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/Pattern.lean:89 | ArithmeticProofFramework.FlatRealization.ProdSumUnusedSectionVarsTheory.flatIdentity_15
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:27 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:266 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean:43 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.tendstoGtAevalIff
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:99 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IocEvalIffCondition.lean:110 | ArithmeticProofFramework.FlatRealization.tendstoGt_38
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:265 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:271 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:143 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:18 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:96 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | offered   | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:26 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:74 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:94 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | sSup_empty | projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:17 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSSup
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:100 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:137 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:59 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 4 | rewrite   | log_zero | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:81 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:115 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/LabelSpaceGeometry/YSub2.lean:138 | ArithmeticProofFramework.SubIntegralTheory.IndepCondition.oneIdentity_60
+  class 4 | offered   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryEstimates/Ultralimits/SubfieldLam2.lean:68 | ArithmeticProofFramework.Ultralimits.OfDistEqIsIsometricSMulTheory.lamEqZero
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/DepMatrix.lean:16 | Arithmetic.E.RuleSystemTransfer.sLeStep_4
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ContinuousGtSupIdentity.lean:119 | ArithmeticProofFramework.Ultralimits.IndepCondition.CondSuccCondition.tendstoGtRel_4
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/NumberFieldHouses/IdealNormBounds/FinrankFinrankPos.lean:90 | Arithmetic.F.finrankFinrankPos_37
+  class 4 | rewrite   | zero_div | projects/09-bombieri-lang-heights-explicit/src/P/VarietiesOverNumberFields/LogWronskianCovers/UnfoldPoints.lean:175 | Arithmetic.V.PairForm.unfoldPoints
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/Loc.lean:174 | WittVectorDegrees.finsuppDvdCoeff
+  class 4 | term      | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/MarkedBlowupSequences/GoingUpInvariantOnOpens.lean:575 | FunctorialResolution.DivisorReduction.GoingUpInvariantOnOpen.exists_pow_mul_eq_comap_ambientDerivIdeal
+  class 4 | term      | sub_eq_zero_of_le | projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/MarkedBlowupSequences/GoingUpInvariantOnOpens.lean:615 | FunctorialResolution.DivisorReduction.GoingUpInvariantOnOpen.ambientDerivIdeal_le_center_pow

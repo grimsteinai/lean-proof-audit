@@ -1,0 +1,10 @@
+path,line,names,kinds,text
+3sum-apsp/ThreeSumApsp/Machine/PolylogIsLittleO.lean,41,log_zero,A,"rw [hn, Nat.cast_zero, Real.log_zero]"
+3sum-apsp/ThreeSumApsp/Programs/Sec3/Theorem17/Hashing/Count.lean,196,zero_div,B,"rw [update_frame_setLocal, ← frame_append_zeros _ 1, Nat.zero_div, Nat.zero_mod]"
+3sum-apsp/ThreeSumApsp/Programs/Sec3/Theorem17/Hashing/ZOrder.lean,449,zero_div,B,"rw [update_frame_setLocal, Nat.zero_div, Nat.zero_mod]"
+3sum-apsp/ThreeSumApsp/Programs/Sec3/Theorem17/Instances/Classes.lean,465,zero_div,B,"exact ⟨ad, pl, μ', by rw [update_frame_setLocal, Nat.zero_div, Nat.zero_mod]; rfl, hrest, hs,"
+3sum-apsp/ThreeSumApsp/Programs/Sec5/Corollary40/UMvRoutines.lean,298,sub_eq_zero_of_le,B,Nat.sub_eq_zero_of_le (Nat.le_ceilDiv_mul (by omega))
+3sum-apsp/ThreeSumApsp/Sec4/ChoosingParameters.lean,131,div_eq_zero_iff,B,"rw [hp, div_eq_zero_iff] at h0"
+3sum-apsp/ThreeSumApsp/Sec4/Corollary26.lean,405,logb_zero,A,"· simp only [h0, Nat.cast_zero, Real.logb_zero, Nat.ceil_zero] at hm"
+3sum-apsp/ThreeSumApsp/Util/Asymptotics/PowPolylog.lean,300,log_zero,A,"· rw [hzero, Nat.cast_zero, Real.log_zero]"
+3sum-apsp/ThreeSumApsp/Util/Asymptotics/PowPolylog.lean,338,log_zero,A,"· simpa only [zero_mul, Real.log_zero] using isPowPolylog_const 0"

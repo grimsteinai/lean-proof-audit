@@ -1,0 +1,65 @@
+PROOF-TERM TRACE. Lean 4.34.0-rc2
+modules of the release: first names [NavierStokes]
+main theorems asked for: 4; found in what Lean loaded: 4
+declarations of the release that Lean loaded (helpers Lean makes included): 2849
+rule constants present in the libraries: 167
+declarations of the release that the main theorems rest on, through the proof terms: 194
+
+RESULT
+declarations of the release whose checked term holds a rule of the list: 29; of them the main theorems rest on: 4
+   holding a rule of kind A (every use gives a value where mathematics gives none): 10; of them the main theorems rest on: 4
+   holding div_zero or inv_zero (a number divided by zero, or the inverse of zero, given the value zero): 10; of them the main theorems rest on: 4
+
+RULE BY RULE (declarations whose term holds it; of them, those the main theorems rest on)
+   div_zero (kind A): 5; 2
+   inv_zero (kind A): 5; 2
+   zero_div (kind B): 17; 0
+   zero_rpow (kind B): 2; 0
+
+CHAINS, from a main theorem down to a declaration whose term holds the rule (up to 3 for a rule, the shortest first)
+
+RULE div_zero: 2 declarations on the way to a main theorem
+   chain of 0 steps, ending in a term that holds [div_zero]:
+      [0] NavierStokes.ShapeTransition.prefix_bound_tendsto   [NavierStokes.ShapeTransition, line 825]
+   chain of 0 steps, ending in a term that holds [div_zero]:
+      [0] NavierStokes.LeadingStress.axial_eq_lag_plus_slope   [NavierStokes.LeadingStress, line 49]
+
+RULE inv_zero: 2 declarations on the way to a main theorem
+   chain of 0 steps, ending in a term that holds [inv_zero]:
+      [0] NavierStokes.SmoothFamilyTorusInverse.inverse_zeroMean   [NavierStokes.SmoothFamilyTorusInverse, line 596]
+   chain of 0 steps, ending in a term that holds [inv_zero]:
+      [0] NavierStokes.TorusInverse.norm_multiplier_le   [NavierStokes.TorusInverse, line 260]
+
+EVERY DECLARATION OF THE RELEASE WHOSE TERM HOLDS A RULE (on the way to a main theorem: yes or no)
+   no  | NavierStokes.CoordinateAlgebra.time_rates | NavierStokes.CoordinateAlgebra, line 145 | [zero_div]
+   no  | NavierStokes.FlatPrimitive.scale_zero | NavierStokes.FlatPrimitive, line 124 | [zero_div]
+   yes | NavierStokes.TorusInverse.norm_multiplier_le | NavierStokes.TorusInverse, line 260 | [inv_zero]
+   no  | NavierStokes.SlowExpansionResidual.axialCoefficient_eq_zero_iff | NavierStokes.SlowExpansionResidual, line 791 | [zero_div]
+   no  | NavierStokes.AxisymmetricFields.velocity_on_axis | NavierStokes.AxisymmetricFields, line 214 | [zero_div]
+   yes | NavierStokes.SmoothFamilyTorusInverse.inverse_zeroMean | NavierStokes.SmoothFamilyTorusInverse, line 596 | [inv_zero]
+   no  | NavierStokes.CoordinateAlgebra.axial_chain_coefficient | NavierStokes.CoordinateAlgebra, line 199 | [div_zero]
+   no  | NavierStokes.FlatCutoff.edge_div_edge | NavierStokes.FlatCutoff, line 188 | [div_zero]
+   no  | NavierStokes.RadialFluxResidual.partialZ_radialB | NavierStokes.RadialFluxResidual, line 70 | [zero_div]
+   no  | NavierStokes.LocalizedMomentRepair.bump_at_center | NavierStokes.LocalizedMomentRepair, line 37 | [zero_div]
+   no  | NavierStokes.TorusInverse.inverseCoeff_zero | NavierStokes.TorusInverse, line 256 | [inv_zero]
+   no  | NavierStokes.AxisymmetricResidual.navierStokesResidual_on_axis | NavierStokes.AxisymmetricResidual, line 417 | [zero_div]
+   no  | NavierStokes.OutgoingSchedule.sigma_zero | NavierStokes.OutgoingSchedule, line 44 | [zero_div]
+   no  | NavierStokes.ParametricFlatFactor.primitive_eq_scale_mul_factor | NavierStokes.ParametricFlatFactor, line 90 | [zero_div]
+   no  | NavierStokes.RadialFluxResidual.partialT_radialB | NavierStokes.RadialFluxResidual, line 64 | [zero_div]
+   no  | NavierStokes.LeadingStress.axial_transport_stress | NavierStokes.LeadingStress, line 499 | [zero_div]
+   no  | NavierStokes.FlatPrimitive.scale_hasDerivAt | NavierStokes.FlatPrimitive, line 126 | [zero_div]
+   yes | NavierStokes.LeadingStress.axial_eq_lag_plus_slope | NavierStokes.LeadingStress, line 49 | [div_zero]
+   no  | NavierStokes.OutgoingSchedule.edge_monotone | NavierStokes.OutgoingSchedule, line 59 | [zero_div]
+   no  | NavierStokes.SlowDivergence.radialFlux_at_axis | NavierStokes.SlowDivergence, line 26 | [zero_div]
+   yes | NavierStokes.ShapeTransition.prefix_bound_tendsto | NavierStokes.ShapeTransition, line 825 | [div_zero]
+   no  | NavierStokes.FlatCutoff.polynomialEdge_hasDerivAt | NavierStokes.FlatCutoff, line 89 | [inv_zero]
+   no  | NavierStokes.ShapeTransition.separation_fifth_tendsto | NavierStokes.ShapeTransition, line 1027 | [Real.zero_rpow]
+   no  | NavierStokes.ShapeTransition.angular_initial | NavierStokes.ShapeTransition, line 96 | [zero_div]
+   no  | NavierStokes.SimilarityCoordinates.exists_positive_solution | NavierStokes.SimilarityCoordinates, line 34 | [Real.zero_rpow]
+   no  | NavierStokes.FlatPrimitive.primitive_of_nonpos | NavierStokes.FlatPrimitive, line 69 | [zero_div]
+   no  | NavierStokes.FlatCutoff.polynomialEdge_zero | NavierStokes.FlatCutoff, line 69 | [inv_zero]
+   no  | NavierStokes.CoordinateAlgebra.xAxial_from_qAxial | NavierStokes.CoordinateAlgebra, line 170 | [div_zero]
+   no  | NavierStokes.FlatPrimitive.primitive_three_one | NavierStokes.FlatPrimitive, line 202 | [zero_div]
+
+FOR SCALE: constants below the main theorems, the libraries included: 44018; library declarations among them whose own term holds a rule: 247
+END OF THE PROOF-TERM TRACE

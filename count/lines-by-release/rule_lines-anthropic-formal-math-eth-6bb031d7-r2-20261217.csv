@@ -1,0 +1,18 @@
+path,line,names,kinds,text
+eth/proof/machines/StepMachines/Math/Sparse.lean,180,div_eq_zero_iff,B,"simp [validW, capW, Nat.div_eq_zero_iff]"
+eth/proof/machines/ToTuring/Lib/Nat2.lean,153,div_zero,A,"· rw [h0, Nat.div_zero]"
+eth/proof/machines/ToTuring/Lib/Nat2.lean,165,mod_zero,A,"· rw [h0, Nat.mod_zero]"
+eth/proof/rates/ClauseBound/Inst/RecArith.lean,136,div_zero,A,· have h0 : Pieces.nblk lam 0 = 0 := Nat.div_zero _
+eth/proof/rates/ClauseBound/Inst/RecArith.lean,155,div_zero,A,"· rw [Pieces.nblk, Nat.div_zero]; exact Nat.zero_le _"
+eth/proof/rates/ClauseBound/Inst/RecArith.lean,161,div_zero,A,· have h0 : Pieces.nblk lam 0 = 0 := Nat.div_zero _
+eth/proof/rates/ClauseBound/ParityChecks/Binom.lean,57,logb_zero,A,"· rw [h0, Nat.cast_zero, Real.logb_zero]"
+eth/proof/rates/CountedRecursion/PolyLists.lean,108,sub_eq_zero_of_le,B,"· rw [min_eq_left h1, Nat.sub_eq_zero_of_le h1, Nat.zero_mul, Nat.add_zero]"
+eth/proof/rates/CountedToPadded/Need.lean,48,div_zero,A,"rw [h, Nat.cast_zero, div_zero] at h1"
+eth/proof/rates/ExplicitCost/GroupingPoly.lean,62,div_zero,A,"· rw [h0, Nat.div_zero]"
+eth/proof/sparsification/SparsifyWidthK/Thresholds.lean,142,zero_div,B,"simp only [zero_mul, Nat.zero_div, zero_add, range_one, Finset.sum_singleton, Nat.choose_zero_right,"
+eth/proof/sparsification/StepSparsify/CalLeaves.lean,85,zero_div,B,"simp only [Nat.sub_self, Nat.zero_mul, Nat.zero_div, Nat.zero_add, sum_range_one, Nat.choose_zero_right] at h"
+eth/proof/variables/PairsToBound/FrontEnd.lean,85,logb_zero,A,"rw [lg, Nat.cast_zero, Real.logb_zero] at h"
+eth/proof/variables/RecursionToBound/Cert/Numbers.lean,90,sub_eq_zero_of_le,B,"rw [sqPred, Nat.add_sub_cancel, Nat.sub_eq_zero_of_le (by omega), Nat.add_zero]"
+eth/proof/variables/RecursionToBound/Tree.lean,68,zero_div,B,"· rw [h0, Nat.cast_zero, zero_div] at hp"
+eth/proof/variables/RecursionToBound/Tree.lean,72,div_zero,A,"· rw [h0, Nat.cast_zero, div_zero] at hp"
+eth/proof/variables/VariableBound/Net/SizeU.lean,71,logb_zero,A,· rw [Real.logb_zero]; exact Real.logb_nonneg (by norm_num) h1

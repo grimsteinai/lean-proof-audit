@@ -1,0 +1,88 @@
+{
+ "key": "anthropic-zeta23",
+ "label": "Anthropic, formal-math: zeta23",
+ "commit": "6bb031d7",
+ "scope": "304 of the 326 Lean files of the folder zeta23, the ones the main theorems' files import",
+ "seconds": 3,
+ "ok": true,
+ "files": 304,
+ "lines": 95889,
+ "declarations": 5104,
+ "mains_found": 23,
+ "mains_missing": 0,
+ "rule_lines": 64,
+ "by_class": {
+  "1": {
+   "lines": 19,
+   "division": 0,
+   "kindA": 1
+  },
+  "2": {
+   "lines": 7,
+   "division": 1,
+   "kindA": 1
+  },
+  "3": {
+   "lines": 3,
+   "division": 1,
+   "kindA": 2
+  },
+  "4": {
+   "lines": 34,
+   "division": 3,
+   "kindA": 12
+  },
+  "5": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 7,
+  "division": 1,
+  "kindA": 1
+ },
+ "certain_chains": [
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 10,
+   "path": "zeta23/Zeta23/WeilEF/Landau.lean",
+   "line": 235,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 2,
+   "path": "zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean",
+   "line": 1390,
+   "form": "rewrite"
+  },
+  {
+   "rule": "riemannZeta_conj",
+   "kindA": false,
+   "links": 3,
+   "path": "zeta23/Zeta23/ZetaReflect.lean",
+   "line": 301,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 6,
+   "path": "zeta23/Zeta23/ThmE/PrimeSideChi.lean",
+   "line": 1279,
+   "form": "rewrite"
+  },
+  {
+   "rule": "riemannZeta_ne_zero_of_one_le_re",
+   "kindA": false,
+   "links": 7,
+   "path": "zeta23/Zeta23/RvM/CountByIntegral.lean",
+   "line": 56,
+   "form": "term"
+  }
+ ]
+}

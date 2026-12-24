@@ -1,0 +1,60 @@
+path,line,names,kinds,text
+EhrhartVolumeInequality.lean,9564,fderiv_zero_of_not_differentiableAt,A,rw [fderiv_zero_of_not_differentiableAt hx]
+EhrhartVolumeInequality.lean,14331,zero_div,B,"Pi.zero_apply, Complex.ofReal_zero, zero_div, zero_add]"
+EhrhartVolumeInequality.lean,15099,div_eq_zero_iff,B,rcases div_eq_zero_iff.mp hz with h | h
+MetricCodes.lean,12668,inv_zero,A,"simp only [Real.sqrt_zero, inv_zero, zero_smul]"
+MetricCodes.lean,21313,Gamma_zero,A,theorem Gamma_zero {a : ℝ} (ha : 0 < a) :
+MetricCodes.lean,21365,Gamma_zero,A,"rw [Gamma_zero ha, ← mul_div_assoc]"
+MetricCodes.lean,21508,Gamma_zero,A,"rw [Gamma_zero ha, MetricCodes.Gamma_eq_sub]"
+MetricCodes.lean,23916,integral_undef,A,have hzero := integral_undef h
+MetricCodes.lean,28219,sub_eq_zero_of_le,B,simpa [Nat.sub_eq_zero_of_le hm] using hp.pderiv (i := i)
+MetricCodes.lean,29294,Gamma_zero,A,theorem Gamma_zero (a : Fin 1 → ℝ) (b : Fin 0 → ℝ) :
+MetricCodes.lean,36426,Gamma_zero,A,(MetricCodes.Spherical.Gamma_zero ha)
+MetricCodes.lean,36460,Gamma_zero,A,"rw [Gamma_zero, hazero] at hspectral"
+MetricCodes.lean,36463,Gamma_zero,A,rw [Gamma_zero] at hspectral
+MetricCodes.lean,36493,Gamma_zero,A,rw [Gamma_zero ha]
+MetricCodes.lean,37538,Gamma_zero,A,rw [MetricCodes.Spherical.Gamma_zero ha₀] at h
+MetricCodes.lean,37542,Gamma_zero,A,rw [Gamma_zero]
+MetricCodes.lean,37552,Gamma_zero,A,rw [Gamma_zero] at hgapA
+MetricCodes.lean,38176,Gamma_zero,A,rw [Gamma_zero] at hgap
+MetricCodes.lean,38220,Gamma_zero,A,rw [MetricCodes.Spherical.Gamma_zero hthreshold] at h
+MetricCodes.lean,38224,Gamma_zero,A,rw [Gamma_zero]
+MetricCodes.lean,38388,Gamma_zero,A,"levelRate_le ha (by simpa [Gamma_zero, a] using hspectral)"
+MetricCodes.lean,39736,Gamma_zero,A,"rw [Gamma_zero, ha0] at hboundary"
+MetricCodes.lean,42045,Gamma_zero,A,rw [MetricCodes.Spherical.Gamma_zero hthreshold] at h
+MetricCodes.lean,42051,Gamma_zero,A,rw [Gamma_zero]
+MetricCodes.lean,42137,Gamma_zero,A,"simp [Gamma_zero, ha, spectralAtom, quadraticCoordinate]"
+MetricCodes.lean,42209,Gamma_zero,A,"rw [MetricCodes.Spherical.Gamma_zero ha,"
+MetricCodes.lean,42942,Gamma_zero,A,"rw [Gamma_zero, ha0]"
+MetricCodes.lean,45536,zero_div,B,"simp only [ite_div, zero_div]"
+NonSoficGroup.lean,24804,zero_div,B,simpa only [zero_div] using
+NonSoficGroup.lean,33154,zero_div,B,"simpa only [Function.comp_def, zero_div] using"
+NonSoficGroup.lean,33495,zero_div,B,simpa only [zero_div] using
+QuantumParallelRepetition.lean,238,sSup_empty,B,"· rw [Set.not_nonempty_iff_eq_empty.mp h, Real.sSup_empty]"
+QuantumParallelRepetition.lean,249,sSup_empty,B,"· rw [Set.not_nonempty_iff_eq_empty.mp h, Real.sSup_empty]"
+QuantumParallelRepetition.lean,11066,div_eq_zero_iff,B,rcases (div_eq_zero_iff.mp hzero) with hpoint | hmarginal
+QuantumParallelRepetition.lean,24469,sSup_empty,B,"rw [heq, Real.sSup_empty]"
+QuantumParallelRepetition.lean,27070,div_eq_zero_iff,B,(div_eq_zero_iff.mp zero).resolve_right hmass
+QuantumParallelRepetition.lean,27090,div_eq_zero_iff,B,(div_eq_zero_iff.mp zero).resolve_right hmass
+QuantumParallelRepetition.lean,27289,div_eq_zero_iff,B,(div_eq_zero_iff.mp zero).resolve_right hcard
+QuantumParallelRepetition.lean,27322,div_eq_zero_iff,B,(div_eq_zero_iff.mp zero).resolve_right hcard
+QuantumParallelRepetition.lean,48176,div_eq_zero_iff,B,exact (div_eq_zero_iff.mp hz).resolve_right hqi
+QuantumParallelRepetition.lean,51160,div_eq_zero_iff,B,(div_eq_zero_iff.mp rounded_zero).resolve_right card_nonzero
+QuantumParallelRepetition.lean,51171,div_eq_zero_iff,B,(div_eq_zero_iff.mp numerator_zero).resolve_right
+QuantumParallelRepetition.lean,67474,sSup_empty,B,Real.sSup_empty]
+SpherePacking.lean,11020,zero_cpow,B,rw [Complex.zero_cpow hexponent]
+SpherePacking.lean,12549,zero_div,B,"simp only [mul_zero, zero_div, Real.exp_zero]"
+SpherePacking.lean,16307,zero_div,B,"zero_div, zero_mul, sub_zero, Real.arctan_zero]"
+SpherePacking.lean,17017,zero_div,B,"simp only [sub_self, mul_zero, zero_div, Real.sinc_zero,"
+SpherePacking.lean,17031,zero_div,B,"simp only [sub_self, mul_zero, zero_div, Real.cos_zero]"
+SpherePacking.lean,27751,zero_cpow,B,simpa [Complex.zero_cpow hsub0] using!
+SpherePacking.lean,27777,zero_cpow,B,simpa [Complex.zero_cpow hsub] using!
+SpherePacking.lean,27815,zero_cpow,B,Complex.zero_cpow hsub0] using!
+SpherePacking.lean,27824,zero_cpow,B,"Complex.zero_cpow hz0, Complex.zero_cpow hsub0]"
+SpherePacking.lean,27852,zero_cpow,B,Complex.zero_cpow hz0]
+SpherePacking.lean,27855,zero_cpow,B,Complex.zero_cpow hsub0]
+SpherePacking.lean,27860,zero_cpow,B,"simp [saddlePositiveCpow, Complex.zero_cpow hsub0,"
+SpherePacking.lean,28201,zero_cpow,B,"simp [saddlePositiveCpow, Complex.zero_cpow hexp]"
+SpherePacking.lean,44314,zero_div,B,simp only [zero_div]
+SpherePacking.lean,45041,zero_div,B,"simp only [zero_div, zero_sub, stripPoissonKernel_neg]"
+SpherePacking.lean,49528,div_eq_zero_iff,B,"simp only [Set.toFinset_card, ENat.toENNReal_coe, ENNReal.div_eq_zero_iff, mul_eq_zero,"

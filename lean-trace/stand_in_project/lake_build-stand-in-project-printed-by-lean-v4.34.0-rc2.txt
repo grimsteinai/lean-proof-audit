@@ -1,0 +1,13 @@
+✔ [2/8] Built Outside.Rules (317ms)
+✔ [3/8] Built Outside (302ms)
+⚠ [5/8] Built Stand.A (330ms)
+warning: Stand/A.lean:6:77: This simp argument is unused:
+  Nat.div_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [6/8] Built Stand.B (323ms)
+✔ [7/8] Built Stand (283ms)
+Build completed successfully (8 jobs).

@@ -1,0 +1,200 @@
+{
+ "key": "sutherland-edition-14",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 14",
+ "commit": "91ea0fd9",
+ "scope": "6408 of the 6525 Lean files of the folder projects/14-l-function-zeros, the ones the main theorems' files import",
+ "seconds": 70,
+ "ok": true,
+ "files": 6408,
+ "lines": 925208,
+ "declarations": 53219,
+ "mains_found": 9,
+ "mains_missing": 0,
+ "rule_lines": 417,
+ "by_class": {
+  "1": {
+   "lines": 154,
+   "division": 19,
+   "kindA": 54
+  },
+  "2": {
+   "lines": 74,
+   "division": 7,
+   "kindA": 26
+  },
+  "3": {
+   "lines": 68,
+   "division": 4,
+   "kindA": 24
+  },
+  "4": {
+   "lines": 121,
+   "division": 8,
+   "kindA": 31
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 65,
+  "division": 5,
+  "kindA": 21
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 6,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ActMemRange.lean",
+   "line": 29,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/AddLeLog.lean",
+   "line": 21,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero zero_div",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/Choice.lean",
+   "line": 197,
+   "form": "rewrite"
+  },
+  {
+   "rule": "Gamma\u211d_eq_zero_iff",
+   "kindA": true,
+   "links": 6,
+   "path": "projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean",
+   "line": 130,
+   "form": "term"
+  },
+  {
+   "rule": "card_eq_zero_of_infinite",
+   "kindA": true,
+   "links": 7,
+   "path": "projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/CardIdentityFiniteOrInfinite.lean",
+   "line": 113,
+   "form": "rewrite"
+  },
+  {
+   "rule": "integral_undef",
+   "kindA": true,
+   "links": 7,
+   "path": "projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogLeSubalgebra.lean",
+   "line": 56,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_of_not_bddBelow",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean",
+   "line": 83,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_neg_eq_log",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean",
+   "line": 75,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 3,
+   "path": "projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis2.lean",
+   "line": 116,
+   "form": "rewrite"
+  },
+  {
+   "rule": "tsub_eq_zero_of_le",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/LamEqMul.lean",
+   "line": 205,
+   "form": "rewrite"
+  },
+  {
+   "rule": "rpow_def_of_neg",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/HUSqrtNonneg.lean",
+   "line": 129,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 5,
+   "path": "projects/14-l-function-zeros/src/P/ArtinLFunctions/BrauerInduction/OrderOfCard.lean",
+   "line": 32,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/ExistsNeZeroLog2.lean",
+   "line": 70,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/RangeBound.lean",
+   "line": 31,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ScaleParameters/RangeFinDet.lean",
+   "line": 110,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 10,
+   "path": "projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean",
+   "line": 64,
+   "form": "rewrite"
+  },
+  {
+   "rule": "riemannZeta_ne_zero_of_one_le_re",
+   "kindA": false,
+   "links": 10,
+   "path": "projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/RiemannZetaNeZero.lean",
+   "line": 21,
+   "form": "term"
+  },
+  {
+   "rule": "sSup_empty",
+   "kindA": false,
+   "links": 11,
+   "path": "projects/14-l-function-zeros/src/P/Framework/GaussianModels/StepRankIntegrals/SetoidComap.lean",
+   "line": 134,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero_of_nonpos",
+   "kindA": false,
+   "links": 13,
+   "path": "projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/MidCells.lean",
+   "line": 74,
+   "form": "rewrite"
+  }
+ ]
+}

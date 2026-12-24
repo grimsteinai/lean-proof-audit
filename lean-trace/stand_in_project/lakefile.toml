@@ -1,0 +1,8 @@
+name = "stand"
+defaultTargets = ["Outside", "Stand"]
+
+[[lean_lib]]
+name = "Outside"
+
+[[lean_lib]]
+name = "Stand"

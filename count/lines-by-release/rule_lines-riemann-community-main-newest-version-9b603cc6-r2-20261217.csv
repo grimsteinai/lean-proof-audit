@@ -1,0 +1,58 @@
+path,line,names,kinds,text
+comparator/FormalConjecturesBridge.lean,88,zero_div,B,"rw [hFE, zero_div] at hL"
+comparator/FormalConjecturesBridge.lean,108,div_eq_zero_iff,B,"rw [hs, eq_comm, div_eq_zero_iff] at h"
+comparator/FormalConjecturesBridge.lean,112,Gammaℝ_eq_zero_iff,A,"· rw [he.gammaFactor_def, Gammaℝ_eq_zero_iff] at hΓ"
+comparator/FormalConjecturesBridge.lean,123,Gammaℝ_eq_zero_iff,A,"· rw [ho.gammaFactor_def, Gammaℝ_eq_zero_iff] at hΓ"
+comparator/FormalConjecturesBridge.lean,141,riemannZeta_one_ne_zero,A,exact riemannZeta_one_ne_zero hs
+src/Lib/Adelic/Adeles/Basic.lean,700,div_zero,A,"simpa only [Nat.cast_zero, div_zero] using (isIntegral_zero : IsIntegral ℤ (0 : E))"
+src/Lib/Adelic/Adeles/SemilocalProducts.lean,360,inv_zero,A,"prod_eq_zero (f := fun w : S ↦ ‖x w‖) (mem_univ w) (norm_eq_zero.2 hw), _root_.inv_zero]"
+src/Lib/CM/ChowlaSelberg.lean,111,sub_eq_zero_of_le,B,"Nat.sub_eq_zero_of_le h_ncard, pow_zero]"
+src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean,133,card_eq_zero_of_infinite div_zero,A,"simp only [Nat.card_eq_zero_of_infinite, Nat.cast_zero, div_zero, mul_zero]"
+src/Lib/ClassField/HeckeL/ContinuationAtOne.lean,111,of_integral_ne_zero,A,".const_mul (.of_integral_ne_zero (by simp [h_translate, hW_vol])) (c i)"
+src/Lib/ClassField/HeckeL/ContinuationAtOne.lean,393,of_integral_ne_zero,A,"refine ⟨.of_integral_ne_zero ?_, h_value⟩"
+src/Lib/ClassField/HeckeL/EulerProduct.lean,556,zero_cpow,B,"rcases eq_or_ne n 0 with rfl | hn <;> simp [*, zero_cpow, (zero_lt_one.trans hs).ne',"
+src/Lib/Cohomology/Etale/ProperFunctors.lean,306,sSup_empty,B,"rw [← sSup_empty, hU.mem_sSup_iff]"
+src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean,79,of_integral_ne_zero,A,have integrable := Integrable.of_integral_ne_zero (gauss.trans_ne (by simp))
+src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean,53,integral_undef,A,· simp [integral_undef hg_int]
+src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean,421,inv_eq_zero,B,"Ring.inverse_eq_inv', ne_eq, mul_eq_zero, inv_eq_zero, GeneralLinearGroup.det_ne_zero,"
+src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean,780,inv_eq_zero,B,"_root_.zpow_mul, zpow_natCast, inv_pow, inv_eq_zero, pow_eq_zero_iff', false_and,"
+src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean,795,inv_eq_zero,B,"map_mul' := by simp only [toAdd_mul, add_dotProduct, ne_eq, inv_eq_zero,"
+src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean,838,inv_eq_zero,B,"by simp only [ne_eq, inv_eq_zero, OfNat.ofNat_ne_zero, not_false_eq_true]"
+src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean,849,inv_eq_zero,B,"Pi.add_apply, Pi.mul_apply, Pi.natCast_apply, ne_eq, inv_eq_zero, pow_eq_zero_iff',"
+src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean,864,zero_zpow,B,"rw [_root_.zero_zpow _ h_pos, mul_zero, zero_mul]"
+src/Lib/DiscreteSeries/Haar/CayleyChart.lean,262,of_integral_ne_zero,A,(.of_integral_ne_zero (h_one.trans_ne one_ne_zero))]
+src/Lib/DiscreteSeries/Haar/CayleyChart.lean,343,nonsing_inv_apply_not_isUnit,A,rw [Matrix.nonsing_inv_apply_not_isUnit _ (mt (Matrix.isUnit_iff_isUnit_det _).mpr h)]
+src/Lib/GaloisRep/BaseChange/ShintaniLift.lean,454,zero_div,B,"rw [← trace_asAlgebraHom_groupAlgElem_conj Ξ.evalGL, ← h_op, h_zero, zero_div]"
+src/Lib/GaloisRep/Main/AllRanks.lean,164,sqrt_eq_zero',B,"simpa [HeckeChar.atUniformizer, HeckeChar.finPart, abs_of_nonneg, Real.sqrt_eq_zero',"
+src/Lib/General/Combinatorics.lean,134,zero_div,B,"rw [S.sum_image' (fun s ↦ G s / D) fibre, ← S.sum_div, h_sum, zero_div]"
+src/Lib/General/Groups/CharacterTheory.lean,669,zero_div,B,"· rw [← trace_asAlgebraHom_groupAlgElem_conj χ, h_zero, map_zero, zero_div]"
+src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean,140,integral_undef,A,· rw [intervalIntegral.integral_undef hG]
+src/Lib/General/NumberTheory/CoefficientRings.lean,66,card_eq_zero_of_infinite,A,exact h_card Nat.card_eq_zero_of_infinite
+src/Lib/Shimura/GoodReduction/GaussSums.lean,447,of_integral_ne_zero,A,((Integrable.of_integral_ne_zero h_gauss_ne).comp_add_right z).const_mul c'
+src/Lib/Shimura/ThetaNormality/NormalGeneration.lean,206,zero_div,B,"simp only [h_none, zero_div, zero_smul, smul_zero, Finset.sum_const_zero]"
+src/Lib/Shimura/Uniformisation/AppellHumbert.lean,387,zero_div,B,"sub_re, div_ofNat_re, hB_symm m l, zero_div]"
+src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean,758,integral_undef,A,· simp [integral_undef h_int]
+src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,650,zero_div,B,"zero_div, ofReal_im, sub_eq_add_neg, Circle.norm_coe, mul_one, norm_zero, ← ofReal_pow,"
+src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,720,zero_div,B,"zero_mul, neg_zero, sub_zero, inv_im, im_ofNat, zero_div, mul_im, add_zero, ne_eq,"
+src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,973,of_integral_ne_zero,A,"have F_int : Integrable F := .of_integral_ne_zero (by simp [h_integral, x_ne])"
+src/Lib/Speed.lean,89,card_eq_zero_of_infinite,A,IsAddKleinFour.card_four' MeasureTheory.lintegral_of_isEmpty Nat.card_eq_zero_of_infinite
+src/Lib/Speed.lean,95,sub_eq_zero_of_le,B,Submodule.smul_mem_iff' IsKleinFour.card_four' Nat.sub_eq_zero_of_le IsUnit.inv_mul_cancel
+src/Lib/Weil/Fock/WeightedNorms.lean,185,integral_undef,A,"· simp [fockMoment, integral_undef hF]"
+src/Lib/Weil/Fock/WeightedNorms.lean,457,zero_div,B,"dotProduct_smul, smul_comm s, sub_self, zero_div, exp_zero]"
+src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean,154,sub_eq_zero_of_le,B,| zero => simpa using (Nat.sub_eq_zero_of_le D.k_pos).symm
+src/New/Derivatives/Vacuum/IntegralVacuum.lean,182,zero_div,B,"rw [zetaCoord, zero_mul, map_zero, neg_zero, zero_div]"
+src/New/Derivatives/Vacuum/TightFrames.lean,494,div_eq_zero_iff,B,"rw [smul_smul, mul_inv_cancel₀ ha, one_smul, Pi.zero_apply, entireTheta, div_eq_zero_iff] at h0"
+src/New/Derivatives/Vacuum/TightFrames.lean,534,zero_div,B,"zero_div, Complex.exp_zero, div_one]"
+src/New/Determinant/Chain/NormOfChain.lean,370,zero_div,B,"zero_div, Real.rpow_zero, one_mul, one_mul]"
+src/New/Determinant/Exchange/TheoremForPartners.lean,596,zero_div,B,"rw [mul_zero, zero_div, zero_mul]"
+src/New/OneLift/ComparisonOperator/FirstFactors.lean,225,sqrt_eq_zero',B,"pow_eq_zero_iff, mul_eq_zero, exp_ne_zero, or_self, sqrt_eq_zero',"
+src/New/Reduction/Zeros/PrimeError.lean,378,div_zero,A,"simp only [sub_self, mul_zero, div_zero]"
+src/New/Spanning/Frames/Levels.lean,526,sub_eq_zero_of_le,B,"Nat.sub_eq_zero_of_le hl,"
+src/New/Spanning/Frames/Levels.lean,527,sub_eq_zero_of_le,B,"Nat.sub_eq_zero_of_le (hl.trans l.le_succ), descConv, descConv]"
+src/New/Spanning/Frames/RealBandLimits.lean,147,sqrt_eq_zero',B,sqrt_eq_zero'.2 (by nlinarith [norm_nonneg (p 𝔰.ϱ).val])
+src/New/Spanning/Frames/RealBandLimits.lean,241,sqrt_eq_zero',B,have h_sqrt : √(‖z.val‖ ^ 2 - 1) = 0 := sqrt_eq_zero'.2 (by nlinarith [norm_nonneg z.val])
+src/New/Spanning/Unfolding/TermStructure.lean,417,sub_eq_zero_of_le,B,"· rw [h_rank.linkedX₀_eq_top h_disc, Nat.sub_eq_zero_of_le"
+src/New/UpperBound/Divisibility/JetExponent.lean,462,zero_div,B,"simp only [partnerTerm, he, ite_true, add_div, ite_div, zero_div, ite_mul, one_mul, zero_mul,"
+src/New/UpperBound/ElementaryDivisors/Edges.lean,141,sub_eq_zero_of_le,B,· simp [Nat.sub_eq_zero_of_le hmd]
+src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean,567,of_integral_ne_zero,A,exact .of_integral_ne_zero ((integral_exp_neg_inv_mul_normalizedVolume ha).trans_ne
+src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean,175,inv_zero,A,"· rw [not_not.mp h_ne, Nat.cast_zero, inv_zero, ENNReal.coe_zero, zero_mul,"

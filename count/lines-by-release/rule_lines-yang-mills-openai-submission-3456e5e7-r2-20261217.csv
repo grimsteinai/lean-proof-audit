@@ -1,0 +1,142 @@
+path,line,names,kinds,text
+YM/AnalyticBridge/LOCAL_GAUSSIAN_LAWS/ColourBooks.lean,131,nonsing_inv_apply_not_isUnit,A,"rw [Matrix.nonsing_inv_apply_not_isUnit _ ht,Matrix.nonsing_inv_apply_not_isUnit _ (show ¬IsUnit _ from (by rwa [skim_det e R h])),Density.skim]; simp"
+YM/AnalyticBridge/LOCAL_GAUSSIAN_LAWS/Window.lean,87,nonsing_inv_apply_not_isUnit,A,"rw [Matrix.nonsing_inv_apply_not_isUnit _ h,Matrix.nonsing_inv_apply_not_isUnit _ ht, Matrix.submatrix_zero]"
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/ShiftChart.lean,179,integral_undef,A,"rw [integral_undef hz,integral_undef (fun hv => hz (hh.mpr hv))]"
+YM/AnalyticBridge/NONFLAT_COVARIANCE_LOCALITY/Frozen.lean,104,nonsing_inv_apply_not_isUnit,A,"rw [Matrix.nonsing_inv_apply_not_isUnit _ h, Matrix.nonsing_inv_apply_not_isUnit _ ?_]; rfl"
+YM/AnalyticBridge/NONFLAT_COVARIANCE_LOCALITY/Frozen.lean,125,nonsing_inv_apply_not_isUnit,A,"rw [Matrix.nonsing_inv_apply_not_isUnit _ ?_]; exact ⟨rfl,rfl⟩"
+YM/AnalyticBridge/RELATIVE_LOGDET_TRACE/Fresco.lean,40,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt h,fderiv_zero_of_not_differentiableAt]"
+YM/AnalyticBridge/RELATIVE_LOGDET_TRACE/Pockets.lean,143,zero_div,B,"errata W A z = 0 := by unfold errata; dsimp only; rw [road_drop _ _ h.spare.neg h.spare.neg _ _ z.2.2 hp,neg_zero,zero_div]"
+YM/AnalyticBridge/VERIFIED_RESET_STEP/Rows.lean,132,zero_div,B,"simp only [Sum.elim_inl,abs_of_pos hd,Nat.cast_zero,zero_div,Real.exp_zero,mul_one]; unfold clipped; split"
+YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/CenteredMarginal.lean,82,of_integral_ne_zero,A,.of_integral_ne_zero ((Gaussian_bill hp) ▸ (bill_pos _).ne')
+YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Chromosomes.lean,132,zero_div,B,"· simp only [holm,hD pit (by norm_num [pit]),hD ridge (by norm_num [ridge]),mul_zero,zero_mul,zero_div,ofReal_zero,norm_zero,"
+YM/AnalyticNext/CONNECTED_ACTIVITY_BOUNDS/Throne.lean,85,zero_div,B,"have he := hp i; simpa only [W,toll,separation_self,Nat.cast_zero,zero_div,Real.exp_zero,mul_one] using he"
+YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Street.lean,93,zero_div,B,"have he : (∏ i,H.entries X (r.2 i))≠0 := fun hh=> h (by unfold trained Gas.term; rw [hh,mul_zero,zero_div])"
+YM/AnalyticNext/CONNECTED_LOG_IDENTITY/Emitter.lean,127,zero_div,B,"rw [masked_ne _ _ _ _ he]; change 0=share X _ _; unfold share maskedIn Restore.good; rw [if_neg (show ¬ Disjoint _ _ from he),zero_div]"
+YM/AnalyticNext/CONNECTED_LOG_IDENTITY/LogAction.lean,67,zero_div,B,"rw [prod_eq_zero (f:=fun k => (if Disjoint (X (i.2 k)) D then u (i.2 k) else 0)) hk (show (if Disjoint (X (i.2 k)) D then u (i.2 k) else 0) = 0 from if_neg (Finset.not_disjoint_iff.mpr ⟨x,hx,hD⟩)),mul_zero,zero_div]"
+YM/AnalyticNext/CONNECTED_LOG_IDENTITY/Merge.lean,144,zero_div,B,"unfold counted entry; rw [if_neg ht,pow_succ,mul_zero,zero_div]"
+YM/AnalyticNext/QUARTIC_MATCH/Estimate/Measure.lean,41,zero_div,B,"| nil => simpa only [show weight (d i) []=(0:Site n→ℝ) from rfl,List.length_nil,Nat.cast_zero,zero_div,zero_mul] using (Pays.zero (C:=0) (P:=P) (S:={i}) le_rfl : P.Pays {i} (0 : Site n → ℝ) 0)"
+YM/Complex/Columns.lean,178,zero_rpow,B,"· subst x; simp [specPow,Real.zero_rpow he]"
+YM/EveryPhase/Decay.lean,55,integral_undef,A,have ht := integral_undef hh; dsimp only [T] at ht; rw [density_power r hr] at ht
+YM/EveryPhase/Light.lean,219,zero_div,B,"simp only [oddTest, he y hp, he (-y) (by simpa using hp), sub_self, zero_div]"
+YM/Extension/UV/Holo.lean,229,zero_div,B,"simp only [sub_self,norm_zero,zero_div]; have :=H.positive 0; positivity"
+YM/Extension/UV/Holo.lean,256,zero_div,B,"intro m; simpa only [tour,pow_succ, sub_self, norm_zero, zero_div,zero_mul,add_zero,div_eq_mul_inv, one_mul] using hc m"
+YM/Extension/UV/Holo.lean,340,zero_div,B,"rw [sub_self,norm_zero,zero_div,add_zero] at h₀"
+YM/Extension/UV/Station/Delta.lean,40,log_zero,A,exact ((log_zero F (G:=G)).symm ▸ he).comp (0:Z) (log_smooth F) |>.congr_of_eventuallyEq hv.symm
+YM/Extension/UV/Station/Delta.lean,73,log_zero,A,exact (DFunLike.congr_fun ((hv.iteratedFDeriv ℝ 2).self_of_nhds).symm _).trans ((pure_pull (k:=2) (g:=L f W) (w:=Work.F03.axisLog F ∘ hx) (by decide) hW.left hq (show Work.F03.axisLog F (hx 0)=0 from (show hx 0=0 from (station_of hA.crit t).at0).symm ▸ log_zero F) (by intro i hi; have he:=hW.jets i 
+YM/Extension/UV/Station/FlowValue.lean,16,log_zero,A,lemma log_zero : LogMap 0=0:= congr_arg Prod.snd (Work.F03.inclusion_zero B)
+YM/Extension/UV/Station/FlowValue.lean,37,log_zero,A,"have h₂ : (LogMap ∘ YM.WilsonStartup.Change.graph f) 0=0:=by change LogMap (YM.WilsonStartup.Change.graph f 0)=0; rw [hg₀,log_zero]"
+YM/Extension/UV/Tail.lean,148,zero_div,B,"exact ⟨hv m,by simpa only [zero_mul,zero_div,mul_zero] using inward h hs step 0 le_rfl (fun i => by rw [zero_mul]; exact hv i) m⟩"
+YM/Extension/UV/Tail.lean,200,zero_div,B,"simp only [sub_self,abs_zero,zero_div,mul_zero,add_zero]; rw [pow_succ]; linarith"
+YM/Extension/UV/Tail.lean,334,zero_div,B,"simp only [s',d', if_neg (show ¬i+1≤N from hi),mul_zero,zero_div,add_zero]"
+YM/Extension/UV/Tail.lean,349,zero_div,B,"exact ⟨hv m hm,by simpa only [zero_mul,zero_div,mul_zero] using inward_finite h N hN step 0 le_rfl (fun i hi => by rw [zero_mul]; exact hv i hi) hm⟩"
+YM/Extra/MULTISOURCE_BOUNDS/LogTerms.lean,80,zero_div,B,"simp only [g,current,hl,abs_zero,zero_div,zero_mul, Complex.ofReal_zero,zero_smul,ite_self]; exact supBounds_zero .."
+YM/Extra/MULTISOURCE_BOUNDS/Merger.lean,138,zero_div,B,"dsimp only [P]; simp only [ht,worth,c,mesh']; simp only [Numbered.bag,Multiset.map_map]; split_ifs <;> try simp only [one_div,zero_div,zero_mul,mul_zero]"
+YM/Extra/MULTISOURCE_BOUNDS/Repeated.lean,83,div_zero,A,"· simp only [K,transition,hm,Nat.cast_zero,div_zero,ite_self,sum_const_zero]; unfold Z; positivity"
+YM/Extra/WEAK_SCALING_ACTLAW/Orientation.lean,64,zero_div,B,simp only [zero_div] at he
+YM/FullVolume/Artes/Letters.lean,76,div_eq_zero_iff,B,intro i; have he:= ((div_eq_zero_iff).mp (winds_down g hp₁ hp₂ hp₃ i)).resolve_right (hx₀ i).ne'; exact sub_eq_zero.mp (money (hh₁ i) he)
+YM/FullVolume/Gain/Resolve.lean,41,zero_div,B,"have ha:=track Φ O p p'; rw [h,sub_self,norm_zero,mul_zero,zero_div] at ha; have hk := norm_le_zero_iff.mp ha; change (ran p p',jar Φ O p p')=0 at hk; have hV: ran p p'=0:= congr_arg Prod.fst hk; apply L.deterministic p'.rises p.rises _ hm"
+YM/FullVolume/Nectar/Fount.lean,75,zero_div,B,"next=>rw [zero_div,zero_mul]"
+YM/FullVolume/Silent.lean,90,zero_rpow,B,"unfold Tiling.rootTest; rw [hG,norm_zero,Real.zero_rpow (by positivity)]"
+YM/FullVolume/Table/Mirth.lean,79,zero_div,B,"simp only [zero_div,zero_pow (n:=n+1) (by omega),sub_zero,Real.norm_eq_abs,abs_pow]"
+YM/Further/CURVED_GAUSSIAN_JETS/EchoV.lean,85,fderiv_zero_of_not_differentiableAt,A,"unfold fluid; rw [row_unit, nozzle]; erw [fderiv_zero_of_not_differentiableAt hx]"
+YM/Further/CURVED_GAUSSIAN_JETS/Perturb.lean,24,zero_div,B,rw [zero_div]
+YM/Further/FREE_COVARIANCE_KP/KP/Gem.lean,62,sqrt_eq_zero_of_nonpos,B,rw [← norm_eq_zero]; exact le_antisymm ((component_le_length ..).trans_eq (Real.sqrt_eq_zero_of_nonpos hK)) (norm_nonneg _)
+YM/Heat/Rows.lean,89,zero_cpow,B,refine Complex.zero_cpow ?_
+YM/Heat/Rows.lean,117,zero_cpow,B,"· rw [H,zero_cpow (show z+w≠0 from fun he => lt_irrefl (0:ℝ) (show (0:ℂ) ∈inside from he ▸ hj)),"
+YM/Heat/Rows.lean,118,zero_cpow,B,"zero_cpow (show z≠0 from fun he => lt_irrefl (0:ℝ) (show (0:ℂ) ∈inside from he ▸ h)), zero_mul]"
+YM/MergeProof/Limb.lean,64,zero_div,B,"have ht : u V j ≠0 := fun h => hx (by unfold g song Cash.trainedMill Gas.term; rw [prod_eq_zero (mem_univ j) h,mul_zero,zero_div]); have he:= (springs M Y χ V (i.2 j).val _ ht).2.1; rw [(i.2 j).2.2] at he; exact Finset.notMem_empty _ (he.symm ▸ (show z∈RG.flags _ _∩ _ from mem_inter.mpr ⟨hp,hq⟩))"
+YM/MultiNext/SIGNED_SOURCE_CONTINUATION/Lyres.lean,123,inv_zero,A,"· unfold w; rw [← H,inv_zero,zero_smul,Pi.zero_apply,norm_zero]; exact (width_pos ..).le"
+YM/MultiNext/VACUUM_STABILITY/Gaussian/Laplace.lean,39,integral_undef,A,by_contra hh; exact h.ne' (integral_undef hh)
+YM/MultipleContact/Pair/Anchor.lean,111,zero_div,B,"· intro v; unfold d; simp_rw [div_mul_eq_mul_div, ← Finset.sum_div,show c=cancel k D e z from rfl,show f=locs k D e from rfl,silence k D H.seed.kernel e z v,zero_div]"
+YM/Next/MULTISOURCE/Grades.lean,72,zero_div,B,"rw [div_pow,hu,hu,div_one,sub_self,zero_div]"
+YM/Next/RANK/Earth.lean,70,zero_div,B,"unfold Delta clipped; rw [if_pos (hh.trans h),if_pos hh,sub_self,zero_div]"
+YM/Next/RANK/Flux/Valor.lean,63,zero_div,B,rw [Finset.sum_div]; apply sum_congr rfl; intro j _; split_ifs; exact rfl; exact zero_div _
+YM/Next/RANK/Headwater.lean,111,zero_div,B,"lemma basin_void (h : Turnon C τ q) (hu : 0<τ) (U : Config G n) (he : Healthy τ (halo q {0}) U) : basin P q C t τ U=0:= by simp only [basin,dam_zero q h hu U he,zero_mul,zero_div,sum_const_zero]"
+YM/Next/RANK/Tail.lean,95,zero_div,B,"(halo_mono (show r ≤ 2*r by omega) (le_refl _) hx)))),zero_mul,zero_div]"
+YM/Next/ROTATIONS/Energy.lean,62,of_integral_ne_zero,A,((Integrable.of_integral_ne_zero (by rw [raw_mass E hE]; positivity)).const_mul T) (fun p => mul_le_mul_of_nonneg_right (ht _) (raw_n ..))
+YM/Next/ROTATIONS/GapTest.lean,150,of_integral_ne_zero,A,have he : Integrable (fun t : ℝ => phi (w*t)) := Integrable.of_integral_ne_zero (by
+YM/Next/SCHEDULE/Air.lean,61,zero_div,B,"have hu:= ((speed b g hg).const_mul (B+4)).div_const (Real.log L); rw [mul_zero,zero_div] at hu"
+YM/Next/STATIONARY/Lift/Koszul.lean,174,zero_div,B,theorem zero_div (r v : ℝ) (hv : v≠0) (he : Complex.exp (Complex.I*r)=1) :
+YM/Next/STATIONARY/Lift/Koszul.lean,198,zero_div,B,"· have hu := zero_div r v hv (by unfold z at he; rw [zero_mul,add_zero] at he; exact sub_eq_zero.mp he)"
+YM/Next/STATIONARY/Lift/Koszul.lean,242,zero_div,B,have hv := zero_div 0 _ ht (by simp)
+YM/Next/UV_STRESS/Limit.lean,64,zero_div,B,"have hx : ‖labelScale X k J‖ ≠ 0 := fun h => by rw [h,zero_div] at hp; exact lt_irrefl _ hp"
+YM/Pert/Bulk/Stacks.lean,42,zero_div,B,"have hm (i:Fin r) : sep y.1 (z i).1 ≤ delta L x.1 y.1 + delta L x.1 (z i).1 := by simpa only [sep_self,zero_div,add_zero] using inv_scaled (L:=L) x.1 y.1 x.1 (z i).1"
+YM/Pert/Fourier/Capacity.lean,77,inv_zero,A,"by_cases hd : latticeD t x=0; · rw [hd,inv_zero]; positivity"
+YM/Pert/Fourier/Fee.lean,33,inv_zero,A,"by_cases H : y=0; · rw [H]; unfold trace; rw [do_zero,inv_zero,zero_mul, norm_zero]; positivity"
+YM/Pert/Lattice/Action.lean,52,zero_div,B,"simp only [Finset.sum_div,ite_div,zero_div,hw]"
+YM/Pert/Spatial/CrowdPay.lean,62,sqrt_eq_zero_of_nonpos,B,refine (show Tendsto (fun m=>Real.sqrt ((B m)^2)) atTop (𝓝 (Real.sqrt 0)) from ?_).congr ?_ |> (Real.sqrt_eq_zero_of_nonpos le_rfl ▸ ·)
+YM/Pert/Weak.lean,66,zero_div,B,"exact ⟨fun e => M.T.hκ (tendsto_nhds_unique (by simp only [e,zero_div] at hlim; exact hlim) tendsto_const_nhds),hlim⟩"
+YM/PertExtension/OrbExpansion.lean,82,div_eq_zero_iff,B,"rw [show account a=energy (links 1 a)/2 from rfl,div_eq_zero_iff] at h"
+YM/PertExtension/OrbFlat.lean,213,div_eq_zero_iff,B,rw [div_eq_zero_iff] at hc
+YM/PertExtension/OrbHessian.lean,28,div_eq_zero_iff,B,@[simp] lemma fiscal_zero : fiscal (0:Dir G n)=0 := by unfold fiscal representative; convert (div_eq_zero_iff.mpr (Or.inl (flat_at_zero (n:=n) (G:=G)))) using 2; apply congr_arg energy; apply congr_arg (links 1); funext i; change G.lieExp 0=1; simp
+YM/PhysicalNext/ACTUAL_SECTOR_FACTOR_DICTIONARY/Lines.lean,134,zero_div,B,"unfold D Rows.restrict; split <;> simp only [norm_smul,Real.norm_eq_abs,abs_of_pos slip_pos,norm_zero,zero_pow (show 2≠0 by omega), mul_zero, zero_div, U, a, y] <;> ring"
+YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Horizon.lean,63,zero_div,B,"simpa only [separation_self,Nat.cast_zero,zero_div,Real.exp_zero,mul_one] using h i"
+YM/PhysicalNext/ALL_FIELD_PRERESET_ATLAS/Scroll.lean,128,zero_div,B,"unfold Restore.good; rw [if_neg (show ¬Disjoint (Restore.Z M.X i.fst) (flags p.threshold V) from hi),zero_div]"
+YM/PhysicalNext/INTERPOLATED_SECANTS_FC/Corridor.lean,102,zero_div,B,"have heq : ∑ i∈s,e i * ((u i).jet (f.tail A y b (path 1) i) - (u i).jet (f.tail A y b (path 0) i)) = F c - F 0 := by unfold F trace; rw [show c/c=1 from div_self hc.ne',zero_div]; simp_rw [mul_sub,sum_sub_distrib]"
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Cub/Pieces.lean,19,zero_div,B,"have hp:= (((Real.tendsto_pow_mul_exp_neg_atTop_nhds_zero k).comp (hR.const_mul_atTop ht)).div_const (t^k)).const_mul ((1+N*(5^k:ℝ))); rw [zero_div,mul_zero] at hp"
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Height/Tryouts.lean,47,zero_div,B,"have hh i : leaflet J χ V (p.2 i) ≠ 0:= fun h=> he (by unfold stream Gas.term; rw [prod_eq_zero (Finset.mem_univ i) h,mul_zero,zero_div])"
+YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Meadow/Camp.lean,45,zero_div,B,"refine ⟨he.enter.2.1,Hk,fun h=>hx ?_⟩; unfold stream Gas.term; rw [show coefficient H.seam u.snd=_ from ?_,zero_mul,zero_div]"
+YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Psalm/Double.lean,45,zero_div,B,"refine ⟨by simp_rw [he]; fun_prop, fun γ => by fun_prop,fun γ => by rw [mul_zero,hv,zero_div],fun γ=>?_⟩"
+YM/Planned/ATOM_FORCED_ESTIMATE/Bulk.lean,117,zero_div,B,"· simp only [negated,constant,hi,neg_zero,zero_div,Complex.ofReal_zero,zero_smul,norm_zero,zero_mul]"
+YM/Planned/PRIMARY_INTEGRAL_295/Mowing.lean,41,fderiv_zero_of_not_differentiableAt,A,rw [fderiv_zero_of_not_differentiableAt hw]; simp
+YM/Progress/CLASSICAL_KIN_RECURSION/WardChart.lean,31,log_zero,A,lemma log_zero : translatedLog (1:Config G n)=0 := by ext; simp [translatedLog]
+YM/Progress/CLASSICAL_KIN_RECURSION/WardChart.lean,32,log_zero,A,"lemma chart_zero : rotatedLog g (0:Booth G n)=0 := by rw [rotatedLog,laced_zero]; exact log_zero"
+YM/Progress/JOINT_CALENDAR/Germs.lean,57,zero_div,B,"(fun a => by simpa only [Pi.sub_apply,sub_div,zero_div,sub_self] using (h a).sub (h' a))"
+YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Exchange.lean,78,integral_undef,A,"rw [integral_undef hf,integral_undef (mt hi.mpr hf),smul_zero]"
+YM/Push/ABSOLUTE_SUMS/Clusters.lean,96,zero_div,B,"next h => simpa only [zero_mul,zero_div] using rootW_nonneg X B hw hu a ⟨m,indexRoot z i⟩"
+YM/Push/ABSOLUTE_SUMS/Reserves.lean,187,zero_div,B,"apply hq i he _ he' hk; rintro hh; simp only [clusters,hh,abs_zero,zero_mul,zero_div,"
+YM/Push/ABSOLUTE_SUMS/Weigh.lean,116,zero_div,B,"if_neg hi), zero_div]"
+YM/Push/FREE_RESOLVENT/Focus.lean,27,nonsing_inv_apply_not_isUnit,A,"rw [Matrix.nonsing_inv_apply_not_isUnit B h, Matrix.nonsing_inv_apply_not_isUnit _ ha]; rfl"
+YM/Push/LOOP_COEFFICIENT/Carries.lean,84,nonsing_inv_apply_not_isUnit,A,"· rw [Matrix.nonsing_inv_apply_not_isUnit _ hx,Matrix.nonsing_inv_apply_not_isUnit _ (h.det ha ▸ hx),Matrix.zero_mul,Matrix.mul_zero]"
+YM/Push/LOOP_COEFFICIENT/Coefficient.lean,82,div_eq_zero_iff,B,"rw [he]; exact div_eq_zero_iff.mpr (Or.inl (loop_four hpath (unitAxis 0) (1,a) (1,a) 2 (by decide)))"
+YM/Push/LOOP_COEFFICIENT/DriftKernels.lean,79,div_eq_zero_iff,B,"exact div_eq_zero_iff.mpr (Or.inl (drift_short hJ.neg hY (Integrand.smooth_mean hv.rev (Work.F07.realStrip _ (half_pos hv.width) (star_zero (R:=Momentum)))) h0 (fun p => (kinetic_short hh p).neg) (unitAxis 0) (1,a) (1,a) 2 (by decide)))"
+YM/Push/LOOP_COEFFICIENT/Paths/Polynomial.lean,50,arg_zero,A,@[simp] lemma arg_zero : S.arg 0 = 0 := by simp [arg]
+YM/Push/LOOP_COEFFICIENT/ZeroLayers.lean,96,div_eq_zero_iff,B,have hp := (div_eq_zero_iff.mp hα).resolve_right (by norm_num)
+YM/Push/RELAY_DIFFERENCE/Rolling.lean,42,deriv_zero_of_not_differentiableAt,A,"rw [deriv_zero_of_not_differentiableAt h, star_zero]"
+YM/Push/RELAY_DIFFERENCE/Rolling.lean,43,deriv_zero_of_not_differentiableAt,A,exact deriv_zero_of_not_differentiableAt (fun ht => h (by simpa only [star_star] using ht.star))
+YM/RG05Readout/Offsets/Torus.lean,59,zero_div,B,"have hp:= (((Real.tendsto_pow_mul_exp_neg_atTop_nhds_zero k).comp (hR.const_mul_atTop ht)).div_const (t^k)).const_mul ((1+N*(5^k:ℝ))); rw [zero_div,mul_zero] at hp"
+YM/RG08/Arc/Taffeta.lean,85,zero_div,B,"· rw [hh,map_zero] at hP; subst y; have hn : z≠0:= fun eq=> hP (by rw [eq]; rfl); rw [Matrix.mulVec_zero,dotProduct_zero,_root_.zero_div,zero_add]; exact sq_pos_of_ne_zero hn"
+YM/RG08/Aura/Breaker.lean,43,zero_div,B,"have hx: sep z j ≤ 4+delta L x.1 z:=by rw [sep_comm z j];apply (inv_scaled L x.1 j x.1 z).trans;rw [sep_self, _root_.zero_div,add_zero];gcongr;exact crisis _"
+YM/RG08/Ducat/Coach.lean,132,zero_div,B,"rw [Loop.reading,h, _root_.zero_div,zero_smul,sub_zero]"
+YM/RG08/Fields/Allure.lean,114,div_zero,A,"· simp only [hy,norm_zero,ne_eq,OfNat.ofNat_ne_zero,not_false_eq_true,zero_pow,div_zero]; positivity"
+YM/RG08/Flat/Mesh.lean,127,zero_div zero_rpow,B,"simpa only [u,_root_.zero_div,Real.zero_rpow hc.ne',mul_zero] using hu.const_mul (A*clock a.S Z k i^d)"
+YM/RG08/Nacre/Archer.lean,33,zero_div,B,"exact h (by rw [he, _root_.zero_div])"
+YM/RG08/Needle/Blip.lean,53,inv_eq_zero,B,"have hx : Tensor.coeff f j 0=0:= coeff_diagonal_else _ ((ht r).sym p') (show j≠ r from fun h=> he (Cases.finest i h)); simp only [Tensor.coeff,smul_eq_zero,inv_eq_zero,Nat.cast_eq_zero,Nat.factorial_ne_zero,false_or] at hx"
+YM/RG08/Orison/Vale.lean,37,zero_rpow,B,convert tendsto_const_nhds (x:=x) |>.mul (Filter.Tendsto.rpow_const (a.S.shrinks.div_const (a.S.a i)) (Or.inr h.le)) using 1;simp [Real.zero_rpow h.ne']
+YM/RG08/Supplies/Assemble.lean,33,zero_div zero_rpow,B,"simpa only [_root_.zero_div,Real.zero_rpow hc.ne'] using! (a.S.shrinks.div_const (a.S.a (i+1))).rpow (tendsto_const_nhds (x:=c)) (Or.inr hc)"
+YM/RG08/Yurt/Racks.lean,36,zero_div,B,"rw [hh,_root_.zero_div] at h"
+YM/RG12/Shadows/Ice.lean,42,zero_div,B,"refine RG12.Shadows.Charges.move (h:=H.froth 0 (w:=fun x=>(colony V.patch.L x:ℝ)) (by rw [zero_div,neg_zero]; exact colonies G V.patch.L)) ?_"
+YM/RG12/Shadows/Launch.lean,39,zero_div,B,"refine ⟨d,e,t,fun i=>D (S i|>.x),fun i=>N (S i|>.x),fun i=>Q (S i|>.x),fun i=>C (S i|>.x),hE,by apply H.froth; rw [zero_div,neg_zero]; exact hN,by apply H.froth; rw [zero_div,neg_zero]; exact hB,fun _=>abs_nonneg _,fun _=>le_refl _,?_⟩"
+YM/RG12/Shadows/Launch.lean,61,zero_div,B,"exact ⟨H.froth _ (by rw [zero_div,neg_zero]; exact hp), fun _=> H.froth _ (waft G (q₀) V.D _)⟩"
+YM/RG12/Shadows/Snow.lean,32,zero_div,B,"refine ⟨_,_,H.froth 2 (by norm_num; exact ht),H.froth 0 (by rw [zero_div,neg_zero]; exact hC),?_⟩"
+YM/RG12/Shadows/Snow.lean,59,zero_div,B,"refine ⟨_,_,_,_,_,T,H.froth 1 hM,fun _=> H0 _,H.froth 0 (by rw [zero_div,neg_zero]; exact hX),H.froth 2 (by norm_num; exact hJ),H.froth 1 hv,H.froth 1 hU,?_⟩"
+YM/RemainderComparison/Beacon/Prices.lean,130,zero_div,B,"exact hy (by unfold stream Gas.term; rw [Finset.prod_eq_zero (Finset.mem_univ i) hl,mul_zero,zero_div])"
+YM/RemainderComparison/Lyric/Tactus.lean,32,zero_div,B,"refine ⟨fun h=> hp (by unfold string cadence; rw [h,zero_div,zero_mul]),fun i=> ⟨(hq i).1,(hq i).2.1,(hq i).2.2.1⟩,fun i hi=>?_⟩"
+YM/RemainderComparison/Mosaic/States.lean,81,zero_div,B,"unfold c; rw [prod_eq_zero hl hK,zero_div]"
+YM/SectorNext/GAUSSIAN_SECTOR_CHANGE/Stencils.lean,94,fderiv_zero_of_not_differentiableAt,A,rw [fderiv_zero_of_not_differentiableAt he]; simp
+YM/SharpGram/Dense/Width.lean,50,zero_div,B,have ha := hv.div_const l; rw [zero_div] at ha; exact ha
+YM/Trace/Measuring.lean,233,zero_div,B,"rw [norm_zero,zero_div] at hf; convert! hf using 1"
+YM/TraceExtension/Chart/Orr.lean,75,zero_div,B,rw[zero_div] at hp; refine hp.congr' ?_; filter_upwards [a_clock (J:=J)|>.eventually_gt_atTop 0] with i hi
+YM/TraceExtension/ConeLaplace.lean,134,integral_undef,A,have hx := integral_undef h; rw [gamma_seven hs] at hx; exact (by positivity : 0<5040*s⁻¹^8).ne' hx
+YM/TraceExtension/Fen/Prune.lean,19,zero_div,B,"rw [show Low.plain R.path j 0 (1:Config G n)=0 from ?_,mul_zero]; simp only [Low.plain,h,WilsonStartup.face_one,G.price_one,inner_zero_left,zero_div]; cases j.2 <;> simp"
+YM/TraceExtension/Fock/Space.lean,40,integral_undef,A,by_contra h; rw [integral_undef h] at ht; exact (by positivity : 0<Real.pi*r^2).ne ht) (ae_of_all _ hi) |>.trans (withDensity_apply _ measurableSet_closedBall).symm
+YM/TraceExtension/Lamp/MetaV.lean,47,zero_div,B,"have hd := (hp.sub hg).div hv (neg_ne_zero.mpr Complex.I_ne_zero); rw [sub_zero,_root_.zero_div] at hd; apply hd.congr'; filter_upwards[hx] with w hw; change (R w-G' w)/ (μ w*q w)=T w; rw [← ht w]; change _ / (μ w*q w)=T w; rw [mul_comm _ (T w)]; exact mul_div_cancel_right₀ _ hw"
+YM/TraceExtension/Link/Rad.lean,120,zero_div,B,"have hh:= (logflat.div ha (by norm_num)).smul (tendsto_const_nhds (x:=-v)); rw[zero_div,zero_smul] at hh"
+YM/TraceExtension/Loft/Tips.lean,22,zero_div,B,"rw [_root_.zero_div,mul_zero] at h; apply h.congr'; filter_upwards with i"
+YM/TraceExtension/Perfect/GaugeFoot.lean,64,sub_eq_zero_of_le,B,"lemma glow_far (d:ℕ)(x y:Site f)(h: 2*d<separation y x): glow d x y=0:=by unfold glow bendCut; rw [separation_comm,Nat.sub_eq_zero_of_le h.le]; simp"
+YM/TraceExtension/Perfect/GaugeFoot.lean,82,inv_zero,A,"· rw [hz] at hh; simp only [Nat.cast_zero,_root_.inv_zero,mul_zero] at hh; linarith only[hh,hp]"
+YM/TraceExtension/Shepherd/Stairs.lean,43,zero_div,B,"simp only [Nat.cast_zero,zero_add,zero_div,Real.exp_zero,mul_one,abs_of_nonneg h0]; apply (mul_le_mul_of_nonneg_left hL (by positivity : 0≤c/2)).trans; nlinarith only[mul_le_mul_of_nonneg_right hxk (show 0 ≤ c*d*b! by positivity),show 0 ≤ c*d*b! by positivity]"
+YM/TraceExtension/Slate/Pony.lean,63,zero_div,B,"have hi:= Age_rate A (by norm_num: (-(1/4:ℝ)) <0) h; have hf:= (Age_rate A (by norm_num: (-(1:ℝ)) <0) h).const_mul (4*‖f‖); simpa only [zero_div,g, P',calorie,Zn.shock,loss,mul_zero,add_zero] using! ((hi.const_mul ‖f‖).add ((hf.add ((he 30 (by decide)).div_const 12)).add ((he 100 (by decide)).div_co"
+YM/TraceExtension/Terrace/Annual.lean,26,zero_div,B,have hh:= (hx.comp ht).div_const e; rw[zero_div] at hh
+YM/TraceExtension/Wick/Massive.lean,36,integral_undef,A,by_contra h; have he := integral_undef h; rw [mass_exp hs] at he; exact (mul_pos (by positivity) (Real.Gamma_pos_of_pos (by positivity))).ne' he
+YM/UVExtension/Camp/Minuet.lean,55,zero_div,B,"simpa only [mul_zero,zero_div] using (((tendsto_pow_atTop_nhds_zero_of_lt_one (by norm_num : 0≤ (1/2:ℝ)) (by norm_num)).const_mul rad).div_const ((1:ℝ)-1/2))"
+YM/UVExtension/Camp/Minuet.lean,81,zero_div,B,"refine Metric.tendsto_nhds.mpr fun ε he=>?_; have hF:Tendsto (fun k:ℕ=>rad*(1/2)^k/(1-1/2)) atTop (𝓝 0):= by simpa only [mul_zero,zero_div] using (((tendsto_pow_atTop_nhds_zero_of_lt_one (by norm_num : 0≤ (1/2:ℝ)) (by norm_num)).const_mul rad).div_const ((1:ℝ)-1/2))"
+YM/UVExtension/Camp/Pear.lean,64,zero_div,B,"have ht:Tendsto (fun k:ℕ=> rad*(1/2)^k/(1-1/2)) atTop (𝓝 0):= by simpa only [mul_zero,zero_div] using (((tendsto_pow_atTop_nhds_zero_of_lt_one (by norm_num : 0≤ (1/2:ℝ)) (by norm_num)).const_mul rad).div_const ((1:ℝ)-1/2))"
+YM/UVExtension/Concert/Stethoscope.lean,63,inv_zero,A,"rw [hx,mul_zero] at he; simp only [partialR,show (∏ i,‖r.v i‖)=_ from hx,_root_.inv_zero,zero_smul,norm_zero,mul_zero]; exact ⟨fun _=>he,fun _=>hb⟩"
+YM/UVExtension/Copse/Bole.lean,41,zero_div,B,"if_neg hi), zero_div]"
+YM/UVExtension/Copse/Spring.lean,32,zero_div,B,"next h => simpa only [zero_mul,zero_div] using hearth_nn X B d hw hu a ⟨m,indexRoot z i⟩"
+YM/UVExtension/Crown/Top.lean,80,zero_div,B,"simpa only [mul_zero,zero_div] using (((tendsto_pow_atTop_nhds_zero_of_lt_one (by norm_num : 0≤ (1/2:ℝ)) (by norm_num)).const_mul rad).div_const ((1:ℝ)-1/2))"
+YM/UVExtension/Crown/Train.lean,68,zero_div,B,"refine Metric.tendsto_nhds.mpr fun ε he=>?_; have hF:Tendsto (fun k:ℕ=>rad*(1/2)^k/(1-1/2)) atTop (𝓝 0):= by simpa only [mul_zero,zero_div] using (((tendsto_pow_atTop_nhds_zero_of_lt_one (by norm_num : 0≤ (1/2:ℝ)) (by norm_num)).const_mul rad).div_const ((1:ℝ)-1/2))"
+YM/WilsonBulk/Grid/Age.lean,38,zero_div zero_rpow,B,"simpa only [zero_div, Real.zero_rpow h.ne'] using (((S.shrinks.div_const (S.a j)).rpow_const (Or.inr h.le)))"
+YM/WilsonBulk/Slice/Preserve.lean,46,zero_div,B,"by_cases heq : H (two x y)=0; · simp only [c, heq,zero_div,zero_smul,zero_mul,sum_const_zero]"
+YM/WilsonBulk/Tickets/Issue.lean,35,sub_eq_zero_of_le,B,"by_cases hC:n+1+1<4; swap; · rw [fitting,Nat.sub_eq_zero_of_le (by omega : 4≤n+1+1)]; exact TicketNull.zeroDegree _"

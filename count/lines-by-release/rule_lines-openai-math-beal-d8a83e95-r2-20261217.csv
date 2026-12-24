@@ -1,0 +1,27 @@
+path,line,names,kinds,text
+lean/OAI/NumberTheory/Beal/Calibration/TaperRamp.lean,99,zero_div,B,"zero_div, zero_add, max_eq_left hM]"
+lean/OAI/NumberTheory/Beal/Calibration/TaperReadings.lean,99,zero_div,B,"simpa only [zero_div, add_zero] using"
+lean/OAI/NumberTheory/Beal/Cyclic/BridgeMetric.lean,187,zero_div,B,"rw [log_one, zero_div, sub_zero] at h"
+lean/OAI/NumberTheory/Beal/Cyclic/FiberLocal.lean,103,zero_div,B,"rw [cop, zero_div, mul_zero]"
+lean/OAI/NumberTheory/Beal/Cyclic/LocalNearest.lean,30,zero_div,B,"rw [zero_div, sub_zero] at h'"
+lean/OAI/NumberTheory/Beal/Cyclic/LocalNearest.lean,39,zero_div,B,rw [zero_div] at hunit
+lean/OAI/NumberTheory/Beal/Cyclic/LocalWitness.lean,88,zero_div,B,"rwa [zero_div, mul_div_cancel_right₀ _ hl.ne']"
+lean/OAI/NumberTheory/Beal/Degree/Determinant.lean,218,zero_div,B,"add_zero, add_neg_cancel, zero_div]"
+lean/OAI/NumberTheory/Beal/Gauss/Coefficients.lean,59,log_zero,A,"· rw [hd, Finset.card_empty, Nat.cast_zero, Real.log_zero, mul_zero]; positivity"
+lean/OAI/NumberTheory/Beal/Gauss/PriceAt.lean,59,zero_rpow,B,· subst x; simp [Real.zero_rpow ha.ne']
+lean/OAI/NumberTheory/Beal/IntegerDifference.lean,121,zero_div,B,"Nat.zero_div, Int.toNat_of_nonpos hx]"
+lean/OAI/NumberTheory/Beal/JetBounds/Separation.lean,103,zero_div,B,"Real.log_one, neg_zero, zero_div]"
+lean/OAI/NumberTheory/Beal/JetBounds/Strip.lean,262,zero_div,B,"rw [tilt_apply g le_rfl hr, zero_div, sub_zero, max_eq_right (g.nonneg _)]"
+lean/OAI/NumberTheory/Beal/JetBounds/Strip.lean,394,zero_div,B,"(fun _ hx => by rw [r.off hx, zero_div])"
+lean/OAI/NumberTheory/Beal/JetBounds/Strip.lean,407,zero_div,B,"· rw [D.up_of_notMem _ _ hd, hr.onBand hd, zero_div]"
+lean/OAI/NumberTheory/Beal/Klein/PhysicalPackPositive.lean,55,zero_div,B,"rw [← Nat.mod_mul_right_div_self, ← pow_succ, this, Nat.zero_div]"
+lean/OAI/NumberTheory/Beal/Profile/Band.lean,82,zero_div,B,"· rw [lid_of_mem _ _ _ _ h, up_of_mem _ _ _ h, zero_div, add_zero]"
+lean/OAI/NumberTheory/Beal/Profile/RasterBasic.lean,46,zero_div,B,"simpa only [zero_div, sub_zero] using hf.raise hh"
+lean/OAI/NumberTheory/Beal/Rate/Pair.lean,297,sub_eq_zero_of_le,B,"rw [Nat.sub_eq_zero_of_le h, Nat.cast_zero,"
+lean/OAI/NumberTheory/Beal/Rate/Upper.lean,265,sqrt_eq_zero_of_nonpos,B,case zero => exact (sqrt_eq_zero_of_nonpos hx).le
+lean/OAI/NumberTheory/Beal/Rate/Upper.lean,268,sqrt_eq_zero_of_nonpos,B,exact (sqrt_eq_zero_of_nonpos (hx.trans (neg_nonpos.mpr (L_pos ..).le))).le
+lean/OAI/NumberTheory/Beal/Rate/Upper.lean,364,log_zero,A,"case zero => rw [le_antisymm hu h0, log_zero]; exact le_refl _"
+lean/OAI/NumberTheory/Beal/Rate/Upper.lean,374,log_zero,A,"rw [← h0, log_zero]"
+lean/OAI/NumberTheory/Beal/Rate/Upper.lean,390,log_zero,A,"rw [le_antisymm (hu.weaken h) h0, log_zero, neg_zero]"
+lean/OAI/NumberTheory/Beal/Sensor/Reduction.lean,43,zero_div,B,"rw [curve_line, curve_line, Pi.zero_apply, zero_div]"
+lean/OAI/NumberTheory/Beal/TwoCubes/Height.lean,181,zero_div,B,"split <;> simp_all only [ite_false, zero_div, ne_eq, not_true_eq_false]"

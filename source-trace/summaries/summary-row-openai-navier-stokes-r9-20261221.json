@@ -1,0 +1,80 @@
+{
+ "key": "openai-navier-stokes",
+ "label": "OpenAI, Navier-Stokes (repository NavierStokesAndEuler, folder NavierStokes)",
+ "commit": "f9e8bc5b",
+ "scope": "609 of the 2659 Lean files of the folder (the whole repository), the ones the main theorems' files import",
+ "seconds": 40,
+ "ok": true,
+ "files": 609,
+ "lines": 383123,
+ "declarations": 32662,
+ "mains_found": 2,
+ "mains_missing": 0,
+ "rule_lines": 154,
+ "by_class": {
+  "1": {
+   "lines": 16,
+   "division": 0,
+   "kindA": 1
+  },
+  "2": {
+   "lines": 70,
+   "division": 7,
+   "kindA": 7
+  },
+  "3": {
+   "lines": 33,
+   "division": 0,
+   "kindA": 0
+  },
+  "4": {
+   "lines": 35,
+   "division": 0,
+   "kindA": 2
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 61,
+  "division": 6,
+  "kindA": 6
+ },
+ "certain_chains": [
+  {
+   "rule": "fderiv_zero_of_not_differentiableAt",
+   "kindA": true,
+   "links": 17,
+   "path": "NavierStokes/CopyAngularInvariance.lean",
+   "line": 84,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 13,
+   "path": "NavierStokes/BaseResidual.lean",
+   "line": 57,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 19,
+   "path": "NavierStokes/CorrectedPulseAmplitude.lean",
+   "line": 131,
+   "form": "term"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 27,
+   "path": "NavierStokes/TerminalHistoryBridge.lean",
+   "line": 841,
+   "form": "rewrite"
+  }
+ ]
+}

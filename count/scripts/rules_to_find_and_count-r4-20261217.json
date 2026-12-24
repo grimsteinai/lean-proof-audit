@@ -1,0 +1,533 @@
+[
+ {
+  "name": "div_zero",
+  "group": "division and remainder",
+  "says": "a number divided by zero is given a value (zero in a field and in the counting numbers)",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "inv_zero",
+  "group": "division and remainder",
+  "says": "the inverse of zero, one divided by zero, is given a value",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "zero_div",
+  "group": "division and remainder",
+  "says": "zero divided by any number is zero, zero divided by zero included",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "div_eq_zero_iff",
+  "group": "division and remainder",
+  "says": "a quotient is zero exactly when its top or its divisor is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "inv_eq_zero",
+  "group": "division and remainder",
+  "says": "an inverse is zero exactly when the number is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "mod_zero",
+  "group": "division and remainder",
+  "says": "the remainder on division by zero is the number itself",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "ediv_zero",
+  "group": "division and remainder",
+  "says": "a whole number divided by zero is zero (Lean core)",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "emod_zero",
+  "group": "division and remainder",
+  "says": "the remainder of a whole number on division by zero is the number itself (Lean core)",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "tdiv_zero",
+  "group": "division and remainder",
+  "says": "a whole number divided by zero, rounding toward zero, is zero (Lean core)",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "fdiv_zero",
+  "group": "division and remainder",
+  "says": "a whole number divided by zero, rounding down, is zero (Lean core)",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "tmod_zero",
+  "group": "division and remainder",
+  "says": "the remainder on division by zero, rounding toward zero, is the number itself (Lean core)",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "fmod_zero",
+  "group": "division and remainder",
+  "says": "the remainder on division by zero, rounding down, is the number itself (Lean core)",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "log_zero",
+  "group": "logarithm and angle",
+  "says": "the logarithm of zero is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "logb_zero",
+  "group": "logarithm and angle",
+  "says": "the logarithm of zero to any base is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "log_neg_eq_log",
+  "group": "logarithm and angle",
+  "says": "the logarithm of a negative number is the logarithm of the number without its sign",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "log_div_self",
+  "group": "logarithm and angle",
+  "says": "a logarithm divided by itself is one for every number, which the library says holds only because of its junk values 0 / 0 = 0 and log 0 = 0",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "arg_zero",
+  "group": "logarithm and angle",
+  "says": "the angle of the complex number zero is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "arg_div_self",
+  "group": "logarithm and angle",
+  "says": "an angle divided by itself is one for every complex number, which the library says holds only because of its junk values 0 / 0 = 0 and arg 0 = 0",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "sqrt_eq_zero_of_nonpos",
+  "group": "roots and powers",
+  "says": "the square root of a number at or below zero is zero, so the square root of a negative number is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "sqrt_eq_zero'",
+  "group": "roots and powers",
+  "says": "a square root is zero exactly when the number is zero or negative",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "zero_rpow",
+  "group": "roots and powers",
+  "says": "zero to a non-zero real power is zero, so zero to the power minus one is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "zero_zpow",
+  "group": "roots and powers",
+  "says": "zero to a non-zero whole power is zero, so zero to the power minus one is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "zero_cpow",
+  "group": "roots and powers",
+  "says": "zero to a non-zero complex power is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "rpow_def_of_neg",
+  "group": "roots and powers",
+  "says": "a negative number to a real power is defined through the complex logarithm and a cosine",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "integral_undef",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the integral of a function that has no integral is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "of_integral_ne_zero",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the same rule read backwards: a non-zero integral proves the function has one",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "integral_non_aestronglyMeasurable",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the integral of a function that cannot be measured is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "tsum_eq_zero_of_not_summable",
+  "group": "integrals, sums, products and derivatives",
+  "says": "a sum without end that has no total is zero",
+  "kind": "A",
+  "in_31": true,
+  "made_from": [
+   "tprod_eq_one_of_not_multipliable"
+  ]
+ },
+ {
+  "name": "tprod_eq_one_of_not_multipliable",
+  "group": "integrals, sums, products and derivatives",
+  "says": "a product without end that has no value is one",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "deriv_zero_of_not_differentiableAt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative where there is none is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "differentiableAt_of_deriv_ne_zero",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the same rule read backwards: a non-zero derivative proves there is one",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "fderiv_zero_of_not_differentiableAt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative in several variables where there is none is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "derivWithin_zero_of_not_differentiableWithinAt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative within a set, where there is none, is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "fderivWithin_zero_of_not_differentiableWithinAt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative in several variables within a set, where there is none, is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "lineDeriv_zero_of_not_lineDifferentiableAt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative along a line, where there is none, is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "derivWithin_zero_of_not_accPt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative within a set at a point the set does not approach is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "fderivWithin_zero_of_not_accPt",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative in several variables within a set at a point the set does not approach is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "derivWithin_zero_of_notMem_closure",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative within a set at a point outside its closure is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "fderivWithin_zero_of_notMem_closure",
+  "group": "integrals, sums, products and derivatives",
+  "says": "the derivative in several variables within a set at a point outside its closure is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "riemannZeta_one",
+  "group": "functions at a pole or outside their domain",
+  "says": "the zeta function is given a value at 1, where it has a pole",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "completedRiemannZeta_one",
+  "group": "functions at a pole or outside their domain",
+  "says": "the completed zeta function is given a value at 1, where the library says it is undefined",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "riemannZeta_one_ne_zero",
+  "group": "functions at a pole or outside their domain",
+  "says": "the value given to the zeta function at 1 is not zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "riemannZeta_ne_zero_of_one_le_re",
+  "group": "functions at a pole or outside their domain",
+  "says": "the zeta function is not zero where the real part is at least 1, the point 1 included, which the library says holds there only through its junk value",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "riemannZeta_conj",
+  "group": "functions at a pole or outside their domain",
+  "says": "the zeta function commutes with the complex conjugate for every s, the point 1 included through its junk value",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "Gamma_zero",
+  "group": "functions at a pole or outside their domain",
+  "says": "the gamma function at zero, a pole, is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "Gamma_neg_nat_eq_zero",
+  "group": "functions at a pole or outside their domain",
+  "says": "the gamma function is zero at 0, -1, -2, ..., which are its poles",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "Gamma_eq_zero_iff",
+  "group": "functions at a pole or outside their domain",
+  "says": "the gamma function is zero exactly at its poles",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "Gammaℝ_eq_zero_iff",
+  "group": "functions at a pole or outside their domain",
+  "says": "the gamma factor is zero exactly at its poles",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "tan_pi_div_two",
+  "group": "functions at a pole or outside their domain",
+  "says": "the tangent at a right angle, where it has a pole, is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "tan_eq_zero_of_cos_eq_zero",
+  "group": "functions at a pole or outside their domain",
+  "says": "the tangent is zero wherever the cosine is zero, which are the poles of the tangent",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "arcsin_of_one_le",
+  "group": "functions at a pole or outside their domain",
+  "says": "the arc sine of a number at or above one is a right angle",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "arcsin_of_le_neg_one",
+  "group": "functions at a pole or outside their domain",
+  "says": "the arc sine of a number at or below minus one is minus a right angle",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "arccos_of_one_le",
+  "group": "functions at a pole or outside their domain",
+  "says": "the arc cosine of a number at or above one is zero",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "arccos_of_le_neg_one",
+  "group": "functions at a pole or outside their domain",
+  "says": "the arc cosine of a number at or below minus one is a half turn",
+  "kind": "B",
+  "in_31": false
+ },
+ {
+  "name": "sSup_of_not_bddAbove",
+  "group": "bounds, sizes and infinity",
+  "says": "the least upper bound of a set with no upper bound is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "iSup_of_not_bddAbove",
+  "group": "bounds, sizes and infinity",
+  "says": "the least upper bound of a family with no upper bound is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "sInf_of_not_bddBelow",
+  "group": "bounds, sizes and infinity",
+  "says": "the greatest lower bound of a set with no lower bound is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "iInf_of_not_bddBelow",
+  "group": "bounds, sizes and infinity",
+  "says": "the greatest lower bound of a family with no lower bound is zero",
+  "kind": "A",
+  "in_31": true
+ },
+ {
+  "name": "card_eq_zero_of_infinite",
+  "group": "bounds, sizes and infinity",
+  "says": "the number of elements of an endless set is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "toNat_top",
+  "group": "bounds, sizes and infinity",
+  "says": "infinity written as a counting number is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "toReal_top",
+  "group": "bounds, sizes and infinity",
+  "says": "infinity written as a real number is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "toNNReal_top",
+  "group": "bounds, sizes and infinity",
+  "says": "infinity written as a non-negative real number is zero",
+  "kind": "A",
+  "in_31": false
+ },
+ {
+  "name": "tsub_eq_zero_of_le",
+  "group": "taking away below zero",
+  "says": "a smaller number take away a larger one is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "sub_eq_zero_of_le",
+  "group": "taking away below zero",
+  "says": "in the counting numbers a smaller number take away a larger one is zero",
+  "kind": "B",
+  "in_31": true
+ },
+ {
+  "name": "gradient_eq_zero_of_not_differentiableAt",
+  "group": "derivatives",
+  "says": "the gradient of a function at a point where it has no derivative is given the value zero",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "nonsing_inv_apply_not_isUnit",
+  "group": "division and remainder",
+  "says": "the inverse of a square matrix whose determinant has no inverse (a singular matrix, which has no inverse) is given the value of the zero matrix",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "dist_eq_zero_of_not_reachable",
+  "group": "bounds, sizes and infinity",
+  "says": "the distance between two points of a graph that no path joins is given the value zero",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "csSup_of_not_bddAbove",
+  "group": "bounds, sizes and infinity",
+  "says": "the least upper bound of a set with no upper bound is given the value that the library gives the empty set",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "csInf_of_not_bddBelow",
+  "group": "bounds, sizes and infinity",
+  "says": "the greatest lower bound of a set with no lower bound is given the value that the library gives the empty set",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "sSup_empty",
+  "group": "bounds, sizes and infinity",
+  "says": "the least upper bound of the empty set; in the real numbers (Real.sSup_empty) it is given the value zero, where the real numbers have no least element and the empty set has no least upper bound; the same name in a complete lattice states the lattice's least element, which is the true value there",
+  "kind": "B",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "sInf_empty",
+  "group": "bounds, sizes and infinity",
+  "says": "the greatest lower bound of the empty set; in the real numbers (Real.sInf_empty) it is given the value zero, where the empty set has no greatest lower bound; the same name in a complete lattice states the lattice's greatest element, which is the true value there",
+  "kind": "B",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "isNat_inv_zero",
+  "group": "inside the tactic norm_num",
+  "says": "the step inside norm_num that writes the inverse of zero as zero (Mathlib.Meta.NormNum.isNat_inv_zero)",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "isInt_ediv_zero",
+  "group": "inside the tactic norm_num",
+  "says": "the step inside norm_num that writes a whole number divided by zero as zero (Mathlib.Meta.NormNum.isInt_ediv_zero)",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": true
+ },
+ {
+  "name": "isInt_emod_zero",
+  "group": "inside the tactic norm_num",
+  "says": "the step inside norm_num that writes the remainder of a whole number on division by zero as the number itself (Mathlib.Meta.NormNum.isInt_emod_zero)",
+  "kind": "A",
+  "in_31": false,
+  "from_google_deepmind_list": false
+ }
+]

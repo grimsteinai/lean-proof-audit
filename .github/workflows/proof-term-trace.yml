@@ -1,0 +1,228 @@
+# proof-term-trace.yml: has GitHub's own machines read Lean's proof terms.
+#
+# Job 1, self-test: builds the small project in lean-trace/stand_in_project, traces it, and compares what Lean prints
+# with the output kept in this repository. It takes a few minutes.
+# Job 2, releases: for each release in the list, fetches it at the counted commit, tries the trace on the small project
+# with that release's own version of Lean, compiles what its main theorems import (with the ready-made compiled files its
+# makers and Mathlib publish), and runs the trace.
+# Job 3, keep: writes what Lean printed into this repository, under lean-trace/recorded/by-githubs-machines, one folder
+# for each run, so that the output can be read on GitHub and stays after the files of the run have expired.
+#
+# When it starts. The self-test starts when the folder lean-trace or this file changes on the main branch. The whole
+# workflow starts by itself at the moment the repository is made public, and by hand: Actions, proof-term-trace, Run
+# workflow. While the repository is private, a push starts the releases too when its message holds [run the releases].
+# Job 3 runs whenever the releases ran, and after a push whose message holds [keep the self-test].
+# GitHub gives public repositories four processors and 16 GB of memory without a charge, and private ones two processors
+# and 8 GB, taken from the account's monthly allowance. What Lean prints is in the run's log and is kept as files of the run.
+#
+# Revision 5, 24 December 2026, by Claude Fable 5.2 (claude-fable-5-2) via claude.ai, under the direction of
+# Grimm Oracular Δαίμων: job 3 added; the workflow now stands in the repository lean-proof-audit. Revision 4, 22 December
+# 2026, by Claude Opus 5.6: starts when the repository is made public; can run the releases before that; tries the trace
+# on the small project first; adds swap space. Revision 3 (the same day, the same model) added the self-test. Revision 2
+# (21 December 2026) was by Claude Fable 5.2.
+# Copyright (c) 2026 Grimm Oracular Δαίμων. Licensed under the MIT License.
+name: proof-term-trace
+on:
+  workflow_dispatch:
+  public:
+  push:
+    branches: [main]
+    paths:
+      - 'lean-trace/**'
+      - '.github/workflows/proof-term-trace.yml'
+permissions:
+  contents: read
+jobs:
+  self-test:
+    name: self-test on the small project
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: This repository
+        uses: actions/checkout@v7
+      - name: Lean's installer, elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build the small project and trace it
+        working-directory: lean-trace/stand_in_project
+        env:
+          TRACE_ROOTS: Stand
+          TRACE_MAINS: Stand.main1,Stand.main2,Stand.main3,Stand.missing
+          TRACE_MAX_CHAINS: "6"
+        run: |
+          set -o pipefail
+          echo 'leanprover/lean4:v4.34.0-rc2' > lean-toolchain
+          lake build
+          { echo "import Lean"; echo "import Stand"; cat ../proof_term_trace_body.lean; } > proof_term_trace.lean
+          lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/trace-self-test.txt"
+      - name: Compare with the output kept here
+        run: |
+          diff -u lean-trace/stand_in_project/proof_term_trace-stand-in-project-printed-by-lean-v4.34.0-rc2.txt trace-self-test.txt && echo "THE SELF-TEST GAVE THE SAME OUTPUT, LINE FOR LINE"
+      - name: Keep the result
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: trace-self-test
+          path: trace-self-test.txt
+  releases:
+    name: ${{ matrix.key }}
+    needs: self-test
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run the releases]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - key: riemann-community-main
+            repo: leanprover-community/riemann-hypothesis
+            commit: 9b603cc61730eda8ae8ffdc9e7360f7f80b59931
+            dir: "."
+            srcdir: "src"
+            imports: "Main"
+            build: "lake build Main"
+            mains: "riemannHypothesis,riemannZeta_eq_zero_re,LFunction_ne_zero_of_half_lt_re,LFunction_eq_zero_re,LFunction_eq_zero_re_of_isPrimitive"
+          - key: openai-navier-stokes
+            repo: openai/NavierStokesAndEuler
+            commit: f9e8bc5b38b6e212696e8a30e3e91517af887bbd
+            dir: "."
+            srcdir: "."
+            imports: "NavierStokes.ComparatorSolution"
+            build: "lake build NavierStokes.ComparatorSolution"
+            mains: "NavierStokes.Comparator.navier_stokes_breakdown_R3,NavierStokes.Comparator.navier_stokes_breakdown_periodic"
+          - key: openai-euler
+            repo: openai/NavierStokesAndEuler
+            commit: f9e8bc5b38b6e212696e8a30e3e91517af887bbd
+            dir: "."
+            srcdir: "."
+            imports: "Euler.Solution"
+            build: "lake build Euler.Solution"
+            mains: "Euler.euler_breakdown_R3,Euler.exists_compact_smooth_euler_singularity"
+          - key: alpoge-buckmaster-navier-stokes
+            repo: tristanbuckmaster/navier-stokes
+            commit: ad53419de079eb8f95f60313473374624a348546
+            dir: "lean"
+            srcdir: "."
+            imports: "Solution"
+            build: "lake build Solution"
+            mains: "Breakdown.breakdown_on_space,Breakdown.breakdown_on_torus,Breakdown.breakdown_on_space_of_weak,Breakdown.CellLayerSystem.breakdownOnSpace_of_cell_system_condition,Breakdown.CellLayerSystem.breakdownOnTorus_of_cell_system_condition,Breakdown.CellLayerSystem.breakdownOnSpaceAndTorus_of_cell_system_condition,Breakdown.certificate_orbit,Breakdown.ModeWeights.multiplier_density,Breakdown.ModeWeights.mode_azimuthal_gain,Breakdown.ModeWeights.stretch_mean_bound,Breakdown.ModeWeights.multiplierInequality_of_density,Breakdown.PieceWeights.piece_multiplier_density,Breakdown.PieceWeights.multiplierInequality_of_pieceDensity,Breakdown.extended_certificate_orbit,Breakdown.CoerciveWeak.extendedCoerciveClause_of_pieceData,Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system,Breakdown.SteadyCert.fracCertificate_profile,Breakdown.fractional_breakdown_on_space,Breakdown.fractional_breakdown_on_torus"
+    steps:
+      - name: Make room on the disk, and add swap space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          sudo docker image prune --all --force || true
+          sudo fallocate -l 12G /more_swap && sudo chmod 600 /more_swap && sudo mkswap /more_swap && sudo swapon /more_swap || true
+          df -h /
+          free -h
+          nproc
+      - name: This repository (for the Lean file of the trace)
+        uses: actions/checkout@v7
+      - name: Lean's installer, elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: The release, at the counted commit
+        run: |
+          git init release
+          cd release
+          git remote add origin https://github.com/${{ matrix.repo }}.git
+          git fetch --depth 1 origin ${{ matrix.commit }}
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+      - name: The trace, first on the small project with this release's own version of Lean
+        env:
+          TRACE_ROOTS: Stand
+          TRACE_MAINS: Stand.main1,Stand.main2,Stand.main3,Stand.missing
+          TRACE_MAX_CHAINS: "6"
+        run: |
+          set -o pipefail
+          cp -r lean-trace/stand_in_project first-try
+          cp "release/${{ matrix.dir }}/lean-toolchain" first-try/lean-toolchain
+          cd first-try
+          cat lean-toolchain
+          lake build
+          { echo "import Lean"; echo "import Stand"; cat ../lean-trace/proof_term_trace_body.lean; } > proof_term_trace.lean
+          lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/first-try-${{ matrix.key }}.txt"
+      - name: Ready-made compiled files (Mathlib's, and the release's own where it publishes them)
+        working-directory: release/${{ matrix.dir }}
+        run: |
+          lake exe cache get || true
+          df -h /
+      - name: Compile what the main theorems import
+        working-directory: release/${{ matrix.dir }}
+        run: |
+          set -o pipefail
+          ${{ matrix.build }} 2>&1 | tee "$GITHUB_WORKSPACE/build-${{ matrix.key }}.log"
+          df -h /
+      - name: The proof-term trace
+        working-directory: release/${{ matrix.dir }}
+        env:
+          TRACE_MAINS: ${{ matrix.mains }}
+          TRACE_MAX_CHAINS: "6"
+        run: |
+          set -o pipefail
+          roots=$(cd "${{ matrix.srcdir }}" && ls -d */ *.lean 2>/dev/null | sed 's#/$##; s#\.lean$##' | sort -u | paste -sd, -)
+          export TRACE_ROOTS="$roots"
+          echo "TRACE_ROOTS=$TRACE_ROOTS"
+          { echo "import Lean"; for m in $(echo "${{ matrix.imports }}" | tr ',' ' '); do echo "import $m"; done; cat "$GITHUB_WORKSPACE/lean-trace/proof_term_trace_body.lean"; } > proof_term_trace.lean
+          lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/trace-${{ matrix.key }}.txt"
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: trace-${{ matrix.key }}
+          path: |
+            first-try-${{ matrix.key }}.txt
+            trace-${{ matrix.key }}.txt
+            build-${{ matrix.key }}.log
+  keep:
+    name: keep what Lean printed, in this repository
+    needs: [self-test, releases]
+    if: ${{ always() && github.ref == 'refs/heads/main' && (needs.releases.result != 'skipped' || contains(github.event.head_commit.message, '[keep the self-test]')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: This repository, at the main branch
+        uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: The files of this run
+        uses: actions/download-artifact@v8
+        with:
+          path: fetched
+      - name: Write them under lean-trace/recorded/by-githubs-machines, and commit
+        run: |
+          set -e
+          day=$(date -u +%Y%m%d)
+          dest="lean-trace/recorded/by-githubs-machines/run-${{ github.run_number }}-$day"
+          mkdir -p "$dest"
+          kept=0
+          if [ -d fetched ]; then
+            while IFS= read -r -d '' f; do
+              rel="${f#fetched/}"
+              size=$(stat -c %s "$f")
+              mkdir -p "$dest/$(dirname "$rel")"
+              if [ "$size" -gt 50000000 ]; then
+                echo "$rel: $size bytes, over 50,000,000; it stays a file of the run and is not written here" >> "$dest/LEFT-OUT.txt"
+              else
+                cp "$f" "$dest/$rel"; kept=$((kept+1))
+              fi
+            done < <(find fetched -type f -print0 | sort -z)
+          fi
+          {
+            echo "What Lean printed in run ${{ github.run_number }} of the workflow proof-term-trace"
+            echo "started by: ${{ github.event_name }}; commit of this repository: ${{ github.sha }}"
+            echo "written on: $(date -u '+%Y-%m-%d %H:%M UTC'); files kept here: $kept"
+            echo "self-test: ${{ needs.self-test.result }}; releases: ${{ needs.releases.result }}"
+          } > "$dest/ABOUT-THIS-RUN.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$dest"
+          git commit -m "Keep what Lean printed in run ${{ github.run_number }} of proof-term-trace"
+          git pull --rebase origin main
+          git push origin HEAD:main

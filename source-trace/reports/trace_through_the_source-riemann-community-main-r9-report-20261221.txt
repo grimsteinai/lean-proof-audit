@@ -1,0 +1,89 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: The Riemann proof, community repository, main branch
+version: commit 9b603cc6; folder: the 813 files listed in riemann-community-main.txt; Lean files read: 813; lines read: 491,257; declarations found: 25,491 (with a name 24,917; examples and unnamed instances 574)
+seconds: reading the declarations 3; tying the names 20; walking 0
+main theorems: riemannHypothesis, riemannZeta_eq_zero_re, LFunction_ne_zero_of_half_lt_re, LFunction_eq_zero_re, LFunction_eq_zero_re_of_isPrimitive; found: 5 of 5
+ties between declarations: 192,781; of them sure and a step 96,693; sure and only offered 8,318; not sure 87,770
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 110; along sure names in any form 117; along every tie 2,496
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 52 (naming div_zero or inv_zero: 5; naming a rule of kind A: 19)
+  class 1: 0 lines (division 0; kind A 0). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 1 lines (division 1; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 0 lines (division 0; kind A 0). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 51 lines (division 4; kind A 18). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 1).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero at src/New/Reduction/Zeros/PrimeError.lean, line 378. Links above it: 4.
+   [0] riemannHypothesis
+        calls New.grh
+        at src/Main.lean, line 9:  theorem riemannHypothesis : RiemannHypothesis := New.zeta_zeros_on_line New.grh
+   [1] New.grh
+        calls New.LFunction_ne_zero_of_primeRemainder_le
+        at src/New/Reduction/OneSidedBound.lean, line 200:  LFunction_ne_zero_of_primeRemainder_le (by omega) (by omega) hd₀_cop hβ
+   [2] New.LFunction_ne_zero_of_primeRemainder_le
+        calls New.sum_entireL_orders_eq_twisted_of_primeRemainder_le
+        at src/New/Reduction/Zeros/Criterion.lean, line 139:  have counts := sum_entireL_orders_eq_twisted_of_primeRemainder_le hd_ne hd_cop
+   [3] New.sum_entireL_orders_eq_twisted_of_primeRemainder_le
+        calls New.isPolar_primeRemainder
+        at src/New/Reduction/Zeros/Criterion.lean, line 97:  simpa [r, untwisted, twisted, Finset.sum_sub_distrib] using isPolar_primeRemainder hd hcop
+   [4] New.isPolar_primeRemainder
+        offers the rule (the list of a tactic that may leave it unused) at src/New/Reduction/Zeros/PrimeError.lean, line 378:  simp only [sub_self, mul_zero, div_zero]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 2a | offered   | div_zero | src/New/Reduction/Zeros/PrimeError.lean:378 | New.isPolar_primeRemainder
+  class 4 | offered   | div_zero | src/Lib/Adelic/Adeles/Basic.lean:700 | New.exists_mem_nhds_isIntegral_sub_div
+  class 4 | rewrite   | inv_zero | src/Lib/Adelic/Adeles/SemilocalProducts.lean:360 | New.genIndex_eq_inv_prod_norm
+  class 4 | offered   | card_eq_zero_of_infinite div_zero | src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean:133 | New.cokerKerIndex_mul_of_exact
+  class 4 | rewrite   | inv_zero | src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean:175 | New.Seesaw.lintegral_indicator_inv_coverMultiplicity
+  class 4 | rewrite   | sub_eq_zero_of_le | src/Lib/CM/ChowlaSelberg.lean:111 | New.QuadField.classGroup_sq_bijective
+  class 4 | term      | of_integral_ne_zero | src/Lib/ClassField/HeckeL/ContinuationAtOne.lean:111 | MeasureTheory.integral_tsum_mul_indicator_mul_left_of_hasSum
+  class 4 | term      | of_integral_ne_zero | src/Lib/ClassField/HeckeL/ContinuationAtOne.lean:393 | New.IsHeckeOfType.integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul
+  class 4 | offered   | zero_cpow | src/Lib/ClassField/HeckeL/EulerProduct.lean:556 | New.hasPrimeDensity_const
+  class 4 | rewrite   | sSup_empty | src/Lib/Cohomology/Etale/ProperFunctors.lean:306 | New.Variety.IsZeroLocusFamily.mem_bot
+  class 4 | term      | of_integral_ne_zero | src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean:79 | New.Floors.complexPlace
+  class 4 | offered   | integral_undef | src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean:53 | New.Floors.enorm_integral_sq_le
+  class 4 | offered   | inv_eq_zero | src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:421 | New.Orbital.integral_flenstedJensenIntegrand_shear
+  class 4 | offered   | inv_eq_zero | src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:780 | New.Orbital.exists_norm_offOrbitIntegral_le
+  class 4 | offered   | inv_eq_zero | src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:795 | New.Orbital.coeff_eq_zero_of_sum_zpow_dotProduct_eq_zero
+  class 4 | offered   | inv_eq_zero | src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:838 | New.Orbital.sum_level_slice_eq_zero_of_eq_mul_offOrbitIntegral
+  class 4 | offered   | inv_eq_zero | src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:849 | New.Orbital.sum_level_slice_eq_zero_of_eq_mul_offOrbitIntegral
+  class 4 | rewrite   | zero_zpow | src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:864 | New.Orbital.sum_level_slice_eq_zero_of_eq_mul_offOrbitIntegral
+  class 4 | rewrite   | of_integral_ne_zero | src/Lib/DiscreteSeries/Haar/CayleyChart.lean:262 | New.lintegral_gaussian_eq_one
+  class 4 | rewrite   | nonsing_inv_apply_not_isUnit | src/Lib/DiscreteSeries/Haar/CayleyChart.lean:343 | New.gram_two_smul_inv_cayleyDenom_sub_one
+  class 4 | rewrite   | zero_div | src/Lib/GaloisRep/BaseChange/ShintaniLift.lean:454 | New.exists_baseChange_hasLabel
+  class 4 | offered   | sqrt_eq_zero' | src/Lib/GaloisRep/Main/AllRanks.lean:164 | New.AutChar.exists_pair_heckeCoeff_ne
+  class 4 | rewrite   | zero_div | src/Lib/General/Combinatorics.lean:134 | New.Variety.finsum_image_eq_zero_of_fibers
+  class 4 | rewrite   | zero_div | src/Lib/General/Groups/CharacterTheory.lean:669 | New.IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff
+  class 4 | rewrite   | integral_undef | src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean:140 | New.DiscreteSeries.commute_intervalIntegral
+  class 4 | term      | card_eq_zero_of_infinite | src/Lib/General/NumberTheory/CoefficientRings.lean:66 | New.length_eq_top_of_infinite
+  class 4 | term      | of_integral_ne_zero | src/Lib/Shimura/GoodReduction/GaussSums.lean:447 | New.ThetaTori.IsHermitianAction.isSelfAdjoint_quotMean_pow
+  class 4 | offered   | zero_div | src/Lib/Shimura/ThetaNormality/NormalGeneration.lean:206 | New.IsAppellHumbert.exists_weighted_shift_eval_ne_zero
+  class 4 | offered   | zero_div | src/Lib/Shimura/Uniformisation/AppellHumbert.lean:387 | New.isAppellHumbert_of_double_eq
+  class 4 | offered   | integral_undef | src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean:758 | New.Floors.IntegralPlace.enorm_localDensity_le
+  class 4 | offered   | zero_div | src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean:650 | New.SiegelWeil.exists_mixedValue_eq_gaussian_mul
+  class 4 | offered   | zero_div | src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean:720 | New.integral_gaussian_mul_stdAddChar
+  class 4 | term      | of_integral_ne_zero | src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean:973 | New.norm_sub_one_le_of_normDensity_eq
+  class 4 | outside a | card_eq_zero_of_infinite | src/Lib/Speed.lean:89 | (none)
+  class 4 | outside a | sub_eq_zero_of_le | src/Lib/Speed.lean:95 | (none)
+  class 4 | offered   | integral_undef | src/Lib/Weil/Fock/WeightedNorms.lean:185 | New.Fock.fockMoment_integral_le
+  class 4 | offered   | zero_div | src/Lib/Weil/Fock/WeightedNorms.lean:457 | New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp
+  class 4 | term      | sub_eq_zero_of_le | src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean:154 | New.Selmer.countP_low_weights_descentPair
+  class 4 | rewrite   | zero_div | src/New/Derivatives/Vacuum/IntegralVacuum.lean:182 | New.Parameters.IsThetaProduct.theta_eq_one
+  class 4 | rewrite   | div_eq_zero_iff | src/New/Derivatives/Vacuum/TightFrames.lean:494 | New.Space.eq_zero_of_jetSeries_eq_zero
+  class 4 | rewrite   | zero_div | src/New/Derivatives/Vacuum/TightFrames.lean:534 | New.Space.entireTheta_zero
+  class 4 | rewrite   | zero_div | src/New/Determinant/Chain/NormOfChain.lean:370 | New.Data.exists_adjoint_chain_comp_eq_smul_rallisProduct
+  class 4 | rewrite   | zero_div | src/New/Determinant/Exchange/TheoremForPartners.lean:596 | New.Exchange.thetaLargeVanishes_of_equalRankThetaRatio_eq_zero
+  class 4 | offered   | sqrt_eq_zero' | src/New/OneLift/ComparisonOperator/FirstFactors.lean:225 | New.Data.firstFactorSize_sq_le_exp
+  class 4 | rewrite   | sub_eq_zero_of_le | src/New/Spanning/Frames/Levels.lean:526 | New.Floors.PlaceData.quotientMeasureFrom_eq_succ_mconv
+  class 4 | rewrite   | sub_eq_zero_of_le | src/New/Spanning/Frames/Levels.lean:527 | New.Floors.PlaceData.quotientMeasureFrom_eq_succ_mconv
+  class 4 | term      | sqrt_eq_zero' | src/New/Spanning/Frames/RealBandLimits.lean:147 | New.Floors.IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry
+  class 4 | term      | sqrt_eq_zero' | src/New/Spanning/Frames/RealBandLimits.lean:241 | New.Floors.IsCutBessel.mul_inner_normalizedCellIntegral_eq
+  class 4 | rewrite   | sub_eq_zero_of_le | src/New/Spanning/Unfolding/TermStructure.lean:417 | New.Filling.HasCellRank.finrank_linkedX₀_add_sub
+  class 4 | offered   | zero_div | src/New/UpperBound/Divisibility/JetExponent.lean:462 | New.Data.gain_term_le_partnerTerm_add
+  class 4 | offered   | sub_eq_zero_of_le | src/New/UpperBound/ElementaryDivisors/Edges.lean:141 | New.pow_sub_dvd_of_pow_dvd_pow_mul
+  class 4 | term      | of_integral_ne_zero | src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean:567 | New.norm_integral_normalizedVolume_le

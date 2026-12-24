@@ -1,0 +1,64 @@
+{
+ "key": "openai-math-19dec-ShaAV",
+ "label": "OpenAI, math repository, release of 19 December 2026: finiteness of Tate-Shafarevich groups of abelian varieties",
+ "commit": "25d68c07",
+ "scope": "5493 of the 235902 Lean files of the folder lean, the ones the main theorems' files import",
+ "seconds": 39,
+ "ok": true,
+ "files": 5493,
+ "lines": 700113,
+ "declarations": 80176,
+ "mains_found": 1,
+ "mains_missing": 0,
+ "rule_lines": 192,
+ "by_class": {
+  "1": {
+   "lines": 2,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 80,
+   "division": 7,
+   "kindA": 31
+  },
+  "4": {
+   "lines": 108,
+   "division": 6,
+   "kindA": 55
+  },
+  "5": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 1
+  }
+ },
+ "class_2a": {
+  "lines": 0,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 7,
+   "path": "lean/OAI/NumberTheory/ShaAV/Mark/Constants.lean",
+   "line": 30,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 14,
+   "path": "lean/OAI/NumberTheory/RankCircuits/Place/Product.lean",
+   "line": 87,
+   "form": "rewrite"
+  }
+ ]
+}

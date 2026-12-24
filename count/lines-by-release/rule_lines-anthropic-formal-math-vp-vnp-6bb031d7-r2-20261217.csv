@@ -1,0 +1,8 @@
+path,line,names,kinds,text
+vp-vnp/Nc/Cat/Len.lean,56,zero_div,B,"simp only [zero_smul, smul_zero, hN.zero, zero_div] at h1"
+vp-vnp/Nc/Grp/PutSum.lean,50,div_eq_zero_iff,B,"rw [Nat.div_eq_zero_iff, ← List.length_eq_zero_iff]"
+vp-vnp/Nc/Price/Cross.lean,94,log_zero,A,"· simp only [Nat.cast_zero, Real.log_zero, zero_mul, Real.exp_zero]"
+vp-vnp/Paper/Alternative.lean,233,zero_div,B,"rw [sum_eq_zero, zero_div]"
+vp-vnp/Paper/Extension.lean,100,zero_rpow,B,exact Finset.prod_eq_zero (Finset.mem_univ l) (Real.zero_rpow hl)
+vp-vnp/Paper/Fan.lean,179,zero_div,B,"rw [Nat.cast_zero, zero_div, zero_mul] at h"
+vp-vnp/Paper/Tensors.lean,141,zero_rpow,B,| empty => simp [Real.zero_rpow h0.ne']

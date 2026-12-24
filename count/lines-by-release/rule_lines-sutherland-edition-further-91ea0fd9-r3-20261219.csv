@@ -1,0 +1,2 @@
+path,line,names,kinds,text
+further/formal-conjectures/ManyTermAbcBridge.lean,434,div_zero,A,"· rw [← h0, div_zero] at hq"

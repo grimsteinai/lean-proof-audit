@@ -1,0 +1,9 @@
+{
+ "key": "deepmind-alphaproof-code",
+ "label": "Google DeepMind, AlphaProof Code (repository code-verification), newest version",
+ "commit": "d0650dd3",
+ "scope": "5903 of the 8182 Lean files of the folder (the whole repository), the ones the main theorems' files import",
+ "seconds": 636,
+ "ok": false,
+ "error": ""
+}

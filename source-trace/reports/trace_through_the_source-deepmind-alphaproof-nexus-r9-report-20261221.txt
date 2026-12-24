@@ -1,0 +1,50 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Google DeepMind, AlphaProof Nexus results
+version: commit 0647711a; folder: .; Lean files read: 71; lines read: 44,928; declarations found: 3,334 (with a name 3,323; examples and unnamed instances 11)
+seconds: reading the declarations 0; tying the names 1; walking 0
+main theorems: every theorem and lemma that no other declaration names (391); found: 391 of those
+ties between declarations: 37,908; of them sure and a step 5,921; sure and only offered 175; not sure 31,812
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 1,765; along sure names in any form 1,774; along every tie 2,071
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 14 (naming div_zero or inv_zero: 2; naming a rule of kind A: 3)
+  class 1: 3 lines (division 0; kind A 1). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 1 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 4 lines (division 1; kind A 1). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 6 lines (division 1; kind A 1). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: sSup_of_not_bddAbove (kind A). Links: 1.
+   [0] Green57.supportFn_Φ_gt_5
+        calls Green57.supportFn_convexHull
+        at APNOutputs/AICollaborator/AdditiveCombinatorics/57.lean, line 200:  have h_eq : supportFn (ZMod 3) a_vec (Φ (ZMod 3)) = supportFn (ZMod 3) a_vec (baseΦ (ZMod 3)) := supportFn_convexHull a_vec _
+   [1] Green57.supportFn_convexHull
+        applies the rule (a term) at APNOutputs/AICollaborator/AdditiveCombinatorics/57.lean, line 100:  · exact (le_csSup (by_contra (and.comp (Real.sSup_of_not_bddAbove.comp ·.comp (.mono (S.image_mono (subset_convexHull _ _)) )|>.trans ( Real.sSup_of_not_bddAbove (by valid)).symm))) ⟨·,·, rfl⟩)
+
+RULE: tsub_eq_zero_of_le (kind B). Links: 0.
+   The rule line stands in the main theorem itself: inner_sum_one
+   [0] inner_sum_one
+        applies the rule (a rewrite list) at APNOutputs/OEIS/oeis_A258667_conjecture_0.lean, line 142:  exact (.trans (by rw [tsub_eq_zero_of_le h,←Nat.range_succ_eq_Icc_zero, Finset.sum_range_succ, Finset.sum_range_one]) (.trans ( by aesop) (by valid)))
+
+RULE: sub_eq_zero_of_le (kind B). Links: 0.
+   The rule line stands in the main theorem itself: inner_sum_zero
+   [0] inner_sum_zero
+        applies the rule (a term) at APNOutputs/OEIS/oeis_A258667_conjecture_0.lean, line 138:  exact (Nat.sub_eq_zero_of_le h).symm▸.trans (add_zero _) ((congr_arg _) ((congr_arg _) (@Nat.choose_zero_right _) ) )
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | term      | sSup_of_not_bddAbove | APNOutputs/AICollaborator/AdditiveCombinatorics/57.lean:100 | Green57.supportFn_convexHull
+  class 1 | term      | sub_eq_zero_of_le | APNOutputs/OEIS/oeis_A258667_conjecture_0.lean:138 | inner_sum_zero
+  class 1 | rewrite   | tsub_eq_zero_of_le | APNOutputs/OEIS/oeis_A258667_conjecture_0.lean:142 | inner_sum_one
+  class 2a | offered   | tsub_eq_zero_of_le | APNOutputs/OEIS/oeis_A258667_conjecture_0.lean:345 | term1_bound
+  class 3 | rewrite   | div_zero | APNOutputs/OEIS/oeis_372761_conjecture_2.lean:266 | val_eq
+  class 3 | term      | div_eq_zero_iff | APNOutputs/OEIS/oeis_372761_conjecture_2.lean:213 | tail_eq_desc
+  class 3 | term      | div_eq_zero_iff | APNOutputs/OEIS/oeis_372761_conjecture_2.lean:262 | val_eq
+  class 3 | term      | div_eq_zero_iff | APNOutputs/OEIS/oeis_372761_conjecture_2.lean:268 | val_eq
+  class 4 | rewrite   | div_zero | APNOutputs/OEIS/oeis_A258667_conjecture_0.lean:390 | seq_sum_ratio_term_bound_ge
+  class 4 | term      | zero_div | APNOutputs/OEIS/a091669_conjecture_primitive_root.lean:170 | p_pow_div_P
+  class 4 | rewrite   | sub_eq_zero_of_le | APNOutputs/OEIS/oeis_175386_conjecture_0.lean:114 | S_eq_lucas
+  class 4 | rewrite   | zero_div | APNOutputs/OEIS/oeis_51293_conjecture_0.lean:271 | H_sum_asymp
+  class 4 | rewrite   | tsub_eq_zero_of_le | APNOutputs/OEIS/oeis_A258667_conjecture_0.lean:285 | seq_sum_ratio_term_limit
+  class 4 | rewrite   | zero_div | APNOutputs/OEIS/oeis_A258667_conjecture_0.lean:290 | seq_sum_ratio_term_limit

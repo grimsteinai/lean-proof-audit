@@ -1,0 +1,300 @@
+path,line,names,kinds,text
+lean/Breakdown/CellReduction/AdjointFreeShift.lean,206,integral_undef,A,"· rw [integral_undef hI, abs_zero]"
+lean/Breakdown/CellReduction/AdjointQuadTerm.lean,50,integral_undef,A,"· rw [integral_undef hi, ENNReal.ofReal_zero]"
+lean/Breakdown/CellReduction/AdjointRemainderAzimuthalPairing.lean,83,integral_undef,A,"· rw [integral_undef hi, norm_zero, ENNReal.ofReal_zero]"
+lean/Breakdown/CellReduction/AdjointTestDensityLimits.lean,98,zero_rpow,B,"rw [norm_zero, Real.zero_rpow (by norm_num)] at h1"
+lean/Breakdown/CellReduction/AdjointTestDensityLimits.lean,115,zero_rpow,B,"rw [hs n s y (not_mem_Icc_abs hz), norm_zero, Real.zero_rpow (by norm_num), ENNReal.ofReal_zero]"
+lean/Breakdown/CellReduction/GapGradTerm.lean,24,integral_undef,A,"· rw [integral_undef hi, ENNReal.ofReal_zero]"
+lean/Breakdown/CellReduction/InstPressureRegular.lean,236,div_zero,A,"· rw [← h0, div_zero, abs_zero]; exact zero_le_one"
+lean/Breakdown/CellReduction/InstPressureRegular.lean,276,inv_zero,A,"· rw [← h0, inv_zero, zero_mul]; exact zero_le_one"
+lean/Breakdown/CellReduction/InstScalarGradient.lean,145,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/CellReduction/InstStepPhase.lean,233,zero_div,B,"rw [stepEval_zero_le S edge hS _ (stepRatio_le L edge r hS.edge_lt hr hR), zero_div]"
+lean/Breakdown/CellReduction/PotFluxPolar.lean,297,sqrt_eq_zero',B,· rw [Real.sqrt_eq_zero'.2 h.le]
+lean/Breakdown/CellReduction/SliceSupNormMollify.lean,54,integral_undef,A,"· rw [integral_undef hi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/CellReduction/StrainTerm.lean,79,integral_undef,A,· rw [integral_undef hint]
+lean/Breakdown/Cert/BorderedInvertible.lean,89,sqrt_eq_zero',B,Real.sqrt_eq_zero'.1 (le_antisymm h0 (Real.sqrt_nonneg _))
+lean/Breakdown/Cert/CoerciveBase.lean,1059,integral_undef,A,· rw [integral_undef hf]
+lean/Breakdown/Cert/CoerciveFieldModes.lean,246,zero_div,B,"rw [← hY0, zero_div, add_zero, div_mul_cancel₀ _ hXp.ne'] at h1"
+lean/Breakdown/Cert/CoerciveModeL2.lean,468,zero_div,B,"rw [← h0, zero_div, add_zero] at h1"
+lean/Breakdown/Cert/CoercivePieceFieldCurlWeight.lean,652,integral_undef,A,"· rw [integral_undef hF, abs_zero, ENNReal.ofReal_zero]"
+lean/Breakdown/Cert/CoerciveSmoothApproxClass.lean,79,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/Cert/CoerciveSmoothPieceEpsBounds.lean,55,sqrt_eq_zero',B,rw [Real.sqrt_eq_zero'.2 hs]
+lean/Breakdown/Cert/CoerciveSmoothPieceEpsCompressionGrid.lean,53,zero_div,B,"rw [this, Complex.exp_int_mul_two_pi_mul_I, sub_self, zero_div]"
+lean/Breakdown/Cert/CoerciveSmoothPieceEpsCore.lean,464,tsum_eq_zero_of_not_summable,A,"· rw [tsum_eq_zero_of_not_summable hs, ENNReal.ofReal_zero]"
+lean/Breakdown/Cert/CoerciveSmoothPieceEpsCore.lean,522,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt hnd, norm_zero]"
+lean/Breakdown/Cert/CoerciveSmoothPieceEpsNeg.lean,70,tsum_eq_zero_of_not_summable,A,"· rw [tsum_eq_zero_of_not_summable hs, ENNReal.ofReal_zero]"
+lean/Breakdown/Cert/CoerciveSmoothPieceMuTransport.lean,2361,tsum_eq_zero_of_not_summable,A,· rw [tsum_eq_zero_of_not_summable hX]
+lean/Breakdown/Cert/ContractionFixedPoint.lean,78,zero_div,B,"rw [zero_mul, zero_div] at h1"
+lean/Breakdown/Cert/DenseEnergyCurveBand.lean,923,zero_rpow,B,rw [Real.zero_rpow two_ne_zero] at h2
+lean/Breakdown/Cert/DenseEnergyCurveBand.lean,928,zero_rpow,B,rw [Real.zero_rpow (by norm_num)] at h3
+lean/Breakdown/Cert/ExtendedBorderedInvertible.lean,47,sqrt_eq_zero',B,Real.sqrt_eq_zero'.1 (le_antisymm h0 (Real.sqrt_nonneg _))
+lean/Breakdown/Cert/ExtendedCoerciveEnergyIdentity.lean,258,integral_undef,A,"rw [integral_undef hS, integral_undef hR]"
+lean/Breakdown/Cert/ExtendedCoercivePieceEpsStretch.lean,97,zero_div,B,"Complex.mul_re, Complex.mul_im, Complex.ofReal_re, Complex.ofReal_im, sub_self, zero_div, zero_mul,"
+lean/Breakdown/Cert/ExtendedCoercivePieceEpsSumSecondPartials.lean,134,tsum_eq_zero_of_not_summable,A,"· rw [tsum_eq_zero_of_not_summable hs, ENNReal.ofReal_zero]"
+lean/Breakdown/Cert/ExtendedCoercivePieceEpsSumSecondPartials.lean,192,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt hnd, norm_zero]"
+lean/Breakdown/Cert/ExtendedCoercivePieceMuTransport.lean,1802,tsum_eq_zero_of_not_summable,A,· rw [tsum_eq_zero_of_not_summable hX]
+lean/Breakdown/Cert/ExtendedHeldNonzero.lean,26,toReal_top,A,"rw [hB, ENNReal.toReal_top] at h5"
+lean/Breakdown/Cert/FreeEquivariant.lean,142,integral_undef,A,· exact (congrArg _ (integral_undef hi)).trans (map_zero _)
+lean/Breakdown/Cert/FreeTransportMild.lean,574,zero_div,B,"simp only [zero_div, add_zero] at h2"
+lean/Breakdown/Cert/HeldNonzero.lean,157,toReal_top,A,"rw [hB, ENNReal.toReal_top] at h5"
+lean/Breakdown/Cert/SupBound.lean,27,integral_undef,A,· rw [intervalIntegral.integral_undef hi]
+lean/Breakdown/Cert/SupBoundRadial.lean,50,zero_div,B,"simp only [mul_zero, arctan_zero, zero_div, sub_zero]"
+lean/Breakdown/Cert/TimeModulusTransport.lean,146,integral_undef,A,· rw [integral_undef fun hi => hm hi.aestronglyMeasurable]
+lean/Breakdown/CertCell/ActuatorPairingGradientModes.lean,40,sqrt_eq_zero',B,have h1 : y 0 ^ 2 + y 1 ^ 2 ≤ 0 := Real.sqrt_eq_zero'.1 h0
+lean/Breakdown/CertCell/AssemblyEliminationStage.lean,146,nonsing_inv_apply_not_isUnit,A,rw [nonsing_inv_apply_not_isUnit F hu]
+lean/Breakdown/CertCell/AssemblyFlipAverage.lean,171,integral_undef,A,"rw [integral_undef hn1, integral_undef hn2]"
+lean/Breakdown/CertCell/AssemblyPiecesFinite.lean,69,inv_zero,A,"rw [this, inv_zero]"
+lean/Breakdown/CertCell/AssemblyPotentialEpsCore.lean,45,integral_undef,A,"· rw [integral_undef hg, add_zero]"
+lean/Breakdown/CertCell/AssemblyPotentialEpsCore.lean,47,integral_undef,A,"· rw [integral_undef hf, zero_add]"
+lean/Breakdown/CertCell/AssemblyPotentialEpsCore.lean,50,integral_undef,A,· rw [integral_undef hg]
+lean/Breakdown/CertCell/AssemblyPotentialGroupsChargePartsCore.lean,340,zero_div,B,"simp only [hb, hl, hpi, hd, if_true, if_false, zero_div, Finset.sum_const_zero, add_zero, hcr, zero_mul]"
+lean/Breakdown/CertCell/AssemblyPotentialModelTorusMeanFacts.lean,99,zero_div,B,zero_div]
+lean/Breakdown/CertCell/AssemblyPotentialStageCharge.lean,66,inv_zero,A,simp only [_root_.inv_zero] at h1
+lean/Breakdown/CertCell/AssemblyPotentialTails.lean,66,zero_div,B,"· simp only [htnh, hβdef, tailDeg, h, decide_true, if_true, Bool.true_eq_false, if_false, zero_div, add_zero, hvec,"
+lean/Breakdown/CertCell/AssemblyPotentialTails.lean,68,zero_div,B,"· simp only [htnh, hβdef, tailDeg, h, decide_false, Bool.false_eq_true, if_false, zero_div, zero_add, hvec, cM,"
+lean/Breakdown/CertCell/AssemblyRowExpansionLowLong.lean,127,sqrt_eq_zero',B,have h2 : z.2 0 ^ 2 + z.2 1 ^ 2 ≤ 0 := Real.sqrt_eq_zero'.1 (le_antisymm h (Real.sqrt_nonneg _))
+lean/Breakdown/CertCell/AssemblyRowExpansionRestError.lean,312,nonsing_inv_apply_not_isUnit,A,"rw [Matrix.nonsing_inv_apply_not_isUnit _ h, Matrix.nonsing_inv_apply_not_isUnit _ h2, smul_zero]"
+lean/Breakdown/CertCell/AssemblyRowRemovalAlgebra.lean,386,inv_zero,A,"· rw [h, _root_.inv_zero]"
+lean/Breakdown/CertCell/AssemblyRowShareStacked.lean,95,zero_div,B,· rw [zero_div]
+lean/Breakdown/CertCell/AssemblyTopBoundCore.lean,395,integral_undef,A,· have e : K.tailNormSq (Q - 1) F = 0 := integral_undef hi
+lean/Breakdown/CertCell/CornerPointTrace.lean,260,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/CertCell/CornerPointTrace.lean,351,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/CertCell/CreditLeavesBound.lean,36,integral_undef,A,· rw [integral_undef hint]
+lean/Breakdown/CertCell/CreditPatchBound.lean,74,zero_div,B,"rw [e, realQuadForm_zero, zero_div]"
+lean/Breakdown/CertCell/InstanceBasic.lean,75,div_zero,A,"· rw [← h, div_zero]"
+lean/Breakdown/CertCell/InstanceBasic.lean,89,div_zero,A,"· rw [← h, div_zero]"
+lean/Breakdown/CertCell/InstanceBasic.lean,231,zero_div,B,"rw [h, zero_div]"
+lean/Breakdown/CertCell/InstanceDecay.lean,312,div_zero,A,"· rw [hy, div_zero]"
+lean/Breakdown/CertCell/InstancePairGradModes.lean,38,sqrt_eq_zero',B,have h1 : y 0 ^ 2 + y 1 ^ 2 ≤ 0 := Real.sqrt_eq_zero'.1 h0
+lean/Breakdown/CertCell/LabelRowProfileSspParts.lean,118,zero_div,B,"rw [sub_self, zero_div, mul_zero, sub_zero, div_self this, mul_one, sub_self]"
+lean/Breakdown/CertCell/LabelRowProfileSspParts.lean,123,zero_div,B,"rw [div_self this, mul_one, sub_self, sub_self, zero_div, mul_zero, sub_zero]"
+lean/Breakdown/CertCell/LabelRowProfileSspParts.lean,128,zero_div,B,"rw [sub_self, zero_div, mul_zero, sub_zero, div_self this, mul_one, sub_self]"
+lean/Breakdown/CertCell/LabelRowProfileSspParts.lean,133,zero_div,B,"rw [div_self this, mul_one, sub_self, sub_self, zero_div, mul_zero, sub_zero]"
+lean/Breakdown/CertCell/LocalModeIntegrableParts.lean,74,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/CertCell/LocalModeIntegrableParts.lean,86,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/CertCell/RowLowPartStrip.lean,79,zero_div,B,"simp only [hFdef, sub_self, zero_div, Complex.ofReal_zero, zero_mul, div_self hco', Complex.ofReal_one, one_mul]"
+lean/Breakdown/CertCell/RowLowPartStrip.lean,86,zero_div,B,"simp only [hFdef, sub_self, zero_div, Complex.ofReal_zero, zero_mul, div_self hco', Complex.ofReal_one, one_mul,"
+lean/Breakdown/CertCell/RowsMatchKeyRows.lean,538,zero_div,B,"simp only [Option.elim, TreeEntry.varPartDir, hd, sub_zero, add_zero, zero_div, ite_self]"
+lean/Breakdown/CertCell/ShapeSecondSymmetricProof.lean,18,fderiv_zero_of_not_differentiableAt,A,· rw [fderiv_zero_of_not_differentiableAt h]
+lean/Breakdown/CertCell/SmoothSixthPower.lean,111,zero_rpow,B,"· rw [← hX, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/CertCell/StripTraceParts.lean,756,zero_div,B,"· rw [hχ0 _ hp, abs_zero, zero_div]"
+lean/Breakdown/CertCell/TailExteriorLinks.lean,64,zero_div,B,"refine ⟨hh, le_rfl, by linarith, by simp only [zero_mul, zero_div, add_zero]; linarith, ?_⟩"
+lean/Breakdown/CertCell/TailExteriorLinks.lean,68,zero_div,B,"simp only [zero_mul, zero_div, add_zero]"
+lean/Breakdown/CertCell/TailSquareDensity.lean,443,sqrt_eq_zero',B,have h0 : y 0 ^ 2 + y 1 ^ 2 ≤ 0 := Real.sqrt_eq_zero'.1 hr.symm
+lean/Breakdown/CertCell/ThreeHalves.lean,77,integral_undef,A,· rw [integral_undef hi]
+lean/Breakdown/CertCell/ThreeHalves.lean,125,zero_rpow,B,"(by rw [abs_zero, Real.zero_rpow (by norm_num)])"
+lean/Breakdown/CertCell/TraceHeight.lean,138,zero_div,B,"integral_primitive_eq_weighted hh hg, sub_self, zero_div, intervalIntegral.integral_const]"
+lean/Breakdown/CertTorus/DuhamelSymbolOfBilinSymbol.lean,299,integral_undef,A,"rw [integral_undef hf, integral_undef hf', map_zero]"
+lean/Breakdown/CertTorus/DuhamelSymbolOfBilinSymbol.lean,309,integral_undef,A,"· rw [integral_undef hi, map_zero]"
+lean/Breakdown/CertTorus/HeatPartVanishes.lean,32,integral_undef,A,have h0 := integral_undef h
+lean/Breakdown/CertTorus/HeatVelocity.lean,33,of_integral_ne_zero,A,apply Integrable.of_integral_ne_zero
+lean/Breakdown/CertTorus/OpLinear.lean,187,zero_div,B,"simp only [Nat.cast_zero, zero_div, add_zero] at h0"
+lean/Breakdown/CertTorus/OuterFarBound.lean,91,zero_rpow,B,"Real.zero_rpow (by linarith), sub_zero]"
+lean/Breakdown/CertTorus/OuterNearBound.lean,84,zero_rpow,B,"Real.zero_rpow (by norm_num),"
+lean/Breakdown/CertTorus/PicardDerivBound.lean,187,zero_rpow,B,"rw [e, sub_self, integral_rpow (Or.inl hr), zero_rpow (by linarith : (0 : ℝ) < r + 1).ne',"
+lean/Breakdown/CertTorus/PicardDerivBound.lean,193,zero_rpow,B,"rw [e, sub_self, integral_rpow (Or.inl hr), zero_rpow (by linarith : (0 : ℝ) < r + 1).ne',"
+lean/Breakdown/CertTorus/RadialWeightBound.lean,98,zero_rpow,B,"rw [h3, Real.zero_rpow (by linarith), sub_zero]"
+lean/Breakdown/Frac/NNiceField.lean,146,zero_rpow,B,"· rw [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0),"
+lean/Breakdown/Frac/NNiceField.lean,147,zero_rpow,B,Real.zero_rpow (by linarith : -(2 * α) ≠ 0)]
+lean/Breakdown/Frac/OpIntegrable.lean,67,zero_rpow,B,"· rw [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0),"
+lean/Breakdown/Frac/OpIntegrable.lean,68,zero_rpow,B,Real.zero_rpow (by linarith : -(2 * α) ≠ 0)]
+lean/Breakdown/Frac/OpNormalizer.lean,46,zero_rpow,B,· have e2 : (0 : ℝ) ^ (1 - 2 * α) = 0 := zero_rpow (by linarith)
+lean/Breakdown/Frac/OpRemainderProduct.lean,95,zero_rpow,B,"· rw [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0),"
+lean/Breakdown/Frac/OpRemainderProduct.lean,96,zero_rpow,B,Real.zero_rpow (by linarith : -(2 * α) ≠ 0)]
+lean/Breakdown/Frac/OpSymbolScalar.lean,49,zero_rpow,B,simp [Real.zero_rpow hα]
+lean/Breakdown/Frac/OpSymmetry.lean,204,zero_rpow,B,"· rw [← h, Real.zero_rpow hr, Real.zero_rpow hrn, zero_mul]"
+lean/Breakdown/Frac/OpSymmetryRapid.lean,72,zero_rpow,B,"· rw [← h, Real.zero_rpow hr, Real.zero_rpow hrn, zero_mul]"
+lean/Breakdown/Frac/RegPowerHeatBasic.lean,89,zero_rpow,B,"rw [← hxz, mul_zero, Real.zero_rpow (by linarith : (2 * α) ≠ 0)]"
+lean/Breakdown/Frac/RegPowerMildGain.lean,43,zero_rpow,B,"rw [e, Real.zero_rpow (by linarith), sub_zero]"
+lean/Breakdown/Frac/RegPowerMildMapBasic.lean,57,integral_undef,A,"· rw [intervalIntegral.integral_undef hi, inner_zero_right]"
+lean/Breakdown/Frac/ScaledGlue.lean,38,zero_div,B,"rw [hidx, sub_self, zero_div, hmatch n, ← ContinuousLinearMap.comp_apply,"
+lean/Breakdown/Frac/SpaceDecay.lean,113,zero_rpow,B,"· rw [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0),"
+lean/Breakdown/Frac/SpaceDecay.lean,114,zero_rpow,B,Real.zero_rpow (by linarith : -(2 * α) ≠ 0)]
+lean/Breakdown/Frac/SpaceGradient.lean,117,integral_undef,A,exact integral_undef (mt (Real.fourierIntegral_convergent_iff ξ).1 hg)
+lean/Breakdown/Frac/SpaceLocalization.lean,652,zero_rpow,B,"simp only [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0), zero_mul, kernelProfile]"
+lean/Breakdown/Frac/SpaceLocalization.lean,654,zero_rpow,B,"simp only [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) + 3 ≠ 0)]"
+lean/Breakdown/Frac/SpaceLocalization.lean,992,zero_rpow,B,"rw [norm_zero, Real.zero_rpow (by linarith)]"
+lean/Breakdown/Frac/SpaceLowerBound.lean,447,zero_rpow,B,"· rw [← h0, Real.zero_rpow (by norm_num), Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Frac/SpaceLowerBound.lean,605,integral_undef,A,· rw [integral_undef hFi]; exact hRHS
+lean/Breakdown/Frac/SpaceMollify.lean,104,zero_rpow,B,"· rw [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0),"
+lean/Breakdown/Frac/SpaceMollify.lean,105,zero_rpow,B,Real.zero_rpow (by linarith : -(2 * α) ≠ 0)]
+lean/Breakdown/Frac/SpaceOrbitRate.lean,150,zero_rpow,B,rw [Real.zero_rpow hκ.ne'] at this
+lean/Breakdown/Frac/SpaceOrbitRate.lean,154,zero_rpow,B,rw [Real.zero_rpow hγ.ne'] at this
+lean/Breakdown/Frac/SpaceSolenoidal.lean,122,zero_rpow,B,"· rw [← h, Real.zero_rpow hr, Real.zero_rpow hrn, zero_mul]"
+lean/Breakdown/Frac/TorusApproxDatum.lean,370,zero_rpow,B,rw [Real.zero_rpow (by positivity)] at this
+lean/Breakdown/Frac/TorusApproxDatum.lean,374,zero_rpow,B,"rwa [Real.zero_rpow hp.ne', mul_zero] at this"
+lean/Breakdown/Frac/TorusApproxForced.lean,274,zero_rpow,B,"· rw [norm_zero, Real.zero_rpow (by linarith : -(3 + 2 * α) ≠ 0),"
+lean/Breakdown/Frac/TorusApproxForced.lean,275,zero_rpow,B,Real.zero_rpow (by linarith : -(2 * α) ≠ 0)]
+lean/Breakdown/Frac/TorusApproxResidual.lean,48,zero_rpow,B,"integral_rpow (Or.inl (by linarith)), Real.zero_rpow (by linarith)]"
+lean/Breakdown/Frac/TorusApproxSizes.lean,317,zero_rpow,B,"rw [Real.zero_rpow (by positivity), Real.zero_rpow hg3.ne', mul_zero, mul_zero, add_zero,"
+lean/Breakdown/Frac/TorusCutoffMass.lean,188,zero_rpow,B,"rw [h3, Real.zero_rpow (by linarith)]"
+lean/Breakdown/Frac/TorusForce.lean,33,zero_rpow,B,"rw [h0, norm_zero, mul_zero, Real.zero_rpow (by linarith)]"
+lean/Breakdown/Frac/TorusGlue.lean,66,zero_div,B,"rw [← start_succ, sub_self, zero_div, hlink n, extendPiece_right (by linarith) (u n),"
+lean/Breakdown/Frac/TorusGlue.lean,158,zero_div,B,"rw [sub_self, zero_div, hts', ContinuousLinearMap.map_smul]"
+lean/Breakdown/Frac/TorusGlueUnbounded.lean,27,zero_div,B,"rw [stepNumber_stepStart hT hl hl1 n, sub_self, zero_div]"
+lean/Breakdown/Frac/TorusHeatCompareTorus.lean,64,zero_rpow,B,"rw [h0, norm_zero, mul_zero, Real.zero_rpow (by linarith : (2 * α) ≠ 0)]"
+lean/Breakdown/Frac/TorusKernel.lean,49,zero_rpow,B,"rw [h0, norm_zero, mul_zero, Real.zero_rpow (by linarith)]"
+lean/Breakdown/Frac/TorusPointwiseBound.lean,65,zero_rpow,B,"integral_rpow (Or.inl (by linarith)), zero_rpow (by linarith)]"
+lean/Breakdown/Frac/TorusPointwiseBound.lean,191,zero_rpow,B,"· rw [norm_zero, zero_rpow hne, zero_rpow (by linarith), zero_mul, mul_zero]"
+lean/Breakdown/Frac/TorusResidualOuterBound.lean,26,zero_rpow,B,Real.zero_rpow (by linarith)]
+lean/Breakdown/Frac/TorusSource.lean,34,zero_rpow,B,"rw [h0, norm_zero, mul_zero, Real.zero_rpow (by linarith)]"
+lean/Breakdown/Frac/TorusSymmetry.lean,290,zero_rpow,B,"· rw [← h, Real.zero_rpow hr, Real.zero_rpow hrn, zero_mul]"
+lean/Breakdown/Frac/TorusUnique.lean,23,zero_rpow,B,"rw [Real.zero_rpow (by linarith), sub_zero]"
+lean/Breakdown/FracCell/AdmissiblePotential.lean,29,integral_undef,A,rw [integral_undef (fun hi => hb hi.aestronglyMeasurable)] at h1
+lean/Breakdown/FracCell/AxisClosed.lean,236,zero_div,B,"zero_div, add_zero]"
+lean/Breakdown/FracCell/CellFormBoundSharp.lean,508,zero_div,B,"· simp only [hf, if_false, zero_div, neg_zero, sub_zero, le_refl]"
+lean/Breakdown/FracCell/CornerIndependenceParts.lean,992,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/FracCell/CornerIndependenceParts.lean,1070,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/FracCell/CornerIndependenceParts.lean,1160,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/FracCell/ExteriorNonneg.lean,108,integral_undef,A,· exact le_of_eq (integral_undef hLD).symm
+lean/Breakdown/FracCell/FormulaYLinear.lean,183,zero_div,B,"simp only [yStrainOf, h1, h2, if_true, if_false, splitStrain, Pi.zero_apply, zero_div, zero_mul, add_zero,"
+lean/Breakdown/FracCell/FormulaYLinear.lean,195,zero_div,B,"simp only [yStrainOf, Pi.zero_apply, zero_div, zero_mul, add_zero, Finset.sum_const_zero]"
+lean/Breakdown/FracCell/FormulaYLinear.lean,346,zero_div,B,"splitStrain_add, Finset.sum_add_distrib, Pi.zero_apply, zero_div, zero_mul, add_zero, zero_add,"
+lean/Breakdown/FracCell/FormulaYLinear.lean,354,zero_div,B,"splitStrain_smul, smul_eq_mul, ← Finset.mul_sum, Pi.zero_apply, zero_div, zero_mul, add_zero, zero_add,"
+lean/Breakdown/FracCell/GaugeInvarianceParts.lean,56,zero_div,B,"simp only [edgeSign, if_neg (not_lt.2 h.le), hψ, sub_self, zero_div, Complex.ofReal_zero, zero_mul]"
+lean/Breakdown/FracCell/GaugeInvarianceParts.lean,59,zero_div,B,"simp only [edgeSign, if_pos h, hψ, sub_self, zero_div, Complex.ofReal_zero, zero_mul, sub_zero]"
+lean/Breakdown/FracCell/GivenAuxActuator.lean,83,deriv_zero_of_not_differentiableAt,A,· exact deriv_zero_of_not_differentiableAt hd
+lean/Breakdown/FracCell/GivenAuxActuatorOpen.lean,1951,zero_div,B,"simp only [meanProfile, hsm, zero_div, zero_add, sub_zero, Real.one_rpow, Complex.ofReal_one, one_mul, c0, c1, c2]"
+lean/Breakdown/FracCell/GivenAuxAtomGrad.lean,174,fderiv_zero_of_not_differentiableAt,A,"· rw [fderiv_zero_of_not_differentiableAt hd, norm_zero]"
+lean/Breakdown/FracCell/GivenAuxDualPartsRestOpen.lean,132,deriv_zero_of_not_differentiableAt,A,"· rw [deriv_zero_of_not_differentiableAt hg, norm_zero]; exact norm_nonneg _"
+lean/Breakdown/FracCell/GivenAuxDualPartsRestOpenLeaves.lean,402,deriv_zero_of_not_differentiableAt,A,"· rw [deriv_zero_of_not_differentiableAt hg, norm_zero]; exact norm_nonneg _"
+lean/Breakdown/FracCell/GivenAuxInverseSquareModes.lean,448,div_zero,A,"· rw [← h, div_zero, abs_zero]"
+lean/Breakdown/FracCell/GivenAuxInverseSquareModes.lean,559,div_zero,A,"· rw [← h, div_zero, abs_zero]"
+lean/Breakdown/FracCell/GivenAuxInverseSquareRing.lean,41,zero_div,B,"rw [h2, sub_self, zero_div]"
+lean/Breakdown/FracCell/GivenAuxPinSmoothLocalLeaves.lean,2180,zero_div,B,"simp only [decayOverShift, zero_div, sub_zero, Real.one_rpow, one_mul, zero_add, smul_eq_mul] at hk"
+lean/Breakdown/FracCell/GivenAuxRingModeWeak.lean,384,zero_div,B,"rw [h2, sub_self, zero_div]"
+lean/Breakdown/FracCell/GivenModelRegular.lean,45,zero_div,B,"· rw [h0, zero_div, abs_zero]; positivity"
+lean/Breakdown/FracCell/GivenModelRowsParts.lean,489,zero_div,B,"rw [h2, sub_self, zero_div]"
+lean/Breakdown/FracCell/GivenModelRowshapeOpen.lean,458,fderiv_zero_of_not_differentiableAt,A,· simp [fderiv_zero_of_not_differentiableAt hd]
+lean/Breakdown/FracCell/GivenProfileCentre.lean,42,fderiv_zero_of_not_differentiableAt,A,· simp [fderiv_zero_of_not_differentiableAt h]
+lean/Breakdown/FracCell/GivenProfilePowerField.lean,318,deriv_zero_of_not_differentiableAt,A,"· rw [deriv_zero_of_not_differentiableAt hg, norm_zero]"
+lean/Breakdown/FracCell/GivenProfilePowerField.lean,360,deriv_zero_of_not_differentiableAt,A,"· rw [deriv_zero_of_not_differentiableAt hg, norm_zero]"
+lean/Breakdown/FracCell/GivenProfilePowerModulusBound.lean,567,zero_rpow,B,"· rw [← h, Real.zero_rpow hr, Real.zero_rpow hrn, zero_mul]"
+lean/Breakdown/FracCell/LayoutRowPressureBoundary.lean,268,zero_div,B,"simp only [edgeSign, if_neg (not_lt.mpr h.le), sub_self, zero_div, div_self hne]"
+lean/Breakdown/FracCell/LayoutRowPressureBoundary.lean,274,zero_div,B,"simp only [edgeSign, if_pos h, sub_self, zero_div, div_self hne]"
+lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean,68,zero_div,B,le_antisymm (by have := tent_le_ramp hl hlm hmu le_rfl; rwa [zero_div] at this) (tent_nonneg _ _ _ _)
+lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean,318,div_zero,A,"· rw [← h0, div_zero, abs_zero]; exact (one_div_pos.2 (sub_pos.2 hlm)).le"
+lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean,928,zero_div,B,"simp only [sub_self, zero_div, div_self hab']"
+lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean,933,zero_div,B,"simp only [sub_self, zero_div, div_self hba]"
+lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean,1026,zero_div,B,"simp only [sub_self, zero_div, div_self hab']"
+lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean,1031,zero_div,B,"simp only [sub_self, zero_div, div_self hba]"
+lean/Breakdown/FracCell/LayoutRowViscousSides.lean,547,zero_div,B,"simp only [edgeSign, if_neg (not_lt.mpr h.le), sub_self, zero_div, div_self hne]"
+lean/Breakdown/FracCell/LayoutRowViscousSides.lean,553,zero_div,B,"simp only [edgeSign, if_pos h, sub_self, zero_div, div_self hne]"
+lean/Breakdown/FracCell/MeshFar.lean,82,tsum_eq_zero_of_not_summable,A,· rw [tsum_eq_zero_of_not_summable hf]
+lean/Breakdown/FracCell/MeshFarPoly.lean,181,integral_undef,A,"rw [integral_undef hS, integral_undef hG]"
+lean/Breakdown/FracCell/MeshSkeleton.lean,158,zero_div,B,"rw [e, deleted_zero hα1 hα2 hc hM hx K' d hdl, zero_div]"
+lean/Breakdown/FracCell/ModeGradSquare.lean,35,integral_non_aestronglyMeasurable,A,"· rw [integral_non_aestronglyMeasurable hf, enorm_zero]"
+lean/Breakdown/FracCell/ModeHeightAxis.lean,74,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ModeHeightAxis.lean,86,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/FracCell/ModeOrthSame.lean,198,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/FracCell/ModeRadialLine.lean,466,zero_div,B,"(le_of_lt (lt_of_lt_of_le (not_le.1 hp) (min_le_right _ _))), zero_div, abs_zero]"
+lean/Breakdown/FracCell/ModeRectIntegrable.lean,71,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ModeRectIntegrable.lean,83,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/FracCell/RayWeak.lean,146,zero_div,B,"rw [mul_zero, zero_div] at this"
+lean/Breakdown/FracCell/RayWeak.lean,296,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ReductionAdjointFrameMirrorLeaves.lean,172,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ReductionAdjointFrameMirrorLeaves.lean,645,zero_div,B,"rw [mul_zero, zero_div] at this"
+lean/Breakdown/FracCell/ReductionAdjointMollifySecondApprox.lean,84,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ReductionAdjointPowerPairing.lean,267,zero_rpow,B,"rw [Real.zero_rpow (by linarith), Real.zero_rpow (by linarith)]"
+lean/Breakdown/FracCell/ReductionAdjointPowerPairing.lean,337,zero_rpow,B,"· rw [show kern ε 0 = 0 by unfold kern; rw [norm_zero, Real.zero_rpow (by linarith)]]"
+lean/Breakdown/FracCell/ReductionAdjointPowerPairing.lean,476,zero_rpow,B,"· simp [cosWeight, freqPow, Real.zero_rpow (show (2 * ε) ≠ 0 by positivity)]"
+lean/Breakdown/FracCell/ReductionAdjointWeightedInverseSquare.lean,735,integral_undef,A,"· rw [integral_undef hi, abs_zero, ENNReal.ofReal_zero]"
+lean/Breakdown/FracCell/ReductionLossKernelBoundParts.lean,563,div_zero,A,"simp only [mul_zero, div_zero]"
+lean/Breakdown/FracCell/ReductionLossKernelBoundParts.lean,734,zero_div,B,"simp only [Nat.cast_zero, mul_zero, zero_div, zero_add, mul_one] at h1 h2"
+lean/Breakdown/FracCell/ReductionLossKernelBoundPiece.lean,72,zero_div,B,"simp only [CharP.cast_eq_zero, mul_zero, zero_div, Real.sin_zero, ne_eq, OfNat.ofNat_ne_zero,"
+lean/Breakdown/FracCell/ReductionLossKernelBoundSheet.lean,454,zero_div,B,"simp only [Nat.cast_zero, mul_zero, zero_div, zero_add, mul_one] at h1 h2"
+lean/Breakdown/FracCell/ReductionLossKernelPotentialApprox.lean,146,zero_div,B,"rw [mul_zero, zero_div] at this"
+lean/Breakdown/FracCell/ReductionLossKernelPotentialApprox.lean,296,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ReductionLossSupNorm.lean,76,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/ReductionLossSupNorm.lean,88,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/FracCell/RelRadialSide.lean,189,zero_div,B,"rw [sub_self, zero_div, div_self hne']"
+lean/Breakdown/FracCell/RelRadialSide.lean,193,zero_div,B,"rw [sub_self, zero_div, div_self hne]"
+lean/Breakdown/FracCell/RowTurnPair.lean,280,sqrt_eq_zero',B,have := Real.sqrt_eq_zero'.mp hw0
+lean/Breakdown/FracCell/SegmentIndependenceParts.lean,74,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/FracCell/SegmentIndependenceParts.lean,124,integral_undef,A,· exact integral_undef hI
+lean/Breakdown/FracCell/ShapeGrad.lean,450,zero_div,B,"simp only [zero_div, add_zero]"
+lean/Breakdown/FracCell/ShapeGrad.lean,580,zero_div,B,"· have hA := (hyd (cylPoint r0 (θ0 + 0 / r0) z0) (by rw [zero_div, add_zero, ← hp])).comp_hasDerivAt (0 : ℝ)"
+lean/Breakdown/FracCell/SharpDensityModeSeries.lean,91,integral_non_aestronglyMeasurable,A,refine integral_non_aestronglyMeasurable fun hm' => hf ?_
+lean/Breakdown/FracCell/SharpEnergyVelocityCoef.lean,310,zero_div,B,"integral_div, rad_low hK.r_order.2 hB h, zero_div, zero_mul]"
+lean/Breakdown/FracCell/SharpEnergyVelocityCoef.lean,325,zero_div,B,"· rw [ht_low hK.z_order.2 hB h, zero_div, mul_zero]"
+lean/Breakdown/FracCell/SharpSupremumRegular.lean,44,tsum_eq_zero_of_not_summable,A,· rw [tsum_eq_zero_of_not_summable hs]
+lean/Breakdown/FracCell/SharpSupremumRegular.lean,48,toReal_top,A,"rw [h, ENNReal.toReal_top]"
+lean/Breakdown/FracCell/SharpWaveSumBound.lean,533,integral_undef,A,"rw [intervalIntegral.integral_undef, mul_zero]"
+lean/Breakdown/FracCell/SharpYSharpEnergyTail.lean,75,tsum_eq_zero_of_not_summable,A,rw [tsum_eq_zero_of_not_summable hn]
+lean/Breakdown/FracCell/SharpYSharpEnergyTail.lean,80,tsum_eq_zero_of_not_summable,A,rw [tsum_eq_zero_of_not_summable hn]
+lean/Breakdown/FracCell/SharpYSharpEnergyTail.lean,94,tsum_eq_zero_of_not_summable,A,rw [tsum_eq_zero_of_not_summable hnot]
+lean/Breakdown/FracCell/SpectralBlocks.lean,227,integral_undef,A,rw [integral_undef hn] at h1
+lean/Breakdown/FracCell/SpectralBlocksField.lean,182,of_integral_ne_zero,A,refine Integrable.of_integral_ne_zero ?_
+lean/Breakdown/FracCell/StrainFaceHeightNormal.lean,81,zero_div,B,"rw [sub_self, zero_div, mul_zero, zero_add, div_self hr0', mul_one, hb₀, sub_self]"
+lean/Breakdown/FracCell/StrainFaceHeightNormal.lean,84,zero_div,B,"rw [sub_self, zero_div, mul_zero, add_zero, div_self hr0, mul_one, hb₁, sub_self]"
+lean/Breakdown/FracCell/StrainFaceSideStripIntegrable.lean,71,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCell/StrainFaceSideStripIntegrable.lean,83,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/FracCell/SystemBridgeCentreKernel.lean,243,integral_undef,A,"· rw [integral_undef hi, ENNReal.ofReal_zero]"
+lean/Breakdown/FracCell/SystemBridgesMatrix.lean,168,sqrt_eq_zero',B,"simp [systemScale, Real.sqrt_eq_zero'.mpr (not_lt.mp hν)]"
+lean/Breakdown/FracCell/VelocityTail.lean,110,deriv_zero_of_not_differentiableAt,A,"· rw [deriv_zero_of_not_differentiableAt hd, norm_zero]"
+lean/Breakdown/FracCell/VelocityTail.lean,240,integral_undef,A,· rw [integral_undef hI]
+lean/Breakdown/FracCell/VelocityTail.lean,286,integral_undef,A,· rw [integral_undef hI]
+lean/Breakdown/FracCert/BallShift.lean,44,integral_undef,A,· rw [integral_undef hi]
+lean/Breakdown/FracCert/BallShift.lean,243,zero_div,B,rw [zero_div] at h0
+lean/Breakdown/FracCert/DriftPower.lean,30,zero_rpow,B,"· rw [← h, Real.zero_rpow (by linarith)]"
+lean/Breakdown/FracCert/DriftPowerSolenoidal.lean,555,zero_rpow,B,"· rw [← h0, Real.zero_rpow hr, Real.zero_rpow hrn, zero_mul]"
+lean/Breakdown/FracCert/FlowPairing.lean,125,zero_rpow,B,"· rw [← h0, Real.zero_rpow (by linarith)]"
+lean/Breakdown/FracCert/FreeExists.lean,157,zero_rpow,B,rw [Real.zero_rpow (inv_ne_zero hk'.ne')] at this
+lean/Breakdown/FracCert/FreeExists.lean,259,zero_rpow,B,"rwa [Real.zero_rpow (by norm_num), zero_mul] at this"
+lean/Breakdown/FracCert/FreeSymbolExistsBasic.lean,114,integral_undef,A,"· rw [integral_undef hI, map_zero]"
+lean/Breakdown/FracCert/GradientAdd.lean,90,integral_undef,A,integral_undef (fun hi => hb hi.aestronglyMeasurable)
+lean/Breakdown/FracCert/HeldExists.lean,377,integral_undef,A,"rw [integral_undef hnot, abs_zero]; positivity"
+lean/Breakdown/FracCert/HeldStateLimitAProfile.lean,273,zero_rpow,B,simpa [Real.zero_rpow (show (1 / (6 : ℝ)) ≠ 0 by norm_num)] using h2
+lean/Breakdown/FracCert/HeldStateLimitATest.lean,66,integral_undef,A,· rw [integral_undef hI]
+lean/Breakdown/FracCert/HeldUnique.lean,296,integral_undef,A,rw [integral_undef hφbad] at h
+lean/Breakdown/FracCert/HeldUnique.lean,315,integral_undef,A,rw [integral_undef hsbad] at h
+lean/Breakdown/FracCert/HeldUnique.lean,322,integral_undef,A,rw [integral_undef hψi] at h
+lean/Breakdown/FracCert/HeldUnique.lean,504,sqrt_eq_zero',B,rw [Real.sqrt_eq_zero'] at this
+lean/Breakdown/FracCert/HeldUnique.lean,540,div_eq_zero_iff,B,rw [div_eq_zero_iff] at hy'
+lean/Breakdown/FracCert/InverseSquare.lean,313,zero_div,B,"rw [mul_zero, zero_div] at this"
+lean/Breakdown/FracCert/InverseSquare.lean,463,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCert/InverseSquare.lean,595,integral_undef,A,"rw [hw ψ hψ j, integral_undef (fun h => hnm h.1), neg_zero]"
+lean/Breakdown/FracCert/LinearSolve.lean,108,sqrt_eq_zero',B,exact Real.sqrt_eq_zero'.mp h'
+lean/Breakdown/FracCert/LinearSolve.lean,162,integral_undef,A,· exact integral_undef hgi
+lean/Breakdown/FracCert/LinearStateClosed.lean,589,zero_rpow,B,"rwa [Real.zero_rpow (by norm_num), zero_mul] at this"
+lean/Breakdown/FracCert/NiceClassDense.lean,641,div_zero,A,"rw [turnStep_eq, Nat.cast_zero, div_zero, turnFun_zero]"
+lean/Breakdown/FracCert/PowerSymbolRapid.lean,103,zero_rpow,B,"· rw [← h, zero_rpow (by linarith), zero_mul]"
+lean/Breakdown/FracCert/ProfileMildForm.lean,316,zero_rpow,B,"· simp [hξ, Real.zero_rpow hα0]"
+lean/Breakdown/FracCert/QuadraticSquare.lean,69,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCert/SecondOrderComplete.lean,310,zero_rpow,B,simpa [Real.zero_rpow hr.ne'] using h0
+lean/Breakdown/FracCert/SixthGradientBound.lean,75,integral_undef,A,"· rw [integral_undef hfi, norm_zero, zero_pow (by omega)]"
+lean/Breakdown/FracCert/SixthGradientBound.lean,87,integral_undef,A,· exact integral_undef hi
+lean/Breakdown/FracCert/SmoothFirstGain.lean,243,zero_rpow,B,"integral_rpow (Or.inl h1), Real.zero_rpow (by linarith), sub_zero]"
+lean/Breakdown/FracCert/SmoothMomentStep.lean,29,zero_rpow,B,have h1 : (0 : ℝ) ^ (-β + 1) = 0 := Real.zero_rpow (by linarith)
+lean/Breakdown/FracCert/WeakFieldSmooth.lean,53,integral_undef,A,exact integral_undef (fun h => hi ((Real.fourierIntegral_convergent_iff' (-innerSL ℝ) w).1 h))
+lean/Breakdown/FracCert/WeakRegular.lean,314,zero_rpow,B,· subst h; rw [Real.zero_rpow (by linarith)]; simp
+lean/Breakdown/FracCert/WeakSimPair.lean,47,inv_eq_zero,B,"simp only [ne_eq, abs_eq_zero, inv_eq_zero, pow_eq_zero_iff, OfNat.ofNat_ne_zero,"
+lean/Breakdown/FreqTr/VelocityInvert.lean,59,inv_zero,A,"· simp only [norm_zero, mul_zero, inv_zero, zero_mul]"
+lean/Breakdown/FreqTr/VelocityInvert.lean,60,zero_rpow,B,rw [Real.zero_rpow (by norm_num)]
+lean/Breakdown/Held/TestSetZero.lean,128,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 h2 with h3 | h3
+lean/Breakdown/Spectral/Resolvent.lean,125,integral_undef,A,· rw [circleIntegral.integral_undef hf]
+lean/Breakdown/Torus/ApproxResidual.lean,298,zero_rpow,B,Real.zero_rpow (by norm_num)]
+lean/Breakdown/Torus/CompareSplit.lean,57,zero_rpow,B,"rw [e, Real.zero_rpow (by norm_num), sub_zero, div_eq_mul_inv,"
+lean/Breakdown/Torus/Glue.lean,106,zero_div,B,"rw [← start_succ, sub_self, zero_div, hlink n, extendPiece_right (by linarith) (u n),"
+lean/Breakdown/Torus/Glue.lean,192,zero_div,B,"rw [sub_self, zero_div, hts', ContinuousLinearMap.map_smul]"
+lean/Breakdown/Torus/GlueUnbounded.lean,26,zero_div,B,"rw [stepNumber_stepStart hT hl hl1 n, sub_self, zero_div]"
+lean/Breakdown/Torus/HeatComparisonAssembly.lean,100,tsum_eq_zero_of_not_summable,A,apply tsum_eq_zero_of_not_summable
+lean/Breakdown/Torus/OpBounds.lean,294,zero_rpow,B,"show (-(3 / 4 : ℝ) + 1) = 1 / 4 by norm_num, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Torus/SeqOps.lean,217,zero_rpow,B,"rw [e, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Torus/StatementsForce.lean,49,integral_undef,A,refine integral_undef fun h => hI ?_
+lean/Breakdown/Torus/TrigHs.lean,87,zero_div,B,"rw [h1, sub_self, zero_div]"
+lean/Breakdown/Torus/Unique.lean,23,zero_rpow,B,"rw [e, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Transfer/CompactSimple.lean,78,zero_rpow,B,rw [Real.zero_rpow (by norm_num)]
+lean/Breakdown/Transfer/Glue.lean,78,zero_div,B,"rw [hidx, sub_self, zero_div, hmatch n, ← ContinuousLinearMap.comp_apply,"
+lean/Breakdown/Transfer/VarConstIntegral.lean,162,zero_rpow,B,"rw [e, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Uniqueness/LocalBlowup.lean,154,zero_rpow,B,rw [Real.zero_rpow hκ.ne'] at this
+lean/Breakdown/Uniqueness/MildUnique.lean,24,zero_rpow,B,rw [Real.zero_rpow (by norm_num)]
+lean/Breakdown/Uniqueness/ProductBound.lean,188,zero_rpow,B,"rw [he, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Uniqueness/RegAprioriAuxIntegralIneq.lean,87,zero_rpow,B,rw [Real.zero_rpow (by norm_num)]
+lean/Breakdown/Uniqueness/RegLocalAuxLimit.lean,199,sqrt_eq_zero_of_nonpos,B,· rw [Real.sqrt_eq_zero_of_nonpos hB0.le] at hlim
+lean/Breakdown/Uniqueness/RegLocalAuxSymm.lean,170,integral_undef,A,"· rw [intervalIntegral.integral_undef hi, inner_zero_right]"
+lean/Breakdown/Uniqueness/RegPersistAuxGain.lean,43,zero_rpow,B,"rw [e, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Uniqueness/SelfStress.lean,103,integral_undef,A,"rw [integral_undef hFG, abs_zero]"
+lean/Breakdown/Weak/ContinuousVarConst.lean,31,zero_rpow,B,have h2 : (0 : ℝ) ^ (-(3 / 4 : ℝ)) = 0 := Real.zero_rpow (by norm_num)
+lean/Breakdown/Weak/ContinuousVarConst.lean,41,zero_rpow,B,"rw [e, Real.zero_rpow (by norm_num)]"
+lean/Breakdown/Weak/ContinuousVarConst.lean,195,zero_rpow,B,"simp only [Real.zero_rpow (by norm_num : (1 / 4 : ℝ) ≠ 0), mul_zero] at h"

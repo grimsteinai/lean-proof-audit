@@ -1,0 +1,783 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, Navier-Stokes (repository NavierStokesAndEuler, folder NavierStokes)
+version: commit f9e8bc5b; folder: the 609 files listed in openai-navier-stokes.txt; Lean files read: 609; lines read: 383,123; declarations found: 32,662 (with a name 32,618; examples and unnamed instances 44)
+seconds: reading the declarations 2; tying the names 36; walking 0
+main theorems: NavierStokes.Comparator.navier_stokes_breakdown_R3, NavierStokes.Comparator.navier_stokes_breakdown_periodic; found: 2 of 2
+ties between declarations: 255,467; of them sure and a step 187,478; sure and only offered 8,577; not sure 59,412
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 17,039; along sure names in any form 17,980; along every tie 22,679
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 154 (naming div_zero or inv_zero: 7; naming a rule of kind A: 10)
+  class 1: 16 lines (division 0; kind A 1). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 70 lines (division 7; kind A 7). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 33 lines (division 0; kind A 0). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 35 lines (division 0; kind A 2). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: fderiv_zero_of_not_differentiableAt (kind A). Links: 17.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.ActualCandidateAssembly.initialPotential_support
+        at NavierStokes/ActualCandidateAssembly.lean, line 1158:  (initialPotential_support B N0) (positivePotential_support B N0 hN) (directStages_support B N0 hN)
+   [7] NavierStokes.ActualCandidateAssembly.initialPotential_support
+        calls NavierStokes.InitialPhysicalData.potentialWaveData
+        at NavierStokes/ActualCandidateAssembly.lean, line 111:  (InitialPhysicalData.potentialWaveData B N0)
+   [8] NavierStokes.InitialPhysicalData.potentialWaveData
+        calls NavierStokes.InitialPhysicalData.potentialSource_bounds
+        at NavierStokes/InitialPhysicalData.lean, line 1287:  source_bounds := potentialSource_bounds B N0
+   [9] NavierStokes.InitialPhysicalData.potentialSource_bounds
+        calls NavierStokes.InitialPhysicalData.nativePotentialSource_bounds
+        at NavierStokes/InitialPhysicalData.lean, line 1025:  (b := outerRadius) innerRadius_pos (nativePotentialSource_bounds (B := B) (N0 := N0)))
+   [10] NavierStokes.InitialPhysicalData.nativePotentialSource_bounds
+        calls NavierStokes.InitialPhysicalData.nativePotentialSource_uniform
+        at NavierStokes/InitialPhysicalData.lean, line 421:  native_source_bounds nativePotentialSource_uniform
+   [11] NavierStokes.InitialPhysicalData.nativePotentialSource_uniform
+        calls NavierStokes.InitialPhysicalData.copyPotential_uniform
+        at NavierStokes/InitialPhysicalData.lean, line 351:  apply copyPotential_uniform.mono_weight (fun _ _ _ _ => Real.sqrt_nonneg _)
+   [12] NavierStokes.InitialPhysicalData.copyPotential_uniform
+        calls NavierStokes.InitialPhysicalData.potentialCoefficient_uniform
+        at NavierStokes/InitialPhysicalData.lean, line 205:  apply uniform_of_germ_or_zero (potentialCoefficient_uniform.reindex Prod.fst)
+   [13] NavierStokes.InitialPhysicalData.potentialCoefficient_uniform
+        calls NavierStokes.InitialPhysicalData.potentialCoefficient_local
+        at NavierStokes/InitialPhysicalData.lean, line 95:  potentialCoefficient_local.to_uniformLocalJets
+   [14] NavierStokes.InitialPhysicalData.potentialCoefficient_local
+        calls NavierStokes.ActualPrimaryBounds.actual_local_inputs
+        at NavierStokes/InitialPhysicalData.lean, line 63:  have hc := (actual_local_inputs (B := B) (N0 := N0)).normalCoefficient_class
+   [15] NavierStokes.ActualPrimaryBounds.actual_local_inputs
+        calls NavierStokes.ActualPrimaryBounds.slow_field_auxiliary
+        at NavierStokes/ActualPrimaryBounds.lean, line 1455:  exact Filter.Eventually.of_forall (slow_field_auxiliary B
+   [16] NavierStokes.ActualPrimaryBounds.slow_field_auxiliary
+        calls NavierStokes.CopyAngularInvariance.Invariant.directional_zero
+        at NavierStokes/ActualPrimaryBounds.lean, line 1423:  apply CopyAngularInvariance.Invariant.directional_zero
+   [17] NavierStokes.CopyAngularInvariance.Invariant.directional_zero
+        applies the rule (a rewrite list) at NavierStokes/CopyAngularInvariance.lean, line 84:  · rw [fderiv_zero_of_not_differentiableAt hd, _root_.zero_apply]
+
+RULE: zero_div (kind B). Links: 13.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.GermCandidateAssembly.exists_candidate_witness_of_finite_stages
+        at NavierStokes/ActualCandidateAssembly.lean, line 1155:  GermCandidateAssembly.exists_candidate_witness_of_finite_stages certificate modulation upper B
+   [7] NavierStokes.GermCandidateAssembly.exists_candidate_witness_of_finite_stages
+        calls NavierStokes.GermCandidateAssembly.origin_blowup
+        at NavierStokes/GermCandidateAssembly.lean, line 264:  have haxis := origin_blowup H v upper bandFloor hqbig initial stages D hInitialAxis hStagesAxis hat
+   [8] NavierStokes.GermCandidateAssembly.origin_blowup
+        calls NavierStokes.FinalSlowBase.axis_tendsto
+        at NavierStokes/GermCandidateAssembly.lean, line 157:  apply (FinalSlowBase.axis_tendsto H v upper bandFloor).congr'
+   [9] NavierStokes.FinalSlowBase.axis_tendsto
+        calls NavierStokes.BaseResidual.baseVelocity_axis_tendsto_atTop
+        at NavierStokes/FinalSlowBase.lean, line 374:  apply BaseResidual.baseVelocity_axis_tendsto_atTop (scales_strictMono H v upper B)
+   [10] NavierStokes.BaseResidual.baseVelocity_axis_tendsto_atTop
+        calls NavierStokes.BaseResidual.baseVelocity_norm_at_origin
+        at NavierStokes/BaseResidual.lean, line 114:  exact (baseVelocity_norm_at_origin ha hh hh1 hd C hz h0 ht).symm
+   [11] NavierStokes.BaseResidual.baseVelocity_norm_at_origin
+        calls NavierStokes.BaseResidual.baseVelocity_at_origin
+        at NavierStokes/BaseResidual.lean, line 97:  rw [baseVelocity_at_origin ha hh hh1 hd C hz ht, norm_smul]
+   [12] NavierStokes.BaseResidual.baseVelocity_at_origin
+        calls NavierStokes.BaseResidual.physicalChart_origin
+        at NavierStokes/BaseResidual.lean, line 80:  rw [physicalChart_origin hh hh1 ht,
+   [13] NavierStokes.BaseResidual.physicalChart_origin
+        applies the rule (a rewrite list) at NavierStokes/BaseResidual.lean, line 57:  rw [hq, he, zero_div]
+
+RULE: div_eq_zero_iff (kind B). Links: 19.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.certificate
+        at NavierStokes/ActualCandidateAssembly.lean, line 1155:  GermCandidateAssembly.exists_candidate_witness_of_finite_stages certificate modulation upper B
+   [7] NavierStokes.CorrectionInitialization.ActualPrimary.certificate
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.profile
+        at NavierStokes/CorrectionInitialization.lean, line 3890:  abbrev certificate := profile.certificate
+   [8] NavierStokes.CorrectionInitialization.ActualPrimary.profile
+        calls NavierStokes.FinalSlowBase.actualProfile
+        at NavierStokes/CorrectionInitialization.lean, line 3886:  abbrev profile := FinalSlowBase.actualProfile
+   [9] NavierStokes.FinalSlowBase.actualProfile
+        calls NavierStokes.FinalSlowBase.profileData_nonempty
+        at NavierStokes/FinalSlowBase.lean, line 634:  noncomputable def actualProfile : ProfileData := Classical.choice profileData_nonempty
+   [10] NavierStokes.FinalSlowBase.profileData_nonempty
+        calls NavierStokes.NominalConeAssembly.exists_nominal_cone
+        at NavierStokes/FinalSlowBase.lean, line 628:  obtain ⟨F, W, H⟩ := NominalConeAssembly.exists_nominal_cone
+   [11] NavierStokes.NominalConeAssembly.exists_nominal_cone
+        calls NavierStokes.PreparedOutgoing.exists_prepared
+        at NavierStokes/NominalConeAssembly.lean, line 1519:  obtain ⟨d⟩ := PreparedOutgoing.exists_prepared
+   [12] NavierStokes.PreparedOutgoing.exists_prepared
+        calls NavierStokes.OutgoingCone.exists_ordered_profile_cone
+        at NavierStokes/PreparedOutgoing.lean, line 38:  obtain ⟨M, hM, hcone⟩ := OutgoingCone.exists_ordered_profile_cone
+   [13] NavierStokes.OutgoingCone.exists_ordered_profile_cone
+        calls NavierStokes.OutgoingCone.exists_ordered_clean_cone
+        at NavierStokes/OutgoingCone.lean, line 512:  obtain ⟨M, hM, H⟩ := exists_ordered_clean_cone
+   [14] NavierStokes.OutgoingCone.exists_ordered_clean_cone
+        calls NavierStokes.OutgoingCone.clean_cone_of_components
+        at NavierStokes/OutgoingCone.lean, line 492:  apply clean_cone_of_components w hK hwait hsmall hscale hsource hh1 (by linarith [d.core.lam_pos]) hhT
+   [15] NavierStokes.OutgoingCone.clean_cone_of_components
+        calls NavierStokes.TailCone.corrected_tail_cone
+        at NavierStokes/OutgoingCone.lean, line 430:  have ht := TailCone.corrected_tail_cone w hK hwait hsmall hscale hsource hh1 hhT hreset hfinite hrelease
+   [16] NavierStokes.TailCone.corrected_tail_cone
+        calls NavierStokes.TailCone.corrected_amplitude_energy_zero_germ
+        at NavierStokes/TailCone.lean, line 1558:  have hz := corrected_amplitude_energy_zero_germ w hK hwait hsmall hscale eta heta2
+   [17] NavierStokes.TailCone.corrected_amplitude_energy_zero_germ
+        calls NavierStokes.TailCone.amplitude_energy_zero_germ
+        at NavierStokes/TailCone.lean, line 1520:  apply amplitude_energy_zero_germ w eta
+   [18] NavierStokes.TailCone.amplitude_energy_zero_germ
+        calls NavierStokes.CorrectedPulseAmplitude.amplitude_totalEnergy_zero
+        at NavierStokes/TailCone.lean, line 740:  exact CorrectedPulseAmplitude.amplitude_totalEnergy_zero d w.coefficients q hq.le
+   [19] NavierStokes.CorrectedPulseAmplitude.amplitude_totalEnergy_zero
+        applies the rule (a term) at NavierStokes/CorrectedPulseAmplitude.lean, line 131:  rcases div_eq_zero_iff.mp h with hmul | hz
+
+RULE: zero_rpow (kind B). Links: 27.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.Witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1178:  Witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.Witness
+        calls NavierStokes.ActualCandidateConstruction.qbig
+        at NavierStokes/ActualCandidateAssembly.lean, line 1123:  MixedCandidateWitness.SelectedSchedule h (ActualCandidateConstruction.qbig B N0)
+   [7] NavierStokes.ActualCandidateConstruction.qbig
+        calls NavierStokes.ActualCandidateConstruction.firstBand
+        at NavierStokes/ActualCandidateConstruction.lean, line 155:  noncomputable def qbig (B N0 : ℕ) : ℝ := ChartScales.Q (firstBand B N0)
+   [8] NavierStokes.ActualCandidateConstruction.firstBand
+        calls NavierStokes.ActualCycleParameters.bandFloor
+        at NavierStokes/ActualCandidateConstruction.lean, line 142:  noncomputable def firstBand (B N0 : ℕ) : ℕ := max 4 (ActualCycleParameters.bandFloor B N0)
+   [9] NavierStokes.ActualCycleParameters.bandFloor
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.choice
+        at NavierStokes/ActualCycleParameters.lean, line 236:  noncomputable def bandFloor (B N0 : ℕ) : ℕ := (ActualPrimary.choice B N0).prepared.N
+   [10] NavierStokes.CorrectionInitialization.ActualPrimary.choice
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.choice_nonempty
+        at NavierStokes/CorrectionInitialization.lean, line 3929:  noncomputable def choice (B N0 : ℕ) : Choice B N0 := Classical.choice (choice_nonempty B N0)
+   [11] NavierStokes.CorrectionInitialization.ActualPrimary.choice_nonempty
+        calls NavierStokes.PrimaryTargetBounds.exists_constructed_bounds
+        at NavierStokes/CorrectionInitialization.lean, line 3924:  obtain ⟨a, dg, eb, il, hdg, heb, hil, hb⟩ := PrimaryTargetBounds.exists_constructed_bounds
+   [12] NavierStokes.PrimaryTargetBounds.exists_constructed_bounds
+        calls NavierStokes.PrimaryTargetBounds.exists_restricted_actual_bounds
+        at NavierStokes/PrimaryTargetBounds.lean, line 1028:  exists_restricted_actual_bounds H v a hcone vr vt hdet hr0
+   [13] NavierStokes.PrimaryTargetBounds.exists_restricted_actual_bounds
+        calls NavierStokes.PrimaryTargetBounds.exists_actual_bounds
+        at NavierStokes/PrimaryTargetBounds.lean, line 1006:  obtain ⟨N, hN, dg, eb, il, hdg, heb, hil, hb⟩ := exists_actual_bounds H v a hcone vr vt hdet hr0
+   [14] NavierStokes.PrimaryTargetBounds.exists_actual_bounds
+        calls NavierStokes.PrimaryTargetBounds.actualTarget_eq_direction_all
+        at NavierStokes/PrimaryTargetBounds.lean, line 977:  rw [actualTarget_eq_direction_all H v a hp]
+   [15] NavierStokes.PrimaryTargetBounds.actualTarget_eq_direction_all
+        calls NavierStokes.PrimaryTargetBounds.stress_zero_of_not_active
+        at NavierStokes/PrimaryTargetBounds.lean, line 899:  have hz := stress_zero_of_not_active v hX (abs_le.mp heta) hx
+   [16] NavierStokes.PrimaryTargetBounds.stress_zero_of_not_active
+        calls NavierStokes.LeadingStressWeights.stress_zero_after
+        at NavierStokes/PrimaryTargetBounds.lean, line 882:  · exact LeadingStressWeights.stress_zero_after v
+   [17] NavierStokes.LeadingStressWeights.stress_zero_after
+        calls NavierStokes.LeadingStressWeights.modulated_terminal_stress
+        at NavierStokes/LeadingStressWeights.lean, line 437:  have he := modulated_terminal_stress v hx hη
+   [18] NavierStokes.LeadingStressWeights.modulated_terminal_stress
+        calls NavierStokes.LeadingStressWeights.nominal_terminal_stress
+        at NavierStokes/LeadingStressWeights.lean, line 425:  (nominal_terminal_stress W hy hη)
+   [19] NavierStokes.LeadingStressWeights.nominal_terminal_stress
+        calls NavierStokes.TerminalHistoryBridge.forward_stresses_eq_profile
+        at NavierStokes/LeadingStressWeights.lean, line 370:  have ht := TerminalHistoryBridge.forward_stresses_eq_profile F W.outgoing_specification
+   [20] NavierStokes.TerminalHistoryBridge.forward_stresses_eq_profile
+        calls NavierStokes.TerminalHistoryBridge.forward_stresses_eq_profile_interior
+        at NavierStokes/TerminalHistoryBridge.lean, line 1426:  exact (forward_stresses_eq_profile_interior F hF w hp.1 hp.2).1
+   [21] NavierStokes.TerminalHistoryBridge.forward_stresses_eq_profile_interior
+        calls NavierStokes.TerminalHistoryBridge.physical_forwardTheta_eq_terminal
+        at NavierStokes/TerminalHistoryBridge.lean, line 1322:  have ht := physical_forwardTheta_eq_terminal F w he2 hr hfull
+   [22] NavierStokes.TerminalHistoryBridge.physical_forwardTheta_eq_terminal
+        calls NavierStokes.TerminalHistoryBridge.physicalThetaWeight_eq_tail
+        at NavierStokes/TerminalHistoryBridge.lean, line 1232:  have he := physicalThetaWeight_eq_tail F w ht hr hfull
+   [23] NavierStokes.TerminalHistoryBridge.physicalThetaWeight_eq_tail
+        calls NavierStokes.TerminalHistoryBridge.physicalThetaWeight_tendsto_zero
+        at NavierStokes/TerminalHistoryBridge.lean, line 1190:  have hh := integral_Ioi_of_hasDerivAt_of_tendsto' hd hi.neg (physicalThetaWeight_tendsto_zero F w ht)
+   [24] NavierStokes.TerminalHistoryBridge.physicalThetaWeight_tendsto_zero
+        calls NavierStokes.TerminalHistoryBridge.thetaWeight_tendsto_zero
+        at NavierStokes/TerminalHistoryBridge.lean, line 1131:  have h := ((thetaWeight_tendsto_zero F w heta).comp (radiusClock_tendsto hq w.radius_pos)).const_mul
+   [25] NavierStokes.TerminalHistoryBridge.thetaWeight_tendsto_zero
+        calls NavierStokes.TerminalHistoryBridge.thetaWeight_eq_moments
+        at NavierStokes/TerminalHistoryBridge.lean, line 981:  exact Eventually.of_forall fun y => (thetaWeight_eq_moments F w hη y).symm
+   [26] NavierStokes.TerminalHistoryBridge.thetaWeight_eq_moments
+        calls NavierStokes.TerminalHistoryBridge.powerHistory_identity
+        at NavierStokes/TerminalHistoryBridge.lean, line 938:  have hpower := powerHistory_identity F w.radius_pos (mul_pos w.radius_pos (Real.exp_pos y))
+   [27] NavierStokes.TerminalHistoryBridge.powerHistory_identity
+        applies the rule (a rewrite list) at NavierStokes/TerminalHistoryBridge.lean, line 841:  Real.zero_rpow (by linarith [F.data.h_lt_half] : -F.data.h+1 ≠ 0),sub_zero,
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 6 (division 6).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero at NavierStokes/ActualInitialCoherence.lean, line 127. Links above it: 12.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.ActualCandidateAssembly.positivePressure_support
+        at NavierStokes/ActualCandidateAssembly.lean, line 1159:  (initialPressure_support B N0) (positivePressure_support B N0 hN)
+   [7] NavierStokes.ActualCandidateAssembly.positivePressure_support
+        calls NavierStokes.ActualCandidateConstruction.pressureMeanStages_shrinkingSupport
+        at NavierStokes/ActualCandidateAssembly.lean, line 671:  (ActualCandidateConstruction.pressureMeanStages_shrinkingSupport (meanCycleInput B N0 hN) (j + 1))
+   [8] NavierStokes.ActualCandidateConstruction.pressureMeanStages_shrinkingSupport
+        calls NavierStokes.ActualMeanPhysicalData.initialCycleData
+        at NavierStokes/ActualCandidateConstruction.lean, line 930:  ((ActualMeanPhysicalData.initialCycleData H).pressureIncrementFamily j)
+   [9] NavierStokes.ActualMeanPhysicalData.initialCycleData
+        calls NavierStokes.ActualMeanPhysicalData.initial_context_overlap
+        at NavierStokes/ActualMeanPhysicalData.lean, line 808:  context := initial_context_overlap B N
+   [10] NavierStokes.ActualMeanPhysicalData.initial_context_overlap
+        calls NavierStokes.ActualInitialCoherence.context_band
+        at NavierStokes/ActualMeanPhysicalData.lean, line 416:  exact ActualInitialCoherence.context_band B
+   [11] NavierStokes.ActualInitialCoherence.context_band
+        calls NavierStokes.ActualInitialCoherence.context_angular_band
+        at NavierStokes/ActualInitialCoherence.lean, line 257:  fun x hx => context_angular_band B n m k (htime _ hx),
+   [12] NavierStokes.ActualInitialCoherence.context_angular_band
+        offers the rule (the list of a tactic that may leave it unused) at NavierStokes/ActualInitialCoherence.lean, line 127:  · simp only [GaugeStateCoherence.bandChartEquiv_apply, hR, mul_zero, zero_mul, BaseContextAssembly.slowCoordinates_apply, div_zero]
+
+RULE LINE: inv_zero at NavierStokes/TorusInverse.lean, line 264. Links above it: 17.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.ActualCandidateAssembly.initialPotential_support
+        at NavierStokes/ActualCandidateAssembly.lean, line 1158:  (initialPotential_support B N0) (positivePotential_support B N0 hN) (directStages_support B N0 hN)
+   [7] NavierStokes.ActualCandidateAssembly.initialPotential_support
+        calls NavierStokes.ActualMeanStageData.initial_shrinkingSupport
+        at NavierStokes/ActualCandidateAssembly.lean, line 114:  have hm := (ActualMeanStageData.initial_shrinkingSupport B N0
+   [8] NavierStokes.ActualMeanStageData.initial_shrinkingSupport
+        calls NavierStokes.ActualMeanPhysicalData.initialTemporal_moving
+        at NavierStokes/ActualMeanStageData.lean, line 364:  actualAngularSupport_shrinkingSupport (initialTemporalFamily B N0 N) (initialTemporal_moving B N0) qbig hq,
+   [9] NavierStokes.ActualMeanPhysicalData.initialTemporal_moving
+        calls NavierStokes.ActualMeanPhysicalData.temporalPotential_moving
+        at NavierStokes/ActualMeanPhysicalData.lean, line 481:  temporalPotential_moving standardRegion commonGauge (commonContext B) (ActualInitialCoherence.primary B N0)
+   [10] NavierStokes.ActualMeanPhysicalData.temporalPotential_moving
+        calls NavierStokes.MeanStageRegularity.MovingField.temporalAtIndex
+        at NavierStokes/ActualMeanPhysicalData.lean, line 338:  have Hz := MeanStageRegularity.MovingField.temporalAtIndex
+   [11] NavierStokes.MeanStageRegularity.MovingField.temporalAtIndex
+        calls NavierStokes.VariableGaugeMean.temporalAtIndex_contDiffOn
+        at NavierStokes/MeanStageRegularity.lean, line 32:  ⟨fun n => VariableGaugeMean.temporalAtIndex_contDiffOn h n (index n) U.isOpen
+   [12] NavierStokes.VariableGaugeMean.temporalAtIndex_contDiffOn
+        calls NavierStokes.MeanChartCompatibility.temporalAtIndex_smooth
+        at NavierStokes/VariableGaugeMean.lean, line 2555:  (fun _ hf hp => MeanChartCompatibility.temporalAtIndex_smooth h n i hf hp) hU hf hp
+   [13] NavierStokes.MeanChartCompatibility.temporalAtIndex_smooth
+        calls NavierStokes.TemporalMeanUpdate.temporalInverse_smooth
+        at NavierStokes/MeanChartCompatibility.lean, line 648:  contDiff_const.mul (TemporalMeanUpdate.temporalInverse_smooth
+   [14] NavierStokes.TemporalMeanUpdate.temporalInverse_smooth
+        calls NavierStokes.SmoothFamilyTorusInverse.inverse_smooth
+        at NavierStokes/TemporalMeanUpdate.lean, line 473:  (Complex.reCLM.contDiff.comp (SmoothFamilyTorusInverse.inverse_smooth .temporal
+   [15] NavierStokes.SmoothFamilyTorusInverse.inverse_smooth
+        calls NavierStokes.ParametricTorusInverse.inverseMultiplier_growth
+        at NavierStokes/SmoothFamilyTorusInverse.lean, line 574:  applyMultiplier_smooth (ParametricTorusInverse.inverseMultiplier_growth d) hf hp
+   [16] NavierStokes.ParametricTorusInverse.inverseMultiplier_growth
+        calls NavierStokes.TorusInverse.norm_multiplier_le
+        at NavierStokes/ParametricTorusInverse.lean, line 278:  ⟨1, 6 * ‖omega⁻¹‖, by positivity, fun k => by simpa using norm_multiplier_le d k⟩
+   [17] NavierStokes.TorusInverse.norm_multiplier_le
+        offers the rule (the list of a tactic that may leave it unused) at NavierStokes/TorusInverse.lean, line 264:  simp only [multiplier, symbol_zero, Complex.ofReal_zero, mul_zero, inv_zero, norm_zero]
+
+RULE LINE: div_zero at NavierStokes/LeadingStress.lean, line 58. Links above it: 20.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.Witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1178:  Witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.Witness
+        calls NavierStokes.ActualCandidateConstruction.qbig
+        at NavierStokes/ActualCandidateAssembly.lean, line 1123:  MixedCandidateWitness.SelectedSchedule h (ActualCandidateConstruction.qbig B N0)
+   [7] NavierStokes.ActualCandidateConstruction.qbig
+        calls NavierStokes.ActualCandidateConstruction.firstBand
+        at NavierStokes/ActualCandidateConstruction.lean, line 155:  noncomputable def qbig (B N0 : ℕ) : ℝ := ChartScales.Q (firstBand B N0)
+   [8] NavierStokes.ActualCandidateConstruction.firstBand
+        calls NavierStokes.ActualCycleParameters.bandFloor
+        at NavierStokes/ActualCandidateConstruction.lean, line 142:  noncomputable def firstBand (B N0 : ℕ) : ℕ := max 4 (ActualCycleParameters.bandFloor B N0)
+   [9] NavierStokes.ActualCycleParameters.bandFloor
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.choice
+        at NavierStokes/ActualCycleParameters.lean, line 236:  noncomputable def bandFloor (B N0 : ℕ) : ℕ := (ActualPrimary.choice B N0).prepared.N
+   [10] NavierStokes.CorrectionInitialization.ActualPrimary.choice
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.choice_nonempty
+        at NavierStokes/CorrectionInitialization.lean, line 3929:  noncomputable def choice (B N0 : ℕ) : Choice B N0 := Classical.choice (choice_nonempty B N0)
+   [11] NavierStokes.CorrectionInitialization.ActualPrimary.choice_nonempty
+        calls NavierStokes.PrimaryTargetBounds.exists_constructed_bounds
+        at NavierStokes/CorrectionInitialization.lean, line 3924:  obtain ⟨a, dg, eb, il, hdg, heb, hil, hb⟩ := PrimaryTargetBounds.exists_constructed_bounds
+   [12] NavierStokes.PrimaryTargetBounds.exists_constructed_bounds
+        calls NavierStokes.PrimaryGeometryAssembly.prepared
+        at NavierStokes/PrimaryTargetBounds.lean, line 1026:  let a := prepared H v hcone upper B r0 hbox N0
+   [13] NavierStokes.PrimaryGeometryAssembly.prepared
+        calls NavierStokes.PrimaryGeometryAssembly.exists_prepared
+        at NavierStokes/PrimaryGeometryAssembly.lean, line 463:  Classical.choice (exists_prepared H v hcone upper B r0 hbox N0)
+   [14] NavierStokes.PrimaryGeometryAssembly.exists_prepared
+        calls NavierStokes.AlignedProfileSpectralCone.modulated_representative_bounds
+        at NavierStokes/PrimaryGeometryAssembly.lean, line 396:  AlignedProfileSpectralCone.modulated_representative_bounds v H hcone
+   [15] NavierStokes.AlignedProfileSpectralCone.modulated_representative_bounds
+        calls NavierStokes.AlignedProfileSpectralCone.exists_reference_direction
+        at NavierStokes/AlignedProfileSpectralCone.lean, line 743:  obtain ⟨T, hT, hspec⟩ := exists_reference_direction v hcone
+   [16] NavierStokes.AlignedProfileSpectralCone.exists_reference_direction
+        calls NavierStokes.AlignedProfileSpectralCone.exists_closed_direction
+        at NavierStokes/AlignedProfileSpectralCone.lean, line 689:  obtain ⟨D, hDc, hDn, hDi, hDs⟩ := exists_closed_direction v hcone
+   [17] NavierStokes.AlignedProfileSpectralCone.exists_closed_direction
+        calls NavierStokes.ProfileSpectralCone.profile_spectral_cones
+        at NavierStokes/AlignedProfileSpectralCone.lean, line 511:  have ht := (profile_spectral_cones v.profiles F.data.h hdom hx hf homega
+   [18] NavierStokes.ProfileSpectralCone.profile_spectral_cones
+        calls NavierStokes.ProfileSpectralCone.stressVector_eq_stocks
+        at NavierStokes/ProfileSpectralCone.lean, line 237:  rw [stressVector_eq_stocks P h hp hX hf.ne']
+   [19] NavierStokes.ProfileSpectralCone.stressVector_eq_stocks
+        calls NavierStokes.LeadingStress.axial_eq_lag_plus_slope
+        at NavierStokes/ProfileSpectralCone.lean, line 217:  rw [LeadingStress.axial_eq_lag_plus_slope P h hX hf, hs.2]
+   [20] NavierStokes.LeadingStress.axial_eq_lag_plus_slope
+        offers the rule (the list of a tactic that may leave it unused) at NavierStokes/LeadingStress.lean, line 58:  · simp only [hL, mul_zero, zero_mul, div_zero, add_zero, zero_add]
+
+RULE LINE: div_zero at NavierStokes/PhysicalSignedWave.lean, line 60. Links above it: 20.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.ActualCandidateAssembly.directData
+        at NavierStokes/ActualCandidateAssembly.lean, line 1157:  (directData B N0 hN) (initialPressure B N0) (positivePressure B N0 hN) (estimates B N0 hN)
+   [7] NavierStokes.ActualCandidateAssembly.directData
+        calls NavierStokes.ActualCandidateAssembly.meanCycleInput
+        at NavierStokes/ActualCandidateAssembly.lean, line 529:  ActualCandidateConstruction.directData (meanCycleInput B N0 hN)
+   [8] NavierStokes.ActualCandidateAssembly.meanCycleInput
+        calls NavierStokes.ActualCyclePreservation.state_wave_transport
+        at NavierStokes/ActualCandidateAssembly.lean, line 490:  (ActualCyclePreservation.state_wave_transport B N0 hN)
+   [9] NavierStokes.ActualCyclePreservation.state_wave_transport
+        calls NavierStokes.ActualCyclePreservation.wave_transport_of_particular
+        at NavierStokes/ActualCyclePreservation.lean, line 911:  wave_transport_of_particular (state_runInvariant B N0 hN j) hN
+   [10] NavierStokes.ActualCyclePreservation.wave_transport_of_particular
+        calls NavierStokes.ActualCycleCoherence.waves
+        at NavierStokes/ActualCyclePreservation.lean, line 796:  ActualCycleCoherence.waves R.analytic (waveData_of_particular R.analytic hN hσ P)
+   [11] NavierStokes.ActualCycleCoherence.waves
+        calls NavierStokes.ActualCycleCoherence.signed_cycle_wave_on
+        at NavierStokes/ActualCycleCoherence.lean, line 710:  (fun l => signed_cycle_wave_on H W l n m k hi (HU n m k hi))⟩
+   [12] NavierStokes.ActualCycleCoherence.signed_cycle_wave_on
+        calls NavierStokes.ActualCycleCoherence.signed_wave_on
+        at NavierStokes/ActualCycleCoherence.lean, line 514:  signed_wave_on l _ (afterParticular_primitive H W) (afterParticular_pressure (x := x)) n m k hi HS
+   [13] NavierStokes.ActualCycleCoherence.signed_wave_on
+        calls NavierStokes.ActualSignedCoherence.exactBlock_pressure_transport
+        at NavierStokes/ActualCycleCoherence.lean, line 250:  ActualSignedCoherence.exactBlock_pressure_transport l u H hfixed n m k hi HS,
+   [14] NavierStokes.ActualSignedCoherence.exactBlock_pressure_transport
+        calls NavierStokes.ActualSignedCoherence.common_pressure_of_request
+        at NavierStokes/ActualSignedCoherence.lean, line 577:  common_pressure_of_request l u n m k hi (x,0) (fullRequest_transport u H hfixed n m k hi HS (x,0) hx)
+   [15] NavierStokes.ActualSignedCoherence.common_pressure_of_request
+        calls NavierStokes.ActualSignedCoherence.raw_pressure_of_request
+        at NavierStokes/ActualSignedCoherence.lean, line 465:  rw [cutoff_transport l n m k hi, raw_pressure_of_request l u n m k hi copy x hR]
+   [16] NavierStokes.ActualSignedCoherence.raw_pressure_of_request
+        calls NavierStokes.ActualSignedCoherence.signedVector_of_request
+        at NavierStokes/ActualSignedCoherence.lean, line 401:  signedVector_of_request l u n m k hi copy x hR
+   [17] NavierStokes.ActualSignedCoherence.signedVector_of_request
+        calls NavierStokes.PhysicalSignedWave.signedVector_transport
+        at NavierStokes/ActualSignedCoherence.lean, line 342:  apply PhysicalSignedWave.signedVector_transport fullStrip fullStrip
+   [18] NavierStokes.PhysicalSignedWave.signedVector_transport
+        calls NavierStokes.PhysicalSignedWave.signed_scalar_scale
+        at NavierStokes/PhysicalSignedWave.lean, line 421:  rw [signed_scalar_scale (Hr nr xr) (Tr nr xr) (Rr nr xr) (maskr nr xr)
+   [19] NavierStokes.PhysicalSignedWave.signed_scalar_scale
+        calls NavierStokes.PhysicalSignedWave.increment_square_scale
+        at NavierStokes/PhysicalSignedWave.lean, line 110:  rw [increment_square_scale H T R (coefficientScale_pos he hr hv)]
+   [20] NavierStokes.PhysicalSignedWave.increment_square_scale
+        offers the rule (the list of a tactic that may leave it unused) at NavierStokes/PhysicalSignedWave.lean, line 60:  · simp only [hb, mul_zero, div_zero]
+
+RULE LINE: div_zero at NavierStokes/ShapeTransition.lean, line 830. Links above it: 21.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.certificate
+        at NavierStokes/ActualCandidateAssembly.lean, line 1155:  GermCandidateAssembly.exists_candidate_witness_of_finite_stages certificate modulation upper B
+   [7] NavierStokes.CorrectionInitialization.ActualPrimary.certificate
+        calls NavierStokes.CorrectionInitialization.ActualPrimary.profile
+        at NavierStokes/CorrectionInitialization.lean, line 3890:  abbrev certificate := profile.certificate
+   [8] NavierStokes.CorrectionInitialization.ActualPrimary.profile
+        calls NavierStokes.FinalSlowBase.actualProfile
+        at NavierStokes/CorrectionInitialization.lean, line 3886:  abbrev profile := FinalSlowBase.actualProfile
+   [9] NavierStokes.FinalSlowBase.actualProfile
+        calls NavierStokes.FinalSlowBase.profileData_nonempty
+        at NavierStokes/FinalSlowBase.lean, line 634:  noncomputable def actualProfile : ProfileData := Classical.choice profileData_nonempty
+   [10] NavierStokes.FinalSlowBase.profileData_nonempty
+        calls NavierStokes.NominalConeAssembly.exists_nominal_cone
+        at NavierStokes/FinalSlowBase.lean, line 628:  obtain ⟨F, W, H⟩ := NominalConeAssembly.exists_nominal_cone
+   [11] NavierStokes.NominalConeAssembly.exists_nominal_cone
+        calls NavierStokes.NominalConeAssembly.exists_certificate
+        at NavierStokes/NominalConeAssembly.lean, line 1520:  obtain ⟨W, hW⟩ := exists_certificate d
+   [12] NavierStokes.NominalConeAssembly.exists_certificate
+        calls NavierStokes.NominalConeAssembly.assembly_exists
+        at NavierStokes/NominalConeAssembly.lean, line 1514:  obtain ⟨A⟩ := assembly_exists d
+   [13] NavierStokes.NominalConeAssembly.assembly_exists
+        calls NavierStokes.MatchingConeBounds.preparedWitness_exists
+        at NavierStokes/NominalConeAssembly.lean, line 1488:  obtain ⟨M⟩ := MatchingConeBounds.preparedWitness_exists d.profile d.amplitude_lower d.height_upper
+   [14] NavierStokes.MatchingConeBounds.preparedWitness_exists
+        calls NavierStokes.MatchingConeBounds.exists_ordered_prepared_continuation
+        at NavierStokes/MatchingConeBounds.lean, line 981:  exists_ordered_prepared_continuation F N hN hdelta radiusFloor
+   [15] NavierStokes.MatchingConeBounds.exists_ordered_prepared_continuation
+        calls NavierStokes.MatchingDebtBounds.exists_ordered_matching_continuation
+        at NavierStokes/MatchingConeBounds.lean, line 892:  MatchingDebtBounds.exists_ordered_matching_continuation F N hrho hradius
+   [16] NavierStokes.MatchingDebtBounds.exists_ordered_matching_continuation
+        calls NavierStokes.MatchingDebtBounds.exists_ordered_matching_threshold
+        at NavierStokes/MatchingDebtBounds.lean, line 773:  obtain ⟨eps, heps, heps1, hthreshold⟩ := exists_ordered_matching_threshold F N hrho
+   [17] NavierStokes.MatchingDebtBounds.exists_ordered_matching_threshold
+        calls NavierStokes.MatchingDebtBounds.prefixBudget_tendsto
+        at NavierStokes/MatchingDebtBounds.lean, line 699:  (prefixBudget_tendsto q B K BJ T).eventually
+   [18] NavierStokes.MatchingDebtBounds.prefixBudget_tendsto
+        calls NavierStokes.MatchingDebtBounds.vanishingSum_tendsto
+        at NavierStokes/MatchingDebtBounds.lean, line 475:  vanishingSum_tendsto _ _ _ _ _ _ _ F.data.core.P_pos.ne'
+   [19] NavierStokes.MatchingDebtBounds.vanishingSum_tendsto
+        calls NavierStokes.ShapeTransition.vanishingDebtBound_tendsto
+        at NavierStokes/MatchingDebtBounds.lean, line 405:  (ShapeTransition.vanishingDebtBound_tendsto n B K L BG KA T hP).abs)
+   [20] NavierStokes.ShapeTransition.vanishingDebtBound_tendsto
+        calls NavierStokes.ShapeTransition.prefix_bound_tendsto
+        at NavierStokes/ShapeTransition.lean, line 1338:  have hp := prefix_bound_tendsto n B K L T P
+   [21] NavierStokes.ShapeTransition.prefix_bound_tendsto
+        offers the rule (the list of a tactic that may leave it unused) at NavierStokes/ShapeTransition.lean, line 830:  · simp only [separation, hP, mul_zero, zero_pow (by decide : 10 ≠ 0), div_zero]
+
+RULE LINE: inv_zero at NavierStokes/SmoothFamilyTorusInverse.lean, line 601. Links above it: 23.
+   [0] NavierStokes.Comparator.navier_stokes_breakdown_R3
+        calls NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        at NavierStokes/ComparatorSolution.lean, line 20:  exact ComparatorBridge.navier_stokes_breakdown_R3 nu hnu
+   [1] NavierStokes.ComparatorBridge.navier_stokes_breakdown_R3
+        calls NavierStokesR3.theorem_1_1
+        at NavierStokes/ComparatorR3Theorem.lean, line 43:  obtain ⟨u, p, f, K, h, hglobal⟩ := NavierStokesR3.theorem_1_1 ν hν
+   [2] NavierStokesR3.theorem_1_1
+        calls NavierStokesR3.theorem_1_1_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 48:  obtain ⟨u, p, f, K, hc, hg, _⟩ := theorem_1_1_with_initial_rest ν hν
+   [3] NavierStokesR3.theorem_1_1_with_initial_rest
+        calls NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        at NavierStokes/R3/Theorem.lean, line 32:  obtain ⟨u, p, f, K, hc, hzero⟩ := ActualCandidate.selected_candidate_one_with_initial_rest
+   [4] NavierStokesR3.ActualCandidate.selected_candidate_one_with_initial_rest
+        calls NavierStokes.ActualCandidateAssembly.selected_witness
+        at NavierStokes/R3/ActualCandidate.lean, line 149:  ActualCandidateAssembly.selected_witness
+   [5] NavierStokes.ActualCandidateAssembly.selected_witness
+        calls NavierStokes.ActualCandidateAssembly.witness
+        at NavierStokes/ActualCandidateAssembly.lean, line 1180:  witness ActualCandidateConstruction.selectedBudget ActualCandidateConstruction.selectedThreshold
+   [6] NavierStokes.ActualCandidateAssembly.witness
+        calls NavierStokes.ActualCandidateAssembly.estimates
+        at NavierStokes/ActualCandidateAssembly.lean, line 1157:  (directData B N0 hN) (initialPressure B N0) (positivePressure B N0 hN) (estimates B N0 hN)
+   [7] NavierStokes.ActualCandidateAssembly.estimates
+        calls NavierStokes.ActualCyclePreservation.state_coherent
+        at NavierStokes/ActualCandidateAssembly.lean, line 1096:  (ActualCyclePreservation.state_coherent B N0 hN) le_rfl
+   [8] NavierStokes.ActualCyclePreservation.state_coherent
+        calls NavierStokes.ActualCyclePreservation.state_runInvariant
+        at NavierStokes/ActualCyclePreservation.lean, line 843:  (state_runInvariant B N0 hN j).coherent
+   [9] NavierStokes.ActualCyclePreservation.state_runInvariant
+        calls NavierStokes.ActualCyclePreservation.next_runInvariant
+        at NavierStokes/ActualCyclePreservation.lean, line 833:  exact next_runInvariant ih hN (ActualIterationLedger.sigma_admissible j)
+   [10] NavierStokes.ActualCyclePreservation.next_runInvariant
+        calls NavierStokes.ActualCyclePreservation.next_runInvariant_of_particular
+        at NavierStokes/ActualCyclePreservation.lean, line 822:  next_runInvariant_of_particular R hN hσ (particularData R hN hσ)
+   [11] NavierStokes.ActualCyclePreservation.next_runInvariant_of_particular
+        calls NavierStokes.ActualCyclePreservation.stepResult_of_particular
+        at NavierStokes/ActualCyclePreservation.lean, line 805:  analytic := (stepResult_of_particular R.analytic hN hσ R.coherent.labels P).invariant
+   [12] NavierStokes.ActualCyclePreservation.stepResult_of_particular
+        calls NavierStokes.CorrectionAnalyticStep.step
+        at NavierStokes/ActualCyclePreservation.lean, line 752:  CorrectionAnalyticStep.step _ _ _ _ _ _ _ _ _ _ _ _
+   [13] NavierStokes.CorrectionAnalyticStep.step
+        calls NavierStokes.ActualCycleExcluded.nextAxisymmetricAlias_all_powers
+        at NavierStokes/CorrectionAnalyticStep.lean, line 616:  have hAxis := ActualCycleExcluded.nextAxisymmetricAlias_all_powers D.aliasData p v c u
+   [14] NavierStokes.ActualCycleExcluded.nextAxisymmetricAlias_all_powers
+        calls NavierStokes.GaugeExcludedBounds.temporalAliasState_mean_bounds
+        at NavierStokes/ActualCycleExcluded.lean, line 207:  (GaugeExcludedBounds.temporalAliasState_mean_bounds d.region d.inner_pos d.inner_lt_outer
+   [15] NavierStokes.GaugeExcludedBounds.temporalAliasState_mean_bounds
+        calls NavierStokes.GaugeAliasDecay.temporalAliasState_axial_mem
+        at NavierStokes/GaugeExcludedBounds.lean, line 227:  have hs := GaugeAliasDecay.temporalAliasState_axial_mem U ha hab hcL hcR hh hM index D
+   [16] NavierStokes.GaugeAliasDecay.temporalAliasState_axial_mem
+        calls NavierStokes.GaugeAliasDecay.temporalAxialDifference_mem
+        at NavierStokes/GaugeAliasDecay.lean, line 713:  have hdiff := temporalAxialDifference_mem U ha hab hcL hcR hh hM index D hgapLower L hL hS
+   [17] NavierStokes.GaugeAliasDecay.temporalAxialDifference_mem
+        calls NavierStokes.GaugeAliasDecay.temporalSource_zero_mass
+        at NavierStokes/GaugeAliasDecay.lean, line 679:  (fun n s hs => temporalSource_zero_mass U h index hf hp n hs) hsrc β
+   [18] NavierStokes.GaugeAliasDecay.temporalSource_zero_mass
+        calls NavierStokes.GaugeAliasDecay.temporalAtIndex_zeroMean_on
+        at NavierStokes/GaugeAliasDecay.lean, line 638:  temporalAtIndex_zeroMean_on U h n (index n) (hf n) (hp n) R hs, mul_zero]
+   [19] NavierStokes.GaugeAliasDecay.temporalAtIndex_zeroMean_on
+        calls NavierStokes.PhysicalMeanDomain.desiredIncrement_zeroMean_on
+        at NavierStokes/GaugeAliasDecay.lean, line 617:  PhysicalMeanDomain.desiredIncrement_zeroMean_on h n U.isOpen hf hp (R, s) hs, mul_zero]
+   [20] NavierStokes.PhysicalMeanDomain.desiredIncrement_zeroMean_on
+        calls NavierStokes.TemporalMeanUpdate.desiredIncrement_zeroMean
+        at NavierStokes/PhysicalMeanDomain.lean, line 1664:  exact TemporalMeanUpdate.desiredIncrement_zeroMean h n hcf (localize_periodic hcs hper) p
+   [21] NavierStokes.TemporalMeanUpdate.desiredIncrement_zeroMean
+        calls NavierStokes.TemporalMeanUpdate.temporalInverse_zeroMean
+        at NavierStokes/TemporalMeanUpdate.lean, line 580:  rw [temporalInverse_zeroMean (centered_smooth hf) (centered_periodic hp), mul_zero]
+   [22] NavierStokes.TemporalMeanUpdate.temporalInverse_zeroMean
+        calls NavierStokes.SmoothFamilyTorusInverse.inverse_zeroMean
+        at NavierStokes/TemporalMeanUpdate.lean, line 482:  have hm := SmoothFamilyTorusInverse.inverse_zeroMean .temporal
+   [23] NavierStokes.SmoothFamilyTorusInverse.inverse_zeroMean
+        offers the rule (the list of a tactic that may leave it unused) at NavierStokes/SmoothFamilyTorusInverse.lean, line 601:  simp only [multiplier, symbol_zero, Complex.ofReal_zero, mul_zero, inv_zero, zero_mul]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | term      | zero_div | NavierStokes/ActiveAnnulusWeight.lean:1215 | NavierStokes.ActiveAnnulusWeight.terminal_strict_direction
+  class 1 | rewrite   | zero_div | NavierStokes/AxisResolvent.lean:93 | NavierStokes.AxisResolvent.regularInverseJet_vanishesBelow
+  class 1 | rewrite   | zero_div | NavierStokes/BaseResidual.lean:57 | NavierStokes.BaseResidual.physicalChart_origin
+  class 1 | rewrite   | fderiv_zero_of_not_differentiableAt | NavierStokes/CopyAngularInvariance.lean:84 | NavierStokes.CopyAngularInvariance.Invariant.directional_zero
+  class 1 | term      | div_eq_zero_iff | NavierStokes/CorrectedPulseAmplitude.lean:131 | NavierStokes.CorrectedPulseAmplitude.amplitude_totalEnergy_zero
+  class 1 | rewrite   | zero_div | NavierStokes/CorrectedPulseAmplitude.lean:333 | NavierStokes.CorrectedPulseAmplitude.amplitude_unique
+  class 1 | rewrite   | zero_div | NavierStokes/CorrectedPulseAmplitude.lean:335 | NavierStokes.CorrectedPulseAmplitude.amplitude_unique
+  class 1 | rewrite   | zero_div | NavierStokes/GlobalSlowProfiles.lean:666 | NavierStokes.GlobalSlowProfiles.exists_repaired_order
+  class 1 | term      | div_eq_zero_iff | NavierStokes/NaturalEntrance.lean:67 | NavierStokes.NaturalEntrance.chi_zero_imp_H_zero
+  class 1 | rewrite   | zero_div | NavierStokes/ReferenceBounds.lean:908 | NavierStokes.ReferenceBounds.reference_radial_nonpos
+  class 1 | rewrite   | zero_div | NavierStokes/ReferenceJetBounds.lean:446 | NavierStokes.ReferenceJetBounds.reference_U_radial_bound
+  class 1 | rewrite   | zero_div | NavierStokes/ReferenceJetBounds.lean:632 | NavierStokes.ReferenceJetBounds.reference_slope_sample
+  class 1 | rewrite   | zero_div | NavierStokes/SlowRecursion.lean:772 | NavierStokes.SlowRecursion.stepComponent_axis_zero
+  class 1 | rewrite   | zero_div | NavierStokes/TerminalEdgeFactor.lean:1629 | NavierStokes.TerminalEdgeFactor.profileStress_of_nonpos
+  class 1 | rewrite   | zero_div | NavierStokes/TerminalHistoryBridge.lean:275 | NavierStokes.TerminalHistoryBridge.radialB_after_endpoint
+  class 1 | rewrite   | zero_rpow | NavierStokes/TerminalHistoryBridge.lean:841 | NavierStokes.TerminalHistoryBridge.powerHistory_identity
+  class 2a | offered   | div_zero | NavierStokes/ActualInitialCoherence.lean:127 | NavierStokes.ActualInitialCoherence.context_angular_band
+  class 2a | offered   | div_zero | NavierStokes/LeadingStress.lean:58 | NavierStokes.LeadingStress.axial_eq_lag_plus_slope
+  class 2a | offered   | div_zero | NavierStokes/PhysicalSignedWave.lean:60 | NavierStokes.PhysicalSignedWave.increment_square_scale
+  class 2a | offered   | div_zero | NavierStokes/ShapeTransition.lean:830 | NavierStokes.ShapeTransition.prefix_bound_tendsto
+  class 2 | offered   | div_zero | NavierStokes/SlowFirstOrderEdge.lean:66 | NavierStokes.SlowFirstOrderEdge.taperSecond_factorization
+  class 2a | offered   | inv_zero | NavierStokes/SmoothFamilyTorusInverse.lean:601 | NavierStokes.SmoothFamilyTorusInverse.inverse_zeroMean
+  class 2a | offered   | inv_zero | NavierStokes/TorusInverse.lean:264 | NavierStokes.TorusInverse.norm_multiplier_le
+  class 2a | offered   | zero_div | NavierStokes/ActivationContinuation.lean:1889 | NavierStokes.ActivationContinuation.comparable_final_first
+  class 2a | offered   | zero_div | NavierStokes/ActiveAnnulusWeight.lean:977 | NavierStokes.ActiveAnnulusWeight.activationCoefficient_edge
+  class 2a | offered   | zero_div | NavierStokes/ActualInitialization.lean:1070 | NavierStokes.ActualInitialization.primary_zero_germ_outside_control
+  class 2a | offered   | zero_div | NavierStokes/ActualPrimaryCovariance.lean:330 | NavierStokes.ActualPrimaryCovariance.viewTangent_pair_covariance
+  class 2a | offered   | zero_div | NavierStokes/ActualSignedMeanBinding.lean:294 | NavierStokes.ActualSignedMeanBinding.primary_diagonal_average
+  class 2a | offered   | zero_div | NavierStokes/AssembledSlowBase.lean:1244 | NavierStokes.AssembledSlowBase.nominalBaseAgreement
+  class 2a | offered   | zero_div | NavierStokes/AxisResolvent.lean:117 | NavierStokes.AxisResolvent.regularInverseJet_bound_on_order
+  class 2a | offered   | zero_div | NavierStokes/BaseResidual.lean:2210 | NavierStokes.BaseResidual.baseStressForce_smooth_past
+  class 2a | offered   | zero_div | NavierStokes/CorrectionStep.lean:1574 | NavierStokes.CorrectionStep.meanLift_divergence
+  class 2a | offered   | zero_div | NavierStokes/EntranceAlignedBase.lean:275 | NavierStokes.EntranceAlignedBase.baseAgreement
+  class 2a | offered   | zero_div | NavierStokes/GlobalSlowProfiles.lean:1433 | NavierStokes.GlobalSlowProfiles.massHistory_of_composition
+  class 2a | offered   | zero_div | NavierStokes/GlobalSlowProfiles.lean:1530 | NavierStokes.GlobalSlowProfiles.localExtension_axis
+  class 2a | offered   | zero_div | NavierStokes/GlobalSlowProfiles.lean:1561 | NavierStokes.GlobalSlowProfiles.profiles_x_inner_beta
+  class 2 | offered   | zero_div | NavierStokes/GlobalStressSupport.lean:191 | NavierStokes.GlobalStressSupport.fluxHistory_axis
+  class 2a | offered   | zero_div | NavierStokes/HeatSwitchCone.lean:608 | NavierStokes.HeatSwitchCone.zero_regular
+  class 2a | offered   | zero_div | NavierStokes/HeatSwitchCone.lean:612 | NavierStokes.HeatSwitchCone.zero_regular
+  class 2a | offered   | zero_div | NavierStokes/HeatTailHistoryLimits.lean:505 | NavierStokes.HeatTailHistoryLimits.powerTail_tendsto_zero
+  class 2a | offered   | zero_div | NavierStokes/HeatTailHistoryLimits.lean:510 | NavierStokes.HeatTailHistoryLimits.mul_powerTail_tendsto_zero
+  class 2a | offered   | zero_div | NavierStokes/LabelSumBounds.lean:595 | NavierStokes.LabelSumBounds.covariance_window_support
+  class 2a | offered   | zero_div | NavierStokes/LeadingStressWeights.lean:689 | NavierStokes.LeadingStressWeights.modulated_terminal_speed_slope
+  class 2a | offered   | zero_div | NavierStokes/LeadingStressWeights.lean:1073 | NavierStokes.LeadingStressWeights.stress_zero_before
+  class 2a | offered   | zero_div | NavierStokes/NativeBandExtension.lean:547 | NavierStokes.NativeBandExtension.basePressure_zero_germ
+  class 2a | offered   | zero_div | NavierStokes/NaturalEntrance.lean:377 | NavierStokes.NaturalEntrance.referenceRemainder_at_chi_zero
+  class 2a | offered   | zero_div | NavierStokes/OutgoingCone.lean:209 | NavierStokes.OutgoingCone.hold_source_criterion
+  class 2a | offered   | zero_div | NavierStokes/OutgoingCone.lean:380 | NavierStokes.OutgoingCone.relaxed_of_zero_shear
+  class 2a | offered   | zero_div | NavierStokes/OutgoingCone.lean:381 | NavierStokes.OutgoingCone.relaxed_of_zero_shear
+  class 2a | offered   | zero_div | NavierStokes/OutgoingEntranceCone.lean:1630 | NavierStokes.OutgoingEntranceCone.shear_early
+  class 2a | offered   | zero_div | NavierStokes/OutgoingEntranceCone.lean:1635 | NavierStokes.OutgoingEntranceCone.shear_second_ramp
+  class 2a | offered   | zero_div | NavierStokes/OutgoingEntranceCone.lean:1660 | NavierStokes.OutgoingEntranceCone.first_ramp_cone_margins
+  class 2a | offered   | zero_div | NavierStokes/OutgoingEntranceCone.lean:1679 | NavierStokes.OutgoingEntranceCone.second_ramp_cone_margins
+  class 2 | offered   | zero_div | NavierStokes/OutgoingHistories.lean:533 | NavierStokes.OutgoingHistories.H_zero
+  class 2a | offered   | zero_div | NavierStokes/OutgoingHistories.lean:661 | NavierStokes.OutgoingHistories.Ns_after_endpoint
+  class 2a | offered   | zero_div | NavierStokes/PulseLag.lean:118 | NavierStokes.PulseLag.lag_second_order_error
+  class 2a | offered   | zero_rpow | NavierStokes/RadialHeatProfile.lean:292 | NavierStokes.RadialHeatProfile.boundaryTerm_zero
+  class 2a | offered   | zero_div | NavierStokes/ReferenceBounds.lean:455 | NavierStokes.ReferenceBounds.qModel_at_chi_zero
+  class 2a | offered   | zero_div | NavierStokes/ReferenceBounds.lean:919 | NavierStokes.ReferenceBounds.reference_logSlope_le_one
+  class 2a | offered   | zero_div | NavierStokes/ReferenceJetBounds.lean:645 | NavierStokes.ReferenceJetBounds.reference_slope_sample
+  class 2a | offered   | zero_div | NavierStokes/RenormalizedHeatMoment.lean:356 | NavierStokes.RenormalizedHeatMoment.physical_moment_scaling
+  class 2a | offered   | zero_rpow | NavierStokes/RenormalizedHeatMoment.lean:389 | NavierStokes.RenormalizedHeatMoment.weighted_referencePower_nonneg_radius
+  class 2 | offered   | zero_div | NavierStokes/RepairConeBounds.lean:666 | NavierStokes.RepairConeBounds.familyB_zero
+  class 2 | offered   | zero_div | NavierStokes/RepairConeBounds.lean:674 | NavierStokes.RepairConeBounds.familyProjection_zero
+  class 2a | offered   | zero_div | NavierStokes/RepairConeBounds.lean:685 | NavierStokes.RepairConeBounds.zero_regular
+  class 2 | offered   | zero_rpow | NavierStokes/SimilarityApproach.lean:55 | NavierStokes.SimilarityApproach.upperScale_origin
+  class 2a | offered   | zero_rpow | NavierStokes/SimilarityCoordinates.lean:60 | NavierStokes.SimilarityCoordinates.exists_positive_solution
+  class 2a | offered   | zero_div | NavierStokes/SlowExpansionResidual.lean:803 | NavierStokes.SlowExpansionResidual.axialCoefficient_eq_zero_iff
+  class 2 | rewrite   | zero_div | NavierStokes/SlowFirstOrderEdge.lean:228 | NavierStokes.SlowFirstOrderEdge.profileStress_zero_of_nonpos
+  class 2a | offered   | zero_div | NavierStokes/SlowResidualMatching.lean:1199 | NavierStokes.SlowResidualMatching.axial_radius_pair
+  class 2 | rewrite   | rpow_def_of_neg | NavierStokes/TemporalStateCoherence.lean:32 | NavierStokes.TemporalStateCoherence.mul_rpow_pos_left
+  class 2 | rewrite   | rpow_def_of_neg | NavierStokes/TemporalStateCoherence.lean:33 | NavierStokes.TemporalStateCoherence.mul_rpow_pos_left
+  class 2a | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:219 | NavierStokes.TerminalEdgeFactor.radialFlatDensity_integrable
+  class 2a | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:453 | NavierStokes.TerminalEdgeFactor.viscous_weight_integrable
+  class 2a | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:601 | NavierStokes.TerminalEdgeFactor.scalarFlatDensity_integrable
+  class 2a | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:888 | NavierStokes.TerminalEdgeFactor.profileAngularFactor_zero
+  class 2a | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:1433 | NavierStokes.TerminalEdgeFactor.profileSpeed_zero_gt_two
+  class 2a | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:1434 | NavierStokes.TerminalEdgeFactor.profileSpeed_zero_gt_two
+  class 2a | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:266 | NavierStokes.TerminalHistoryBridge.Ns_after_endpoint
+  class 2a | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:979 | NavierStokes.TerminalHistoryBridge.thetaWeight_tendsto_zero
+  class 2a | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:998 | NavierStokes.TerminalHistoryBridge.axialWeight_tendsto_zero
+  class 2a | offered   | zero_div | NavierStokes/TerminalPressure.lean:953 | NavierStokes.TerminalPressure.terminal_forcing_integrable
+  class 2a | offered   | zero_div | NavierStokes/TerminalPressure.lean:965 | NavierStokes.TerminalPressure.terminal_forcing_integrable
+  class 2a | offered   | zero_div | NavierStokes/VariableGaugeMean.lean:2887 | NavierStokes.VariableGaugeMean.divideRadius_supportedGauge
+  class 2a | offered   | zero_div | NavierStokes/VariableGaugeMean.lean:2909 | NavierStokes.VariableGaugeMean.streamGamma_supportedGauge
+  class 2a | offered   | zero_div | NavierStokes/WaveStateRegularity.lean:164 | NavierStokes.WaveStateRegularity.angularAverage_supported
+  class 3 | offered   | zero_div | NavierStokes/CutStageEstimates.lean:553 | NavierStokes.CutStageEstimates.physicalQ_jet_bound
+  class 3 | rewrite   | zero_div | NavierStokes/ExtendedHeatedOutgoing.lean:475 | NavierStokes.ExtendedHeatedOutgoing.Witness.totalS_eq
+  class 3 | rewrite   | zero_div | NavierStokes/ExtendedHeatedOutgoing.lean:522 | NavierStokes.ExtendedHeatedOutgoing.Witness.Pi_before_patch
+  class 3 | rewrite   | zero_div | NavierStokes/HeatedOutgoing.lean:505 | NavierStokes.HeatedOutgoing.CompensationWitness.energy_zero
+  class 3 | rewrite   | zero_div | NavierStokes/HeatedOutgoing.lean:554 | NavierStokes.HeatedOutgoing.CompensationWitness.Pi_before_patch
+  class 3 | offered   | zero_div | NavierStokes/LabelSumBounds.lean:999 | NavierStokes.LabelSumBounds.signedRemainder_window_support
+  class 3 | offered   | zero_div | NavierStokes/LoopVariance.lean:244 | NavierStokes.LoopVariance.logSlope_zero
+  class 3 | rewrite   | zero_div | NavierStokes/MeanRankUpdate.lean:417 | NavierStokes.MeanRankUpdate.slow_streamGamma_eq_desired
+  class 3 | rewrite   | zero_div | NavierStokes/MeanRankUpdate.lean:1510 | NavierStokes.MeanRankUpdate.scaledPrimitive_zero_of_support
+  class 3 | offered   | zero_div | NavierStokes/ModulatedCone.lean:788 | NavierStokes.ModulatedCone.Localized.raw_agreement
+  class 3 | offered   | zero_div | NavierStokes/ModulatedHistories.lean:594 | NavierStokes.ModulatedHistories.exists_smooth_localization
+  class 3 | rewrite   | zero_div | NavierStokes/NaturalEntrance.lean:648 | NavierStokes.NaturalEntrance.regularInverse_one_constant
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:128 | NavierStokes.OutgoingDilation.totalS_scaling
+  class 3 | rewrite   | zero_div | NavierStokes/OutgoingDilation.lean:136 | NavierStokes.OutgoingDilation.renormalizedI_scaling
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:195 | NavierStokes.OutgoingDilation.mass_integrable
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:200 | NavierStokes.OutgoingDilation.angular_integrable
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:206 | NavierStokes.OutgoingDilation.energy_integrable
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:211 | NavierStokes.OutgoingDilation.renormalized_integrable
+  class 3 | rewrite   | zero_div | NavierStokes/OutgoingDilation.lean:233 | NavierStokes.OutgoingDilation.mass_total_zero
+  class 3 | rewrite   | zero_div | NavierStokes/OutgoingDilation.lean:239 | NavierStokes.OutgoingDilation.angular_total_zero
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:257 | NavierStokes.OutgoingDilation.canonicalKernel_integrable
+  class 3 | rewrite   | zero_div | NavierStokes/OutgoingDilation.lean:280 | NavierStokes.OutgoingDilation.axisDatum_unchanged
+  class 3 | offered   | zero_div | NavierStokes/OutgoingDilation.lean:290 | NavierStokes.OutgoingDilation.Pi_tendsto_axis
+  class 3 | offered   | zero_rpow | NavierStokes/OutgoingProfile.lean:494 | NavierStokes.OutgoingProfile.Profile.Pi_tendsto_axis
+  class 3 | offered   | zero_div | NavierStokes/ParametricHeatTail.lean:914 | NavierStokes.ParametricHeatTail.outgoing_debts_integrable
+  class 3 | rewrite   | zero_div | NavierStokes/PressureStream.lean:864 | NavierStokes.PressureStream.streamGamma_bar_eq_desired
+  class 3 | offered   | zero_div | NavierStokes/TerminalCone.lean:91 | NavierStokes.TerminalCone.profileRadius_le_outer
+  class 3 | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:330 | NavierStokes.TerminalHistoryBridge.forward_normalization
+  class 3 | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:1473 | NavierStokes.TerminalHistoryBridge.normalP_eq_profile
+  class 3 | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:1503 | NavierStokes.TerminalHistoryBridge.terminal_forward_cone
+  class 3 | offered   | zero_div | NavierStokes/TerminalHistoryBridge.lean:1519 | NavierStokes.TerminalHistoryBridge.terminal_forward_cone
+  class 3 | offered   | zero_div | NavierStokes/TerminalPressure.lean:1022 | NavierStokes.TerminalPressure.terminalStress_ge_mass
+  class 3 | rewrite   | zero_div | NavierStokes/TrueConeLoop.lean:224 | NavierStokes.TrueConeLoop.seedTilt_nominal_of_inactive
+  class 4 | offered   | zero_div | NavierStokes/ActualInitialExcluded.lean:993 | NavierStokes.ActualInitialExcluded.gaussianCoefficient_zero
+  class 4 | offered   | zero_div | NavierStokes/AssembledSlowBase.lean:1409 | NavierStokes.AssembledSlowBase.nominal_pressureCoefficient
+  class 4 | offered   | zero_div | NavierStokes/AssembledSlowBase.lean:1741 | NavierStokes.AssembledSlowBase.modified_pressureCoefficient
+  class 4 | offered   | zero_div | NavierStokes/BaseResidual.lean:2223 | NavierStokes.BaseResidual.prefixStressForce_smooth_past
+  class 4 | offered   | fderiv_zero_of_not_differentiableAt | NavierStokes/ComparatorDefinitions.lean:64 | NavierStokes.Comparator.divergence_of_not_differentiableAt
+  class 4 | offered   | zero_div | NavierStokes/FlatPrimitive.lean:214 | NavierStokes.FlatPrimitive.primitive_three_one
+  class 4 | offered   | zero_div | NavierStokes/LeadingStress.lean:511 | NavierStokes.LeadingStress.axial_transport_stress
+  class 4 | offered   | zero_div | NavierStokes/LiftedMeanResidual.lean:248 | NavierStokes.LiftedMeanResidual.avg_theta_zero
+  class 4 | rewrite   | zero_div | NavierStokes/MeanRankUpdate.lean:1322 | NavierStokes.MeanRankUpdate.SmoothFamily.potential_zero_outside
+  class 4 | offered   | zero_div | NavierStokes/MeanResidual.lean:600 | NavierStokes.MeanResidual.average_conservativeRadial
+  class 4 | offered   | zero_div | NavierStokes/MeanResidual.lean:621 | NavierStokes.MeanResidual.average_conservativeAxial
+  class 4 | offered   | zero_div | NavierStokes/NaturalCoefficientBridge.lean:210 | NavierStokes.NaturalCoefficientBridge.natural_pressure_zero
+  class 4 | offered   | zero_div | NavierStokes/NaturalCore.lean:120 | NavierStokes.NaturalCore.core_axis_mem
+  class 4 | rewrite   | zero_div | NavierStokes/NaturalCore.lean:418 | NavierStokes.NaturalCore.coreVelocity_at_origin
+  class 4 | offered   | zero_div | NavierStokes/OutgoingHistories.lean:1126 | NavierStokes.OutgoingHistories.axialStock_initial
+  class 4 | offered   | zero_div | NavierStokes/OutgoingProfile.lean:360 | NavierStokes.OutgoingProfile.Profile.logPi_eq_primitive
+  class 4 | offered   | zero_div | NavierStokes/ParametricModulation.lean:515 | NavierStokes.ParametricModulation.realized_profiles_boundary_match
+  class 4 | term      | nonsing_inv_apply_not_isUnit | NavierStokes/PhysicalSignedWave.lean:123 | NavierStokes.PhysicalSignedWave.increment_twice_target
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | NavierStokes/PhysicalSignedWave.lean:135 | NavierStokes.PhysicalSignedWave.increment_twice_target
+  class 4 | offered   | zero_div | NavierStokes/PositiveOrderMoments.lean:644 | NavierStokes.PositiveOrderMoments.pressure_weighted_identity
+  class 4 | offered   | zero_div | NavierStokes/PressureStream.lean:757 | NavierStokes.PressureStream.reconstructed_divergence_zero
+  class 4 | offered   | zero_div | NavierStokes/PrimaryODE.lean:549 | NavierStokes.PrimaryODE.homogeneous_forward_bound
+  class 4 | term      | div_eq_zero_iff | NavierStokes/PulseAmplitude.lean:767 | NavierStokes.PulseAmplitude.amplitude_totalEnergy_zero
+  class 4 | rewrite   | zero_div | NavierStokes/PulseAmplitude.lean:1335 | NavierStokes.PulseAmplitude.amplitude_unique
+  class 4 | rewrite   | zero_div | NavierStokes/PulseAmplitude.lean:1337 | NavierStokes.PulseAmplitude.amplitude_unique
+  class 4 | rewrite   | zero_rpow | NavierStokes/R3/RadialKernelBounds.lean:87 | NavierStokesR3.Comparison.levelset_measure_le_ball
+  class 4 | offered   | zero_div | NavierStokes/RenormalizedHeatMoment.lean:654 | NavierStokes.RenormalizedHeatMoment.integral_weighted_radial_scale
+  class 4 | offered   | zero_div | NavierStokes/TemporalMeanUpdate.lean:964 | NavierStokes.TemporalMeanUpdate.dividedAlias_eq_pullback
+  class 4 | offered   | zero_div | NavierStokes/TemporalMeanUpdate.lean:1347 | NavierStokes.TemporalMeanUpdate.dividedAlias_interior_support
+  class 4 | offered   | zero_div | NavierStokes/TemporalMeanUpdate.lean:1351 | NavierStokes.TemporalMeanUpdate.dividedAlias_interior_support
+  class 4 | offered   | zero_div | NavierStokes/TerminalEdgeFactor.lean:502 | NavierStokes.TerminalEdgeFactor.angularFactor_zero
+  class 4 | rewrite   | zero_div | NavierStokes/TerminalEdgeFactor.lean:1633 | NavierStokes.TerminalEdgeFactor.physicalStress_of_nonpos
+  class 4 | offered   | zero_div | NavierStokes/TrueConeLoop.lean:138 | NavierStokes.TrueConeLoop.varianceRoot_zero
+  class 4 | offered   | zero_div | NavierStokes/ViscousPropagator.lean:228 | NavierStokes.ViscousPropagator.zero_initial_source_bound
+  class 4 | offered   | zero_div | NavierStokes/ViscousPropagator.lean:413 | NavierStokes.ViscousPropagator.homogeneous_viscous_propagator_estimate

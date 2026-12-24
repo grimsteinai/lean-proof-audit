@@ -1,0 +1,47 @@
+{
+ "key": "anthropic-isp-hilbert-spaces",
+ "label": "Anthropic, formal-math: isp-hilbert-spaces",
+ "commit": "6bb031d7",
+ "scope": "13 of the 16 Lean files of the folder isp-hilbert-spaces, the ones the main theorems' files import",
+ "seconds": 1,
+ "ok": true,
+ "files": 13,
+ "lines": 3726,
+ "declarations": 287,
+ "mains_found": 3,
+ "mains_missing": 0,
+ "rule_lines": 1,
+ "by_class": {
+  "1": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "4": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 0,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": []
+}

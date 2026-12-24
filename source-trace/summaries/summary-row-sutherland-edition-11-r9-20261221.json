@@ -1,0 +1,104 @@
+{
+ "key": "sutherland-edition-11",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 11",
+ "commit": "91ea0fd9",
+ "scope": "3434 of the 3435 Lean files of the folder projects/11-abc-roth-subspace-class-groups, the ones the main theorems' files import",
+ "seconds": 25,
+ "ok": true,
+ "files": 3434,
+ "lines": 486079,
+ "declarations": 44819,
+ "mains_found": 15,
+ "mains_missing": 0,
+ "rule_lines": 157,
+ "by_class": {
+  "1": {
+   "lines": 34,
+   "division": 3,
+   "kindA": 12
+  },
+  "2": {
+   "lines": 12,
+   "division": 0,
+   "kindA": 1
+  },
+  "3": {
+   "lines": 46,
+   "division": 2,
+   "kindA": 11
+  },
+  "4": {
+   "lines": 65,
+   "division": 2,
+   "kindA": 13
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 12,
+  "division": 0,
+  "kindA": 1
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/AbcStatementIdentity.lean",
+   "line": 221,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/HhhListHeight.lean",
+   "line": 127,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/FinrankDim.lean",
+   "line": 356,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitFieldCounting/MinToNat.lean",
+   "line": 312,
+   "form": "term"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 9,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean",
+   "line": 38,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 14,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 15,
+   "path": "projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean",
+   "line": 46,
+   "form": "rewrite"
+  }
+ ]
+}

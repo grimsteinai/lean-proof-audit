@@ -1,0 +1,144 @@
+{
+ "key": "sutherland-edition-03",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 03",
+ "commit": "91ea0fd9",
+ "scope": "8042 of the 8043 Lean files of the folder projects/03-effective-mordell-skolem-ridout, the ones the main theorems' files import",
+ "seconds": 52,
+ "ok": true,
+ "files": 8042,
+ "lines": 1154094,
+ "declarations": 87361,
+ "mains_found": 36,
+ "mains_missing": 0,
+ "rule_lines": 483,
+ "by_class": {
+  "1": {
+   "lines": 139,
+   "division": 38,
+   "kindA": 57
+  },
+  "2": {
+   "lines": 38,
+   "division": 3,
+   "kindA": 7
+  },
+  "3": {
+   "lines": 57,
+   "division": 9,
+   "kindA": 19
+  },
+  "4": {
+   "lines": 249,
+   "division": 43,
+   "kindA": 85
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 35,
+  "division": 3,
+  "kindA": 6
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/NumberFieldHouses/PlaneModels/AbcStatementIdentity.lean",
+   "line": 207,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 3,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/AbcPolynomialMethod/EffectiveRidoutTheorem/Hcpos.lean",
+   "line": 77,
+   "form": "rewrite"
+  },
+  {
+   "rule": "nonsing_inv_apply_not_isUnit",
+   "kindA": true,
+   "links": 6,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/VojtaSharpForm/JacobianHeightDescent/DimDimBound2.lean",
+   "line": 245,
+   "form": "term"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 11,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 3,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/NumberFieldHouses/EffectiveCurveHeights/AbcStatementIdentity.lean",
+   "line": 138,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/FaltingsHeightBounds/GoodReduction/HindepHspan.lean",
+   "line": 41,
+   "form": "rewrite"
+  },
+  {
+   "rule": "inv_eq_zero",
+   "kindA": false,
+   "links": 4,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/FaltingsHeightBounds/GoodReduction/HaveIEssFiniteType2.lean",
+   "line": 350,
+   "form": "term"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 5,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/FaltingsHeightBounds/SemiabelianReduction/AlgebraicClosureIsAlgebraic.lean",
+   "line": 82,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_zpow",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/FaltingsHeightBounds/SmoothPlaceValuations/CutHlevel.lean",
+   "line": 48,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 9,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 13,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 14,
+   "path": "projects/03-effective-mordell-skolem-ridout/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean",
+   "line": 46,
+   "form": "rewrite"
+  }
+ ]
+}

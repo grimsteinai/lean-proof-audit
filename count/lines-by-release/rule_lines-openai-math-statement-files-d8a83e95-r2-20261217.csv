@@ -1,0 +1,2 @@
+path,line,names,kinds,text
+lean/ComparatorChallenges/EditApproximation.lean,3422,sub_eq_zero_of_le,B,"simp only [OAI.EditApproximation.bitWordValue, Nat.sub_eq_zero_of_le hlt.le]"

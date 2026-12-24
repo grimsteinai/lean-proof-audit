@@ -1,0 +1,1283 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 14
+version: commit 91ea0fd9; folder: the 6408 files listed in sutherland-edition-14.txt; Lean files read: 6,408; lines read: 925,208; declarations found: 53,219 (with a name 53,091; examples and unnamed instances 128)
+seconds: reading the declarations 4; tying the names 62; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (9): artinHolomorphyProved, DedekindConjectureProofC.theoremProved, DedekindConjectureProofE.dedekindZetaIdentity_3, DedekindConjectureProofE.dedekindConjectureCompositum, DedekindConjectureProofE.dedekindConjectureCompositum_3, DedekindConjectureProofE.dedekindConjectureCompositum_2, DedekindConjectureProofE.theoremProved, ExtendedRiemannHypothesisProofB.statement_eq_proof_type, ExtendedRiemannHypothesisProofB.theoremProved; found: 9 of those
+ties between declarations: 423,658; of them sure and a step 237,890; sure and only offered 10,933; not sure 174,835
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 23,228; along sure names in any form 24,082; along every tie 37,188
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 417 (naming div_zero or inv_zero: 38; naming a rule of kind A: 135)
+  class 1: 154 lines (division 19; kind A 54). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 74 lines (division 7; kind A 26). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 68 lines (division 4; kind A 24). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 121 lines (division 8; kind A 31). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 6.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CoefficientNets.hcomapLogIdentity
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.CoefficientNets.hcomapLogIdentity
+        calls ArtinLSeries.CoefficientNets.logIdentity_82
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/ArtinLSeriesCondition2.lean, line 62:  obtain ⟨C₀, hu⟩ := logIdentity_82 c₀ ce
+   [4] ArtinLSeries.CoefficientNets.logIdentity_82
+        calls ArtinLSeries.FamilyOperations.actMemRange
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/LogIdentity.lean, line 247:  have h3 := FamilyOperations.actMemRange (hMap_295 := zMod_2 (q := fun _ => N₁)) h1 h2 hact hRpowNonneg_3 hDivLeOneIdentity_9
+   [5] ArtinLSeries.FamilyOperations.actMemRange
+        calls ArtinLSeries.FamilyOperations.NeCommActTheory.cardDivZeroLe
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ActMemRange.lean, line 208:  NeCommActTheory.cardDivZeroLe u₀ (fun p : Γ × Δ × Θ => act (hMap_295 p.1 p.2.2) p.2.1 ≠ act p.1 (boxInProof_11 p.2.1 p.2.2))
+   [6] ArtinLSeries.FamilyOperations.NeCommActTheory.cardDivZeroLe
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ActMemRange.lean, line 29:  · rw [hc, div_zero]
+
+RULE: log_zero (kind A). Links: 4.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CutOutInWeightImpl.PermCondition.artinLSeries_60
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.CutOutInWeightImpl.PermCondition.artinLSeries_60
+        calls ArtinLSeries.CutOutInWeightImpl.PermCondition.RpowNonnegRpowAddTheory.addLeLog_21
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/ArtinLSeries.lean, line 157:  have hmodImpl := RpowNonnegRpowAddTheory.addLeLog_21 (G := ⌈C₂ * Real.log sc.n⌉₊) hC₂ hValueNonneg_48.le hltImpl hEqBound_3 (Real.exp_pos _) hX hG
+   [4] ArtinLSeries.CutOutInWeightImpl.PermCondition.RpowNonnegRpowAddTheory.addLeLog_21
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/AddLeLog.lean, line 21:  · rw [h, Nat.cast_zero, Real.log_zero] at hL; linarith
+
+RULE: log_zero zero_div (kind A). Links: 5.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CutOutInWeightImpl.PermCondition.artinLSeries_60
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.CutOutInWeightImpl.PermCondition.artinLSeries_60
+        calls ArtinLSeries.Base.dimGen
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/ArtinLSeries.lean, line 27:  obtain ⟨hPowBound_160, hB⟩ := ArtinLSeries.Base.dimGen hH hT
+   [4] ArtinLSeries.Base.dimGen
+        calls ArtinLSeries.Base.choice
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/DimGen.lean, line 44:  obtain ⟨C, addSubgroupLam, hValueNonneg_47, pderivInProof_11⟩ := choice realInProof_101 hValueNonneg_48 PosLinMonLinData
+   [5] ArtinLSeries.Base.choice
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/Choice.lean, line 197:  · rw [h0, Nat.cast_zero, zero_div, Real.log_zero]
+
+RULE: Gammaℝ_eq_zero_iff (kind A). Links: 6.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        calls DeductionImpl.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Deduction.lean, line 39:  fun K _ _ c => DeductionImpl.normBoundInProof_14 K (deductionInProof_5 c)
+   [5] DeductionImpl.normBoundInProof_14
+        calls DeductionImpl.LSeriesContinuation.normBoundInProof_94
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound3.lean, line 13:  exact ⟨⟨ξ, hξ, hMulIdentity_24, hnp⟩, LSeriesContinuation.normBoundInProof_94 c⟩
+   [6] DeductionImpl.LSeriesContinuation.normBoundInProof_94
+        applies the rule (a term) at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean, line 130:  have hR0Impl : Gammaℝ 0 = 0 := Gammaℝ_eq_zero_iff.mpr ⟨0, by simp⟩
+
+RULE: card_eq_zero_of_infinite (kind A). Links: 7.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound
+        calls DeductionImpl.infinitePlaceNormBound
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Deduction.lean, line 43:  obtain ⟨c, h1, h2⟩ := DeductionImpl.infinitePlaceNormBound K L ψ
+   [5] DeductionImpl.infinitePlaceNormBound
+        calls DeductionImpl.ArtinReciprocity.infinitePlaceInProof_27
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/InfinitePlaceNormBound.lean, line 9:  ArtinReciprocity.infinitePlaceInProof_27 normBoundInProof_14
+   [6] DeductionImpl.ArtinReciprocity.infinitePlaceInProof_27
+        calls DeductionImpl.ArtinReciprocity.cardIdentityFiniteOrInfinite
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/InfinitePlace.lean, line 17:  mulNeZeroIdeal_2 hH finrankLocalIndex (cardIdentityFiniteOrInfinite hH) K M ψ hψ
+   [7] DeductionImpl.ArtinReciprocity.cardIdentityFiniteOrInfinite
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/CardIdentityFiniteOrInfinite.lean, line 113:  · rw [Nat.card_eq_zero_of_infinite]
+
+RULE: integral_undef (kind A). Links: 7.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        calls ArtinLSeries.primeDiscr_4
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 10:  fun L _ _ _ hD => primeDiscr_4 L (ZeroFreeHalfPlane.Field.QuantitativeImpl.arithDegree h L) hq hD
+   [4] ArtinLSeries.primeDiscr_4
+        calls ArtinLSeries.cardLog_7
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/PrimeDiscr.lean, line 20:  (cardLog_7 L (quantitativeInProof_19 L) PlaceApproximation.algebraMapInl_2 (hcomapOneLeRpow (ZeroFreeHalfPlane.primeConditionPrimeDiscr L) hD))
+   [5] ArtinLSeries.cardLog_7
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/CardLog.lean, line 22:  · obtain ⟨c₀, hmainImpl⟩ := SubalgebraGamPrimitiveElementData.rangeEqIdeal hH hR hC β₀ 12 a K₀ Q cH
+   [6] ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        calls ArtinLSeries.RpowPosOfPosNEqTheory.logLeSubalgebra
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/PrimeDiscrLeSubalgebra.lean, line 188:  Finset.sum_le_sum fun τ _ => RpowPosOfPosNEqTheory.logLeSubalgebra hSubalgebraIdentity_72 ν τ
+   [7] ArtinLSeries.RpowPosOfPosNEqTheory.logLeSubalgebra
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogLeSubalgebra.lean, line 56:  · rw [intervalIntegral.integral_undef hf]
+
+RULE: sInf_of_not_bddBelow (kind A). Links: 10.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        calls ArtinLSeries.primeDiscr_4
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 10:  fun L _ _ _ hD => primeDiscr_4 L (ZeroFreeHalfPlane.Field.QuantitativeImpl.arithDegree h L) hq hD
+   [4] ArtinLSeries.primeDiscr_4
+        calls ArtinLSeries.cardLog_7
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/PrimeDiscr.lean, line 20:  (cardLog_7 L (quantitativeInProof_19 L) PlaceApproximation.algebraMapInl_2 (hcomapOneLeRpow (ZeroFreeHalfPlane.primeConditionPrimeDiscr L) hD))
+   [5] ArtinLSeries.cardLog_7
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/CardLog.lean, line 22:  · obtain ⟨c₀, hmainImpl⟩ := SubalgebraGamPrimitiveElementData.rangeEqIdeal hH hR hC β₀ 12 a K₀ Q cH
+   [6] ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/PrimeDiscrLeSubalgebra.lean, line 124:  obtain ⟨c₁, hc₁⟩ := SubalgebraGamPrimitiveElementData.fderivEqMul hH hR β₀ A a K₀ Q cH
+   [7] ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogBound.lean, line 35:  obtain ⟨c3Impl, hC⟩ := SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod hH β₀ A a K₀ Q cH
+   [8] ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        calls ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod.lean, line 34:  obtain ⟨c₁, h₁⟩ := SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2 hH β₀ A a K₀ Q cH
+   [9] ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        calls ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.flatEqZero
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean, line 317:  fun k k' hNeInProof hb τ j hf => HfdisjHflattenTheory.flatEqZero _ (hPosLogIdentity k')
+   [10] ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.flatEqZero
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean, line 83:  · rw [Real.sInf_of_not_bddBelow hb, h0]
+
+RULE: log_neg_eq_log (kind A). Links: 10.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CutOutInWeightImpl.PostCarrier.sideBoundMax
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 22:  (CutOutInWeightImpl.PostCarrier.sideBoundMax coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon)
+   [3] ArtinLSeries.CutOutInWeightImpl.PostCarrier.sideBoundMax
+        calls ArtinLSeries.RampProfiles.sideBound_3
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/SideBoundMax.lean, line 22:  obtain ⟨hSide_7, C₁, hA⟩ := sideBound_3 hH hT hF
+   [4] ArtinLSeries.RampProfiles.sideBound_3
+        calls ArtinLSeries.RampProfiles.NSideTheory.mulNonneg_8
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SideBound2.lean, line 56:  obtain ⟨hMulNonneg_8, hW⟩ := NSideTheory.mulNonneg_8 hH hT
+   [5] ArtinLSeries.RampProfiles.NSideTheory.mulNonneg_8
+        calls ArtinLSeries.RampProfiles.NSideTheory.sideIdentity
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/MulNonneg.lean, line 61:  obtain ⟨hPowBound_159, hU⟩ := sideIdentity hH hT
+   [6] ArtinLSeries.RampProfiles.NSideTheory.sideIdentity
+        calls ArtinLSeries.RampProfiles.NSideTheory.submoduleLeSqrt_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SideIdentity.lean, line 217:  submoduleLeSqrt_2 hη (by linarith) coefficientNormInProof hg hε0 S
+   [7] ArtinLSeries.RampProfiles.NSideTheory.submoduleLeSqrt_2
+        calls ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.famLeCard_4
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 138:  have hp := LogNegEqLogCeilZeroTheory.famLeCard_4 hT hη hLe_62 ha S.st.ζ S.st.good X hX
+   [8] ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.famLeCard_4
+        calls ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.rangeIoiLeM_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 115:  have e2 := rangeIoiLeM_2 (n := sc.n) (h := h) hη hOneBound_22 (ha α)
+   [9] ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.rangeIoiLeM_2
+        calls ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.ofApplyIdentity_23
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 90:  · rw [ofApplyIdentity_23 P h η]
+   [10] ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.ofApplyIdentity_23
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 75:  · rw [div_neg, Real.log_neg_eq_log]
+
+RULE: div_eq_zero_iff (kind B). Links: 3.
+   [0] ExtendedRiemannHypothesisProofB.theoremProved
+        calls ArtinLSeries.RepresentationGalTheory.extendedRiemannHypothesis
+        at projects/14-l-function-zeros/src/Statements/ExtendedRiemannHypothesisProvedB.lean, line 10:  theorem theoremProved : ExtendedRiemannHypothesis.Statement := ArtinLSeries.RepresentationGalTheory.extendedRiemannHypothesis
+   [1] ArtinLSeries.RepresentationGalTheory.extendedRiemannHypothesis
+        calls ArtinLSeries.extendedRiemannHypothesis_2
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ExtendedRiemannHypothesis.lean, line 12:  extendedRiemannHypothesis_2 DeductionImpl.mvPolynomialMatrix.discrIdentity ZeroFreeHalfPlane.all_regularizedZeta_zeroFree_rightOfHalf
+   [2] ArtinLSeries.extendedRiemannHypothesis_2
+        calls ArtinLSeries.FiniteDimensionalSubalgebraCondition.extendedRiemannHypothesis
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis.lean, line 73:  FiniteDimensionalSubalgebraCondition.extendedRiemannHypothesis hZImpl nhdsInProof
+   [3] ArtinLSeries.FiniteDimensionalSubalgebraCondition.extendedRiemannHypothesis
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis2.lean, line 116:  rw [hZs s hs0, div_eq_zero_iff] at h
+
+RULE: tsub_eq_zero_of_le (kind B). Links: 4.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.BoxShearEstimates.shiftUncurry
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 21:  (FilterExpCondition.algebraMapHlowerEq coefficientNormLamNon (BoxShearEstimates.shiftUncurry coefficientNormLamNon))
+   [3] ArtinLSeries.BoxShearEstimates.shiftUncurry
+        calls ArtinLSeries.BoxShearEstimates.lamEqMul_3
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/NeZeroMatrixCondition.lean, line 216:  have hQInProof_3 := lamEqMul_3 hH hθ fderivInProof_25
+   [4] ArtinLSeries.BoxShearEstimates.lamEqMul_3
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/LamEqMul.lean, line 205:  rw [tsub_eq_zero_of_le hφ]
+
+RULE: rpow_def_of_neg (kind B). Links: 4.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.BoxShearEstimates.shiftUncurry
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 21:  (FilterExpCondition.algebraMapHlowerEq coefficientNormLamNon (BoxShearEstimates.shiftUncurry coefficientNormLamNon))
+   [3] ArtinLSeries.BoxShearEstimates.shiftUncurry
+        calls ArtinLSeries.BoxShearEstimates.matrixLogBound
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/NeZeroMatrixCondition.lean, line 120:  matrixLogBound hcSImpl hOneStrictBound_2 hLamNonneg_2 hε0 hH.hValueNonneg_7 listHeightLog
+   [4] ArtinLSeries.BoxShearEstimates.matrixLogBound
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/HUSqrtNonneg.lean, line 129:  · rw [Real.rpow_def_of_neg h0]
+
+RULE: zero_div (kind B). Links: 5.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls ArtinLSeries.haveISubgroup
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] ArtinLSeries.haveISubgroup
+        calls ArtinLSeries.orderOfCard
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/BrauerInduction/HaveISubgroup2.lean, line 22:  ⟨keyCharacter, finBasisMatrix, haveISubgroup_2, orderOfCard, cardCardPos_2, cardCardNeZero_2, endMapOne, submoduleCharacterIdentity⟩
+   [5] ArtinLSeries.orderOfCard
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ArtinLFunctions/BrauerInduction/OrderOfCard.lean, line 32:  rw [geom_sum_eq hNeInProof, hpowImpl h, sub_self, zero_div]
+
+RULE: sqrt_eq_zero' (kind B). Links: 6.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.BoxShearEstimates.shiftUncurry
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 21:  (FilterExpCondition.algebraMapHlowerEq coefficientNormLamNon (BoxShearEstimates.shiftUncurry coefficientNormLamNon))
+   [3] ArtinLSeries.BoxShearEstimates.shiftUncurry
+        calls ArtinLSeries.BoxShearEstimates.rLeCard_4
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/NeZeroMatrixCondition.lean, line 83:  obtain ⟨mvPolynomialBound, argumentInProof_3⟩ := rLeCard_4
+   [4] ArtinLSeries.BoxShearEstimates.rLeCard_4
+        calls ArtinLSeries.ResidueFamilyEstimates.existsNeZeroLog_4
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/RLeCard.lean, line 68:  obtain ⟨cc, hcc⟩ := ResidueFamilyEstimates.existsNeZeroLog_4
+   [5] ArtinLSeries.ResidueFamilyEstimates.existsNeZeroLog_4
+        calls ArtinLSeries.ResidueFamilyEstimates.powBoundInProof_1524
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/ExistsNeZeroLog2.lean, line 121:  have hsq := powBoundInProof_1524 hT.1 hg (minInProof_13.powEqFinrank X hX) (valueNonneg _) hvImpl hlowImpl
+   [6] ArtinLSeries.ResidueFamilyEstimates.powBoundInProof_1524
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/ExistsNeZeroLog2.lean, line 70:  · rw [Real.sqrt_eq_zero'.mpr (by linarith)]
+
+RULE: zero_rpow (kind B). Links: 7.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CoefficientNets.hcomapLogIdentity
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.CoefficientNets.hcomapLogIdentity
+        calls ArtinLSeries.CoefficientNets.submoduleExtMatrix
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/ArtinLSeriesCondition2.lean, line 59:  obtain ⟨c₀, polynomialPadicAlgCl_2⟩ := submoduleExtMatrix hF hH
+   [4] ArtinLSeries.CoefficientNets.submoduleExtMatrix
+        calls ArtinLSeries.CoefficientNets.NeZeroMeasureTheoryTheory_2.injectiveLeMul_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/ArtinLSeriesCondition.lean, line 46:  obtain ⟨InrInlCondition, matrixInProof_11, hrank⟩ := NeZeroMeasureTheoryTheory_2.injectiveLeMul_2
+   [5] ArtinLSeries.CoefficientNets.NeZeroMeasureTheoryTheory_2.injectiveLeMul_2
+        calls ArtinLSeries.CoefficientNets.matrixSubmoduleSubmodule_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/InjectiveLeMul.lean, line 218:  CoefficientNets.matrixSubmoduleSubmodule_2 (B := (submoduleInProof_18 : ℝ) * (C : ℝ) ^ k * ((κ : ℝ) * k) ^ C) hByIdentity injRingHom hinj injectiveMatrix_36 hqInProof_4 integerInProof_15 hGLeLamIdentity hMulLeOne_3 v
+   [6] ArtinLSeries.CoefficientNets.matrixSubmoduleSubmodule_2
+        calls ArtinLSeries.CoefficientNets.RpowAddOneRpowIntCastTheory_2.rangeBound_37
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/MatrixSubmoduleSubmodule.lean, line 108:  have hsum := RpowAddOneRpowIntCastTheory_2.rangeBound_37 hT inlInr hMulNonneg_3 hPowEqBy_333 hκ
+   [7] ArtinLSeries.CoefficientNets.RpowAddOneRpowIntCastTheory_2.rangeBound_37
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/RangeBound.lean, line 31:  rw [Real.zero_rpow (by norm_num)]
+
+RULE: sub_eq_zero_of_le (kind B). Links: 8.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs
+        calls ZeroFreeHalfPlane.Field.QuantitativeImpl.lamQuantitativeMaxLt
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ArithmeticDegree/ArithDegree.lean, line 37:  (lamQuantitativeMaxLt L (arithDegree h L) δ hValueNonneg hδ)
+   [4] ZeroFreeHalfPlane.Field.QuantitativeImpl.lamQuantitativeMaxLt
+        calls ZeroFreeHalfPlane.Field.QuantitativeImpl.powBoundMax
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ArithmeticDegree/ArithDegree.lean, line 31:  exact unfoldIsLittleOLogRpowRpowAtTop (L := L) hw hZModIdentity_10 hRootInProof_8 (powBoundMax (L := L) hZModIdentity_10) (quantitativeInProof_9 (L := L) hZModIdentity_10)
+   [5] ZeroFreeHalfPlane.Field.QuantitativeImpl.powBoundMax
+        calls ZeroFreeHalfPlane.Field.QuantitativeImpl.powBoundInProof_128
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ArithmeticDegree/SizeZMod.lean, line 96:  obtain ⟨c₀, scaleInProof_5⟩ := powBoundInProof_128 L hH (mvPolynomialDvdAeval hH)
+   [6] ZeroFreeHalfPlane.Field.QuantitativeImpl.powBoundInProof_128
+        calls ZeroFreeHalfPlane.Field.QuantitativeImpl.mulIdentity_158
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ResidueCoordinates/PowBound.lean, line 222:  obtain ⟨cH, hZModIdentity_10⟩ := mulIdentity_158 L hH cS
+   [7] ZeroFreeHalfPlane.Field.QuantitativeImpl.mulIdentity_158
+        calls ZeroFreeHalfPlane.measurableConditionLeOne
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ResidueMeasureConditions/RedData.lean, line 165:  fun α k => measurableConditionLeOne sc.n g p.1.P (S α) (hi α) (hSfLeMul α) (hs0 α) le_rfl k
+   [8] ZeroFreeHalfPlane.measurableConditionLeOne
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ScaleParameters/RangeFinDet.lean, line 110:  rw [Nat.sub_eq_zero_of_le (by omega : S.f i ≤ m + k)]
+
+RULE: sInf_empty (kind B). Links: 10.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        calls ArtinLSeries.primeDiscr_4
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 10:  fun L _ _ _ hD => primeDiscr_4 L (ZeroFreeHalfPlane.Field.QuantitativeImpl.arithDegree h L) hq hD
+   [4] ArtinLSeries.primeDiscr_4
+        calls ArtinLSeries.cardLog_7
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/PrimeDiscr.lean, line 20:  (cardLog_7 L (quantitativeInProof_19 L) PlaceApproximation.algebraMapInl_2 (hcomapOneLeRpow (ZeroFreeHalfPlane.primeConditionPrimeDiscr L) hD))
+   [5] ArtinLSeries.cardLog_7
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/CardLog.lean, line 22:  · obtain ⟨c₀, hmainImpl⟩ := SubalgebraGamPrimitiveElementData.rangeEqIdeal hH hR hC β₀ 12 a K₀ Q cH
+   [6] ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/PrimeDiscrLeSubalgebra.lean, line 124:  obtain ⟨c₁, hc₁⟩ := SubalgebraGamPrimitiveElementData.fderivEqMul hH hR β₀ A a K₀ Q cH
+   [7] ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogBound.lean, line 35:  obtain ⟨c3Impl, hC⟩ := SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod hH β₀ A a K₀ Q cH
+   [8] ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        calls ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod.lean, line 34:  obtain ⟨c₁, h₁⟩ := SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2 hH β₀ A a K₀ Q cH
+   [9] ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        calls ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.finsuppIdentity_11
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean, line 313:  HfdisjHflattenTheory.finsuppIdentity_11 _ (hPosLogIdentity k)
+   [10] ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.finsuppIdentity_11
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean, line 64:  · rw [Set.not_nonempty_iff_eq_empty.mp hNeInProof, Real.sInf_empty]
+
+RULE: riemannZeta_ne_zero_of_one_le_re (kind B). Links: 10.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs
+        calls ZeroFreeHalfPlane.all_regularizedZeta_zeroFree_of_galois_bounds
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ArithmeticDegree/ArithDegree.lean, line 35:  all_regularizedZeta_zeroFree_of_galois_bounds fun L _ _ _ δ hValueNonneg hδ =>
+   [4] ZeroFreeHalfPlane.all_regularizedZeta_zeroFree_of_galois_bounds
+        calls ZeroFreeHalfPlane.zeroFree_regularizedZeta_of_frobeniusWeightBounds
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ArithmeticDegree/AllRegularizedZetaZeroFreeOfGaloisBounds.lean, line 18:  have hK' := zeroFree_regularizedZeta_of_frobeniusWeightBounds L K' (h L)
+   [5] ZeroFreeHalfPlane.zeroFree_regularizedZeta_of_frobeniusWeightBounds
+        calls ZeroFreeHalfPlane.differentiableOnEqPrimes
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/ZeroFreeRegularizedZetaOfFrobeniusWeightBounds.lean, line 99:  differentiableOnEqPrimes hLogMul hQ hδ hLe_2.le (h δ hδ hLe_2) c
+   [6] ZeroFreeHalfPlane.differentiableOnEqPrimes
+        calls ZeroFreeHalfPlane.integrableOnStrictBound_2
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/DifferentiableOnEqPrimes.lean, line 19:  obtain ⟨ℓ, hℓ⟩ := integrableOnStrictBound_2 hsh offInProof hδ hLe_2 h c
+   [7] ZeroFreeHalfPlane.integrableOnStrictBound_2
+        calls ZeroFreeHalfPlane.integrableOnStrictBound_3
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/IntegrableOnStrictBound.lean, line 57:  obtain ⟨primesInProof_25, hPowIdentity_40⟩ := integrableOnStrictBound_3 hδ hLe_2 depInProof_135
+   [8] ZeroFreeHalfPlane.integrableOnStrictBound_3
+        calls ZeroFreeHalfPlane.integrableOnGtIoiRexp
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/IntegrableOnStrictBound.lean, line 133:  obtain ⟨c, C', hint⟩ := integrableOnGtIoiRexp hg hR hR' hsum hδ hLe_2 h
+   [9] ZeroFreeHalfPlane.integrableOnGtIoiRexp
+        calls ZeroFreeHalfPlane.riemannZetaNeZero_2
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/IntegrableOnStrictBound.lean, line 110:  (by simpa using hσ2) (riemannZetaNeZero_2 hσ2)
+   [10] ZeroFreeHalfPlane.riemannZetaNeZero_2
+        applies the rule (a term) at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/RiemannZetaNeZero.lean, line 21:  · exact riemannZeta_ne_zero_of_one_le_re (by simp; linarith)
+
+RULE: sSup_empty (kind B). Links: 11.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CoefficientNets.hcomapLogIdentity
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.CoefficientNets.hcomapLogIdentity
+        calls ArtinLSeries.CoefficientNets.submoduleExtMatrix
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/ArtinLSeriesCondition2.lean, line 59:  obtain ⟨c₀, polynomialPadicAlgCl_2⟩ := submoduleExtMatrix hF hH
+   [4] ArtinLSeries.CoefficientNets.submoduleExtMatrix
+        calls ArtinLSeries.CoefficientNets.NeZeroMeasureTheoryTheory_2.injectiveLeMul_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/ArtinLSeriesCondition.lean, line 46:  obtain ⟨InrInlCondition, matrixInProof_11, hrank⟩ := NeZeroMeasureTheoryTheory_2.injectiveLeMul_2
+   [5] ArtinLSeries.CoefficientNets.NeZeroMeasureTheoryTheory_2.injectiveLeMul_2
+        calls ArtinLSeries.CoefficientNets.matrixSubmoduleSubmodule_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/InjectiveLeMul.lean, line 218:  CoefficientNets.matrixSubmoduleSubmodule_2 (B := (submoduleInProof_18 : ℝ) * (C : ℝ) ^ k * ((κ : ℝ) * k) ^ C) hByIdentity injRingHom hinj injectiveMatrix_36 hqInProof_4 integerInProof_15 hGLeLamIdentity hMulLeOne_3 v
+   [6] ArtinLSeries.CoefficientNets.matrixSubmoduleSubmodule_2
+        calls ArtinLSeries.CoefficientNets.InjIffRangeAddOneTheory.famInProof_16
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/MatrixSubmoduleSubmodule.lean, line 123:  (famInProof_16 m none _) (famInProof_30 injRingHom.le _)) hsum
+   [7] ArtinLSeries.CoefficientNets.InjIffRangeAddOneTheory.famInProof_16
+        calls ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.existsElimInrSetoid
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/DifferentialEqAevalAeval.lean, line 121:  obtain ⟨𝒦, spanInProof_19, hmem⟩ := ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.existsElimInrSetoid (w := w) X hX (fun i a => artinLSeries_70 v i (T a))
+   [8] ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.existsElimInrSetoid
+        calls ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.existsAddNonnegMatrixIdentity
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/ExistsElimInrSetoid.lean, line 47:  obtain ⟨𝒦, spanInProof_19, hmem⟩ := existsAddNonnegMatrixIdentity w.A.toGaussianGeometry hon anti adjoinLeSubmodule
+   [9] ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.existsAddNonnegMatrixIdentity
+        calls ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.matrixEqIoc
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/OfApplyElimInr.lean, line 174:  · rw [matrixEqIoc A hS hg hg hm hm, matrixEqIoc A hS hg hg' hm (rangeMembership_45 _)]
+   [10] ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.matrixEqIoc
+        calls ArithmeticProofFramework.ClassDefReducibilityWarnTheory.valuationBoundEqIoc
+        at projects/14-l-function-zeros/src/P/GaloisGaussianGeometry/PartitionStepFunctions/OfApply.lean, line 213:  valuationBoundEqIoc (ofApply_6 h).1 (ofApply_6 h).2 (ofApply_6 h').1 (ofApply_6 h').2 (ofApplyLeValuationBound h)]
+   [11] ArithmeticProofFramework.ClassDefReducibilityWarnTheory.valuationBoundEqIoc
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/Framework/GaussianModels/StepRankIntegrals/SetoidComap.lean, line 134:  le_min (hrtImpl.trans (hL t ht)) (hrtImpl.trans (quotientSoundLe I (h.pos t ht)))⟩, Real.sSup_empty, zero_mul]
+
+RULE: sqrt_eq_zero_of_nonpos (kind B). Links: 13.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        calls ArtinLSeries.primeDiscr_4
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 10:  fun L _ _ _ hD => primeDiscr_4 L (ZeroFreeHalfPlane.Field.QuantitativeImpl.arithDegree h L) hq hD
+   [4] ArtinLSeries.primeDiscr_4
+        calls ArtinLSeries.cardLog_7
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/PrimeDiscr.lean, line 20:  (cardLog_7 L (quantitativeInProof_19 L) PlaceApproximation.algebraMapInl_2 (hcomapOneLeRpow (ZeroFreeHalfPlane.primeConditionPrimeDiscr L) hD))
+   [5] ArtinLSeries.cardLog_7
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/CardLog.lean, line 22:  · obtain ⟨c₀, hmainImpl⟩ := SubalgebraGamPrimitiveElementData.rangeEqIdeal hH hR hC β₀ 12 a K₀ Q cH
+   [6] ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/PrimeDiscrLeSubalgebra.lean, line 124:  obtain ⟨c₁, hc₁⟩ := SubalgebraGamPrimitiveElementData.fderivEqMul hH hR β₀ A a K₀ Q cH
+   [7] ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogBound.lean, line 35:  obtain ⟨c3Impl, hC⟩ := SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod hH β₀ A a K₀ Q cH
+   [8] ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        calls ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod.lean, line 34:  obtain ⟨c₁, h₁⟩ := SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2 hH β₀ A a K₀ Q cH
+   [9] ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        calls ArtinLSeries.LocalResolutionData.localResolutionDataSubring
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean, line 207:  obtain ⟨cUImpl, hU⟩ := LocalResolutionData.localResolutionDataSubring hH k'
+   [10] ArtinLSeries.LocalResolutionData.localResolutionDataSubring
+        calls ArtinLSeries.LocalResolutionData.localResolutionDataSubring_3
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/DistLeSum.lean, line 43:  obtain ⟨k₄, c₄, hL⟩ := localResolutionDataSubring_3 (L := L) (k₁ + 3)
+   [11] ArtinLSeries.LocalResolutionData.localResolutionDataSubring_3
+        calls ArtinLSeries.LocalResolutionData.midCells
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/LocalResolutionDataSubring2.lean, line 27:  obtain ⟨k₂, c₂, hend⟩ := midCells (L := L) 0 k₁
+   [12] ArtinLSeries.LocalResolutionData.midCells
+        calls ArtinLSeries.LocalResolutionData.NeZeroMeasureTheoryTheory.distBound_271
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/MidCells.lean, line 202:  have aevalInProof_80 := NeZeroMeasureTheoryTheory.distBound_271 hZImpl (one_le_pow₀ hZ1) (one_le_pow₀ hZ1) coefficientNormInProof hT2Impl transvectionInProof_6 hn₁ hn₂
+   [13] ArtinLSeries.LocalResolutionData.NeZeroMeasureTheoryTheory.distBound_271
+        applies the rule (a rewrite list) at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/MidCells.lean, line 74:  · rw [hs, Real.sqrt_eq_zero_of_nonpos hg0.le]
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 21 (division 5).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: div_zero at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExpEqDedekindZeta2.lean, line 98. Links above it: 5.
+   [0] DedekindConjectureProofC.theoremProved
+        calls ArtinLSeries.Dedekind.dedekindQuotient
+        at projects/14-l-function-zeros/src/Statements/DedekindConjectureProvedC.lean, line 11:  obtain ⟨g, hg, h⟩ := ArtinLSeries.Dedekind.dedekindQuotient k K
+   [1] ArtinLSeries.Dedekind.dedekindQuotient
+        calls ArtinLSeries.RestrictMapQTheory.haveIIsGalois
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/DedekindCompositum.lean, line 7:  RestrictMapQTheory.haveIIsGalois Unconditional.regularizedArtinHolomorphy
+   [2] ArtinLSeries.RestrictMapQTheory.haveIIsGalois
+        calls ArtinLSeries.RestrictMapQTheory.dedekindZetaEqExp_2
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ClearExpIdentity.lean, line 117:  rw [dedekindZetaEqExp_2 (K := L) (M := M) hs, dedekindZetaEqExp_2 (K := K) (M := M) hs, ← hfe s hs,
+   [3] ArtinLSeries.RestrictMapQTheory.dedekindZetaEqExp_2
+        calls ArtinLSeries.GalIsDedekindDomainTheory.expEqDedekindZeta
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ClearExpIdentity.lean, line 86:  rw [← GalIsDedekindDomainTheory.expEqDedekindZeta (L := M) hs]
+   [4] ArtinLSeries.GalIsDedekindDomainTheory.expEqDedekindZeta
+        calls ArtinLSeries.GalIsDedekindDomainTheory.InfinitePlaceIsDedekindDomainTheory.hasSumGtLog_6
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExpEqDedekindZeta2.lean, line 117:  refine Eq.trans ?_ (hasSumGtLog_6 (ZeroFreeHalfPlane.idealBound_3 K v.isPrime v.ne_bot) hs).tsum_eq
+   [5] ArtinLSeries.GalIsDedekindDomainTheory.InfinitePlaceIsDedekindDomainTheory.hasSumGtLog_6
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExpEqDedekindZeta2.lean, line 98:  simp only [Finset.range_one, Finset.sum_singleton, pow_zero, Nat.cast_zero, div_zero,
+
+RULE LINE: inv_zero at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean, line 146. Links above it: 6.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        calls DeductionImpl.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Deduction.lean, line 39:  fun K _ _ c => DeductionImpl.normBoundInProof_14 K (deductionInProof_5 c)
+   [5] DeductionImpl.normBoundInProof_14
+        calls DeductionImpl.LSeriesContinuation.normBoundInProof_94
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound3.lean, line 13:  exact ⟨⟨ξ, hξ, hMulIdentity_24, hnp⟩, LSeriesContinuation.normBoundInProof_94 c⟩
+   [6] DeductionImpl.LSeriesContinuation.normBoundInProof_94
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean, line 146:  simp only [hG, hz, inv_zero, mul_zero]
+
+RULE LINE: div_zero at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/Ideal.lean, line 205. Links above it: 9.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls ArtinLSeries.artinConjecture_2
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] ArtinLSeries.artinConjecture_2
+        calls ArtinLSeries.torsionPointsGal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ArtinConjecture.lean, line 71:  obtain ⟨f, hf, -, hfe⟩ := torsionPointsGal hG hH hZImpl hR nhdsInProof hQ K L V ρ P hP
+   [5] ArtinLSeries.torsionPointsGal
+        calls ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ArtinConjecture.lean, line 49:  obtain ⟨f, hf, hfz, hfe⟩ := FiniteDimensionalSubalgebraCondition.expEqPow_2 hH hR hZImpl nhdsInProof errInProof_14 torsionPoints_3 hMI hE H ψ n _ hχ hpos _ hm
+   [6] ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2
+        calls ArtinLSeries.FiniteDimensionalSubalgebraCondition.differentiableEqGamma
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExistsDifferentiableExp.lean, line 100:  differentiableEqGamma hH hR (H i) (ψ i) (F i) (hF i) (hSubIdentity_3 i) φ τ hτ
+   [7] ArtinLSeries.FiniteDimensionalSubalgebraCondition.differentiableEqGamma
+        calls ArtinLSeries.GalIsDedekindDomainTheory.expIdentity_72
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/DifferentiableEqGamma2.lean, line 77:  GalIsDedekindDomainTheory.expIdentity_72 (GalIsDedekindDomainTheory.PadicAlgClCondition_2.galFixedField H ψ) c hCNotMemAdjoin hs]
+   [8] ArtinLSeries.GalIsDedekindDomainTheory.expIdentity_72
+        calls ArtinLSeries.ExpTsumPrimesLogEqTsumNatCastMulTheory.hasSumLog
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExpIdentity.lean, line 24:  refine Eq.trans ?_ (ExpTsumPrimesLogEqTsumNatCastMulTheory.hasSumLog
+   [9] ArtinLSeries.ExpTsumPrimesLogEqTsumNatCastMulTheory.hasSumLog
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/Ideal.lean, line 205:  simp only [Finset.range_one, Finset.sum_singleton, pow_zero, Nat.cast_zero, div_zero,
+
+RULE LINE: div_zero log_zero zero_div at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 65. Links above it: 10.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.CutOutInWeightImpl.PostCarrier.sideBoundMax
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 22:  (CutOutInWeightImpl.PostCarrier.sideBoundMax coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon)
+   [3] ArtinLSeries.CutOutInWeightImpl.PostCarrier.sideBoundMax
+        calls ArtinLSeries.RampProfiles.sideBound_3
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/SideBoundMax.lean, line 22:  obtain ⟨hSide_7, C₁, hA⟩ := sideBound_3 hH hT hF
+   [4] ArtinLSeries.RampProfiles.sideBound_3
+        calls ArtinLSeries.RampProfiles.NSideTheory.mulNonneg_8
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SideBound2.lean, line 56:  obtain ⟨hMulNonneg_8, hW⟩ := NSideTheory.mulNonneg_8 hH hT
+   [5] ArtinLSeries.RampProfiles.NSideTheory.mulNonneg_8
+        calls ArtinLSeries.RampProfiles.NSideTheory.sideIdentity
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/MulNonneg.lean, line 61:  obtain ⟨hPowBound_159, hU⟩ := sideIdentity hH hT
+   [6] ArtinLSeries.RampProfiles.NSideTheory.sideIdentity
+        calls ArtinLSeries.RampProfiles.NSideTheory.submoduleLeSqrt_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SideIdentity.lean, line 217:  submoduleLeSqrt_2 hη (by linarith) coefficientNormInProof hg hε0 S
+   [7] ArtinLSeries.RampProfiles.NSideTheory.submoduleLeSqrt_2
+        calls ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.famLeCard_4
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 138:  have hp := LogNegEqLogCeilZeroTheory.famLeCard_4 hT hη hLe_62 ha S.st.ζ S.st.good X hX
+   [8] ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.famLeCard_4
+        calls ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.rangeIoiLeM_2
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 115:  have e2 := rangeIoiLeM_2 (n := sc.n) (h := h) hη hOneBound_22 (ha α)
+   [9] ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.rangeIoiLeM_2
+        calls ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.ofApplyIdentity_20
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 93:  rw [ofApplyIdentity_20 hP η]
+   [10] ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.ofApplyIdentity_20
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean, line 65:  · simp only [div_zero, Real.log_zero, zero_div, Int.ceil_zero, zero_sub]
+
+RULE LINE: div_zero zero_div at projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/PowLeSubring.lean, line 42. Links above it: 20.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.ArithmeticCondition_6.numberFieldIsGalois_3
+        calls ArtinLSeries.primeDiscr_4
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 10:  fun L _ _ _ hD => primeDiscr_4 L (ZeroFreeHalfPlane.Field.QuantitativeImpl.arithDegree h L) hq hD
+   [4] ArtinLSeries.primeDiscr_4
+        calls ArtinLSeries.cardLog_7
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/PrimeDiscr.lean, line 20:  (cardLog_7 L (quantitativeInProof_19 L) PlaceApproximation.algebraMapInl_2 (hcomapOneLeRpow (ZeroFreeHalfPlane.primeConditionPrimeDiscr L) hD))
+   [5] ArtinLSeries.cardLog_7
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/CardLog.lean, line 22:  · obtain ⟨c₀, hmainImpl⟩ := SubalgebraGamPrimitiveElementData.rangeEqIdeal hH hR hC β₀ 12 a K₀ Q cH
+   [6] ArtinLSeries.SubalgebraGamPrimitiveElementData.rangeEqIdeal
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/PrimeDiscrLeSubalgebra.lean, line 124:  obtain ⟨c₁, hc₁⟩ := SubalgebraGamPrimitiveElementData.fderivEqMul hH hR β₀ A a K₀ Q cH
+   [7] ArtinLSeries.SubalgebraGamPrimitiveElementData.fderivEqMul
+        calls ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogBound.lean, line 35:  obtain ⟨c3Impl, hC⟩ := SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod hH β₀ A a K₀ Q cH
+   [8] ArtinLSeries.SubalgebraGamPrimitiveElementData.expIdentityMemSubmoduleZMod
+        calls ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod.lean, line 34:  obtain ⟨c₁, h₁⟩ := SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2 hH β₀ A a K₀ Q cH
+   [9] ArtinLSeries.SuppRpowNonnegTheory.expIdentityMemSubmoduleZMod_2
+        calls ArtinLSeries.LocalResolutionData.localResolutionDataSubring
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean, line 207:  obtain ⟨cUImpl, hU⟩ := LocalResolutionData.localResolutionDataSubring hH k'
+   [10] ArtinLSeries.LocalResolutionData.localResolutionDataSubring
+        calls ArtinLSeries.LocalResolutionData.IsGaloisNeZeroTheory_2.distLePow_46
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/DistLeSum.lean, line 42:  obtain ⟨c₂, hS⟩ := IsGaloisNeZeroTheory_2.distLePow_46 hH (k₁ + 3)
+   [11] ArtinLSeries.LocalResolutionData.IsGaloisNeZeroTheory_2.distLePow_46
+        calls ArtinLSeries.LocalResolutionData.localResolutionDataMatrix_2
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/DistLePow.lean, line 90:  obtain ⟨c₁, hc₁⟩ := ArtinLSeries.LocalResolutionData.localResolutionDataMatrix_2 hH 0 (2 * k + 6)
+   [12] ArtinLSeries.LocalResolutionData.localResolutionDataMatrix_2
+        calls ArtinLSeries.LocalResolutionData.supportIdentity
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/LocalResolutionDataMatrix3.lean, line 115:  IsGaloisNeZeroTheory_5.localResolutionDataMatrix_5 hH (supportIdentity hH)
+   [13] ArtinLSeries.LocalResolutionData.supportIdentity
+        calls ArtinLSeries.LocalResolutionData.IsGaloisNeZeroTheory_5.powBoundInProof_763
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/LocalResolutionDataMatrix3.lean, line 29:  obtain ⟨countablePolynomial, hP⟩ := IsGaloisNeZeroTheory_5.powBoundInProof_763 hH (κ + 4) (k + κ + 11)
+   [14] ArtinLSeries.LocalResolutionData.IsGaloisNeZeroTheory_5.powBoundInProof_763
+        calls ArtinLSeries.LocalResolutionData.swap
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/PowBound2.lean, line 32:  obtain ⟨cS, hS⟩ := ArtinLSeries.LocalResolutionData.swap hH κ k
+   [15] ArtinLSeries.LocalResolutionData.swap
+        calls ArtinLSeries.LocalResolutionData.localResolutionDataNeZero_8
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/LocalResolutionDataSwap.lean, line 29:  obtain ⟨c₁, h₁⟩ := localResolutionDataNeZero_8 hH κ k
+   [16] ArtinLSeries.LocalResolutionData.localResolutionDataNeZero_8
+        calls ArtinLSeries.ResidueInvariance.existsFieldFunctionField
+        at projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/FrobeniusResidues/LocalResolutionDataNeZero2.lean, line 87:  obtain ⟨K, hK1, hK⟩ := ResidueInvariance.existsFieldFunctionField (L := L)
+   [17] ArtinLSeries.ResidueInvariance.existsFieldFunctionField
+        calls ArtinLSeries.ResidueInvariance.neZeroLeExp_2
+        at projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/ExistsFieldFunctionField.lean, line 30:  obtain ⟨K₂, hK₂, h₂⟩ := neZeroLeExp_2 (L := L)
+   [18] ArtinLSeries.ResidueInvariance.neZeroLeExp_2
+        calls ArtinLSeries.ResidueInvariance.PowLeOfLeOneInvPosTheory.matrixLeSubring
+        at projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/NeZeroLeExp2.lean, line 271:  have hnum := PowLeOfLeOneInvPosTheory.matrixLeSubring (Or := Q.E.hyyHy Q.realInProof_3) (k := (Q.E.cur.k : ℝ)) (t := (t : ℝ))
+   [19] ArtinLSeries.ResidueInvariance.PowLeOfLeOneInvPosTheory.matrixLeSubring
+        calls ArtinLSeries.ResidueInvariance.PowLeOfLeOneInvPosTheory.matrixNonneg_34
+        at projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/MatrixLeSubring.lean, line 66:  matrixNonneg_34 hβ isCoprimeAlgebraMap_2 insertOnePoint hk hu0 hPowEqU (by positivity) hXLeExp hOr
+   [20] ArtinLSeries.ResidueInvariance.PowLeOfLeOneInvPosTheory.matrixNonneg_34
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/PowLeSubring.lean, line 42:  simp only [zero_mul, div_zero, Real.sqrt_zero, zero_div]
+
+RULE LINE: log_zero at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/LogBound.lean, line 60. Links above it: 6.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.Filter.filter'
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.Filter.filter'
+        calls ArtinLSeries.Filter.computableGtFilter
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/Filter.lean, line 95:  computableGtFilter hH (quantitativeInProof_9 hH)
+   [4] ArtinLSeries.Filter.computableGtFilter
+        calls ArtinLSeries.Filter.zModGtAdd_2
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/Filter.lean, line 30:  obtain ⟨logHeightDistinct, ofNatCond, h4⟩ := zModGtAdd_2 hH hR
+   [5] ArtinLSeries.Filter.zModGtAdd_2
+        calls ArtinLSeries.Filter.FloorNonnegCardIccTheory.logBound_91
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/ZModGtAdd2.lean, line 196:  have hHLeAdd : H X ≤ κ * (m + 1) * Real.log (3 * maxInProof_122) := FloorNonnegCardIccTheory.logBound_91 hinj hLeMaxRightIdentity_43 hMatrixEqLeTrans_5 X hX
+   [6] ArtinLSeries.Filter.FloorNonnegCardIccTheory.logBound_91
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/LogBound.lean, line 60:  simp only [Nat.cast_zero, Real.log_zero]
+
+RULE LINE: log_zero at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ParameterInequalities/DistLeMatrix.lean, line 188. Links above it: 7.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.Filter.filter'
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.Filter.filter'
+        calls ZeroFreeHalfPlane.quantitativeInProof_9
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/Filter.lean, line 95:  computableGtFilter hH (quantitativeInProof_9 hH)
+   [4] ZeroFreeHalfPlane.quantitativeInProof_9
+        calls ZeroFreeHalfPlane.mvPolynomialDvdAeval
+        at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ArithmeticDegree/Quantitative2.lean, line 101:  obtain ⟨c, hc⟩ := mvPolynomialDvdAeval h
+   [5] ZeroFreeHalfPlane.mvPolynomialDvdAeval
+        calls ZeroFreeHalfPlane.LeOfPowLePowLeftInvAntiTheory.htsInProof
+        at projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/MvPolynomialDvdAeval.lean, line 150:  exact htsInProof w sc g j hst hT htsInProof_2 htsInProof_3 hMatrixBound_12 hMatrixLePow_3 hLogLeT_2 hcard realInProof_83 hk3 (by funext α m μ; rfl) hb realInProof_117 hsupp
+   [6] ZeroFreeHalfPlane.LeOfPowLePowLeftInvAntiTheory.htsInProof
+        calls ZeroFreeHalfPlane.distLeMatrix_10
+        at projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/MatrixNonneg.lean, line 237:  exact distLeMatrix_10 w hT2Impl hn2 j (hcard.trans hTT) b hb hOneLeMatrix realInProof_117 hsupp realInProof_4 inrInProof_42 hk3 hPowBound_117 V locInProof_65 submoduleZMod_7 cN hcinj
+   [7] ZeroFreeHalfPlane.distLeMatrix_10
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ParameterInequalities/DistLeMatrix.lean, line 188:  simp only [Nat.cast_zero, mul_zero, Real.log_zero]
+
+RULE LINE: log_zero at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/DistLeAdd.lean, line 100. Links above it: 7.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.RpowLeRpowOfExponentLeRpowOneTheory.hcomapMax
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 19:  RpowLeRpowOfExponentLeRpowOneTheory.hcomapMax coefficientNormLamNon
+   [3] ArtinLSeries.RpowLeRpowOfExponentLeRpowOneTheory.hcomapMax
+        calls ArtinLSeries.RpowLeRpowOfExponentLeRpowOneTheory.existsScIndepCondition
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/GaloisShiftParameters/HcomapMax.lean, line 37:  obtain ⟨c₄, hMapSubLeIdentity⟩ := existsScIndepCondition
+   [4] ArtinLSeries.RpowLeRpowOfExponentLeRpowOneTheory.existsScIndepCondition
+        calls ArtinLSeries.RpowLeRpowOfExponentLeRpowOneTheory.HcellSqrtTheory.hcellDist
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/GaloisShiftParameters/ExistsScIndepCondition.lean, line 67:  have key := HcellSqrtTheory.hcellDist s hByIdentity hlq hsup hPowBound_73 hR₁ labOfApply X hX
+   [5] ArtinLSeries.RpowLeRpowOfExponentLeRpowOneTheory.HcellSqrtTheory.hcellDist
+        calls ArtinLSeries.ResidueFamilyEstimates.existsOneDivInvAnti
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/GaloisShiftParameters/MatrixNeZeroCondition.lean, line 26:  choose ζ hζ _ using fun α => ResidueFamilyEstimates.existsOneDivInvAnti hT hLogLePow_13 (J α)
+   [6] ArtinLSeries.ResidueFamilyEstimates.existsOneDivInvAnti
+        calls ArtinLSeries.ResidueFamilyEstimates.HconeLeOneTheory.distLeAdd_26
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/ExistsOneDivInvAnti.lean, line 96:  have hd := HconeLeOneTheory.distLeAdd_26 w J' J hBuImpl.1 hcard hXLeExp hIndepEqIndepIff_4.symm
+   [7] ArtinLSeries.ResidueFamilyEstimates.HconeLeOneTheory.distLeAdd_26
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/DistLeAdd.lean, line 100:  · rw [h0]; simp only [Nat.cast_zero, Real.log_zero]; linarith [sc.tEqLeSelfPowLe]
+
+RULE LINE: card_eq_zero_of_infinite at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SubmoduleIdentity2.lean, line 128. Links above it: 8.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        calls DeductionImpl.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Deduction.lean, line 39:  fun K _ _ c => DeductionImpl.normBoundInProof_14 K (deductionInProof_5 c)
+   [5] DeductionImpl.normBoundInProof_14
+        calls DeductionImpl.LSeriesContinuation.differentiableEqExp
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound3.lean, line 12:  obtain ⟨ξ, hξ, hMulIdentity_24, hnp, -⟩ := LSeriesContinuation.differentiableEqExp c
+   [6] DeductionImpl.LSeriesContinuation.differentiableEqExp
+        calls DeductionImpl.LSeriesContinuation.differentiableEqMul
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/DifferentiableEqExp2.lean, line 133:  obtain ⟨ρ, ρ', hP⟩ := differentiableEqMul K
+   [7] DeductionImpl.LSeriesContinuation.differentiableEqMul
+        calls DeductionImpl.LSeriesContinuation.submoduleLeB
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/DifferentiableEqMul.lean, line 85:  have hNormIdentity_47 : ∀ b, ‖ŵ b‖ ≤ B := submoduleLeB Λ M w B hw
+   [8] DeductionImpl.LSeriesContinuation.submoduleLeB
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SubmoduleIdentity2.lean, line 128:  · simp [Nat.card_eq_zero_of_infinite, hB]
+
+RULE LINE: card_eq_zero_of_infinite at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SubmoduleIdentity2.lean, line 169. Links above it: 8.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+        calls DeductionImpl.normBoundInProof_14
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Deduction.lean, line 39:  fun K _ _ c => DeductionImpl.normBoundInProof_14 K (deductionInProof_5 c)
+   [5] DeductionImpl.normBoundInProof_14
+        calls DeductionImpl.LSeriesContinuation.differentiableEqExp
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound3.lean, line 12:  obtain ⟨ξ, hξ, hMulIdentity_24, hnp, -⟩ := LSeriesContinuation.differentiableEqExp c
+   [6] DeductionImpl.LSeriesContinuation.differentiableEqExp
+        calls DeductionImpl.LSeriesContinuation.differentiableEqMul
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/DifferentiableEqExp2.lean, line 133:  obtain ⟨ρ, ρ', hP⟩ := differentiableEqMul K
+   [7] DeductionImpl.LSeriesContinuation.differentiableEqMul
+        calls DeductionImpl.LSeriesContinuation.submoduleIdentity_96
+        at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/DifferentiableEqMul.lean, line 89:  exact submoduleIdentity_96 Λ M hM hMBound_11 A w hper hunit ε b hb'
+   [8] DeductionImpl.LSeriesContinuation.submoduleIdentity_96
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SubmoduleIdentity2.lean, line 169:  · simp [Nat.card_eq_zero_of_infinite]
+
+RULE LINE: log_zero at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SummablePrimeDiscr.lean, line 43. Links above it: 9.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.ArithmeticCondition_6.artinHolomorphy
+        calls ArtinLSeries.Classical.artinConjecture
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinHolomorphy.lean, line 19:  ArtinLSeries.Classical.artinConjecture (ZeroFreeHalfPlane.Field.QuantitativeImpl.all_regularizedZeta_zeroFree_of_primeEstimateInputs h) (numberFieldIsGalois_3 h hq)
+   [3] ArtinLSeries.Classical.artinConjecture
+        calls ArtinLSeries.artinConjecture_2
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/ArtinConjecture.lean, line 29:  artinConjecture_2 haveISubgroup DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound nhdsInProof hQ
+   [4] ArtinLSeries.artinConjecture_2
+        calls ArtinLSeries.torsionPointsGal
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ArtinConjecture.lean, line 71:  obtain ⟨f, hf, -, hfe⟩ := torsionPointsGal hG hH hZImpl hR nhdsInProof hQ K L V ρ P hP
+   [5] ArtinLSeries.torsionPointsGal
+        calls ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ArtinConjecture.lean, line 49:  obtain ⟨f, hf, hfz, hfe⟩ := FiniteDimensionalSubalgebraCondition.expEqPow_2 hH hR hZImpl nhdsInProof errInProof_14 torsionPoints_3 hMI hE H ψ n _ hχ hpos _ hm
+   [6] ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2
+        calls ArtinLSeries.FiniteDimensionalSubalgebraCondition.matrixPrimeDiscr
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExistsDifferentiableExp.lean, line 104:  obtain ⟨D⟩ := matrixPrimeDiscr (M := M) hH hR hZImpl nhdsInProof errInProof_14 torsionPoints_3 hMI
+   [7] ArtinLSeries.FiniteDimensionalSubalgebraCondition.matrixPrimeDiscr
+        calls ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.summablePrimeDiscr
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SubgroupZpowers.lean, line 290:  convert (GalIsDedekindDomainTheory.PadicAlgClCondition_2.summablePrimeDiscr σ hs).hasSum using 1
+   [8] ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.summablePrimeDiscr
+        calls ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.SummableNatRpowCardEqZeroOfTheory.summableGtLog_10
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SummablePrimeDiscr.lean, line 76:  Summable.mul_of_nonneg ((SummableNatRpowCardEqZeroOfTheory.summableGtLog_10 hs).mul_left (2 * N))
+   [9] ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.SummableNatRpowCardEqZeroOfTheory.summableGtLog_10
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SummablePrimeDiscr.lean, line 43:  · simp only [Nat.cast_zero, Real.log_zero, zero_mul]
+
+RULE LINE: log_zero at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/DistLeMul.lean, line 103. Links above it: 9.
+   [0] artinHolomorphyProved
+        calls ArtinLSeries.Unconditional.artinHolomorphy
+        at projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean, line 4:  theorem artinHolomorphyProved : ArtinHolomorphy.Statement := ArtinLSeries.Unconditional.artinHolomorphy
+   [1] ArtinLSeries.Unconditional.artinHolomorphy
+        calls ArtinLSeries.hcomapMaxCutOutInWeight
+        at projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/RegularizedArtinHolomorphy.lean, line 14:  ArtinLSeries.ArithmeticCondition_6.artinHolomorphy ZeroFreeHalfPlane.Field.QuantitativeImpl.galoisPrimeEstimateInputs hcomapMaxCutOutInWeight
+   [2] ArtinLSeries.hcomapMaxCutOutInWeight
+        calls ArtinLSeries.Filter.filter'
+        at projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ParameterRegimes/HcomapMaxCutOutInWeight.lean, line 20:  (CutOutInWeightImpl.PermCondition.artinLSeries_60 coefficientNormLamNon (CoefficientNets.hcomapLogIdentity (Filter.filter' coefficientNormLamNon) coefficientNormLamNon))
+   [3] ArtinLSeries.Filter.filter'
+        calls ArtinLSeries.Filter.computableGtFilter
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/Filter.lean, line 95:  computableGtFilter hH (quantitativeInProof_9 hH)
+   [4] ArtinLSeries.Filter.computableGtFilter
+        calls ArtinLSeries.Filter.neZeroLeLog_6
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/Filter.lean, line 31:  obtain ⟨matrixLeSubmodule, ofNatCond_2, h5⟩ := neZeroLeLog_6 hH
+   [5] ArtinLSeries.Filter.neZeroLeLog_6
+        calls ArtinLSeries.Filter.neZeroLeLog_19
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/NeZeroLeLog9.lean, line 37:  obtain ⟨addSubgroupLam, cn, hn⟩ := neZeroLeLog_19 hH
+   [6] ArtinLSeries.Filter.neZeroLeLog_19
+        calls ArtinLSeries.Filter.neZeroLeLog_3
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/NeZeroLeLog14.lean, line 143:  obtain ⟨CsImpl, cs, hs⟩ := neZeroLeLog_3 hH
+   [7] ArtinLSeries.Filter.neZeroLeLog_3
+        calls ArtinLSeries.HgoalCoprimeOneLeftTheory.distLeSum_10
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/NeZeroLeLog5.lean, line 191:  have hd0Impl := ArtinLSeries.HgoalCoprimeOneLeftTheory.distLeSum_10 w J' J₂ (fun α => hQ₂ α) hcard hNormLeExp (fun x α => matrixInProof_47 𝓔 N x α)
+   [8] ArtinLSeries.HgoalCoprimeOneLeftTheory.distLeSum_10
+        calls ArtinLSeries.MatrixDimDimData.distLeMul_10
+        at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/MatrixLeCard.lean, line 103:  refine ArtinLSeries.MatrixDimDimData.distLeMul_10 w (J₂ α) (J α) (submoduleInProof_35 := 1) le_rfl (fun P _ => Nat.coprime_one_left _)
+   [9] ArtinLSeries.MatrixDimDimData.distLeMul_10
+        offers the rule (the list of a tactic that may leave it unused) at projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/DistLeMul.lean, line 103:  · rw [h0]; simp only [Nat.cast_zero, Real.log_zero]; linarith [sc.tEqLeSelfPowLe]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/NormLeC.lean:31 | ArtinLSeries.GalIsDedekindDomainTheory.NatCastLogHasDerivAtTsumOfIsTheory.normLeC_10
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/NormLeC.lean:40 | ArtinLSeries.GalIsDedekindDomainTheory.NatCastLogHasDerivAtTsumOfIsTheory.normLeC_10
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/PolynomialMvPolynomial.lean:38 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.DedekindZetaResiduePosDedekindZetaTheory.normLeC_10
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/PolynomialMvPolynomial.lean:44 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.DedekindZetaResiduePosDedekindZetaTheory.normLeC_10
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SummablePrimeDiscr.lean:32 | ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.SummableNatRpowCardEqZeroOfTheory.primeDiscrLeOne_2
+  class 1 | rewrite   | inv_zero | projects/14-l-function-zeros/src/P/BoxTileEstimates/TiledBoxFamilies/LocBound.lean:197 | ZeroFreeHalfPlane.submoduleZMod_68
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LogScaleStepFunctions/PrimeLeNumberField.lean:49 | ArtinLSeries.IsGaloisBigOperatorsTheory.aevalIdentityLeCard
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/SubalgebraBound4.lean:31 | ArtinLSeries.RpowPosOfPosNEqTheory.oneBound_311
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/PrimeDiscrEqCard.lean:28 | ZeroFreeHalfPlane.idealEqDiscr
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/NeZeroLeExp.lean:189 | ArtinLSeries.ResidueInvariance.ZpowNonnegLoLeTheory.matrixBound_270
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/LogMeasureWeights/LatticeResidueCounting/AddBound.lean:202 | ZeroFreeHalfPlane.Field.QuantitativeImpl.GeneralPositionImpl.addBound_83
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/MeasureRealMonoLe.lean:54 | ArtinLSeries.BoxShearEstimates.DecidableRelCoeIcoTheory.zModTransLeLe
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ActAct.lean:52 | ArtinLSeries.FamilyOperations.ActProdAssocTheory.cardBound_36
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ActMemRange.lean:29 | ArtinLSeries.FamilyOperations.NeCommActTheory.cardDivZeroLe
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/CardFintCondition.lean:38 | ArtinLSeries.CutOutInWeightImpl.EnvOneLeSqrtTheory.cardHMdef
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/ValuationSubring2.lean:26 | ArtinLSeries.CutOutInWeightImpl.BoxNeZeroTheory.oneBound_71
+  class 1 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RationalPointProperty/OneLeSqrt.lean:83 | ArtinLSeries.CutOutInWeightImpl.BoxOneLeSqrtTheory.sumLeAdd
+  class 1 | rewrite   | inv_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/SqrtDistanceBounds/ElimNeZeroCondition.lean:75 | ArtinLSeries.CutOutInWeightImpl.EnvBoxTheory.EnvBoxTheory_2.EnvSubLeIffLeAddTheory.submoduleSetoid
+  class 1 | rewrite   | inv_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/SqrtDistanceBounds/ElimNeZeroCondition6.lean:77 | ArtinLSeries.CutOutInWeightImpl.EnvBoxTheory.EnvBoxTheory_2.LogNegEqLogCeilZeroTheory.setoidLeRangeIoi
+  class 1 | term      | Gammaℝ_eq_zero_iff | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/DifferentiableEqGamma.lean:79 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.AddTwoAnalyticOrderAtIdTheory.hahnSeriesEqZero_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/PolynomialMvPolynomial.lean:102 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.DedekindZetaResiduePosDedekindZetaTheory.kerEqZero
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/PolynomialMvPolynomial.lean:161 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.DedekindZetaResiduePosDedekindZetaTheory.ptsLeEval
+  class 1 | term      | card_eq_zero_of_infinite | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SummablePrimeDiscr.lean:31 | ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.SummableNatRpowCardEqZeroOfTheory.primeDiscrLeOne_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ArtinLFunctions/BrauerInduction/OrderOfCard.lean:32 | ArtinLSeries.orderOfCard
+  class 1 | rewrite   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis2.lean:116 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.extendedRiemannHypothesis
+  class 1 | rewrite   | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/InterpolationDegreeBounds/NNRealEqZero.lean:30 | ArtinLSeries.NodeInterpolation.SubmonoidMatrixSubmoduleIdealData.nNRealEqZero
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/RationalMapPullbacks/EIdentity.lean:57 | ZeroFreeHalfPlane.comapSubmoduleEqAdd_2
+  class 1 | term      | div_eq_zero_iff | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/RationalMapPullbacks/MatrixOnePoint2.lean:41 | ArtinLSeries.SubalgebraAbsoluteValueCondition.IntegralCompAddDivRootMultiplicityTheory.oneLeVAdd_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/RationalMapPullbacks/MatrixOnePoint2.lean:116 | ArtinLSeries.SubalgebraAbsoluteValueCondition.IntegralCompAddDivRootMultiplicityTheory.integralEqSum_3
+  class 1 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/BoxTileEstimates/SaturatedSystems/ExpLeMul.lean:171 | ArtinLSeries.FullImpl.MulLeMulOfNonnegLeftCeilMonoTheory.TsubLeTsubRightTsubLeSelfTheory.rangeIndicatorEqFilterIndicator
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/CardLeMatrix.lean:48 | ArtinLSeries.BoxTileEstimates.CoeNeInftyIntegrableIndicatorIffTheory.subIdentity_87
+  class 1 | term      | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/LogBound11.lean:156 | ArtinLSeries.BoxTileEstimates.BoxNeZeroTheory.logBound_349
+  class 1 | term      | zero_div | projects/14-l-function-zeros/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:85 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 1 | term      | zero_div | projects/14-l-function-zeros/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:87 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.of_eqImpl
+  class 1 | rewrite   | card_eq_zero_of_infinite | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/CardIdentityFiniteOrInfinite.lean:113 | DeductionImpl.ArtinReciprocity.cardIdentityFiniteOrInfinite
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/Ideal.lean:127 | DeductionImpl.ArtinReciprocity.NormIndex.quotientCarrierIdentity
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/SubgroupBound.lean:154 | DeductionImpl.ArtinReciprocity.NormIndex.subgroupBound_4
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/KummerIndexBounds/SurjectiveEqMultiplicative.lean:229 | DeductionImpl.ArtinReciprocity.NormIndex.LocalImpl.GalRestrictUnderTheory.surjectiveEqMultiplicative
+  class 1 | rewrite   | integral_undef | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/IntegrableEqGamma.lean:38 | DeductionImpl.LSeriesContinuation.integrableEqGamma
+  class 1 | term      | Gammaℝ_eq_zero_iff | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean:130 | DeductionImpl.LSeriesContinuation.normBoundInProof_94
+  class 1 | rewrite   | integral_undef | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormLeExp.lean:234 | DeductionImpl.LSeriesContinuation.weakFEPairInProof.normLeExp_29
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/LocalNormIndex/FinrankLeLocalIndex.lean:180 | DeductionImpl.ArtinReciprocity.NormIndex.LocalImpl.finrankLeLocalIndex
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/ExistsNeZeroInjective.lean:122 | ArtinLSeries.Filter.ToNatEqZeroPowRpowInvNatCastTheory.existsNeZeroInjective
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/EntropyEstimates/ShiftedEntropyInequality/ScIdentity.lean:77 | ArtinLSeries.Filter.RLeScTheory_2.logLeCard_5
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/ErrBound.lean:59 | ArithmeticProofFramework.ResTrivTheory.factorialBound_2
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/GeneralTypeAdjoin.lean:29 | ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logBound_9
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:109 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IsChainCmp.lean:54 | ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.valuationConditionAlgebraMap_3
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/RootSharpMordellConjecture.lean:113 | ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_34
+  class 1 | rewrite   | sSup_empty | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PartitionPaths/SumMemSubmodule.lean:169 | ArithmeticProofFramework.ClassDefReducibilityWarnTheory.sSupIdentity_8
+  class 1 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:56 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:18 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:172 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 1 | rewrite   | sSup_empty | projects/14-l-function-zeros/src/P/Framework/GaussianModels/StepRankIntegrals/SetoidComap.lean:134 | ArithmeticProofFramework.ClassDefReducibilityWarnTheory.valuationBoundEqIoc
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/RealIsFiniteMeasure.lean:170 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mIdentity_31
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/ExistsLift.lean:299 | ArithmeticProofFramework.ResidueGeometry.SupportSingleSubsetIsDenseTheory.existsSubgroupZModFinsupp
+  class 1 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/SubmoduleSystems/L2Filtrations/ComapAlgebraMap.lean:130 | ArithmeticProofFramework.IntegrableSqMeasureTheory.iciBound
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:91 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:100 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/FrameWeightProfiles/IndicatorApplyHanti.lean:213 | ArtinLSeries.LocalResolutionData.NLeMToNNRealZeroTheory.idealInclusionBound_8
+  class 1 | rewrite   | sqrt_eq_zero_of_nonpos | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/IntegralBasisDigits/PowBound.lean:104 | ArtinLSeries.LocalResolutionData.NLeMHantiTheory.powBoundInProof_650
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/IteratedBoxSums/DisjointKeyEq.lean:124 | ArtinLSeries.LocalResolutionData.REqIsGaloisTheory.IsGaloisPiOptionEquivProdTheory.disjointKeyEq
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/IteratedBoxSums/LogPos.lean:157 | ArtinLSeries.LocalResolutionData.REqIsGaloisTheory.REqIsGaloisTheory_3.powLeAdd_18
+  class 1 | rewrite   | card_eq_zero_of_infinite | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LogScaleStepFunctions/OneLeSqrt.lean:36 | ArtinLSeries.IsGaloisBigOperatorsTheory.primeDiscrLeOne
+  class 1 | rewrite   | sqrt_eq_zero_of_nonpos | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/MidCells.lean:74 | ArtinLSeries.LocalResolutionData.NeZeroMeasureTheoryTheory.distBound_271
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/LowDigitEstimates/ValueEqZero.lean:60 | ArtinLSeries.LocalResolutionData.IsGaloisNeZeroTheory_2.valueEqZero_486
+  class 1 | rewrite   | sInf_empty | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean:64 | ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.finsuppIdentity_11
+  class 1 | rewrite   | sInf_empty | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean:75 | ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.flatEqZero
+  class 1 | rewrite   | sInf_of_not_bddBelow | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/ExpIdentityMemSubmoduleZMod2.lean:83 | ArtinLSeries.SuppRpowNonnegTheory.HfdisjHflattenTheory.flatEqZero
+  class 1 | rewrite   | sInf_empty | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/GamPrimitiveElementConstant6.lean:74 | ArtinLSeries.IPosFlatTheory.SInfEmptyIPosTheory.gamPrimitiveElementConstant_7
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LocalResolutionData.lean:234 | ArtinLSeries.IoiMeasurableSetIoiTheory.integrableOnGtIoi_4
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LocalResolutionData.lean:249 | ArtinLSeries.IoiMeasurableSetIoiTheory.mulEqLog_2
+  class 1 | rewrite   | integral_undef | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/LogLeSubalgebra.lean:56 | ArtinLSeries.RpowPosOfPosNEqTheory.logLeSubalgebra
+  class 1 | rewrite   | sqrt_eq_zero_of_nonpos | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/MLeLog.lean:19 | ArtinLSeries.SqrtEqZeroOfNonposLogSqrtTheory.sqrtLeV
+  class 1 | rewrite   | sSup_empty | projects/14-l-function-zeros/src/P/GaloisGaussianGeometry/PartitionStepFunctions/OfApply.lean:156 | ArtinLSeries.ShiftedCoefficientFamilies.IsChainSetIntegralCongrFunTheory.sSupIdentity_14
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/MatrixMoveHeightBounds/LogCardLeAdd.lean:81 | ZeroFreeHalfPlane.Field.Ext.subEqZero_7
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/MatrixMoveHeightBounds/LogCardLeAdd.lean:85 | ZeroFreeHalfPlane.Field.Ext.subEqZero_8
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/RestrictionOfScalars/Rel.lean:29 | ZeroFreeHalfPlane.Field.BasisRestrictScalarsLatticeHomTheory.submoduleSystemRel_6
+  class 1 | rewrite   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/RestrictionOfScalars/Rel.lean:43 | ZeroFreeHalfPlane.Field.BasisRestrictScalarsLatticeHomTheory.relIff_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/RestrictionOfScalars/Rel.lean:82 | ZeroFreeHalfPlane.Field.BasisRestrictScalarsLatticeHomTheory.tendstoIff
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/AlgebraicIntegerResidues/ExistsLabValuationSubring2.lean:88 | ZeroFreeHalfPlane.hiDistinct
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/BumpProfiles/MaxMin.lean:30 | ZeroFreeHalfPlane.maxMinEqZero
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/BumpProfiles/ToNNRealEqMaxMin.lean:34 | ZeroFreeHalfPlane.toNNRealEqMaxMin
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/BumpProfiles/ToNNRealEqMaxMin.lean:40 | ZeroFreeHalfPlane.toNNRealEqMaxMin
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/IoiIdentity2.lean:116 | ZeroFreeHalfPlane.ioiIdentity_9
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/IoiIdentity4.lean:84 | ZeroFreeHalfPlane.ioiIdentity_10
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/PrimesEqPrime.lean:88 | ZeroFreeHalfPlane.ioiEqExp
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/SubLeRexp.lean:36 | ZeroFreeHalfPlane.xBound_12
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/ArithmeticFunctionVonMangoldt.lean:40 | ZeroFreeHalfPlane.primesEqLSeries_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/ArithmeticFunctionVonMangoldt.lean:76 | ZeroFreeHalfPlane.lSeriesSummable_5
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/RiemannZetaNeZero.lean:21 | ZeroFreeHalfPlane.riemannZetaNeZero_2
+  class 1 | term      | riemannZeta_ne_zero_of_one_le_re | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/TendstoAtTop.lean:22 | ZeroFreeHalfPlane.analyticAtInProof_25
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ExponentialGrids/AddIdentity.lean:65 | ZeroFreeHalfPlane.IndicatorUnionOfDisjointIocTheory.valueEqZero_207
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ExponentialGrids/IcoLeExp.lean:144 | ZeroFreeHalfPlane.valueEqZero_143
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ExponentialGrids/IcoLeExp2.lean:291 | ZeroFreeHalfPlane.IcoEqEmptyOfLeCompDivTheory.icoLeExp_4
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/GaloisConjugateShifts/ZModGtDepth.lean:79 | ArtinLSeries.GaloisConjugateShifts.CurryArrowCongrTheory.zModGtDepth
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ParameterInequalities/MatrixLePow2.lean:223 | ZeroFreeHalfPlane.subringLePow
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ScaleParameters/RangeFinDet.lean:110 | ZeroFreeHalfPlane.measurableConditionLeOne
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/MaxMinToNNReal.lean:36 | ZeroFreeHalfPlane.AbsMaxSubMaxLeMaxAbsMinSubMinLeMaxTheory.xMemIoo
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/MaxMinToNNReal.lean:175 | ZeroFreeHalfPlane.xBound_5
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/MeasurableConditionGtToNNReal.lean:141 | ZeroFreeHalfPlane.measurableConditionGtIccLog_3
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/AlgebraicWitnessBounds/SqrtBound.lean:54 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.CardCoeSetEqSumMapToListTheory.logBound_372
+  class 1 | rewrite   | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/RationalBoxSums/Coord.lean:123 | ArtinLSeries.Filter.ValLtAddMulDivLeftTheory.SqrtEqZeroAddMulDivLeftTheory.sqrtIdentity_20
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/LocalDegreesAtPrimes/PadicLogBounds/MDvdD.lean:85 | ZeroFreeHalfPlane.ModelCondition.mDvdD
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/ConePointAverages/SubLeSum.lean:100 | ZeroFreeHalfPlane.Cone.AbsMaxSubMaxLeAbsToNNRealEqZeroTheory.subEqCard_4
+  class 1 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/LogMeasureWeights/WeightFamilyBounds/LamCard.lean:263 | ZeroFreeHalfPlane.lamCard
+  class 1 | term      | div_eq_zero_iff | projects/14-l-function-zeros/src/P/RationalPointApproximation/BoxShearEstimates/SupportMonomialData.lean:28 | ZeroFreeHalfPlane.cDistinct_12
+  class 1 | term      | div_eq_zero_iff | projects/14-l-function-zeros/src/P/RationalPointApproximation/BoxShearEstimates/SupportMonomialData.lean:38 | ZeroFreeHalfPlane.cDistinct_12
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/RationalPointApproximation/RationalPointSteps/LastIdentity.lean:117 | ZeroFreeHalfPlane.lastIdentity_4
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/MatrixIdentity.lean:146 | ArtinLSeries.RampProfiles.subEqMax_5
+  class 1 | rewrite   | log_neg_eq_log | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean:75 | ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.ofApplyIdentity_23
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/ArtinLSeriesMatrixCondition.lean:206 | ArtinLSeries.ShiftedCoefficientFamilies.CardFilterPiFinsetEqOfMemToNatEqTheory.logLePow_33
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/PowBound4.lean:129 | ArtinLSeries.CoefficientNets.NeZeroMeasureTheoryTheory_2.powBoundInProof_589
+  class 1 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/RangeBound.lean:31 | ArtinLSeries.CoefficientNets.RpowAddOneRpowIntCastTheory_2.rangeBound_37
+  class 1 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/RangeBound2.lean:30 | ArtinLSeries.Filter.MeasureTheoryRpowLeRpowTheory.RpowAddOneRpowIntCastTheory.rangeBound_51
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/FamilyClosenessBounds/SubmoduleSqrt.lean:38 | ArtinLSeries.CutOutInWeightImpl.PermCondition.RestrictRestrictContinuousOnInvTheory_2.ioiLeLog_4
+  class 1 | rewrite   | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/AddIdentity.lean:66 | ArtinLSeries.BoxShearEstimates.EtaleCoordinatesGenusCondition.MulSelfSqrtSqrtNonnegTheory.sqrtLeMax
+  class 1 | term      | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/AddIdentity.lean:69 | ArtinLSeries.BoxShearEstimates.EtaleCoordinatesGenusCondition.MulSelfSqrtSqrtNonnegTheory.sqrtLeMax
+  class 1 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/LamEqMul.lean:205 | ArtinLSeries.BoxShearEstimates.lamEqMul_3
+  class 1 | rewrite   | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/MvPolynomialLeSqrt.lean:41 | ArtinLSeries.BoxShearEstimates.SqrtEqZeroNodesTheory.xLeSqrt_6
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/SqrtBound.lean:68 | ArtinLSeries.BoxShearEstimates.EtaleCoordinatesGenusCondition.IoiSubsetIoiIocSubsetIoiSelfTheory.ioiEqSum_3
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/AddLeLog.lean:21 | ArtinLSeries.CutOutInWeightImpl.PermCondition.RpowNonnegRpowAddTheory.addLeLog_21
+  class 1 | rewrite   | rpow_def_of_neg | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/HUSqrtNonneg.lean:129 | ArtinLSeries.BoxShearEstimates.matrixLogBound
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/Matrix.lean:213 | ArtinLSeries.CoefficientNets.RangeFactorizationToNatEqMaxTheory.zMod_124
+  class 1 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/PowBound2.lean:100 | ArtinLSeries.RampProfiles.SqrtRpowLeRpowOfExponentLeTheory.ToExtBigOperatorsTheory.powBoundInProof_339
+  class 1 | term      | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/PushEqZero.lean:143 | ArtinLSeries.RampProfiles.SqrtRpowLeRpowOfExponentLeTheory.pushEqZero
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RampProfiles/SubringIdentityIdentity.lean:70 | ArtinLSeries.RampProfiles.PowLeNamesTheory_2.minUnfoldEq
+  class 1 | rewrite   | log_zero zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/Choice.lean:197 | ArtinLSeries.Base.choice
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/ExistsNeZeroLog.lean:62 | ArtinLSeries.Base.BaseRpowMulTheory.existsNeZeroLog_11
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/ExistsNeZeroLog.lean:72 | ArtinLSeries.Base.BaseRpowMulTheory.existsNeZeroLog_11
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/Matrix.lean:188 | ArtinLSeries.Base.addEqSubringIdentity_3
+  class 1 | rewrite   | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/ExistsNeZeroLog2.lean:70 | ArtinLSeries.ResidueFamilyEstimates.powBoundInProof_1524
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/ToNNRealOfApply.lean:130 | ArtinLSeries.CutOutInWeightImpl.HPosMeasureTheoryTheory.toNNRealOfApply_3
+  class 1 | rewrite   | integral_undef | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RationalPointProperty/DistEqCone.lean:110 | ZeroFreeHalfPlane.Cone.coneLeLog_2
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/DepIndicatorLeC.lean:102 | ArtinLSeries.IndicatorProfiles.ValRevMeasurableSetLtTheory.minBound_10
+  class 1 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/ToNNReal.lean:34 | ArtinLSeries.IndicatorProfiles.ValRevAeRestrictMemTheory.toNNRealIdentity_29
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/SqrtDistanceBounds/Matrix2.lean:97 | ArtinLSeries.CutOutInWeightImpl.EnvBoxTheory.matrixUnfold_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueConePoints/CoordinateUpdates/CardLeRange.lean:163 | ZeroFreeHalfPlane.Field.VolumeRealIccOfLeMeasureIccLtTopTheory.cardLeMeasurePrime_2
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueConePoints/CoordinateUpdates/CardLeToNNReal.lean:197 | ZeroFreeHalfPlane.ECoeToNNRealTheory.cardLeMeasurePrime_3
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueConePoints/CoordinateUpdates/CardLeToNNReal.lean:216 | ZeroFreeHalfPlane.ECoeToNNRealTheory.cardLeMeasurePrime_3
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/CoordinateUpdates/InrOnePoint.lean:293 | ZeroFreeHalfPlane.inrOnePoint_2
+  class 1 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/DigitShiftInvariance/MeasureEqIco.lean:50 | ZeroFreeHalfPlane.HalfLeSelfIcoTheory.powEqMul_37
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueConePoints/PrimewiseSpans/CardBound.lean:114 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.InvRpowEqOrLtOfLeTheory.cardBound_48
+  class 1 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileSpans/MeasurableGe.lean:80 | ArtinLSeries.IsSaturatedImpl.MeasurableFromNatMinLeMinRightTheory.measurableGe_2
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/InrBound.lean:297 | ZeroFreeHalfPlane.Field.QuantitativeImpl.IsGaloisHouseTheory.inrBound_3
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/LabLeMass.lean:263 | ZeroFreeHalfPlane.Field.QuantitativeImpl.LogZeroIsGaloisTheory.labLeMass
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/MatrixBound.lean:28 | ZeroFreeHalfPlane.Field.QuantitativeImpl.LogZeroIsGaloisTheory.matrixBound_89
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/MatrixLeLab2.lean:53 | ZeroFreeHalfPlane.Field.QuantitativeImpl.matrixLeLab
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/OnePoint.lean:247 | ZeroFreeHalfPlane.WiExistsFinSuccTheory.inrBound_3
+  class 1 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/OnePoint2.lean:33 | ZeroFreeHalfPlane.ExistsFinSuccHNcardTheory.locLeMul
+  class 1 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/TransvectionCones/MinMax.lean:26 | ZeroFreeHalfPlane.Cone.Order.MinDefCoeMaxTheory.minMaxEqZero
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueGeometry/AdaptedBases/Box.lean:37 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 1 | term      | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/ModuleRealization/ZModSubmoduleSubfield.lean:100 | ArtinLSeries.WittLinearExtension.ModuleRealization.IsAlgClosedCharZeroCondition.PrimeSubfieldCondition_7.wittVectorIdentity
+  class 1 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/TeichmullerFibres/LocConeRev.lean:297 | ArtinLSeries.ProjectiveLineCones.MeasureTheoryBigOperatorsTheory.locConeRev
+  class 2a | offered   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExpEqDedekindZeta2.lean:98 | ArtinLSeries.GalIsDedekindDomainTheory.InfinitePlaceIsDedekindDomainTheory.hasSumGtLog_6
+  class 2a | offered   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/Ideal.lean:205 | ArtinLSeries.ExpTsumPrimesLogEqTsumNatCastMulTheory.hasSumLog
+  class 2 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/PolynomialMvPolynomial.lean:57 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.DedekindZetaResiduePosDedekindZetaTheory.asIdealNeBotMem
+  class 2 | rewrite   | inv_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis2.lean:43 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrGammaEqZero
+  class 2a | offered   | inv_zero | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean:146 | DeductionImpl.LSeriesContinuation.normBoundInProof_94
+  class 2a | offered   | div_zero zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/PowLeSubring.lean:42 | ArtinLSeries.ResidueInvariance.PowLeOfLeOneInvPosTheory.matrixNonneg_34
+  class 2a | offered   | div_zero log_zero zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SubmoduleLeSqrt.lean:65 | ArtinLSeries.RampProfiles.NSideTheory.LogNegEqLogCeilZeroTheory.ofApplyIdentity_20
+  class 2a | offered   | Gamma_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/DifferentiableEqGamma.lean:16 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.AddTwoAnalyticOrderAtIdTheory.gammaIdentity_3
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/OrderIdentity.lean:36 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.orderIdentity_6
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SubgroupZpowers.lean:163 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.ExistsIsConjOfIsRamifiedIsComplexTheory.logDerivIdentity
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/SummablePrimeDiscr.lean:43 | ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.SummableNatRpowCardEqZeroOfTheory.summableGtLog_10
+  class 2 | term      | Gammaℝ_eq_zero_iff | projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis2.lean:40 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrGammaEqZero
+  class 2 | rewrite   | Gamma_zero | projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis2.lean:41 | ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrGammaEqZero
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/RationalMapPullbacks/MatrixOnePoint2.lean:120 | ArtinLSeries.SubalgebraAbsoluteValueCondition.IntegralCompAddDivRootMultiplicityTheory.integralEqSum_3
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/SaturatedSystems/ExpLeMul.lean:170 | ArtinLSeries.FullImpl.MulLeMulOfNonnegLeftCeilMonoTheory.TsubLeTsubRightTsubLeSelfTheory.rangeIndicatorEqFilterIndicator
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/LamGe.lean:143 | ArtinLSeries.BoxTileEstimates.IntegralIccEqIntegralIocSetTheory.cardBound_112
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/LocEqMeasure.lean:32 | ArtinLSeries.BoxTileEstimates.RevMeasureTheoryTheory.IntegralZeroMeasureRestrictEmptyTheory.ioiLeOne_2
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/LogBound8.lean:34 | ArtinLSeries.BoxTileEstimates.IntegralIccEqIntegralIocSetTheory_2.coneLeMul
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/PowBound.lean:117 | ArtinLSeries.BoxTileEstimates.HrrHssTheory.powBoundInProof_948
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/RangeIoiEq.lean:37 | ArtinLSeries.BoxTileEstimates.DistCommMeasureTheoryTheory.ioiLeOne
+  class 2a | offered   | card_eq_zero_of_infinite | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SubmoduleIdentity2.lean:128 | DeductionImpl.LSeriesContinuation.submoduleLeB
+  class 2a | offered   | card_eq_zero_of_infinite | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SubmoduleIdentity2.lean:169 | DeductionImpl.LSeriesContinuation.submoduleIdentity_96
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/DistLeMul.lean:103 | ArtinLSeries.MatrixDimDimData.distLeMul_10
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/LogBound.lean:60 | ArtinLSeries.Filter.FloorNonnegCardIccTheory.logBound_91
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/WordOneLe.lean:289 | ArithmeticProofFramework.WordSumSumSumCommTheory.submoduleInProof_28.aevalIff
+  class 2a | offered   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/DyadicCycleBound/SortingByKeys/InlIdentityInlCondition.lean:46 | ArithmeticProofFramework.DyadicCycleBound.equivLeCard
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:26 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2 | rewrite   | toReal_top | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/PrimeDigitModel.lean:377 | ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.isFiniteMeasureEqReal
+  class 2 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:247 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/IteratedBoxSums/DisjointKeyEq.lean:143 | ArtinLSeries.LocalResolutionData.REqIsGaloisTheory.IsGaloisPiOptionEquivProdTheory.disjointKeyEq
+  class 2 | offered   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/IdealInclusionLePow.lean:64 | ArtinLSeries.IsGaloisSqrtTheory.IntegralZeroIoiTheory.ClsPrimesCondition.ioiIdentity_26
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/PrimeSupportAssembly/PrimeDiscrLeSubalgebra.lean:257 | ArtinLSeries.QuantitativeNeZeroStartScData.primeDiscrLeSubalgebra
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/AlgebraicIntegerResidues/CardLeAnalyticAt.lean:94 | ZeroFreeHalfPlane.Field.QuantitativeImpl.NodupFlatMapNodupSingletonTheory.sqrtBound
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/PrimesEqPrime.lean:94 | ZeroFreeHalfPlane.ioiEqExp
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevIntegrals/PrimesEqPrime.lean:116 | ZeroFreeHalfPlane.summableGtLog_5
+  class 2 | term      | riemannZeta_ne_zero_of_one_le_re | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/ValueEqZero.lean:80 | ZeroFreeHalfPlane.valueEqZero_718
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/DigitExpansions/UnfoldEqOrLtLe.lean:206 | ZeroFreeHalfPlane.unfoldEqOrLtLe
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ExponentialGrids/IccMembership.lean:149 | ZeroFreeHalfPlane.HcposHceilTheory.icoExp_2
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ExponentialGrids/IccMembership.lean:176 | ZeroFreeHalfPlane.HcposHceilTheory.iccMembership_3
+  class 2 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/CardIdealEqFinrank.lean:112 | ZeroFreeHalfPlane.cardIdealEqFinrank
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ParameterInequalities/DistLeMatrix.lean:188 | ZeroFreeHalfPlane.distLeMatrix_10
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ResidueVariableParts/IcoIndicatorLog.lean:317 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.expStrictBound
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ResidueVariableParts/IcoIndicatorLog.lean:329 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.expStrictBound
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ScaleParameters/RangeIoi.lean:51 | ZeroFreeHalfPlane.rangeIoiLeLog
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/PrimesIdentity.lean:144 | ZeroFreeHalfPlane.MeasurableFloorMeasurableOfTheory.primesIdentity_2
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/WitnessPrimePowers/CardBound.lean:87 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.CoeffCondition.CardEqNatCardHundredTheory.cardLePow_20
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/LiftingModels/RangeIoiLeMatrix.lean:143 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.TEqIndepTheory.rangeIoiLeMatrix
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/AlgebraMapMemCardIdentity.lean:211 | ArtinLSeries.LamDenseIsDenseLamData.addBound_373
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/ConePointAverages/MeasurableConditionIdentity.lean:223 | ZeroFreeHalfPlane.Cone.measurableConditionIdentity
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/WeightFamilyBounds/GamLeCard.lean:184 | ZeroFreeHalfPlane.Cone.gamEqCard_4
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/WeightFamilyBounds/SubmonoidEndLeLam.lean:257 | ZeroFreeHalfPlane.Field.QuantitativeImpl.GeneralPositionImpl.submonoidEndLeLam
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/WeightFamilyBounds/SubmonoidEndLeLam2.lean:270 | ZeroFreeHalfPlane.submonoidEndLeLam
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/RationalPointApproximation/BoxShearEstimates/ResEqDist.lean:96 | ArtinLSeries.BoxShearEstimates.MeasureTheoryBigOperatorsTheory_2.resEqDist
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/RationalPointApproximation/RationalPointSteps/PowBound.lean:79 | ZeroFreeHalfPlane.Field.QuantitativeImpl.logBound_164
+  class 2a | offered   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/LogIdentity.lean:190 | ArtinLSeries.CoefficientNets.logIdentity_82
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/RangeBound.lean:33 | ArtinLSeries.CoefficientNets.RpowAddOneRpowIntCastTheory_2.rangeBound_37
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/RangeBound2.lean:32 | ArtinLSeries.Filter.MeasureTheoryRpowLeRpowTheory.RpowAddOneRpowIntCastTheory.rangeBound_51
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/FamilyClosenessBounds/LogBound2.lean:164 | ArtinLSeries.ResidueFamilyEstimates.ContinuousCoeContinuousOnInvTheory.integrableGtVolume_2
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/GaloisShiftParameters/ResGtBMembership.lean:179 | ArtinLSeries.GaloisConjugateShifts.OneLeCeilIffRestrictRestrictTheory.rangeIoiLePow_3
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/SqrtBound2.lean:269 | ArtinLSeries.BoxShearEstimates.EtaleCoordinatesGenusCondition.sqrtBound_44
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/Matrix2.lean:76 | ArtinLSeries.CutOutInWeightImpl.SubringCondition_2.IcoSubsetIcoTsubAddMinTheory.submoduleMatrixEqZero
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/AddIdentity.lean:48 | ArtinLSeries.ResidueFamilyEstimates.ContinuousOnInvIooSubsetIccSelfTheory.integrableGtVolume_2
+  class 2a | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/RangeIoiIdentity.lean:42 | ArtinLSeries.ResidueFamilyEstimates.TsubEqZeroOfLeLeOneTheory.rangeIoiIdentity_8
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/DistLeAdd.lean:100 | ArtinLSeries.ResidueFamilyEstimates.HconeLeOneTheory.distLeAdd_26
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/MulLeMatrix.lean:92 | ArtinLSeries.CutOutInWeightImpl.matrixLog_5
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/MulLeMatrix.lean:93 | ArtinLSeries.CutOutInWeightImpl.matrixLog_5
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/MulLeMatrix.lean:111 | ArtinLSeries.CutOutInWeightImpl.matrixLog_5
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/MulLeMatrix.lean:113 | ArtinLSeries.CutOutInWeightImpl.matrixLog_5
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/MulLeMatrix.lean:120 | ArtinLSeries.CutOutInWeightImpl.matrixLog_5
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/RangeLeAdd.lean:183 | ArtinLSeries.IndicatorProfiles.CoeZeroMeasurableSetTheory.coneLeMatrixZMod
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/RangeEqRangeIoi.lean:42 | ZeroFreeHalfPlane.icoEqIoi
+  class 2a | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/TransvectionCones/DistLePow2.lean:108 | ArtinLSeries.GaloisConjugateShifts.LtDefZModTheory.distLePow_37
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/ProjectiveLineCones/FilterRange.lean:259 | ArtinLSeries.ProjectiveLineCones.antitoneConditionFilterRange
+  class 2a | offered   | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/TeichmullerFibres/PowBoundFinsuppSingle.lean:87 | ArtinLSeries.ProjectiveLineCones.SingleSubHstartTheory.subgroupSubGt_5
+  class 3 | offered   | div_zero | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TelescopingSums/Telescope.lean:60 | ZeroFreeHalfPlane.Field.QuantitativeImpl.IcoEqEmptyOfLeTelescopeTheory.mvPolynomialEqIco
+  class 3 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FrobeniusFiberBounds/BindLePow.lean:83 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.SqrtZeroInvLeCommTheory.bindLePow
+  class 3 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FrobeniusFiberBounds/BindLePow.lean:89 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.SqrtZeroInvLeCommTheory.bindLePow
+  class 3 | rewrite   | div_zero zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FrobeniusFiberBounds/BindLePow.lean:95 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.SqrtZeroInvLeCommTheory.bindLePow
+  class 3 | rewrite   | integral_undef | projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/CexpBound.lean:119 | ArtinLSeries.cexpBound_4
+  class 3 | rewrite   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/PolynomialEvalEval.lean:68 | ArtinLSeries.MemSphereIffNormDiffContOnClTheory.NcardDiffSingletonOfMemFiniteSdiffTheory.powIdentity_475
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ArtinLFunctions/TestFunctionApproximation/ExpBound.lean:29 | ArtinLSeries.IntervalIntegralEVariationOnTheory.LeFloorFloorEqIffTheory.expBound_100
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/BinaryFormHeights/SubSupportMonomialCondition.lean:85 | ZeroFreeHalfPlane.Field.OptionEquivSumPUnitIffTrueTheory.subEqZero_16
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/BinaryFormInterpolation/InterpolationDegreeBounds/LogBound.lean:229 | ArtinLSeries.NodeInterpolation.NodeInjInjectiveNodeData.logBound_275
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:116 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/14-l-function-zeros/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:61 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:189 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:97 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:107 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsLeOfTendstoOfTendsto
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:160 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.leAntisymmMatrixGt
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PartitionPaths/ExistsContContinuous.lean:147 | ArithmeticProofFramework.ClassDefReducibilityWarnTheory.existsContContinuous
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:195 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/OfApply.lean:152 | ArithmeticProofFramework.FlatRealization.IciInnerProductSpaceTheory.relBound_65
+  class 3 | rewrite   | sSup_empty | projects/14-l-function-zeros/src/P/Framework/GaussianModels/StepRankIntegrals/SetoidComap.lean:150 | ArithmeticProofFramework.ClassDefReducibilityWarnTheory.antitoneOnGtSSup
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:130 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:81 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:96 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:102 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:103 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:157 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:242 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:257 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:51 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:79 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:97 | ArithmeticProofFramework.SpaceAnalyticAtCondition.comapSubmoduleIdentity_20
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:218 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:336 | ArithmeticProofFramework.TensorValuation.expBound_68
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:578 | ArithmeticProofFramework.TensorValuation.expInProof_38
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:55 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/FrobeniusLocalAnalysis/FrameWeightProfiles/Tangent.lean:76 | ArtinLSeries.LocalImpl.StarCondition.matrixGtEqZero
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/MatrixMoveHeightBounds/AddBound.lean:78 | ZeroFreeHalfPlane.Field.IntegralBiUnionFinsetVolumeRealIocTheory.valueEqZero_324
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/GaloisGeometryBaseChange/RestrictionOfScalars/MatrixDistinct.lean:109 | ZeroFreeHalfPlane.Field.NumberFieldBasisFinrankActData.matrixDistinct_5
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/PiecewiseProfileBounds/BoundCondition.lean:81 | ZeroFreeHalfPlane.MaxLeMaxAntitoneTheory.BoundCondition.pairIdentityBound_12
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/PiecewiseProfileBounds/BoundCondition.lean:101 | ZeroFreeHalfPlane.MaxLeMaxAntitoneTheory.BoundCondition.pairIdentityBound_12
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/PiecewiseProfileBounds/BoundCondition.lean:123 | ZeroFreeHalfPlane.MaxLeMaxAntitoneTheory.BoundCondition.pairIdentityBound_12
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TentProfiles/GramEqDet.lean:70 | ZeroFreeHalfPlane.FilterPrimesPrimesCondition.integrableOnLeMul
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/DivisorsImageIdentity.lean:43 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.CurToNNRealTheory.IntegrableOnIocInlApplyTheory.integrableOnGtDivisorsImage
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/DivisorsImageIdentity.lean:77 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.CurToNNRealTheory.IntegrableOnIocInlApplyTheory.divisorsImageIdentity_6
+  class 3 | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/PowLeMatrix.lean:54 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.CurToNNRealTheory.DataImpl.topLeMul_2
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/SubmonoidEndBound.lean:94 | ZeroFreeHalfPlane.Field.QuantitativeImpl.FrobeniusPrimeWitnesses.CurToNNRealTheory.divisorsImageIdentity_4
+  class 3 | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/TopEqRes.lean:41 | ZeroFreeHalfPlane.Field.QuantitativeImpl.InrApplyIntegrableOnIocTheory.topEqRes
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/DivisorsImageIdentity.lean:43 | ArtinLSeries.ResidueInvariance.IntegrableOnIocInlApplyTheory_2.integrableOnGtDivisorsImage
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/DivisorsImageIdentity.lean:77 | ArtinLSeries.ResidueInvariance.IntegrableOnIocInlApplyTheory_2.divisorsImageIdentity_6
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaussianGeometryMethod/RandomIntegerVariables/Measure.lean:80 | ArithmeticProofFramework.Ultralimits.uniformOnEqNcard_2
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/IntegralSubmoduleSystems/ScalarRestriction/RelStrict.lean:22 | ZeroFreeHalfPlane.Field.relInProof_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/IntegralSubmoduleSystems/ScalarRestriction/RelStrict.lean:51 | ZeroFreeHalfPlane.Field.aLeB_31
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/IntegralSubmoduleSystems/ScalarRestriction/RelStrict.lean:67 | ZeroFreeHalfPlane.Field.relInProof_14
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/IntegralSubmoduleSystems/ScalarRestriction/RelStrict.lean:69 | ZeroFreeHalfPlane.Field.relInProof_14
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/IntegralSubmoduleSystems/ScalarRestriction/RelStrict.lean:80 | ZeroFreeHalfPlane.Field.relInProof_14
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/IntegralSubmoduleSystems/ScalarRestriction/RelStrict.lean:82 | ZeroFreeHalfPlane.Field.relInProof_14
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/LogMeasureWeights/LatticeResidueCounting/CardAlgebraMap.lean:158 | ZeroFreeHalfPlane.Field.QuantitativeImpl.PairMemDomUpperData.logBound_162
+  class 3 | offered   | log_zero | projects/14-l-function-zeros/src/P/LogMeasureWeights/LatticeResidueCounting/DistLeMul.lean:42 | ZeroFreeHalfPlane.logBound_93
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/LogMeasureWeights/LatticeResidueCounting/SubmoduleConditionLeSqrt.lean:31 | ZeroFreeHalfPlane.Field.QuantitativeImpl.KerDefSuccPredEqOfPosTheory.logLeCard_3
+  class 3 | offered   | log_zero | projects/14-l-function-zeros/src/P/LogMeasureWeights/LatticeResidueCounting/SubmoduleSizeLog.lean:154 | ZeroFreeHalfPlane.Field.QuantitativeImpl.GeneralPositionImpl.submoduleSizeLog
+  class 3 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/BoxSideParameters/SideBound5.lean:272 | ArtinLSeries.RampProfiles.NSideTheory.NSideTheory_2.sideBound_11
+  class 3 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ProductApproximation/Height.lean:81 | ArtinLSeries.CutOutInWeightImpl.SubringCondition_2.BaseSqrtLeLeftTheory.Base.heightImpl
+  class 3 | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ComapSubmodule.lean:111 | ArtinLSeries.ValAddOfLtCoeIcoTheory.FoldrConsFoldrTheory.distLeAdd_32
+  class 3 | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ComapSubmodule2.lean:111 | ArtinLSeries.ValAddOfLtCoeIcoTheory_3.FoldrConsFoldrTheory.distLeAdd_32
+  class 3 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/DigitShiftInvariance/ZModEqIndicatorIdentity.lean:140 | ZeroFreeHalfPlane.zModEqIndicatorIdentity_2
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/LabLePow.lean:89 | ZeroFreeHalfPlane.Field.QuantitativeImpl.IntCastEqIntCastIffMapEqImageTheory.evalLeRange
+  class 3 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/LabLePow.lean:96 | ZeroFreeHalfPlane.Field.QuantitativeImpl.IntCastEqIntCastIffMapEqImageTheory.evalLeRange
+  class 3 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:68 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2
+  class 4 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/UnivStrictBound.lean:130 | DeductionImpl.ArtinReciprocity.SepUnivSummableNatRpowInvTheory.univStrictBound_3
+  class 4 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ClassFieldTheory/IdealLSeries/DedekindZetaEqLog.lean:97 | DeductionImpl.ArtinReciprocity.AlgebraMapCondition_5.arithmeticFunctionLeOne_2
+  class 4 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ClassFieldTheory/IdealLSeries/DedekindZetaEqLog.lean:215 | DeductionImpl.ArtinReciprocity.AlgebraMapCondition_5.dedekindZetaEqLog
+  class 4 | rewrite   | inv_zero | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/GammaLeExp.lean:113 | DeductionImpl.LSeriesContinuation.gammaLeExp_4
+  class 4 | offered   | div_zero | projects/14-l-function-zeros/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:211 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 4 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/GaloisResidueFamilies/DepthFamilyConstruction/InjectiveGt.lean:28 | ArtinLSeries.QuantitativeNeZeroSubmoduleDepthData.DivEqOfEqMulLeftSigmaEquivProdTheory.injectiveGt_6
+  class 4 | rewrite   | div_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RationalPointProperty/ExistsNeZeroFam.lean:57 | ArtinLSeries.CutOutInWeightImpl.BoxNeZeroTheory.sumLeAdd
+  class 4 | rewrite   | inv_zero | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/SqrtDistanceBounds/ElimNeZeroCondition5.lean:78 | ArtinLSeries.CutOutInWeightImpl.EnvBoxTheory.SqrtBoxTheory.ofApplySubmodule
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/FilterGtNhdsWithin.lean:66 | ArtinLSeries.AnalyticOrderNatAtDivTheory.filterGtNhdsWithin_2
+  class 4 | offered   | zero_cpow | projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/IntegralIdentity.lean:49 | ArtinLSeries.hasMellinGtMax
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/ShearedBoxEstimates/RangeIoiLeMatrix.lean:52 | ArtinLSeries.OnePointCoreTheory.subIdentity_87
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/BoxTileEstimates/TiledBoxFamilies/InjectiveLePow2.lean:174 | ArtinLSeries.BoxNeZeroTheory_2.subIdentity_87
+  class 4 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/BoxTileEstimates/TiledBoxFamilies/PowBound.lean:56 | ZeroFreeHalfPlane.binEntropyLeMul_3
+  class 4 | offered   | zero_rpow | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/CardLeLog.lean:155 | DeductionImpl.ArtinReciprocity.AlgebraMapCondition_5.cardLeLog_4
+  class 4 | offered   | zero_rpow | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/HasSumGtIdeal.lean:23 | DeductionImpl.ArtinReciprocity.AlgebraMapCondition_5.summableGtIdeal_2
+  class 4 | term      | zero_rpow | projects/14-l-function-zeros/src/P/ClassFieldTheory/ArtinReciprocity/UnivStrictBound.lean:144 | DeductionImpl.ArtinReciprocity.SepUnivSummableNatRpowInvTheory.univStrictBound_3
+  class 4 | term      | card_eq_zero_of_infinite | projects/14-l-function-zeros/src/P/ClassFieldTheory/HerbrandQuotients/IffComapAddMonoid.lean:24 | DeductionImpl.ArtinReciprocity.AddMonoidEndTheory.cardIff_8
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/HerbrandQuotients/SubgroupLeCard.lean:31 | DeductionImpl.ArtinReciprocity.NormIndex.FieldIdentitySubmatrixCondition.dNotMemAlgebraMap
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/IdealLSeries/DedekindZetaEqLog.lean:139 | DeductionImpl.ArtinReciprocity.AlgebraMapCondition_5.summableGtPrime
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/DifferentiableEqExp.lean:32 | DeductionImpl.LSeriesContinuation.addEqMellin
+  class 4 | rewrite   | tsum_eq_zero_of_not_summable | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/IdealEqUnits.lean:43 | DeductionImpl.LSeriesContinuation.sumEqCard_20
+  class 4 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/NormBound2.lean:75 | DeductionImpl.LSeriesContinuation.submoduleCompletion_11
+  class 4 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/OneLeCexp.lean:130 | DeductionImpl.LSeriesContinuation.summableExp_3
+  class 4 | offered   | zero_rpow | projects/14-l-function-zeros/src/P/ClassFieldTheory/LSeriesContinuation/SummableMemMixedEmbedding.lean:44 | DeductionImpl.LSeriesContinuation.summableGtIdeal
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/EntropyEstimates/ScaleWindowEstimates/ExistsNeZeroSubmodule.lean:59 | ArtinLSeries.Filter.MeasureTheoryBigOperatorsTheory_2.logBound_240
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/EntropyEstimates/ShiftedEntropyInequality/ConeEqSubring.lean:24 | ArtinLSeries.Filter.ToNNRealCoeCastSuccTheory.measureEqIntegral_2
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/EntropyEstimates/ShiftedEntropyInequality/ExistsNeZeroMatrix.lean:72 | ArtinLSeries.Filter.IndicatorConeTheory.logBound_240
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:42 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/BinaryFormFiltrations/LocalConditionsAtPoints/Point.lean:82 | ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_800
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:140 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/EquivalenceLoc.lean:124 | ArithmeticProofFramework.FlatRealization.IsLeftNodeTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/IsLeftNode.lean:97 | ArithmeticProofFramework.FlatRealization.IsLeftNodeTheory.logBound_401
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:15 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:21 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:315 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:88 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Bound.lean:94 | ArithmeticProofFramework.FlatRealization.BlankFlatTheory.powBoundInProof_335
+  class 4 | offered   | zero_rpow | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/CardLeSubmodule.lean:30 | ArithmeticProofFramework.FlatRealization.cardLeSubmodule
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:103 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:224 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:150 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/IsSaturated.lean:142 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.existsTopBound
+  class 4 | term      | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:20 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:27 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:29 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | of_integral_ne_zero | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/MatrixConditionEqLab.lean:47 | ArithmeticProofFramework.ResidueGeometry.PrimeCharPCondition_3.lamBound_20
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:105 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:111 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:98 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:106 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:146 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:161 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:393 | ArithmeticProofFramework.TensorValuation.expBound_30
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:123 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | outside a | log_zero | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:68 | (none)
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/Framework/TensorValuations/LiouvilleFlats/HuvNeOfMemOfNotMem.lean:72 | ArithmeticProofFramework.TensorValuation.CondSuccCondition.transvectionInProof
+  class 4 | rewrite   | div_eq_zero_iff | projects/14-l-function-zeros/src/P/GaloisGaussianGeometry/GaloisExtensionGeometry/AddNonpos.lean:70 | ArtinLSeries.PlaceApproximation.HxsCoeEqZeroTheory.addNonpos_2
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/RiemannZetaNeZero2.lean:75 | ZeroFreeHalfPlane.riemannZetaNeZero_3
+  class 4 | term      | riemannZeta_ne_zero_of_one_le_re | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ChebyshevLaplaceTransforms/RiemannZetaZeroRiemannHypothesis.lean:36 | ZeroFreeHalfPlane.riemannHypothesis_4
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/DepthMeasures/IooEqLog.lean:99 | ZeroFreeHalfPlane.DepTauCardDepData.ioiEqENNReal_11
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/DepthProfiles/Depth.lean:33 | ZeroFreeHalfPlane.integralEqMul_6
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/DepthProfiles/IocLeMvPolynomial.lean:166 | ZeroFreeHalfPlane.DepTauCardDepData.integrableOnGtRangeIndicator
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/DepthProfiles/IoiLeMvPolynomial.lean:66 | ZeroFreeHalfPlane.DepTauCardDepData.coneEqSum
+  class 4 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ResidueCoordinates/PowBound.lean:63 | ZeroFreeHalfPlane.Field.QuantitativeImpl.binEntropyLeMul_3
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/ResidueMeasureConditions/DistLeAdd4.lean:47 | ZeroFreeHalfPlane.Field.QuantitativeImpl.rangeIoiLeLog
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/IoiTowerConstants.lean:257 | ZeroFreeHalfPlane.ioiBound_4
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/LogExpLeExp.lean:51 | ZeroFreeHalfPlane.logExpEqTowerConstants
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/LogExpLeExp.lean:155 | ZeroFreeHalfPlane.logExpBound
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/TowerConstants/LogExpLeExp.lean:266 | ZeroFreeHalfPlane.logExpLeExp
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/RangeIoiLeDivisorsImage.lean:41 | ZeroFreeHalfPlane.Field.QuantitativeImpl.InrApplyIntegrableOnIocTheory.InrApplyIntegrableOnIocTheory_2.integrableOnGtDivisorsImage
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/RangeIoiLeDivisorsImage.lean:69 | ZeroFreeHalfPlane.Field.QuantitativeImpl.InrApplyIntegrableOnIocTheory.rangeIoiLeDivisorsImage
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/RangeIoiLeDivisorsImage.lean:81 | ZeroFreeHalfPlane.Field.QuantitativeImpl.InrApplyIntegrableOnIocTheory.rangeIoiLeDivisorsImage
+  class 4 | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/FiltrationReduction/TopEqPolynomialIdentity.lean:42 | ArtinLSeries.ResidueInvariance.topEqPolynomialIdentity
+  class 4 | offered   | log_zero | projects/14-l-function-zeros/src/P/GaloisReductionEstimates/ResidueInvariance/PowLeMatrix.lean:52 | ArtinLSeries.ResidueInvariance.NeZeroAlgebraicNumbersCurData.topLeMul_3
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/GaloisResidueFamilies/DepthFamilyDistances/PowBound2.lean:40 | ArtinLSeries.QuantitativeNeZeroSubmoduleDepthData.IsGaloisDistTriangleTheory.SubalgebraCondition_4.powBoundInProof_528
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/LocalDegreesAtPrimes/WordMatrices/OneLeLim.lean:184 | ArithmeticProofFramework.SubMatrixWordWordData.LamFilterConditionFinOneLeData.integralIdentityLeEvalDistinct
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/WeightFamilyBounds/OnePointZMod.lean:83 | ZeroFreeHalfPlane.Field.QuantitativeImpl.GeneralPositionImpl.zModBound_23
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/LogMeasureWeights/WeightFamilyBounds/OnePointZMod2.lean:81 | ZeroFreeHalfPlane.zModBound_25
+  class 4 | offered   | log_zero | projects/14-l-function-zeros/src/P/RationalPointApproximation/StepIntegrals/LastCases.lean:101 | ZeroFreeHalfPlane.topEqRes_2
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/CoefficientNets/LogLeMatrix.lean:218 | ArtinLSeries.CoefficientNets.NeZeroMeasureTheoryTheory_2.measurableConditionIcoIndicator
+  class 4 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/FamilyClosenessBounds/DistBound5.lean:41 | ArtinLSeries.ResidueFamilyEstimates.TilesHXTheory.minEqMul_2
+  class 4 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/FamilyClosenessBounds/DistBound5.lean:51 | ArtinLSeries.ResidueFamilyEstimates.TilesHXTheory.minEqA_2
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/OrderReduction/DBound.lean:108 | ArtinLSeries.CutOutInWeightImpl.LieSubNormalizerClsData.rangeIoiNonneg_6
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/RationalPointProperty/RestrictLeCard.lean:85 | ArtinLSeries.ResidueFamilyEstimates.NeZeroMeasureTheoryTheory.xLeAdd_8
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/RangeIoiLeMatrix.lean:33 | ArtinLSeries.ResidueFamilyEstimates.TsubEqZeroOfLeLeOneTheory.integrableOnGtIoi_16
+  class 4 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/ResidueFamilyEstimates/RangeIoiLeMatrix.lean:53 | ArtinLSeries.ResidueFamilyEstimates.TsubEqZeroOfLeLeOneTheory.rangeIoiIdentity_10
+  class 4 | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ComapSubmodule3.lean:112 | ArtinLSeries.ValAddOfLtValCastOfLtTheory.FoldrConsFoldrTheory.distLeAdd_32
+  class 4 | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/DistBound.lean:117 | ArtinLSeries.ResidueFamilyEstimates.LeOneAddRightTheory.distLeAdd_66
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/PowLeLog2.lean:127 | ArtinLSeries.RpowAddOneIooSubsetIccSelfTheory.integrableOnGtIoi_14
+  class 4 | offered   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ProdEqMulProdSdiffSingletonOfMemRpowNonneg.lean:78 | ArtinLSeries.ResidueFamilyEstimates.powLeMul_39
+  class 4 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/RpowOneZMod.lean:184 | ArtinLSeries.ResidueFamilyEstimates.mulBoundInProof_203
+  class 4 | offered   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ZModGtCard.lean:79 | ArtinLSeries.ResidueFamilyEstimates.ProdEqMulProdSdiffSingletonOfMemTheory_2.powLeMul_39
+  class 4 | rewrite   | zero_rpow | projects/14-l-function-zeros/src/P/ResidueBoxFamilies/UniformVariables/ZModGtCard2.lean:153 | ArtinLSeries.FullImpl.CardFiberEqOfMemRangeSumConstNatTheory.mulBoundInProof_203
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/DotProductLeOne.lean:143 | ArtinLSeries.CutOutInWeightImpl.EnvBoxTheory.EnvBoxTheory_2.MeasurableCeilMeasurableOfTheory.matrixEqZero_174
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/RampProfileBounds/RangeIff.lean:126 | ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.idealEqZero_3
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/CexpToNNReal.lean:169 | ArtinLSeries.CutOutInWeightImpl.PermCondition.cexpToNNReal_4
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/CexpToNNReal.lean:189 | ArtinLSeries.CutOutInWeightImpl.PermCondition.cexpToNNReal_3
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/MatrixLeToNNReal.lean:168 | ArtinLSeries.CutOutInWeightImpl.ToNNRealEqZeroHPosTheory.maxBound_91
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/ResidueBoxProfiles/ScaleIndicatorProfiles/ToNNRealOfApply.lean:56 | ArtinLSeries.CutOutInWeightImpl.maxLeSub_2
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/CoordinateUpdates/InrOnePoint.lean:57 | ZeroFreeHalfPlane.logBound_35
+  class 4 | offered   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/CoordinateUpdates/InrOnePoint.lean:68 | ZeroFreeHalfPlane.logBound_35
+  class 4 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileLinks/DistEqRange.lean:319 | ZeroFreeHalfPlane.TsubEqZeroOfLeHYTheory.distEqRange
+  class 4 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileLinks/DistEqRange.lean:320 | ZeroFreeHalfPlane.TsubEqZeroOfLeHYTheory.distEqRange
+  class 4 | term      | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileLinks/RangeLeDist.lean:269 | ZeroFreeHalfPlane.TsubEqZeroOfLeHYTheory.rangeLeDist
+  class 4 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileLinks/SpanRangeIdentity.lean:136 | ZeroFreeHalfPlane.Cone.MeasurableConstEqvTheory.mulEqSub_7
+  class 4 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileSpans/AddEqMin.lean:52 | ZeroFreeHalfPlane.Cone.minEqA
+  class 4 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileSpans/AddEqMin.lean:67 | ZeroFreeHalfPlane.Cone.minEqMul
+  class 4 | rewrite   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileSpans/ConeIdentity3.lean:120 | ArtinLSeries.IsSaturatedImpl.ConesTsubLeTsubIffRightTheory.maxEqMin_4
+  class 4 | offered   | tsub_eq_zero_of_le | projects/14-l-function-zeros/src/P/ResidueConePoints/ProfileSpans/ConeIdentity3.lean:123 | ArtinLSeries.IsSaturatedImpl.ConesTsubLeTsubIffRightTheory.maxEqMin_4
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/CastSuccEqMatrix.lean:65 | ZeroFreeHalfPlane.Field.QuantitativeImpl.IsGaloisHouseTheory.SnocLastSnocCastSuccTheory.cardBound_205
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/CastSuccEqMatrix.lean:72 | ZeroFreeHalfPlane.Field.QuantitativeImpl.IsGaloisHouseTheory.SnocLastSnocCastSuccTheory.cardBound_205
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/Matrix2.lean:104 | ZeroFreeHalfPlane.Field.QuantitativeImpl.LogZeroIsGaloisTheory.cardBound_216
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/Matrix2.lean:111 | ZeroFreeHalfPlane.Field.QuantitativeImpl.LogZeroIsGaloisTheory.cardBound_216
+  class 4 | rewrite   | log_zero | projects/14-l-function-zeros/src/P/ResidueConePoints/ProjectiveLinePoints/RangeIoiLePow.lean:99 | ZeroFreeHalfPlane.SysCoreTheory_2.logBound_334
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/ProjectiveLineCones/ConeGam.lean:313 | ArtinLSeries.NatCastApplyNsmulLeNsmulLeftTheory.coneEqMatrixZMod
+  class 4 | offered   | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/ProjectiveLineCones/LogHeightBound.lean:67 | ArtinLSeries.MeasurablePiIffSumRangeOneTheory.zeroDivNNReal
+  class 4 | rewrite   | sqrt_eq_zero' | projects/14-l-function-zeros/src/P/WittLinearExtension/TeichmullerFibres/LogLeFinrank.lean:142 | ArtinLSeries.ProjectiveLineCones.MeasureTheoryBigOperatorsTheory.logLeFinrank_8
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/P/WittLinearExtension/TeichmullerWords/NilEventually.lean:131 | ArtinLSeries.WittLinearExtension.ModuleRealization.nilEventually_2
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/Q/WittVectorsAndTensors/TensorValuationMetrics/Push.lean:51 | MulUnusedSectionVarsTheory.submoduleAddSubmonoid.ext'
+  class 4 | rewrite   | zero_div | projects/14-l-function-zeros/src/Q/WittVectorsAndTensors/TensorValuationMetrics/Push.lean:68 | MulUnusedSectionVarsTheory.submoduleAddSubmonoid.ext'

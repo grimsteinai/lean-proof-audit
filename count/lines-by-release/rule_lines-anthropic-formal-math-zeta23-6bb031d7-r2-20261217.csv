@@ -1,0 +1,83 @@
+path,line,names,kinds,text
+zeta23/Zeta23/FromPNTPlus/Auxiliary.lean,87,deriv_zero_of_not_differentiableAt,A,"rw [deriv_zero_of_not_differentiableAt hf, deriv_zero_of_not_differentiableAt hf',"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,81,riemannZeta_conj,B,· exact riemannZeta_conj s
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,444,zero_div,B,"· simp only [ArithmeticFunction.map_zero, CharP.cast_eq_zero, zero_div, zero_mul]"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,916,zero_div,B,"zero_div, ofReal_add, ofReal_one, smul_eq_mul, neg_neg]"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,931,zero_div,B,"sub_im, mul_im, zero_sub, add_im, one_im, inv_im, neg_zero, zero_div, zero_add]"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,958,zero_div,B,"neg_zero, zero_div, zero_add]"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,1214,inv_eq_zero,B,"I_ne_zero, inv_eq_zero, ofReal_eq_zero, OfNat.ofNat_ne_zero, or_false, false_or, z, w]"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,2384,integral_undef,A,· rw [intervalIntegral.integral_undef h_int]
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,3102,zero_rpow,B,"rw [← Real.zero_rpow (ne_of_lt B_minus_1_neg),"
+zeta23/Zeta23/FromPNTPlus/MediumPNT.lean,3103,zero_rpow,B,zero_rpow (ne_of_lt B_minus_1_neg)]
+zeta23/Zeta23/FromPNTPlus/MellinCalculus.lean,279,div_eq_zero_iff,B,"simp only [Pi.zero_apply, div_eq_zero_iff, mul_eq_zero, map_eq_zero]"
+zeta23/Zeta23/FromPNTPlus/MellinCalculus.lean,464,div_eq_zero_iff,B,"simp only [ne_eq, div_eq_zero_iff, one_ne_zero, εpos.ne', or_self, not_false_eq_true]"
+zeta23/Zeta23/FromPNTPlus/MellinCalculus.lean,470,div_eq_zero_iff,B,"simp only [one_div, Function.support_subset_iff, ne_eq, ite_eq_left_iff, not_lt, div_eq_zero_iff,"
+zeta23/Zeta23/FromPNTPlus/MellinCalculus.lean,642,div_eq_zero_iff,B,"simp only [indicator_apply_eq_self, mem_Ioc, not_and, not_le, div_eq_zero_iff, this, or_false]"
+zeta23/Zeta23/FromPNTPlus/MellinCalculus.lean,717,div_eq_zero_iff,B,"simp only [mem_Ioi.mp hy, y1, and_self, ↓reduceIte, div_eq_zero_iff]; left"
+zeta23/Zeta23/FromPNTPlus/Sobolev.lean,359,inv_eq_zero,B,"neg_eq_zero, mul_eq_zero, inv_eq_zero, hR', false_or, h'']"
+zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean,348,zero_div,B,"simp only [finiteSetOfZeros_mono r_lt_one finiteZeros, zero_not_zero, ↓reduceDIte, zero_sub, zero_mul, zero_div, sub_zero,"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,598,div_zero zero_cpow,AB,"· simp only [y_zero, ne_eq, s_ne_zero, not_false_eq_true, zero_cpow, div_zero,"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,599,zero_div,B,"r_add1_ne_zero, zero_div, mul_zero]"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,1219,inv_zero,A,"· simp_rw [n0, CharP.cast_eq_zero, inv_zero, zero_mul]"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,1220,zero_cpow,B,rw [Complex.zero_cpow ?_]
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,1423,log_zero,A,"· simp only [CharP.cast_eq_zero, Real.log_zero, Real.log_natCast_nonneg]"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,1440,inv_zero,A,"· simp only [Finset.sum_singleton, CharP.cast_eq_zero, inv_zero, zero_add]"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,1461,log_zero,A,"· simp only [CharP.cast_eq_zero, Real.log_zero]; linarith"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2079,riemannZeta_ne_zero_of_one_le_re,B,simpa using riemannZeta_ne_zero_of_one_le_re (by simp [σ_gt.le])
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2132,riemannZeta_ne_zero_of_one_le_re,B,apply riemannZeta_ne_zero_of_one_le_re (by simp [σ_gt.le])
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2283,div_zero,A,"· simp only [ne_eq, not_not] at h0; simp only [h0, div_zero]; positivity"
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2542,riemannZeta_ne_zero_of_one_le_re,B,refine riemannZeta_ne_zero_of_one_le_re ?_
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2605,riemannZeta_ne_zero_of_one_le_re,B,apply riemannZeta_ne_zero_of_one_le_re
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2658,riemannZeta_ne_zero_of_one_le_re,B,exact riemannZeta_ne_zero_of_one_le_re (s := 1 + I * t₀) (by simp) zetaIsZero
+zeta23/Zeta23/FromPNTPlus/ZetaBounds.lean,2726,riemannZeta_ne_zero_of_one_le_re,B,· exact riemannZeta_ne_zero_of_one_le_re one_le
+zeta23/Zeta23/FromPNTPlus/ZetaConj.lean,32,riemannZeta_conj,B,"simp [deriv_riemannZeta_conj, riemannZeta_conj]"
+zeta23/Zeta23/MV.lean,130,div_eq_zero_iff,B,rw [div_eq_zero_iff] at hr
+zeta23/Zeta23/PairCeiling/Bridge.lean,182,zero_div,B,"· rw [h0]; simp only [Egrid, U_zero, Nat.cast_zero, zero_div]"
+zeta23/Zeta23/PairCeiling/Bridge.lean,194,zero_div,B,"rw [this, abs_zero, zero_div, add_zero]"
+zeta23/Zeta23/PairCeiling/Grid.lean,58,zero_div,B,"simp only [Nat.cast_zero, zero_div] at key"
+zeta23/Zeta23/PairCeiling/Stability.lean,89,zero_div,B,"simp only [Nat.cast_zero, zero_div] at key"
+zeta23/Zeta23/RvM/Backlund.lean,294,riemannZeta_ne_zero_of_one_le_re,B,· exact riemannZeta_ne_zero_of_one_le_re (by simpa using h) hz
+zeta23/Zeta23/RvM/CountByIntegral.lean,56,riemannZeta_ne_zero_of_one_le_re,B,exact riemannZeta_ne_zero_of_one_le_re hs
+zeta23/Zeta23/RvM/Fold.lean,69,riemannZeta_conj,B,rw [_root_.riemannZeta_conj]
+zeta23/Zeta23/RvM/Fold.lean,96,riemannZeta_ne_zero_of_one_le_re,B,· exact riemannZeta_ne_zero_of_one_le_re hge hz
+zeta23/Zeta23/RvM/Fold.lean,156,riemannZeta_ne_zero_of_one_le_re,B,have hζ : riemannZeta (2 + t * I) ≠ 0 := riemannZeta_ne_zero_of_one_le_re (by simp)
+zeta23/Zeta23/RvM/GammaSide.lean,134,zero_div,B,"add_zero, add_im, one_im, mul_im, zero_add, div_ofNat_re, div_ofNat_im, zero_div,"
+zeta23/Zeta23/RvM/MainTerm.lean,69,riemannZeta_ne_zero_of_one_le_re,B,· exact riemannZeta_ne_zero_of_one_le_re hge hz
+zeta23/Zeta23/RvM/MainTerm.lean,109,riemannZeta_ne_zero_of_one_le_re,B,"refine ⟨?_, ?_, riemannZeta_ne_zero_of_one_le_re (by rw [hre]; norm_num), by rw [hre]; norm_num⟩"
+zeta23/Zeta23/RvM/ReZeroCount.lean,89,riemannZeta_conj,B,have h := riemannZeta_conj (s := (σ:ℂ) + T * I) h1
+zeta23/Zeta23/RvM/ZetaGrowth.lean,64,div_zero zero_cpow,AB,"Complex.zero_cpow hs0, Nat.cast_one, Complex.one_cpow, div_one, div_zero, zero_add]"
+zeta23/Zeta23/RvM/ZetaGrowth.lean,224,riemannZeta_ne_zero_of_one_le_re,B,riemannZeta_ne_zero_of_one_le_re (by linarith)
+zeta23/Zeta23/ThmE/GammaSideChi.lean,160,zero_div,B,"add_zero, add_im, one_im, mul_im, zero_add, div_ofNat_re, div_ofNat_im, zero_div,"
+zeta23/Zeta23/ThmE/PrimeSideChi.lean,1279,div_eq_zero_iff,B,have := div_eq_zero_iff.1 h0
+zeta23/Zeta23/WeilEF/Effective.lean,771,div_eq_zero_iff,B,"simp only [ne_eq, div_eq_zero_iff]"
+zeta23/Zeta23/WeilEF/GoodHeights.lean,91,riemannZeta_ne_zero_of_one_le_re,B,exact riemannZeta_ne_zero_of_one_le_re (not_lt.mp h) hz
+zeta23/Zeta23/WeilEF/Landau.lean,235,log_zero,A,"· rw [h, norm_zero, Real.log_zero]"
+zeta23/Zeta23/XiPrime/Coeff/DiagLaw.lean,184,zero_div,B,"intro h0; apply h; rw [h0, zero_div]"
+zeta23/Zeta23/XiPrime/Coeff/LSeries.lean,137,zero_rpow,B,· simp [Real.zero_rpow (by linarith : (-σ) ≠ 0)]
+zeta23/Zeta23/XiPrime/Coeff/LSeries.lean,256,zero_rpow,B,simp [Real.zero_rpow hσ0]
+zeta23/Zeta23/XiPrime/Coeff/MainTerm/Asymp.lean,381,zero_div,B,"rw [this, zero_div, sub_zero]"
+zeta23/Zeta23/XiPrime/Coeff/NonSquarefree.lean,266,zero_div,B,"exact h (by rw [h0, zero_div])"
+zeta23/Zeta23/XiPrime/ExplicitFormula/PrimeTermJ.lean,118,zero_div,B,"rw [h1, h2, mul_zero, mul_zero, add_zero, zero_div]"
+zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean,475,log_zero,A,"· rw [h0, Nat.cast_zero, Real.log_zero]; exact hL0.le"
+zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean,570,riemannZeta_ne_zero_of_one_le_re,B,have hζne : riemannZeta w ≠ 0 := riemannZeta_ne_zero_of_one_le_re (by linarith)
+zeta23/Zeta23/XiPrime/ExplicitFormula/ZeroFree.lean,1390,zero_div,B,"rw [logDeriv_apply, show deriv xi s = xiDeriv s from rfl, h0, zero_div]"
+zeta23/Zeta23/XiPrime/Hardy/Basic.lean,55,Gammaℝ_eq_zero_iff,A,"rw [Ne, Gammaℝ_eq_zero_iff, not_exists]"
+zeta23/Zeta23/XiPrime/Hardy/Basic.lean,192,riemannZeta_conj,B,exact Zeta23.riemannZeta_conj (Set.mem_compl_singleton_iff.mp hz)
+zeta23/Zeta23/XiPrime/Hardy/Basic.lean,198,riemannZeta_conj,B,"rw [deriv_riemannZeta_conj hs1, L2_conj hs, Zeta23.riemannZeta_conj hs1, hardyW, map_add, map_mul]"
+zeta23/Zeta23/XiPrime/Hardy/EFBasic.lean,73,Gammaℝ_eq_zero_iff,A,"rw [Ne, Gammaℝ_eq_zero_iff, not_exists]"
+zeta23/Zeta23/XiPrime/Hardy/EFBasic.lean,183,riemannZeta_conj,B,"rw [logDeriv_apply, logDeriv_apply, deriv_riemannZeta_conj hs, Zeta23.riemannZeta_conj hs, map_div₀]"
+zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean,65,inv_eq_zero,B,"rw [invGammaℝ, ne_eq, inv_eq_zero]"
+zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean,68,inv_eq_zero,B,"rw [invGammaℝ, inv_eq_zero]"
+zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean,80,Gammaℝ_eq_zero_iff,A,"rw [Ne, Gammaℝ_eq_zero_iff, not_exists]"
+zeta23/Zeta23/XiPrime/Hardy/EFContour/Analytic.lean,104,Gammaℝ_eq_zero_iff,A,"· simp [invGammaℝ_eq_zero_iff, Gammaℝ_eq_zero_iff]"
+zeta23/Zeta23/XiPrime/Hardy/EFContour/Rectangle.lean,124,Gammaℝ_eq_zero_iff,A,· rintro rfl; simp [Gammaℝ_eq_zero_iff])
+zeta23/Zeta23/XiPrime/Hardy/EFContour/Rectangle.lean,144,Gammaℝ_eq_zero_iff,A,· rintro rfl; simp [Gammaℝ_eq_zero_iff])
+zeta23/Zeta23/XiPrime/Hardy/TwoLine.lean,114,zero_div,B,"simp only [Complex.normSq_ofNat, Complex.re_ofNat, Complex.im_ofNat, mul_zero, zero_div, add_zero]"
+zeta23/Zeta23/XiPrime/Hardy/ZFunction.lean,103,riemannZeta_conj,B,"rw [ZC, map_mul, conj_ephase, neg_zero, ← Zeta23.riemannZeta_conj (sline_ne_one 0), conj_sline, neg_zero]"
+zeta23/Zeta23/XiPrime/Hardy/ZFunction.lean,105,riemannZeta_conj,B,"rw [ZC, map_mul, ← Zeta23.riemannZeta_conj (sline_ne_one t), conj_sline, ← one_sub_sline]"
+zeta23/Zeta23/XiPrime/Hardy/ZeroFree.lean,531,riemannZeta_ne_zero_of_one_le_re,B,have hζ : riemannZeta s ≠ 0 := riemannZeta_ne_zero_of_one_le_re hre
+zeta23/Zeta23/XiPrime/Seam.lean,72,riemannZeta_conj,B,"Zeta23.RvM.Gammaℝ_conj, _root_.riemannZeta_conj]"
+zeta23/Zeta23/XiPrime/Seam.lean,341,div_eq_zero_iff,B,"rw [div_eq_zero_iff, or_iff_left (Gammaℝ_ne_zero_of_re_pos hs)]"
+zeta23/Zeta23/ZetaReflect.lean,62,riemannZeta_conj,B,theorem riemannZeta_conj {s : ℂ} (hs : s ≠ 1) :
+zeta23/Zeta23/ZetaReflect.lean,154,riemannZeta_conj,B,"rw [riemannZeta_conj (by simpa using hz), Complex.conj_conj]"
+zeta23/Zeta23/ZetaReflect.lean,301,riemannZeta_conj,B,"rw [hrefl_eq, riemannZeta_conj h1subne, riemannZeta_one_sub hρne hρne1, hzero]"

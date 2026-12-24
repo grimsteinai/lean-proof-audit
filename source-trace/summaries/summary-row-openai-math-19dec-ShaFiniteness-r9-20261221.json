@@ -1,0 +1,56 @@
+{
+ "key": "openai-math-19dec-ShaFiniteness",
+ "label": "OpenAI, math repository, release of 19 December 2026: finiteness of Tate-Shafarevich groups of elliptic curves",
+ "commit": "25d68c07",
+ "scope": "4946 of the 235902 Lean files of the folder lean, the ones the main theorems' files import",
+ "seconds": 41,
+ "ok": true,
+ "files": 4946,
+ "lines": 637188,
+ "declarations": 74530,
+ "mains_found": 1,
+ "mains_missing": 0,
+ "rule_lines": 175,
+ "by_class": {
+  "1": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 77,
+   "division": 7,
+   "kindA": 31
+  },
+  "4": {
+   "lines": 95,
+   "division": 5,
+   "kindA": 53
+  },
+  "5": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 1
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 13,
+   "path": "lean/OAI/NumberTheory/RankCircuits/Place/Product.lean",
+   "line": 87,
+   "form": "rewrite"
+  }
+ ]
+}

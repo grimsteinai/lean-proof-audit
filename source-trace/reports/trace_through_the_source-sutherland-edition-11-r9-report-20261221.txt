@@ -1,0 +1,391 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 11
+version: commit 91ea0fd9; folder: the 3434 files listed in sutherland-edition-11.txt; Lean files read: 3,434; lines read: 486,079; declarations found: 44,819 (with a name 44,673; examples and unnamed instances 146)
+seconds: reading the declarations 3; tying the names 21; walking 0
+main theorems: every theorem and lemma written in a file whose path matches /Statements/[^/]*Proved[^/]*\.lean$ (15): AbcInequalityRationalsProof.definitions_agree, AbcInequalityRationalsProof.statement_eq_proof_type, AbcInequalityRationalsProof.theoremProved, ClassGroupsAndFieldsProof.definitions_agree, ClassGroupsAndFieldsProof.statement_eq_proof_type, ClassGroupsAndFieldsProof.theoremProved, EffectiveRothProof.definitions_agree, EffectiveRothProof.statement_eq_proof_type, EffectiveRothProof.theoremProved, EffectiveSubspaceProof.definitions_agree, EffectiveSubspaceProof.statement_eq_proof_type, EffectiveSubspaceProof.theoremProved, MordellPlaneCurvesProof.definitions_agree, MordellPlaneCurvesProof.statement_eq_proof_type, MordellPlaneCurvesProof.theoremProved; found: 15 of those
+ties between declarations: 274,921; of them sure and a step 168,197; sure and only offered 7,106; not sure 99,618
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 13,124; along sure names in any form 13,913; along every tie 26,262
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 157 (naming div_zero or inv_zero: 7; naming a rule of kind A: 37)
+  class 1: 34 lines (division 3; kind A 12). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 12 lines (division 0; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 46 lines (division 2; kind A 11). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 65 lines (division 2; kind A 13). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 5.
+   [0] MordellPlaneCurvesProof.statement_eq_proof_type
+        calls ExplicitBounds.CurveHeights.mordellPlaneCurves
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/MordellPlaneCurvesProved.lean, line 13:  MordellPlaneCurves.Statement = (type_of% @ExplicitBounds.CurveHeights.mordellPlaneCurves) :=
+   [1] ExplicitBounds.CurveHeights.mordellPlaneCurves
+        calls ExplicitBounds.CurveHeights.plane
+        at projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/MordellPlaneCurves.lean, line 13:  have both := plane _ δ K i G η rfl hδ hG hη ![x, y] h
+   [2] ExplicitBounds.CurveHeights.plane
+        calls ExplicitBounds.CurveHeights.cardIdentityAevalDistinct
+        at projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/FinsuppEqAdd.lean, line 27:  obtain ⟨N, hNatDegreeBound_2, G', α, β, lam, hD, hS, hptImpl⟩ := cardIdentityAevalDistinct δ K i G H hG hasLargeHeightMvPolynomial hH
+   [3] ExplicitBounds.CurveHeights.cardIdentityAevalDistinct
+        calls ExplicitBounds.PlaneModelReduction.exists_planeModel_with_heightTransfer
+        at projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/FinsuppEqAdd.lean, line 21:  valueAlgebraMap_2 exists_planeModel_with_heightTransfer hoverSubmodule
+   [4] ExplicitBounds.PlaneModelReduction.exists_planeModel_with_heightTransfer
+        calls ExplicitBounds.PlaneModelReduction.abcStatementIdentity_3
+        at projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/PlaneModelHeightTransfer.lean, line 58:  abcStatementIdentity_3 δ K i G H hδ hG hH G₀ (m : K) (by exact_mod_cast hm.ne') hG₀ _ hL logMax_18
+   [5] ExplicitBounds.PlaneModelReduction.abcStatementIdentity_3
+        applies the rule (a rewrite list) at projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/AbcStatementIdentity.lean, line 221:  rw [inv_zero, add_zero, valueEqZero_19, zero_add] at h
+
+RULE: log_zero (kind A). Links: 4.
+   [0] EffectiveSubspaceProof.statement_eq_proof_type
+        calls ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/EffectiveSubspaceProved.lean, line 17:  EffectiveSubspace.Statement = (type_of% @ExplicitBounds.SubspaceTheorem.effectiveSubspace) :=
+   [1] ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        calls ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 25:  obtain ⟨y, hy0, hy, hh⟩ := arithmeticAuxHclosureHcount r R _ n hr K rfl L T infinitePlaceInProof_42 submoduleZMod_2 hF x hx
+   [2] ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        calls ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 13:  arithmeticAux (hclosureHcount (mulPosPowPos expInProof_90))
+   [3] ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        calls ExplicitBounds.SubspaceTheorem.submoduleZMod_72
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AuxiliaryPolynomialHouses/ExplicitBounds.lean, line 156:  submoduleZMod_72
+   [4] ExplicitBounds.SubspaceTheorem.submoduleZMod_72
+        applies the rule (a rewrite list) at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/HhhListHeight.lean, line 127:  · rw [← h0, Real.log_zero]
+
+RULE: zero_div (kind B). Links: 4.
+   [0] EffectiveSubspaceProof.statement_eq_proof_type
+        calls ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/EffectiveSubspaceProved.lean, line 17:  EffectiveSubspace.Statement = (type_of% @ExplicitBounds.SubspaceTheorem.effectiveSubspace) :=
+   [1] ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        calls ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 25:  obtain ⟨y, hy0, hy, hh⟩ := arithmeticAuxHclosureHcount r R _ n hr K rfl L T infinitePlaceInProof_42 submoduleZMod_2 hF x hx
+   [2] ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        calls ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 13:  arithmeticAux (hclosureHcount (mulPosPowPos expInProof_90))
+   [3] ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        calls ExplicitBounds.SubspaceTheorem.finrankDim
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AuxiliaryPolynomialHouses/ExplicitBounds.lean, line 158:  finrankDim finrankSubmodule dGt
+   [4] ExplicitBounds.SubspaceTheorem.finrankDim
+        applies the rule (a rewrite list) at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/FinrankDim.lean, line 356:  rw [affineHeightEqLog hNeInProof, oneIdentity_128, Real.log_one, zero_div]
+
+RULE: div_eq_zero_iff (kind B). Links: 4.
+   [0] ClassGroupsAndFieldsProof.statement_eq_proof_type
+        calls ExplicitBounds.CountingFieldsBounds.TowerConstants.countsFiveExponentials_unconditional
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/ClassGroupsAndFieldsProved.lean, line 28:  ClassGroupsAndFields.Statement = ((type_of% @ExplicitBounds.CountingFieldsBounds.TowerConstants.countsFiveExponentials_unconditional) ∧ (type_of% @ExplicitBounds.CountingFieldsBounds.TowerConstants.countsSixExponentials)
+   [1] ExplicitBounds.CountingFieldsBounds.TowerConstants.countsFiveExponentials_unconditional
+        calls ExplicitBounds.CountingFieldsBounds.TowerConstants.countsFiveExponentials_2
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/CountsSixExponentials.lean, line 9:  theorem countsFiveExponentials_unconditional : CountsFiveExponentials := countsFiveExponentials_2 NumberFieldAbc.FinalStage.integerSimpleLeRfl
+   [2] ExplicitBounds.CountingFieldsBounds.TowerConstants.countsFiveExponentials_2
+        calls ExplicitBounds.CountingFieldsBounds.TowerConstants.filterInProof_2
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/CountsFiveExponentials.lean, line 19:  countsFiveExponentials (locInProof_2 EffectiveFormSteps.monoAevalIff) filterInProof_2 submoduleLeSum
+   [3] ExplicitBounds.CountingFieldsBounds.TowerConstants.filterInProof_2
+        calls ExplicitBounds.CountingFieldsBounds.TowerConstants.hcountLeTrans
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitFieldCounting/TowerConst.lean, line 79:  ⟨countingFieldsBoundsTowerConstants, filterDistinctEquivFin, finitePlaceLog_5, coeffInProof_16, matrixCardMvPolynomial, dimLogLeTrans, hcountLeTrans,
+   [4] ExplicitBounds.CountingFieldsBounds.TowerConstants.hcountLeTrans
+        applies the rule (a term) at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitFieldCounting/MinToNat.lean, line 312:  exact (div_eq_zero_iff.1 h0).resolve_right (by positivity)
+
+RULE: sub_eq_zero_of_le (kind B). Links: 9.
+   [0] EffectiveSubspaceProof.statement_eq_proof_type
+        calls ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/EffectiveSubspaceProved.lean, line 17:  EffectiveSubspace.Statement = (type_of% @ExplicitBounds.SubspaceTheorem.effectiveSubspace) :=
+   [1] ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        calls ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 25:  obtain ⟨y, hy0, hy, hh⟩ := arithmeticAuxHclosureHcount r R _ n hr K rfl L T infinitePlaceInProof_42 submoduleZMod_2 hF x hx
+   [2] ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        calls ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 13:  arithmeticAux (hclosureHcount (mulPosPowPos expInProof_90))
+   [3] ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        calls ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticInProof_39
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AuxiliaryPolynomialHouses/ExplicitBounds.lean, line 155:  arithmeticRoth_42 (logDiscrArithmetic (arithmeticInProof_39 aux chartImpl)) lamLogDiscr
+   [4] ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticInProof_39
+        calls ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.chartHcomapEq
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AuxiliaryPolynomialHouses/ExplicitBounds.lean, line 31:  explicitBounds_89 (chartHcomapEq aux chartImpl powPosOut monotoneDepFactorial
+   [5] ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.chartHcomapEq
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.existsPrimeCharP
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AuxiliaryPolynomialHouses/ChartHcomapEq.lean, line 82:  existsPrimeCharP naturalInProof_51 d t hN p (ResidueGeometry.PrimeFieldClosure p) (matrixWittVector_2 p N q d σ B i)
+   [6] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.existsPrimeCharP
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/ExistsPrimeCharP.lean, line 36:  have h := XNeZeroWeightTheory.addLeSuccPos hP v (Nat.not_dvd_of_pos_of_lt he (torsionPoints_2.trans_lt hr)) I ha
+   [7] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.addLeSuccPos
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/PolynomialMapAlgHom.lean, line 101:  refine polynomialDvdArithmeticAction hP v (matrixEqOne_39 _ v) he ?_ ?_ ?_ I
+   [8] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction
+        calls ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 101:  have hdvd := polynomialDvdArithmeticAction_2 hP b hB he hu hu' hl (ε := ε) fun i j => by
+   [9] ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+        applies the rule (a rewrite list) at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean, line 38:  · rw [Nat.sub_eq_zero_of_le (by omega), pow_zero]; exact one_dvd _
+
+RULE: sInf_empty (kind B). Links: 14.
+   [0] AbcInequalityRationalsProof.statement_eq_proof_type
+        calls Arithmetic.abcInequalityRationals
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationalsProved.lean, line 13:  AbcInequalityRationals.Statement = (type_of% Arithmetic.abcInequalityRationals) :=
+   [1] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [2] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 26:  AbcPolynomialMethod.abcStatementAbcInequality @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60
+   [3] Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        calls Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 25:  have above := idealMembership _ (uniformPrimeVanishing_of_lifting_inputs @subfieldIff @lifts)
+   [4] Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        calls Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 19:  (arithmeticCondition_19 maxUnfold (arithmeticCondition_10 @lifts))
+   [5] Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        calls Arithmetic.AbcPolynomialMethod.maxIdentity_39
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 39:  maxIdentity_39 scale @hL hyp hl hJImpl
+   [6] Arithmetic.AbcPolynomialMethod.maxIdentity_39
+        calls ArithmeticProofFramework.nonempty_arakelovDegree
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 15:  obtain ⟨d⟩ := nonempty_arakelovDegree A
+   [7] ArithmeticProofFramework.nonempty_arakelovDegree
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.aevalIdentity_30
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/NonemptyArakelovDegree.lean, line 16:  obtain ⟨f, hG, φ, hφ, mulLeAdd⟩ := aevalIdentity_30 A
+   [8] ArithmeticProofFramework.WordSumSumSumCommTheory.aevalIdentity_30
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48.eNonpos
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/FinsuppLinearCombinationsInCompletion.lean, line 136:  (fun n hn => SubmoduleCondition_48.eNonpos (A := A) (by simpa only [hn, map_zero] using matrixGtMul_3 n))
+   [9] ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48.eNonpos
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 102:  theorem SubmoduleCondition_48.eNonpos {γ : ℝ} (h : SubmoduleCondition_48 (0 : submoduleCompletion A) γ) : γ ≤ 0 := by
+   [10] ArithmeticProofFramework.WordSumSumSumCommTheory.SubmoduleCondition_48
+        calls ArithmeticProofFramework.WordSumSumSumCommTheory.DependsOnMeasureCondition
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 78:  ∃ a b u t v h, submoduleInProof_28 a b v ∧ DependsOnMeasureCondition u h ∧ x = grImpl b + grImpl u - (grImpl a + grImpl t) ∧ γ ≤ v - h
+   [11] ArithmeticProofFramework.WordSumSumSumCommTheory.DependsOnMeasureCondition
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/GrothendieckAddGroupSuccNsmul.lean, line 16:  idealInclusion (BinaryForms.piSubspace U) (submoduleSystem fun j => submoduleSystemGen (hU j)) = u ∧ ∑ j, Real.binEntropy (FiniteMassSubmoduleSystem.rank (U j)) = h
+   [12] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystem
+        calls ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 37:  submoduleSystemSub fun j => comapSubmoduleSub _ (h j)
+   [13] ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub
+        calls ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubHI.lean, line 35:  FiniteMassSubmoduleSystem.submoduleSystemSInf (Set.finite_range _) (Set.forall_mem_range.2 h)
+   [14] ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+        applies the rule (a rewrite list) at projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean, line 24:  | empty => rw [sInf_empty]; exact .top ι
+
+RULE: zero_rpow (kind B). Links: 15.
+   [0] AbcInequalityRationalsProof.statement_eq_proof_type
+        calls Arithmetic.abcInequalityRationals
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationalsProved.lean, line 13:  AbcInequalityRationals.Statement = (type_of% Arithmetic.abcInequalityRationals) :=
+   [1] Arithmetic.abcInequalityRationals
+        calls Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 35:  theorem abcInequalityRationals : AbcStatement.AbcInequality := AbcPolynomialMethod.abc_and_logarithmicRadicalBound.1
+   [2] Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound
+        calls Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean, line 26:  AbcPolynomialMethod.abcStatementAbcInequality @AbcPolynomialMethod.primeConditionDepCoeff @E.WidthExponentTheory.arithmeticInProof_60
+   [3] Arithmetic.AbcPolynomialMethod.abcStatementAbcInequality
+        calls Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 25:  have above := idealMembership _ (uniformPrimeVanishing_of_lifting_inputs @subfieldIff @lifts)
+   [4] Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs
+        calls Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/UniformPrimeVanishingOfLiftingInputs.lean, line 19:  (arithmeticCondition_19 maxUnfold (arithmeticCondition_10 @lifts))
+   [5] Arithmetic.AbcPolynomialMethod.arithmeticCondition_19
+        calls Arithmetic.AbcPolynomialMethod.maxIdentity_39
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 39:  maxIdentity_39 scale @hL hyp hl hJImpl
+   [6] Arithmetic.AbcPolynomialMethod.maxIdentity_39
+        calls Arithmetic.G.nonempty_binaryGaussianModel
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TowerConstants/ArithmeticCondition2.lean, line 13:  obtain ⟨finsuppAntidiagIffDegree⟩ := G.nonempty_binaryGaussianModel
+   [7] Arithmetic.G.nonempty_binaryGaussianModel
+        calls ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat
+        at projects/11-abc-roth-subspace-class-groups/src/P/GaussianGeometryExistence/Diophantine/BinaryGaussianModel.lean, line 10:  FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat c
+   [8] ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat
+        calls ArithmeticProofFramework.FlatRealization.moveHcolsMatrix
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/ExistsPrimeFunctionalsOfFlatRealization.lean, line 31:  let ⟨Z⟩ := moveHcolsMatrix C.F (C.homogeneous _ C.mem)
+   [9] ArithmeticProofFramework.FlatRealization.moveHcolsMatrix
+        calls ArithmeticProofFramework.FlatRealization.existsUltrafilterOfLe
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/MoveHcolsMatrix.lean, line 18:  obtain ⟨r, hr, hs⟩ := existsUltrafilterOfLe F
+   [10] ArithmeticProofFramework.FlatRealization.existsUltrafilterOfLe
+        calls ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsUltrafilterOfLe
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/MatrixGeneralLinearGroup.lean, line 39:  theorem existsUltrafilterOfLe (F : Flat) : ∃ r, TagMatrixCondition_4 F r ∧ r.LocSubmoduleCondition_2 := FlatRecTheory.existsUltrafilterOfLe F
+   [11] ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsUltrafilterOfLe
+        calls ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsElimDistinctFilter_2
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean, line 162:  choose r hr hs using existsElimDistinctFilter_2 F
+   [12] ArithmeticProofFramework.FlatRealization.FlatRecTheory.existsElimDistinctFilter_2
+        calls ArithmeticProofFramework.FlatRealization.existsDataAtToNNReal
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean, line 100:  obtain ⟨r, hr, hr'⟩ := existsDataAtToNNReal F elimDistinct one_pos _ _ hs hs fun c k =>
+   [13] ArithmeticProofFramework.FlatRealization.existsDataAtToNNReal
+        calls ArithmeticProofFramework.FlatRealization.RpowSumBoolTheory.dataAtLeB
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ComapSubmodule.lean, line 196:  obtain ⟨B, hB⟩ := RpowSumBoolTheory.dataAtLeB hs hu ht hb b a m
+   [14] ArithmeticProofFramework.FlatRealization.RpowSumBoolTheory.dataAtLeB
+        calls ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+        at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ScalarColumnImage2.lean, line 70:  rw [abs_of_nonneg (kroneckerMapTraceEnd.valueNonneg_16 ..), kroneckerMapTraceEnd.powIdentity_34 F h2 hs]
+   [15] ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+        applies the rule (a rewrite list) at projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean, line 46:  · rw [valueEqZero_147 F G h0, valueEqZero_147 F G' h0, Real.zero_rpow (div_pos hG hG').ne']
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 0).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: log_zero at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/FinitePlaceMult.lean, line 223. Links above it: 5.
+   [0] EffectiveSubspaceProof.statement_eq_proof_type
+        calls ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        at projects/11-abc-roth-subspace-class-groups/src/Statements/EffectiveSubspaceProved.lean, line 17:  EffectiveSubspace.Statement = (type_of% @ExplicitBounds.SubspaceTheorem.effectiveSubspace) :=
+   [1] ExplicitBounds.SubspaceTheorem.effectiveSubspace
+        calls ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 25:  obtain ⟨y, hy0, hy, hh⟩ := arithmeticAuxHclosureHcount r R _ n hr K rfl L T infinitePlaceInProof_42 submoduleZMod_2 hF x hx
+   [2] ExplicitBounds.SubspaceTheorem.arithmeticAuxHclosureHcount
+        calls ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EffectiveSubspaceTheorem/EffectiveSubspace.lean, line 13:  arithmeticAux (hclosureHcount (mulPosPowPos expInProof_90))
+   [3] ExplicitBounds.SubspaceTheorem.WittAuxiliaryPolynomial.arithmeticAux
+        calls ExplicitBounds.SubspaceTheorem.submoduleZMod_72
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AuxiliaryPolynomialHouses/ExplicitBounds.lean, line 156:  submoduleZMod_72
+   [4] ExplicitBounds.SubspaceTheorem.submoduleZMod_72
+        calls ExplicitBounds.SubspaceTheorem.infMatrixLeFinrank
+        at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/HhhListHeight.lean, line 152:  have h1 := infMatrixLeFinrank L' T infinitePlaceInProof_42 submoduleZMod_2 hF' (fun r j => (hByIdentity_79 r j).1) hMapMulDistinct_2 hT' hB0 hwB
+   [5] ExplicitBounds.SubspaceTheorem.infMatrixLeFinrank
+        offers the rule (the list of a tactic that may leave it unused) at projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/FinitePlaceMult.lean, line 223:  · simp only [h0, map_zero, Real.log_zero, neg_zero, mul_zero, ite_self,
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/EtaleChartSizes/SpanHr.lean:124 | ExplicitBounds.NumberFieldAbc.ChartSizes.MatrixConditionCondition_3.quotOfSizeCard_5
+  class 1 | rewrite   | inv_zero | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/AbcStatementIdentity.lean:221 | ExplicitBounds.PlaneModelReduction.abcStatementIdentity_3
+  class 1 | rewrite   | div_zero | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/AlgebraMapEqWithZero.lean:255 | ExplicitBounds.PlaneModelReduction.algebraMapEqWithZero
+  class 1 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Slice.lean:181 | Arithmetic.WittCoordinateVanishing.primeOut
+  class 1 | term      | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitFieldCounting/MinToNat.lean:312 | ExplicitBounds.CountingFieldsBounds.TowerConstants.hcountLeTrans
+  class 1 | term      | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitFieldCounting/MinToNat.lean:337 | ExplicitBounds.CountingFieldsBounds.TowerConstants.hcountLeTrans
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/ExpSymConstantZero.lean:136 | ExplicitBounds.NumberFieldAbc.FinalStage.aEqEmpty
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/GrowthSteps/SizesStep.lean:260 | ExplicitBounds.NumberFieldAbc.GrowthSteps.sizesStep
+  class 1 | term      | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldPlaces/ExistsEtaleChart.lean:102 | ExplicitBounds.NumberFieldAbc.FinalStage.exists_etaleChart
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/PowerBasisCoordinates/MulLtAdd.lean:206 | ExplicitBounds.DiscrNeZeroZsmulEqMulTheory.mulLtAdd_2
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/FinrankDim.lean:356 | ExplicitBounds.SubspaceTheorem.finrankDim
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/FinrankDim2.lean:102 | ExplicitBounds.SubspaceTheorem.affineHeightLeLog
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/HhhListHeight.lean:127 | ExplicitBounds.SubspaceTheorem.submoduleZMod_72
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/LogLePow.lean:65 | ExplicitBounds.SubspaceTheorem.CastLEProdNonnegTheory.logLeN_5
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/LogLePow.lean:203 | ExplicitBounds.SubspaceTheorem.CastLEProdNonnegTheory.logLePow_18
+  class 1 | rewrite   | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/PointFractionRing.lean:88 | ExplicitBounds.JacobianCriterionHeights.LiftSubMonoDepData.CharZeroPointCondition_2.ringHomBound_3
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/TangentProximityBounds/PointFractionRing.lean:93 | ExplicitBounds.JacobianCriterionHeights.LiftSubMonoDepData.CharZeroPointCondition_2.ringHomBound_3
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean:38 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.XNeZeroWeightTheory.polynomialDvdArithmeticAction_2
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittRootLifting/EtaleLamElim.lean:95 | ExplicitBounds.EffectiveFormSteps.etaleLamElim
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittRootLifting/WittVectorCharP.lean:77 | ExplicitBounds.elimIdentity_128.wittVector_76
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/BoundedStepFiltrations/ToTowerConstantsImpl.lean:73 | ArithmeticProofFramework.IsCoprimePadicValIntTheory.stepBoundInProof_45
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Swap.lean:114 | ArithmeticProofFramework.FromColsCardSumTheory.logBound_428
+  class 1 | rewrite   | zero_rpow | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ExpMulReflTransGen.lean:46 | ArithmeticProofFramework.FlatRealization.kroneckerMapTraceEnd.powIdentity_34
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/ProductSubmodules.lean:17 | ArithmeticProofFramework.FlatRealization.IteNeRightIffFlatTheory.vleftIdentity
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/RecLoc.lean:165 | ArithmeticProofFramework.FlatRealization.sumLeExp_2
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/Slice.lean:31 | ArithmeticProofFramework.FlatRealization.SumFiberwiseProdNeZeroIffTheory.nonemptyIffNeEmptyNe
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/HUIoo.lean:128 | ArithmeticProofFramework.PrimePowerModules.SubalgebraEndIdemSupportIdentityData_3.tendstoAtTop_9
+  class 1 | rewrite   | sInf_empty | projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:24 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSInf
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:89 | ArithmeticProofFramework.PointImpl.logEqZero_9
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelledTensors/LogMatrixPush.lean:95 | ArithmeticProofFramework.PointImpl.logMatrixPush
+  class 1 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe2.lean:63 | Arithmetic.ScaleRegime.oneBound_31
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/AlgebraMapEqWithZero.lean:253 | ExplicitBounds.PlaneModelReduction.algebraMapEqWithZero
+  class 1 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/PowIdentity2.lean:206 | ExplicitBounds.FunctionFieldDifferentials.powIdentity_33
+  class 1 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/Loc.lean:174 | WittVectorDegrees.finsuppDvdCoeff
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/Telescope.lean:208 | ExplicitBounds.NumberFieldAbc.FinalStage.inlGtElim
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldPlaces/Matrix2.lean:140 | ExplicitBounds.NumberFieldAbc.FinalStage.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldPlaces/Matrix2.lean:151 | ExplicitBounds.NumberFieldAbc.FinalStage.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldPlaces/Matrix2.lean:158 | ExplicitBounds.NumberFieldAbc.FinalStage.valuationDistinct_5
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldPlaces/Matrix2.lean:166 | ExplicitBounds.NumberFieldAbc.FinalStage.valuationDistinct_5
+  class 2a | offered   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/FinitePlaceMult.lean:223 | ExplicitBounds.SubspaceTheorem.infMatrixLeFinrank
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixEqZero.lean:40 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ExistsFlat.lean:29 | ArithmeticProofFramework.FlatRealization.valueEqZero_55
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/GaussianModels/Step.lean:69 | ArithmeticProofFramework.FlatRealization.BotSupEqIntegrableOnExpMulIicTheory.submoduleMatrixIdentity_2
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/ProjectiveLineConfigurations/TendstoGtNatAbs.lean:34 | ArithmeticProofFramework.L2Filtration.stepBoundInProof_40
+  class 2a | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/FinrankBoundIffToSubring.lean:33 | ArithmeticProofFramework.MemExpCondition.aEqZero
+  class 2a | offered   | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/ResidueGeometry/LiftingModels/Subfield.lean:28 | Arithmetic.E.DenseGeometryEstimates.CutOutInWeightImpl.aevalIdentityIdentity_17
+  class 3 | offered   | div_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/IntegrableOnLim.lean:154 | ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist
+  class 3 | offered   | div_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModels/StepRankIntegrals/IsHomogeneousSubalgebraCondition.lean:132 | ArithmeticProofFramework.CongrDistLimUnderTheory.tendstoGtPull_2
+  class 3 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ArtinHasseExponentials/MvPolynomialElimInr.lean:112 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ConstantCoeffEqCoeffPderivTheory.expandEqT
+  class 3 | rewrite   | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/ArithmeticSubmoduleMatrix3.lean:138 | ExplicitBounds.NumberFieldAbc.FiniteDimensionalSubalgebraCondition.arithmeticSubmoduleMatrix_35
+  class 3 | offered   | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/MapNeZeroSubNeZero.lean:76 | ExplicitBounds.NumberFieldAbc.SymbolBound.mapNeZeroSubNeZero
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/ToRingHomToAlgebra.lean:61 | ExplicitBounds.SharpInequalityReduction.normNormNeZeroIff_2
+  class 3 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/CellFunctionalCalculus/CellStabilisers/OrderIsoSymmApplyLe.lean:81 | ArithmeticProofFramework.PrimePowerModules.AtTopCondition.reflImpl
+  class 3 | term      | of_integral_ne_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean:72 | ArithmeticProofFramework.ZeroNeTopSupMemTheory.relLeDist_2
+  class 3 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/DegBound2.lean:41 | ArithmeticProofFramework.MatrixDegreeCalculus.logBound_122
+  class 3 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/MapDegreeDefects/RelBound.lean:98 | ArithmeticProofFramework.SubringCondition_2.negMulLogLeBinEntropy
+  class 3 | rewrite   | iSup_of_not_bddAbove | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/FinCasesEq.lean:55 | ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:159 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:169 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/NatAbsInlBound.lean:173 | ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/UltrafilterLimits/HsIsEmpty.lean:77 | ArithmeticProofFramework.FlatRealization.FlatVleftIntegralUltrafilterData.hsCard
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagMove.lean:85 | ArithmeticProofFramework.FlatRealization.TagMatrixCondition_4.tendstoGtElimDistinct
+  class 3 | term      | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/TaggedFunctionalRealization/Length.lean:176 | ArithmeticProofFramework.FlatRealization.PreorderBlockTheory.matrixEqZero_126
+  class 3 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:121 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/FibHW.lean:139 | ArithmeticProofFramework.ResidueGeometry.CosSinDistCondition.starEqSetoid
+  class 3 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:75 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.powEqZeroIffTwoNeZeroEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointZMod.lean:86 | ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.logbPrimeIdentity_6
+  class 3 | term      | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:89 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | term      | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/TsubEqZeroOfLeCoeSubDef.lean:90 | ArithmeticProofFramework.ResidueGeometry.BoundedWeight.mulEqZero_15
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/EquivariantRules/DistMeasureIdentity.lean:131 | ArithmeticProofFramework.ResidueGeometry.LevelLift.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/FlatTsubAddMin.lean:106 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModIdentity_44
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/IInfCongrConeEq.lean:38 | ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.unfoldFderivEqEq
+  class 3 | offered   | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/MatrixSubmoduleZMod.lean:165 | ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3
+  class 3 | rewrite   | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/StableGLAndDigitModels/SpanRange.lean:36 | ArithmeticProofFramework.ResidueGeometry.IsDenseHjTheory.indicatorBaseEqZero_2
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/CAT0Geometry/HstTendstoCoeAtTop.lean:26 | ArithmeticProofFramework.IsCompleteCAT0.lamEqZero
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean:55 | ArithmeticProofFramework.HasDyadicCycleApproximation.accInProof_6
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:59 | ArithmeticProofFramework.SpaceAnalyticAtCondition.expExpPolynomial
+  class 3 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapComapSubmoduleInlToRightData.lean:81 | ArithmeticProofFramework.SpaceAnalyticAtCondition.logIdentity_77
+  class 3 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:141 | ArithmeticProofFramework.TensorValuation.logCard_16
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:204 | ArithmeticProofFramework.TensorValuation.isEmptyOrNonemptyZeroDivLe
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/ComapSubmodule.lean:227 | ArithmeticProofFramework.TensorValuation.valueEqZero_35
+  class 3 | offered   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LiouvilleFlats/ExpLen.lean:66 | ArithmeticProofFramework.logBound_165
+  class 3 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LiouvilleFlats/LenIntegral.lean:69 | ArithmeticProofFramework.Liouville.lenLeCard
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/GaussianGeometryEstimates/Ultralimits/Continuous.lean:69 | ArithmeticProofFramework.Ultralimits.IndepCondition.InlCondition.lamIdentity_17
+  class 3 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/GaussianGeometryEstimates/Ultralimits/XIdentity.lean:36 | ArithmeticProofFramework.Ultralimits.OfBoundTransIsLittleOTheory.xIdentity_115
+  class 3 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/ResidueGeometry/AdaptedBases/Box.lean:30 | ArithmeticProofFramework.PrimePowerModules.AddOrderOfCoeIsComplIffTheory.zModIff_2
+  class 3 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/ResidueGeometry/FiltrationSystems/HasDerivAtBddEvalBoundCosData.lean:167 | ArithmeticProofFramework.gaussianRealIdentity_6
+  class 3 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe.lean:82 | ArithmeticProofFramework.ResidueGeometry.MvPolynomialReflMoveIntegerCases.oneBound_58
+  class 3 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/ResidueGeometry/UnipotentAveraging/ExpectLeExpectMulExpect.lean:58 | ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.stepConditionInjectiveData_2
+  class 3 | rewrite   | zero_zpow | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/DifferentialsAndResidues/FilterAtTop.lean:277 | AlgebraicFunctionFields.V.EncPrimrecCondition.filterAtTop
+  class 3 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:318 | WittVectorDegrees.notIrreducible
+  class 3 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/Q/WittVectorsAndTensors/WittAuxiliaryPolynomial/PderivCondition.lean:324 | WittVectorDegrees.notIrreducible
+  class 4 | offered   | inv_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/InfinitePlaceLeFinrank.lean:46 | ExplicitBounds.SubspaceTheorem.infinitePlaceIdentity_18
+  class 4 | rewrite   | div_zero log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/UnfoldDivNonneg.lean:30 | ExplicitBounds.SubspaceTheorem.logNonneg_40
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ArtinHasseExponentials/AffineHeightCondition.lean:131 | ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ProdEqOneDepTheory.DepConditionDegreeCondition.finsuppSingle_18
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ArtinHasseExponentials/DepLiftIdentity.lean:316 | Arithmetic.AbcPolynomialMethod.supportEqPow_2
+  class 4 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/DerivativeIdealElimination/PushNot.lean:12 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | term      | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/DerivativeIdealElimination/PushNot.lean:17 | Arithmetic.WittCoordinateVanishing.powEqF
+  class 4 | rewrite   | zero_rpow | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitRoth/LtOfLtOfLe.lean:194 | ExplicitBounds.OneLeAbsCastAbsTheory.Liouville.powBoundInProof_777
+  class 4 | rewrite   | zero_rpow | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitRoth/LtOfLtOfLe.lean:214 | ExplicitBounds.OneLeAbsCastAbsTheory.Liouville.powBoundInProof_822
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitRoth/LtOfLtOfLe.lean:253 | ExplicitBounds.OneLeAbsCastAbsTheory.Liouville.ltOfLtOfLePowBound
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitRoth/LtOfLtOfLe.lean:431 | ExplicitBounds.OneLeAbsCastAbsTheory.ltOfLtOfLe_6
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/ExplicitRoth/SqrtCondition.lean:36 | ExplicitBounds.OneLeAbsCastAbsTheory.logBound_43
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/AevalDerivation.lean:24 | ExplicitBounds.SharpInequalityReduction.sumIdentity_252
+  class 4 | rewrite   | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/HyyHy.lean:118 | ExplicitBounds.PadicValRatPadicValNatTheory.castPosHy
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/FinalStage/PowIdentityHcoord.lean:95 | ExplicitBounds.NumberFieldAbc.primeAlgebraicNumbers.OrderOfDvdCardNpowMemZpowersTheory_2.valuationEqOne_56
+  class 4 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/GradedOperatorSlices/ScaleDep.lean:21 | Arithmetic.AbcPolynomialMethod.gaussianPDFRealBound_2
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/GrowthSteps/MvPolynomialDistinct.lean:174 | ExplicitBounds.AbcToolkit.mvPolynomialDistinct_30
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/MonicCurveModels/AbcStatementIdentity.lean:23 | ExplicitBounds.CurveHeights.SmoothEtaleChart.abcStatementEqZero_2
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/MonicCurveModels/AbcStatementIdentity.lean:26 | ExplicitBounds.CurveHeights.SmoothEtaleChart.abcStatementEqZero
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/MonicCurveModels/AbcStatementIdentity.lean:146 | ExplicitBounds.CurveHeights.SmoothEtaleChart.abcStatementIdentity_4
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/MonicCurveModels/PowGt.lean:22 | ExplicitBounds.CurveHeights.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/MonicCurveModels/PowGt.lean:26 | ExplicitBounds.CurveHeights.logBound_10
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldAbcTriples/EvalTaylorNonneg.lean:76 | ExplicitBounds.AbcToolkit.valueEqZero_19
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldAbcTriples/EvalTaylorNonneg.lean:79 | ExplicitBounds.AbcToolkit.singleIdentity_7
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/NumberFieldAbcTriples/SNeLog.lean:41 | ExplicitBounds.AbsNormFinrankPosTheory.sNeLog
+  class 4 | offered   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/PowerBasisCoordinates/PolynomialMvPolynomial.lean:30 | ExplicitBounds.AbcToolkit.AlgOfSizeQuotOfSizeCondition.valueEqZero_807
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/Specialization/HstepAeval.lean:144 | ExplicitBounds.NumberFieldAbc.GrowthSteps.logHeightLeTotalWeight_4
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/Specialization/SubmoduleMatrixPowBound.lean:140 | ExplicitBounds.NumberFieldAbc.GrowthSteps.matrixNeLog
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/ISupNonnegUnfold.lean:102 | ExplicitBounds.SubspaceTheorem.affineHeightLeFormHeight
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/Ideal.lean:117 | ExplicitBounds.SubspaceTheorem.mulEqMax
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/SubspaceTheoremHeights/SubmoduleZModArithmeticRoth.lean:169 | ExplicitBounds.SubspaceTheorem.affineHeightBound_7
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/VanishingRuleSystems/LamLeSum.lean:240 | ExplicitBounds.padicValRatLeMatrixZMod
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/HcArithmetic2.lean:196 | ExplicitBounds.SubspaceTheorem.polynomialDvdArithmeticAction_3
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/WittRootLifting/ElimInl.lean:146 | ExplicitBounds.elimIdentity_128.elimInl_26
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/CellFunctionalCalculus/CellStabilisers/TorCell.lean:27 | ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.zeroDivStab
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/EvalIff.lean:38 | ArithmeticProofFramework.FromColsSubTheory.iteEqRightLeTotalLe
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | projects/11-abc-roth-subspace-class-groups/src/P/Framework/BinaryFormFiltrations/SaturatedFamilies/MatrixIdentity.lean:54 | ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeGam
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/ElimPos.lean:139 | ArithmeticProofFramework.FlatRealization.UnusedSectionVarsConvexHullTheory.subtypeLeFlat
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/NodeMulSingle.lean:268 | ArithmeticProofFramework.FlatRealization.TensorFamilyValuation.posBound_3
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/ConvexHullPerimeters/PosBound.lean:16 | ArithmeticProofFramework.FlatRealization.PosIsBoundedTheory.rangeIdentity_20
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/LogCard.lean:65 | ArithmeticProofFramework.FlatRealization.IntegralFlatTheory.polynomialInProof_30
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/FlatPrimeFunctionals/PadicTensorValuations/Pattern.lean:89 | ArithmeticProofFramework.FlatRealization.ProdSumUnusedSectionVarsTheory.flatIdentity_15
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/IdealMemAdjoin.lean:27 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.logUnivLeLog
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/SelfSumOfIsEmpty.lean:266 | ArithmeticProofFramework.FlatRealization.labReflLe
+  class 4 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/FlatEvaluations/TagKroneckerMap.lean:43 | ArithmeticProofFramework.FlatRealization.FlatRecTheory.tendstoGtAevalIff
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IntegralIdentity.lean:99 | ArithmeticProofFramework.FlatRealization.SetoidSubsetConvexHullTheory.submoduleCardBound
+  class 4 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/GaussianModelRealization/PlanarTensorFamilies/IocEvalIffCondition.lean:110 | ArithmeticProofFramework.FlatRealization.tendstoGt_38
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:265 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SL2Representations/AddLeMax.lean:271 | ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupData.mulIdentity_645
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SL2Representations/TorJoin.lean:143 | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/OnePointSignIdentityDistAbsData.lean:18 | ArithmeticProofFramework.ResidueGeometry.ZeroNeOneOnePointTheory.matrixLeSub_5
+  class 4 | offered   | div_eq_zero_iff | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PointHyperplaneModels/SpectralRepresentations/StepBoundOnePoint.lean:96 | ArithmeticProofFramework.ResidueGeometry.IsFiniteMeasureLogbTheory.mulIdentity_557
+  class 4 | offered   | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/AevalEqAlgebraMap.lean:26 | ArithmeticProofFramework.PrimePowerModules.EqvConeTheory.aevalIdentityIdentity_17
+  class 4 | term      | tsub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/Framework/PrimePowerFiltrations/GoodRuleTowers/PrimeIcoLinearIndependentIndicator.lean:74 | ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/L2Filtrations/GenCondition.lean:94 | ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560
+  class 4 | rewrite   | sSup_empty | projects/11-abc-roth-subspace-class-groups/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean:17 | ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemSSup
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:100 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.cosSin_2
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/AevalNeIdeal.lean:137 | ArithmeticProofFramework.SubNonnegConvexOnTheory.distEqZero_2
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/DataAt.lean:115 | ArithmeticProofFramework.SubNonnegConvexOnTheory.SmulBoxSpanDisjointUnionRightData.mulIdentity_276
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/LabelSpaceGeometry/YSub2.lean:138 | ArithmeticProofFramework.SubIntegralTheory.IndepCondition.oneIdentity_60
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/GaussianGeometryEstimates/LevelPackages/SLeStep.lean:15 | ExplicitBounds.PrimeLevels.sLeStep_4
+  class 4 | rewrite   | log_zero | projects/11-abc-roth-subspace-class-groups/src/P/GaussianGeometryEstimates/Ultralimits/PowLeDist.lean:60 | ArithmeticProofFramework.Ultralimits.PrimesMassTheory.filterIdentity_36
+  class 4 | offered   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/GaussianGeometryEstimates/Ultralimits/SubfieldLam2.lean:68 | ArithmeticProofFramework.Ultralimits.OfDistEqIsIsometricSMulTheory.lamEqZero
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/LocalDegreesAtPrimes/LipschitzStepBounds/ContinuousGtSupIdentity.lean:119 | ArithmeticProofFramework.Ultralimits.IndepCondition.CondSuccCondition.tendstoGtRel_4
+  class 4 | rewrite   | zero_div | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/AbcStatementLeNatDegree.lean:197 | ExplicitBounds.PlaneModelReduction.abcStatementLeNatDegree
+  class 4 | rewrite   | sub_eq_zero_of_le | projects/11-abc-roth-subspace-class-groups/src/P/SmallPlaneModels/PlaneModelReduction/CoeffLeNatDegree.lean:260 | ExplicitBounds.PlaneModelReduction.coeffLeNatDegree_4

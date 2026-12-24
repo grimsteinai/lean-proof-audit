@@ -1,0 +1,228 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Anthropic, formal-math: lattices
+version: commit 6bb031d7; folder: the 4019 files listed in anthropic-lattices.txt; Lean files read: 4,019; lines read: 842,507; declarations found: 85,842 (with a name 84,624; examples and unnamed instances 1,218)
+seconds: reading the declarations 5; tying the names 40; walking 0
+main theorems: 385 names, the first Crypto.Complexity.turing_simulates_machine, Crypto.Complexity.turing_simulates_machine_time, Crypto.Complexity.polyTimeStr_iff, Crypto.Complexity.polySpaceStr_iff; found: 385 of 385
+ties between declarations: 590,587; of them sure and a step 352,379; sure and only offered 18,792; not sure 219,416
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 17,496; along sure names in any form 18,666; along every tie 38,796
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 81 (naming div_zero or inv_zero: 7; naming a rule of kind A: 19)
+  class 1: 10 lines (division 0; kind A 2). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 5 lines (division 0; kind A 1). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 13 lines (division 2; kind A 4). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 53 lines (division 5; kind A 12). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: nonsing_inv_apply_not_isUnit (kind A). Links: 3.
+   [0] QL.P01.remark_1_6b
+        calls QL.P01.isWide_scalar_iff
+        at lattices/proof/QL/Papers/P01/ScalarWidth.lean, line 23:  theorem remark_1_6b : Remark_1_6b := fun _ hm _ _ _ _ hG pos hw => isWide_scalar_iff hm hG pos hw
+   [1] QL.P01.isWide_scalar_iff
+        calls QL.Sampler.scalar_le_iff
+        at lattices/proof/QL/Papers/P01/Widths.lean, line 32:  rw [IsWide, cast, and_iff_right definite, Sampler.scalar_le_iff (by positivity) hw, Fintype.card_fin]
+   [2] QL.Sampler.scalar_le_iff
+        calls Matrix.inv_smul_of_ne
+        at lattices/proof/QL/P01/Sampler/Width.lean, line 492:  rw [Matrix.inv_smul_of_ne (by positivity), inv_one, trace_smul, trace_one, e, spectrum.scalar_eq, csSup_singleton,
+   [3] Matrix.inv_smul_of_ne
+        applies the rule (a rewrite list) at lattices/proof/QL/LinAlg/Matrix/Inverse.lean, line 48:  · rw [nonsing_inv_apply_not_isUnit A h, smul_zero, nonsing_inv_apply_not_isUnit]
+
+RULE: of_integral_ne_zero (kind A). Links: 4.
+   [0] QL.P02.proposition_13_5
+        calls QL.P02.Rand.haarComparison
+        at lattices/proof/QL/Papers/P02PartTwo.lean, line 261:  obtain ⟨-, -, far, close⟩ := haarComparison n hn shape haar
+   [1] QL.P02.Rand.haarComparison
+        calls QL.P02.Rand.noise_far
+        at lattices/proof/QL/P02/Haar/Compare.lean, line 711:  ⟨inferInstance, this, noise_far hn, fun _ hpt _ hB =>
+   [2] QL.P02.Rand.noise_far
+        calls QL.P02.Rand.integral_opNorm_le
+        at lattices/proof/QL/P02/Haar/Compare.lean, line 358:  (integral_opNorm_le (by positivity) (by positivity))
+   [3] QL.P02.Rand.integral_opNorm_le
+        calls QL.integrable_gaussianWeight
+        at lattices/proof/QL/P02/Haar/Hom.lean, line 286:  (integrable_gaussianWeight hs).indicator (measurableSet_beyond ..)
+   [4] QL.integrable_gaussianWeight
+        applies the rule (a term) at lattices/proof/QL/Gauss/Continuous/Density.lean, line 36:  .of_integral_ne_zero (by rw [integral_gaussianWeight hs]; positivity)
+
+RULE: zero_div (kind B). Links: 1.
+   [0] QL.P02.remark_14_3
+        calls QL.P02.Rand.sampleWn_real
+        at lattices/proof/QL/Papers/P02PartTwo.lean, line 331:  obtain ⟨success, often, law⟩ := sampleWn_real hn
+   [1] QL.P02.Rand.sampleWn_real
+        applies the rule (a rewrite list) at lattices/proof/QL/P02/Probe/Algorithm.lean, line 645:  · rw [(tent_eq_zero (div_pos hH.det_cast_pos (by positivity))).2, mul_zero, mul_zero, zero_div, mul_zero]
+
+RULE: sSup_empty (kind B). Links: 2.
+   [0] QL.P01.theorem_25_1b
+        calls QL.P01.canonicalPolygon_eq
+        at lattices/proof/QL/Papers/P01/Duality.lean, line 30:  exact ⟨L, t, isWeylModule_iff.2 weyl, least, maxSlope_eq L ▸ canonicalPolygon_eq (M := U) ▸ bounds⟩
+   [1] QL.P01.canonicalPolygon_eq
+        calls QL.P01.polygonOf_eq_majorant
+        at lattices/proof/QL/Papers/P01/Weyl.lean, line 52:  (polygonOf_eq_majorant (Set.mem_univ _) (Set.mem_univ _)).trans (congrArg majorant Set.image_univ)
+   [2] QL.P01.polygonOf_eq_majorant
+        applies the rule (a term) at lattices/proof/QL/Papers/P01/Weyl.lean, line 44:  ((congrArg sSup (Set.eq_empty_of_forall_notMem fun y hy => ?_)).trans Real.sSup_empty).symm
+
+RULE: zero_rpow (kind B). Links: 3.
+   [0] QL.P01.theorem_31_4
+        calls QL.Iso.exists_generators
+        at lattices/proof/QL/Papers/P01/PartFive.lean, line 56:  have ⟨_, _, h⟩ := exists_generators good
+   [1] QL.Iso.exists_generators
+        calls QL.Pair.groupsSteps_mono
+        at lattices/proof/QL/P01/SharpEnds/Group.lean, line 75:  have steps := groupsSteps_mono (C := c) (C' := C) (β := 1) (by omega) v.pair.1 le_rfl
+   [2] QL.Pair.groupsSteps_mono
+        calls QL.Pair.groupsSteps_mul_pow_le
+        at lattices/proof/QL/P01/Adjoint/Decomposition/Groups.lean, line 492:  simpa using groupsSteps_mul_pow_le (c := 1) (e := 0) hC (by omega) h1 hr hD hf hR1 hR hβ1 (by simpa using hβ)
+   [3] QL.Pair.groupsSteps_mul_pow_le
+        applies the rule (a rewrite list) at lattices/proof/QL/P01/Adjoint/Decomposition/Groups.lean, line 483:  rw [Nat.cast_zero, Real.zero_rpow (ne_of_gt (by logs))]
+
+RULE: sInf_empty (kind B). Links: 4.
+   [0] QL.P01.corollary_11_4c
+        calls QL.Euclid.lam_one_le_sqrt_mul_ndj
+        at lattices/proof/QL/Papers/P01/Planted.lean, line 55:  ⟨fun _ hj => ndj_le_lam lattice hj.1 hj.2, lam_one_le_sqrt_mul_ndj lattice ne, ndj_last_le_smoothing lattice ne⟩
+   [1] QL.Euclid.lam_one_le_sqrt_mul_ndj
+        calls QL.Euclid.lam_one_le_sqrt_mul_nd_of_le
+        at lattices/proof/QL/Lattice/Filtration/Profile.lean, line 302:  calc successiveMinimum X 1 ≤ √(latticeRank X) * normalizedDet (term h 1) := lam_one_le_sqrt_mul_nd_of_le h hT ne
+   [2] QL.Euclid.lam_one_le_sqrt_mul_nd_of_le
+        calls QL.Euclid.lam_one_le_sqrt_mul_nd
+        at lattices/proof/QL/Lattice/Euclid/Minkowski.lean, line 74:  _ ≤ √(latticeRank W) * normalizedDet W := lam_one_le_sqrt_mul_nd sub
+   [3] QL.Euclid.lam_one_le_sqrt_mul_nd
+        calls QL.Euclid.lam_of_rk_lt
+        at lattices/proof/QL/Lattice/Euclid/Minkowski.lean, line 47:  · exact (lam_of_rk_lt h (by omega)).trans_le (by positivity)
+   [4] QL.Euclid.lam_of_rk_lt
+        applies the rule (a rewrite list) at lattices/proof/QL/Lattice/Euclid/Short/Minima.lean, line 127:  rw [successiveMinimum, eq_empty_of_forall_notMem (s := {l | j ≤ _}), Real.sInf_empty]
+
+RULE: sub_eq_zero_of_le (kind B). Links: 5.
+   [0] QL.P02.remark_14_3
+        calls QL.P02.Rand.sampleWn_real
+        at lattices/proof/QL/Papers/P02PartTwo.lean, line 331:  obtain ⟨success, often, law⟩ := sampleWn_real hn
+   [1] QL.P02.Rand.sampleWn_real
+        calls QL.P02.Rand.sparsify_real
+        at lattices/proof/QL/P02/Probe/Algorithm.lean, line 641:  · rw [sparsify_real (one_le_of_large hn) (by positivity) hH, WnZ_real_of_isHermite (one_le_of_large hn) hH]
+   [2] QL.P02.Rand.sparsify_real
+        calls QL.P02.Rand.firstEntry_real
+        at lattices/proof/QL/P02/Probe/Algorithm.lean, line 589:  real_bind_pure H fun _ e => (Option.some.inj e).symm, firstEntry_real (div_prod_pos hm pos'),
+   [3] QL.P02.Rand.firstEntry_real
+        calls QL.P02.Rand.keep_le_one
+        at lattices/proof/QL/P02/Probe/Algorithm.lean, line 522:  have keep := keep_le_one hx
+   [4] QL.P02.Rand.keep_le_one
+        calls QL.P02.Rand.card_le_four_mul
+        at lattices/proof/QL/P02/Probe/Algorithm.lean, line 505:  obtain ⟨count, le⟩ := card_le_four_mul hx
+   [5] QL.P02.Rand.card_le_four_mul
+        applies the rule (a rewrite list) at lattices/proof/QL/P02/Probe/Algorithm.lean, line 489:  · rw [Nat.sub_eq_zero_of_le lt.le, Nat.cast_zero]
+
+CLASS 2a. LINES OF DIVISION BY ZERO AND OF KIND A WHERE EVERY LINK ABOVE THE LINE IS CERTAIN AND THE RULE ITSELF IS OFFERED TO A TACTIC: 1 (division 0).
+Whether the tactic used the rule on such a line is for Lean to say (its warning for an unused argument, or the proof term). The chain down to the line, for up to 12 of them:
+
+RULE LINE: nonsing_inv_apply_not_isUnit at lattices/proof/QL/Data/Matrix/Low.lean, line 346. Links above it: 9.
+   [0] QL.P01.remark_24_10a
+        calls QL.Part3.theoremAOver_named
+        at lattices/proof/QL/Named/Papers01Approximation.lean, line 21:  theorem remark_24_10a : Remark_24_10a := remark_24_10a_of Part3.theoremAOver_named
+   [1] QL.Part3.theoremAOver_named
+        calls QL.Part3.finderOver
+        at lattices/proof/QL/Named/PartThree.lean, line 290:  theorem theoremAOver_named : TheoremAOver verifierOver.1.plain verifierOver.2 finderOver.1.oracle finderOverConst :=
+   [2] QL.Part3.finderOver
+        calls QL.Part3.exists_findsOver
+        at lattices/proof/QL/Named/PartThree.lean, line 279:  @[inherit_doc verifierOver] def finderOver : Tape.Source × ℕ × ℕ from exists_findsOver findOverProg
+   [3] QL.Part3.exists_findsOver
+        calls QL.LatData.find_spaced
+        at lattices/proof/QL/P01/Zero/Trusted/Approx.lean, line 213:  obtain ⟨_, -, spaced⟩ := LatData.find_spaced (Γ := .of Unit) (U := fun _ => x.U) (tr := fun _ => x.U.written)
+   [4] QL.LatData.find_spaced
+        calls QL.Small.modif
+        at lattices/proof/QL/P01/Counts/Theorems/Spaced.lean, line 297:  obtain ⟨R', hR', le'⟩ := hR.of_ext (Small.modif hk hι hU)
+   [5] QL.Small.modif
+        calls QL.Poly.modif
+        at lattices/proof/QL/P01/Exact/FindPoly.lean, line 170:  ((Small.mat hι.un).image (by poly [Poly.modif])).mono fun _ _ ⟨A, _, e⟩ => ⟨A, trivial, e⟩
+   [6] QL.Poly.modif
+        calls QL.Poly.zframe_hnf
+        at lattices/proof/QL/P01/Exact/FindPoly.lean, line 156:  have frame := zframe_hnf (M := fun i => (U i).modifLat (A i)) hk hι (fun i => (U i).over)
+   [7] QL.Poly.zframe_hnf
+        calls QL.Poly.zframe_ofBasis
+        at lattices/proof/QL/P01/Data/PolyZGiven.lean, line 309:  zframe_ofBasis hk hδ (.fin (hδ.un.un_mul hk)) hb hk hδ (fun _ => Nat.mul_div_cancel _ (Nat.two_pow_pos _)) hG
+   [8] QL.Poly.zframe_ofBasis
+        calls QL.Low.colGram_inv
+        at lattices/proof/QL/P01/Data/PolyZGiven.lean, line 271:  (Low.colGram_inv basis).mul (Low.of_poly basis).transpose hr.card_bd
+   [9] QL.Low.colGram_inv
+        offers the rule (the list of a tactic that may leave it unused) at lattices/proof/QL/Data/Matrix/Low.lean, line 346:  simpa only [nonsing_inv_apply_not_isUnit _ singular] using! Tame.zero⟩
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | term      | of_integral_ne_zero | lattices/proof/QL/Gauss/Continuous/Density.lean:36 | QL.integrable_gaussianWeight
+  class 1 | rewrite   | sInf_empty | lattices/proof/QL/Lattice/Euclid/Short/Minima.lean:127 | QL.Euclid.lam_of_rk_lt
+  class 1 | rewrite   | nonsing_inv_apply_not_isUnit | lattices/proof/QL/LinAlg/Matrix/Inverse.lean:48 | Matrix.inv_smul_of_ne
+  class 1 | rewrite   | zero_rpow | lattices/proof/QL/P01/Adjoint/Decomposition/Groups.lean:483 | QL.Pair.groupsSteps_mul_pow_le
+  class 1 | rewrite   | zero_div | lattices/proof/QL/P01/KEM/Laws.lean:116 | QL.KEM.centered_flat
+  class 1 | rewrite   | sSup_empty | lattices/proof/QL/P01/Sharp/Remarks/Scale.lean:247 | QL.Sharp.exists_isLeastScale
+  class 1 | rewrite   | sub_eq_zero_of_le | lattices/proof/QL/P02/Probe/Algorithm.lean:489 | QL.P02.Rand.card_le_four_mul
+  class 1 | rewrite   | zero_div | lattices/proof/QL/P02/Probe/Algorithm.lean:645 | QL.P02.Rand.sampleWn_real
+  class 1 | rewrite   | sub_eq_zero_of_le | lattices/proof/QL/P02/Probe/Coins.lean:69 | QL.P02.Rand.dist_ones
+  class 1 | term      | sSup_empty | lattices/proof/QL/Papers/P01/Weyl.lean:44 | QL.P01.polygonOf_eq_majorant
+  class 2a | offered   | nonsing_inv_apply_not_isUnit | lattices/proof/QL/Data/Matrix/Low.lean:346 | QL.Low.colGram_inv
+  class 2a | offered   | sub_eq_zero_of_le | lattices/proof/QL/P01/Shape/Basic.lean:115 | QL.tg_le_tau
+  class 2a | offered   | zero_div | lattices/proof/QL/P01/Trace/GaussForm.lean:156 | QL.NumberFields.components
+  class 2 | rewrite   | zero_div | lattices/proof/QL/P02/Haar/Hom.lean:499 | QL.P02.Rand.ptLaw_real
+  class 2 | rewrite   | zero_div | lattices/proof/QL/P02/Probe/Walk.lean:77 | QL.P02.Rand.rowsLaw_real
+  class 3 | rewrite   | inv_zero | lattices/proof/QL/Algo/Lattice/Data/Size.lean:121 | QL.Common.HasIndependentColumns.nd_le_leafCount
+  class 3 | term      | div_zero | lattices/proof/QL/Data/Height/Basic.lean:351 | QL.HtOn.div
+  class 3 | rewrite   | zero_div | lattices/proof/QL/Algebra/RootsOfUnity.lean:28 | IsPrimitiveRoot.sum_pow_zpow
+  class 3 | rewrite   | zero_div | lattices/proof/QL/Algo/Lattice/Rat/Schmidt.lean:93 | QL.HtOn.gsMu
+  class 3 | rewrite   | zero_div | lattices/proof/QL/Cited/GINX16/Structural.lean:302 | QL.GINX16.Fits.q_pos
+  class 3 | rewrite   | zero_div | lattices/proof/QL/Cited/Reg09/States/Line.lean:310 | QL.Reg09.IsSums.tv_lineLaw_le
+  class 3 | term      | div_eq_zero_iff | lattices/proof/QL/Lattice/Hermitian/Degree/Product.lean:142 | QL.HermitianLattice.mu_pi
+  class 3 | rewrite   | log_zero | lattices/proof/QL/Num/Logs/Rules.lean:72 | QL.Logs.Log.prime
+  class 3 | rewrite   | sqrt_eq_zero_of_nonpos | lattices/proof/QL/P01/Dense/Gauss.lean:162 | QL.DgsQuery.Valid.lam_pos
+  class 3 | rewrite   | div_eq_zero_iff | lattices/proof/QL/P01/Maps/Hom.lean:325 | QL.Path.ssVec_mem_ker
+  class 3 | offered   | sqrt_eq_zero_of_nonpos | lattices/proof/QL/Papers/P01/Classes.lean:136 | QL.P01.ClassInput.toData
+  class 3 | rewrite   | tsum_eq_zero_of_not_summable | lattices/proof/QL/Quantum/Built/Prepare/Regev/Bound.lean:182 | QL.Regev.tsum_miss_le
+  class 3 | rewrite   | sub_eq_zero_of_le | lattices/proof/QL/Quantum/Long/Closings/Typed.lean:248 | QL.Long.blocks_eq
+  class 4 | rewrite   | inv_zero | lattices/proof/QL/Algo/Field/Ideals.lean:44 | QL.NumberFields.grp_vee
+  class 4 | rewrite   | div_zero | lattices/proof/QL/LinAlg/Gram/Vectors.lean:45 | LinearMap.BilinForm.apply_tail
+  class 4 | rewrite   | inv_zero | lattices/proof/QL/P01/MLWE/Data.lean:100 | QL.MLWE.integral_sq_cond_le
+  class 4 | rewrite   | inv_zero | lattices/proof/QL/P02/Haar/Lattices.lean:179 | QL.P02.Rand.glDens_eq_zero
+  class 4 | rewrite   | div_zero | lattices/proof/QL/Quantum/Uniform/Template/Numbered.lean:47 | QL.Poly.hole_seed_list
+  class 4 | offered   | zero_div | lattices/proof/QL/Algo/Draw/Gaussian/Half.lean:171 | QL.BLPRS.tv_cell
+  class 4 | rewrite   | zero_div | lattices/proof/QL/Algo/Draw/Gaussian/Half.lean:277 | QL.BLPRS.close_trial
+  class 4 | outside a | zero_div | lattices/proof/QL/Analysis/Asymp/Tactic/Rules.lean:92 | (none)
+  class 4 | rewrite   | integral_undef tsum_eq_zero_of_not_summable | lattices/proof/QL/Analysis/Measure/Count.lean:24 | MeasureTheory.tsum_eq_integral_count
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | lattices/proof/QL/Cited/GINX16/Unbalanced.lean:104 | QL.GINX16.aim_sq
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | lattices/proof/QL/Cited/GINX16/Unbalanced.lean:121 | QL.GINX16.abs_add_alpha_mem
+  class 4 | rewrite   | sqrt_eq_zero_of_nonpos | lattices/proof/QL/Cited/PRS17/Plain/Main.lean:103 | QL.PRS17.le_sqrt_growth
+  class 4 | offered   | emod_zero | lattices/proof/QL/Cited/PT18/Steps.lean:183 | QL.Lagrange.poly_residue
+  class 4 | rewrite   | sqrt_eq_zero' | lattices/proof/QL/Cited/Reg09/Eff/LWE.lean:36 | QL.Eff.floorLaw_sqrt
+  class 4 | term      | tsub_eq_zero_of_le | lattices/proof/QL/Close/Letters/Close.lean:629 | QL.Common.Letter.wp_fetch_cutAt
+  class 4 | offered   | sqrt_eq_zero_of_nonpos | lattices/proof/QL/Data/Real/Bounds.lean:187 | QL.PLog.sqrt
+  class 4 | term      | of_integral_ne_zero | lattices/proof/QL/Gauss/Continuous/Normal.lean:111 | QL.integrable_rhoOp
+  class 4 | term      | tsub_eq_zero_of_le | lattices/proof/QL/Host/Oblivious/Rounds.lean:176 | QL.Sim.value_price_le
+  class 4 | offered   | zero_div | lattices/proof/QL/Lattice/ReverseMinkowski/Critical.lean:53 | QL.ReverseMinkowski.cosetVar_zero_eq
+  class 4 | offered   | log_zero | lattices/proof/QL/Num/App/FloorLog.lean:44 | QL.floor_log_eq
+  class 4 | term      | inv_eq_zero | lattices/proof/QL/Num/Logs/Atoms.lean:219 | QL.Logs.record
+  class 4 | term      | log_neg_eq_log | lattices/proof/QL/Num/Logs/Atoms.lean:265 | QL.Logs.expand?
+  class 4 | outside a | inv_eq_zero | lattices/proof/QL/Num/Logs/Rules.lean:24 | (none)
+  class 4 | rewrite   | zero_rpow | lattices/proof/QL/Num/Logs/Rules.lean:45 | QL.Logs.ne_zero_of_rpow
+  class 4 | rewrite   | zero_div | lattices/proof/QL/NumberField/RealSubfield/Trace.lean:87 | QL.tr_theta
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P01/Descent/Count.lean:350 | QL.Descent.one_le_tsum_term
+  class 4 | rewrite   | sub_eq_zero_of_le | lattices/proof/QL/P01/Four/System/Numbers.lean:243 | QL.Four.test_iff
+  class 4 | rewrite   | of_integral_ne_zero | lattices/proof/QL/P01/LS15/Main.lean:179 | QL.LS15.lintegral_gaussianWeight
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P01/RankTwo/Up.lean:155 | QL.RankTwo.mu_res
+  class 4 | offered   | zero_div | lattices/proof/QL/P01/Square/Sigma.lean:370 | QL.Square.Sig.exists_expansion
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P01/Square/Sigma.lean:513 | QL.Square.Alpha.len_sigma_sq_le_mul
+  class 4 | offered   | sub_eq_zero_of_le | lattices/proof/QL/P01/Weyl/Corner.lean:375 | QL.SemiInv.eq_cornerMon
+  class 4 | rewrite   | sub_eq_zero_of_le | lattices/proof/QL/P01/Weyl/Corner.lean:378 | QL.SemiInv.eq_cornerMon
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P02/Haar/Hermite.lean:435 | QL.P02.Rand.dens_low
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P02/Haar/Hermite.lean:439 | QL.P02.Rand.dens_high
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P02/Haar/Hermite.lean:486 | QL.P02.Rand.Rising.sum_sub_integral_mem
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P02/Haar/Hermite.lean:557 | QL.P02.Rand.hasSum_riemannSum
+  class 4 | rewrite   | of_integral_ne_zero | lattices/proof/QL/P02/Lwe/Response.lean:135 | QL.P02.InvAccept.response_eq
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P02/PairsTrial/Mirror.lean:259 | QL.P02.Rand.tsum_inv_le
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P02/Probe/Steps.lean:473 | QL.P02.Rand.noiseLaw_proportional
+  class 4 | offered   | div_eq_zero_iff zero_div | lattices/proof/QL/P02/Q/Prep.lean:226 | QL.P02.Prep.round_mulVec
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P03/Estimate/Estimators.lean:167 | QL.P03.map_mul_unif
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P03/ExtrapolateWeights.lean:121 | QL.P03.im_taylor
+  class 4 | term      | sqrt_eq_zero' | lattices/proof/QL/P03/Invert/ThreeRuns.lean:52 | QL.P03.iSup_le_of_maxSq_le
+  class 4 | offered   | tsub_eq_zero_of_le | lattices/proof/QL/P03/Levels/Perturb.lean:449 | QL.P03.lintegral_wrapped_tsub_le
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P03/Peel/Rational.lean:338 | QL.P03.exists_prob_eq
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P03/Peel/Sizes.lean:172 | QL.P03.logb_norm_le
+  class 4 | rewrite   | zero_div | lattices/proof/QL/P04/Coarse/Coarse.lean:196 | QL.P04.Chain.length_le
+  class 4 | term      | sqrt_eq_zero_of_nonpos | lattices/proof/QL/P04/End/Maps.lean:712 | QL.Common.near_op
+  class 4 | offered   | tsub_eq_zero_of_le | lattices/proof/QL/P04/End/Maps.lean:801 | QL.Common.osc_val
+  class 4 | rewrite   | zero_div | lattices/proof/QL/Quantum/Built/Prepare/Fine.lean:393 | QL.Fine.mass_of_notMem
+  class 4 | offered   | sub_eq_zero_of_le | lattices/proof/QL/Quantum/Expand/Segments.lean:136 | QL.Expand.countP_take_replicate
+  class 4 | term      | tsub_eq_zero_of_le | lattices/proof/QL/Run/Inside/Replay.lean:133 | QL.Machine.wp_priced

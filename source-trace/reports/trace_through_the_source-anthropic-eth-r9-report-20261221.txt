@@ -1,0 +1,206 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: Anthropic, formal-math: eth
+version: commit 6bb031d7; folder: the 810 files listed in anthropic-eth.txt; Lean files read: 810; lines read: 119,956; declarations found: 9,868 (with a name 9,815; examples and unnamed instances 53)
+seconds: reading the declarations 1; tying the names 3; walking 0
+main theorems: MainResults.ethIsFalse, MainResults.mainTheorem; found: 2 of 2
+ties between declarations: 54,871; of them sure and a step 41,306; sure and only offered 894; not sure 12,671
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 5,394; along sure names in any form 5,597; along every tie 6,183
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 17 (naming div_zero or inv_zero: 7; naming a rule of kind A: 11)
+  class 1: 10 lines (division 3; kind A 7). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 1 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 1 lines (division 0; kind A 0). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 5 lines (division 4; kind A 4). not reached by name from a main theorem
+  class 5: 0 lines (division 0; kind A 0). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: division by zero (div_zero, inv_zero) (kind A). Links: 5.
+   [0] MainResults.ethIsFalse
+        calls CountedRoute.mainTheoremHolds
+        at eth/Solution.lean, line 40:  theorem MainResults.ethIsFalse : MainResults.ETHIsFalse := (Wrap.countingBoundImpliesFailureOfETH (NamesInOrder.generalFormFollowsAsPropositions CountedRoute.mainTheoremHolds)).2.2.1
+   [1] CountedRoute.mainTheoremHolds
+        calls CountedRoute.onTheCountedRecursion
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 92:  theorem mainTheoremHolds : MainTheoremHolds := (closedStatementsFrom onTheCountedRecursion).1
+   [2] CountedRoute.onTheCountedRecursion
+        calls CountedRoute.onEveryMachineWithQueryAccess
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 89:  theorem onTheCountedRecursion : OnTheCountedRecursion := onTheCountedRecursionFrom CountedInstance.theRecursionMeetsTheHypothesis onEveryMachineWithQueryAccess
+   [3] CountedRoute.onEveryMachineWithQueryAccess
+        calls QueryMachines.Bridge.cutNumberFacts
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 86:  theorem onEveryMachineWithQueryAccess : OnEveryMachineWithQueryAccess := onEveryMachineWithQueryAccessFrom solverOfMachineLevels cutNumberFacts bothBoundsOnEverySolver onEverySolver
+   [4] QueryMachines.Bridge.cutNumberFacts
+        calls QueryMachines.Bridge.Proof.den_pos
+        at eth/proof/rates/CountedToPadded/Need.lean, line 122:  have hb : (0 : ℝ) < (num (unary l, unary (K l))).2 := by exact_mod_cast den_pos hL hN l
+   [5] QueryMachines.Bridge.Proof.den_pos
+        applies the rule (a rewrite list) at eth/proof/rates/CountedToPadded/Need.lean, line 48:  rw [h, Nat.cast_zero, div_zero] at h1
+
+RULE: logb_zero (kind A). Links: 8.
+   [0] MainResults.ethIsFalse
+        calls CountedRoute.mainTheoremHolds
+        at eth/Solution.lean, line 40:  theorem MainResults.ethIsFalse : MainResults.ETHIsFalse := (Wrap.countingBoundImpliesFailureOfETH (NamesInOrder.generalFormFollowsAsPropositions CountedRoute.mainTheoremHolds)).2.2.1
+   [1] CountedRoute.mainTheoremHolds
+        calls CountedRoute.onTheCountedRecursion
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 92:  theorem mainTheoremHolds : MainTheoremHolds := (closedStatementsFrom onTheCountedRecursion).1
+   [2] CountedRoute.onTheCountedRecursion
+        calls CountedRoute.onEveryMachineWithQueryAccess
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 89:  theorem onTheCountedRecursion : OnTheCountedRecursion := onTheCountedRecursionFrom CountedInstance.theRecursionMeetsTheHypothesis onEveryMachineWithQueryAccess
+   [3] CountedRoute.onEveryMachineWithQueryAccess
+        calls MainRoute.bothBoundsOnEverySolver
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 86:  theorem onEveryMachineWithQueryAccess : OnEveryMachineWithQueryAccess := onEveryMachineWithQueryAccessFrom solverOfMachineLevels cutNumberFacts bothBoundsOnEverySolver onEverySolver
+   [4] MainRoute.bothBoundsOnEverySolver
+        calls MainRoute.routeOnEverySolver
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 45:  theorem bothBoundsOnEverySolver : BothBoundsOnEverySolver := bothBounds_of routeOnEverySolver boundInMOnEverySolver
+   [5] MainRoute.routeOnEverySolver
+        calls PairsToBound.frontEndAndTestExist
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 37:  routeOn_of RecursionToBound.thmVariablesAForEveryMachine everyChoiceMeetsThmVariablesB everyExhaustiveMachineTriesAll frontEndAndTestExist exhaustiveMachineExists
+   [6] PairsToBound.frontEndAndTestExist
+        calls PairsToBound.inMainRegime_tests
+        at eth/proof/variables/PairsToBound/FrontEnd.lean, line 157:  ⟨⟨atWidthOr3, atWidthOr3_polyT, atWidthOr3_rewrites⟩, fun K₀ => ⟨inMainRegime K₀, inMainRegime_polyT K₀, inMainRegime_tests K₀⟩⟩
+   [7] PairsToBound.inMainRegime_tests
+        calls PairsToBound.pow_four_le_lg_iff
+        at eth/proof/variables/PairsToBound/FrontEnd.lean, line 108:  pow_four_le_lg_iff (le_trans (by norm_num) (three_le_widthOr3 φ))]
+   [8] PairsToBound.pow_four_le_lg_iff
+        applies the rule (a rewrite list) at eth/proof/variables/PairsToBound/FrontEnd.lean, line 85:  rw [lg, Nat.cast_zero, Real.logb_zero] at h
+
+RULE: mod_zero (kind A). Links: 14.
+   [0] MainResults.ethIsFalse
+        calls CountedRoute.mainTheoremHolds
+        at eth/Solution.lean, line 40:  theorem MainResults.ethIsFalse : MainResults.ETHIsFalse := (Wrap.countingBoundImpliesFailureOfETH (NamesInOrder.generalFormFollowsAsPropositions CountedRoute.mainTheoremHolds)).2.2.1
+   [1] CountedRoute.mainTheoremHolds
+        calls CountedRoute.onTheCountedRecursion
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 92:  theorem mainTheoremHolds : MainTheoremHolds := (closedStatementsFrom onTheCountedRecursion).1
+   [2] CountedRoute.onTheCountedRecursion
+        calls CountedRoute.onEveryMachineWithQueryAccess
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 89:  theorem onTheCountedRecursion : OnTheCountedRecursion := onTheCountedRecursionFrom CountedInstance.theRecursionMeetsTheHypothesis onEveryMachineWithQueryAccess
+   [3] CountedRoute.onEveryMachineWithQueryAccess
+        calls MainRoute.bothBoundsOnEverySolver
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 86:  theorem onEveryMachineWithQueryAccess : OnEveryMachineWithQueryAccess := onEveryMachineWithQueryAccessFrom solverOfMachineLevels cutNumberFacts bothBoundsOnEverySolver onEverySolver
+   [4] MainRoute.bothBoundsOnEverySolver
+        calls MainRoute.routeOnEverySolver
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 45:  theorem bothBoundsOnEverySolver : BothBoundsOnEverySolver := bothBounds_of routeOnEverySolver boundInMOnEverySolver
+   [5] MainRoute.routeOnEverySolver
+        calls RecursionToBound.thmVariablesAForEveryMachine
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 37:  routeOn_of RecursionToBound.thmVariablesAForEveryMachine everyChoiceMeetsThmVariablesB everyExhaustiveMachineTriesAll frontEndAndTestExist exhaustiveMachineExists
+   [6] RecursionToBound.thmVariablesAForEveryMachine
+        calls RecursionToBound.countIsPolynomialTime
+        at eth/proof/variables/RecursionToBound/Main.lean, line 44:  thmVariablesAForEveryMachine_of countIsRight countIsPolynomialTime planFailsOnlyAboveN widthOnTheCode
+   [7] RecursionToBound.countIsPolynomialTime
+        calls VariableBound.certCountDc
+        at eth/proof/variables/RecursionToBound/Cert/Top.lean, line 133:  fun _ _ S hP n₁ _ _ hpick hnum => ⟨count_polyT S certCountDc hP n₁ hpick hnum, expo_polyT S hP n₁ hpick hnum⟩
+   [8] VariableBound.certCountDc
+        calls VariableBound.stCertCountD
+        at eth/proof/variables/VariableBound/MainPrinted.lean, line 68:  theorem certCountDc : StCertCountD := stCertCountD Net.Main.certEvD stCertSearchD Fld.Cert.stCertFamD stCertParam
+   [9] VariableBound.stCertCountD
+        calls VariableBound.Count.countD_polyT
+        at eth/proof/variables/VariableBound/Count/Cert.lean, line 129:  exact Count.countD_polyT hEv hS hFam hPar hP (k := fun x : U × U × Idx × (U × U) × Fml => x.1.length) (Unary.of_length PolyT.id'.fst)
+   [10] VariableBound.Count.countD_polyT
+        calls VariableBound.Count.evX_polyT
+        at eth/proof/variables/VariableBound/Count/Cert.lean, line 106:  evX_polyT hEv hP (hk.comp PolyT.id'.fst) (hn.comp PolyT.id'.fst) (hΔ.comp PolyT.id'.fst) (hnb.comp PolyT.id'.fst).poly (PolyT.comp hM PolyT.id'.fst)
+   [11] VariableBound.Count.evX_polyT
+        calls VariableBound.Count.mod_two_pow_polyT
+        at eth/proof/variables/VariableBound/Count/Cert.lean, line 78:  exact mod_two_pow_polyT (hEv Idx S hP α k n Δ nb M pad i (fun _ => false) D hk hn hΔ hnb hM hp hi (PolyT.const false) hD) hβ
+   [12] VariableBound.Count.mod_two_pow_polyT
+        calls VariableBound.Count.modZ_polyT
+        at eth/proof/variables/VariableBound/Count/Cert.lean, line 62:  (modZ_polyT ha (PolyT.pow_unary (PolyT.const 2) hk)).congr fun x => by push_cast; rfl
+   [13] VariableBound.Count.modZ_polyT
+        calls Groundwork.PolyT.mod
+        at eth/proof/variables/VariableBound/Count/Cert.lean, line 54:  have h1 : PolyT fun x => (a x).toNat % b x := PolyT.mod (PolyT.toNat ha) hb
+   [14] Groundwork.PolyT.mod
+        applies the rule (a rewrite list) at eth/proof/machines/ToTuring/Lib/Nat2.lean, line 165:  · rw [h0, Nat.mod_zero]
+
+RULE: zero_div (kind B). Links: 9.
+   [0] MainResults.ethIsFalse
+        calls CountedRoute.mainTheoremHolds
+        at eth/Solution.lean, line 40:  theorem MainResults.ethIsFalse : MainResults.ETHIsFalse := (Wrap.countingBoundImpliesFailureOfETH (NamesInOrder.generalFormFollowsAsPropositions CountedRoute.mainTheoremHolds)).2.2.1
+   [1] CountedRoute.mainTheoremHolds
+        calls CountedRoute.onTheCountedRecursion
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 92:  theorem mainTheoremHolds : MainTheoremHolds := (closedStatementsFrom onTheCountedRecursion).1
+   [2] CountedRoute.onTheCountedRecursion
+        calls CountedRoute.onEveryMachineWithQueryAccess
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 89:  theorem onTheCountedRecursion : OnTheCountedRecursion := onTheCountedRecursionFrom CountedInstance.theRecursionMeetsTheHypothesis onEveryMachineWithQueryAccess
+   [3] CountedRoute.onEveryMachineWithQueryAccess
+        calls MainRoute.bothBoundsOnEverySolver
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 86:  theorem onEveryMachineWithQueryAccess : OnEveryMachineWithQueryAccess := onEveryMachineWithQueryAccessFrom solverOfMachineLevels cutNumberFacts bothBoundsOnEverySolver onEverySolver
+   [4] MainRoute.bothBoundsOnEverySolver
+        calls MainRoute.routeOnEverySolver
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 45:  theorem bothBoundsOnEverySolver : BothBoundsOnEverySolver := bothBounds_of routeOnEverySolver boundInMOnEverySolver
+   [5] MainRoute.routeOnEverySolver
+        calls RecursionToBound.thmVariablesAForEveryMachine
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 37:  routeOn_of RecursionToBound.thmVariablesAForEveryMachine everyChoiceMeetsThmVariablesB everyExhaustiveMachineTriesAll frontEndAndTestExist exhaustiveMachineExists
+   [6] RecursionToBound.thmVariablesAForEveryMachine
+        calls RecursionToBound.countIsRight
+        at eth/proof/variables/RecursionToBound/Main.lean, line 44:  thmVariablesAForEveryMachine_of countIsRight countIsPolynomialTime planFailsOnlyAboveN widthOnTheCode
+   [7] RecursionToBound.countIsRight
+        calls RecursionToBound.countIsRight_of
+        at eth/proof/variables/RecursionToBound/Main.lean, line 38:  theorem countIsRight : CountIsRight := countIsRight_of outputsAreWithinTheSetting cutOffIsIdle planFailsOnlyAboveN
+   [8] RecursionToBound.countIsRight_of
+        calls RecursionToBound.Eps.pos_of_le
+        at eth/proof/variables/RecursionToBound/Correct.lean, line 349:  obtain ⟨hr1, hr2⟩ := Eps.pos_of_le (VariableBound.VariablesA.e_pos Q l) hlo
+   [9] RecursionToBound.Eps.pos_of_le
+        applies the rule (a rewrite list) at eth/proof/variables/RecursionToBound/Tree.lean, line 68:  · rw [h0, Nat.cast_zero, zero_div] at hp
+
+RULE: sub_eq_zero_of_le (kind B). Links: 14.
+   [0] MainResults.ethIsFalse
+        calls CountedRoute.mainTheoremHolds
+        at eth/Solution.lean, line 40:  theorem MainResults.ethIsFalse : MainResults.ETHIsFalse := (Wrap.countingBoundImpliesFailureOfETH (NamesInOrder.generalFormFollowsAsPropositions CountedRoute.mainTheoremHolds)).2.2.1
+   [1] CountedRoute.mainTheoremHolds
+        calls CountedRoute.onTheCountedRecursion
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 92:  theorem mainTheoremHolds : MainTheoremHolds := (closedStatementsFrom onTheCountedRecursion).1
+   [2] CountedRoute.onTheCountedRecursion
+        calls CountedRoute.onEveryMachineWithQueryAccess
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 89:  theorem onTheCountedRecursion : OnTheCountedRecursion := onTheCountedRecursionFrom CountedInstance.theRecursionMeetsTheHypothesis onEveryMachineWithQueryAccess
+   [3] CountedRoute.onEveryMachineWithQueryAccess
+        calls MainRoute.bothBoundsOnEverySolver
+        at eth/proof/maintheorem/CountedRoute/Main.lean, line 86:  theorem onEveryMachineWithQueryAccess : OnEveryMachineWithQueryAccess := onEveryMachineWithQueryAccessFrom solverOfMachineLevels cutNumberFacts bothBoundsOnEverySolver onEverySolver
+   [4] MainRoute.bothBoundsOnEverySolver
+        calls MainRoute.routeOnEverySolver
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 45:  theorem bothBoundsOnEverySolver : BothBoundsOnEverySolver := bothBounds_of routeOnEverySolver boundInMOnEverySolver
+   [5] MainRoute.routeOnEverySolver
+        calls RecursionToBound.thmVariablesAForEveryMachine
+        at eth/proof/maintheorem/MainRoute/GeneralMain.lean, line 37:  routeOn_of RecursionToBound.thmVariablesAForEveryMachine everyChoiceMeetsThmVariablesB everyExhaustiveMachineTriesAll frontEndAndTestExist exhaustiveMachineExists
+   [6] RecursionToBound.thmVariablesAForEveryMachine
+        calls RecursionToBound.countIsPolynomialTime
+        at eth/proof/variables/RecursionToBound/Main.lean, line 44:  thmVariablesAForEveryMachine_of countIsRight countIsPolynomialTime planFailsOnlyAboveN widthOnTheCode
+   [7] RecursionToBound.countIsPolynomialTime
+        calls RecursionToBound.expo_polyT
+        at eth/proof/variables/RecursionToBound/Cert/Top.lean, line 133:  fun _ _ S hP n₁ _ _ hpick hnum => ⟨count_polyT S certCountDc hP n₁ hpick hnum, expo_polyT S hP n₁ hpick hnum⟩
+   [8] RecursionToBound.expo_polyT
+        calls RecursionToBound.plan_polyT
+        at eth/proof/variables/RecursionToBound/Cert/Exponent.lean, line 236:  exact PolyT.optionGetD (plan_polyT S hP n₁ hpick hnum) nU_unary.poly
+   [9] RecursionToBound.plan_polyT
+        calls RecursionToBound.planAt_polyT
+        at eth/proof/variables/RecursionToBound/Cert/Exponent.lean, line 231:  planAt_polyT S hP n₁ widthCut_unary nU_unary (idxU_polyT hpick) (numU_polyT S hP hpick hnum)
+   [10] RecursionToBound.planAt_polyT
+        calls RecursionToBound.needWalk_polyT
+        at eth/proof/variables/RecursionToBound/Cert/Exponent.lean, line 173:  have hw := needWalk_polyT hk hr hn'
+   [11] RecursionToBound.needWalk_polyT
+        calls RecursionToBound.alphaC_polyT
+        at eth/proof/variables/RecursionToBound/Cert/Exponent.lean, line 76:  have h2 := stackLen_polyT hk ((PolyT.const 32).mul (alphaC_polyT hk.poly hr)) hn
+   [12] RecursionToBound.alphaC_polyT
+        calls RecursionToBound.alphaC_epsOf
+        at eth/proof/variables/RecursionToBound/Cert/Thresholds.lean, line 71:  (alphaN_polyT hk hr).congr fun x => (alphaC_epsOf (k x) (r x)).symm
+   [13] RecursionToBound.alphaC_epsOf
+        calls RecursionToBound.sqPred_cast
+        at eth/proof/variables/RecursionToBound/Cert/Numbers.lean, line 104:  rw [Cal.alphaC, logC_epsOf, epsOf_eq, sqPred_cast, div_div_eq_mul_div, div_mul_eq_mul_div, e, ceil_natCast_div, alphaN]
+   [14] RecursionToBound.sqPred_cast
+        applies the rule (a rewrite list) at eth/proof/variables/RecursionToBound/Cert/Numbers.lean, line 90:  rw [sqPred, Nat.add_sub_cancel, Nat.sub_eq_zero_of_le (by omega), Nat.add_zero]
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | div_zero | eth/proof/machines/ToTuring/Lib/Nat2.lean:153 | Groundwork.PolyT.div
+  class 1 | rewrite   | div_zero | eth/proof/rates/CountedToPadded/Need.lean:48 | QueryMachines.Bridge.Proof.den_pos
+  class 1 | rewrite   | div_zero | eth/proof/variables/RecursionToBound/Tree.lean:72 | RecursionToBound.Eps.pos_of_le
+  class 1 | rewrite   | mod_zero | eth/proof/machines/ToTuring/Lib/Nat2.lean:165 | Groundwork.PolyT.mod
+  class 1 | rewrite   | logb_zero | eth/proof/rates/ClauseBound/ParityChecks/Binom.lean:57 | ClauseBound.ParityChecks.logb_choose_le
+  class 1 | rewrite   | sub_eq_zero_of_le | eth/proof/rates/CountedRecursion/PolyLists.lean:108 | ExplicitCost.sum_range_tail
+  class 1 | rewrite   | logb_zero | eth/proof/variables/PairsToBound/FrontEnd.lean:85 | PairsToBound.pow_four_le_lg_iff
+  class 1 | rewrite   | sub_eq_zero_of_le | eth/proof/variables/RecursionToBound/Cert/Numbers.lean:90 | RecursionToBound.sqPred_cast
+  class 1 | rewrite   | zero_div | eth/proof/variables/RecursionToBound/Tree.lean:68 | RecursionToBound.Eps.pos_of_le
+  class 1 | rewrite   | logb_zero | eth/proof/variables/VariableBound/Net/SizeU.lean:71 | VariableBound.Net.SizeU.lg_le_lg
+  class 2a | offered   | zero_div | eth/proof/sparsification/SparsifyWidthK/Thresholds.lean:142 | WidthK.Thresholds.sum_choose_le_two_rpow
+  class 3 | offered   | div_eq_zero_iff | eth/proof/machines/StepMachines/Math/Sparse.lean:180 | Groundwork.mem_validWords
+  class 4 | term      | div_zero | eth/proof/rates/ClauseBound/Inst/RecArith.lean:136 | ClauseBound.Inst.Rec.muF_eq
+  class 4 | rewrite   | div_zero | eth/proof/rates/ClauseBound/Inst/RecArith.lean:155 | ClauseBound.Inst.Rec.nblk_le_all
+  class 4 | term      | div_zero | eth/proof/rates/ClauseBound/Inst/RecArith.lean:161 | ClauseBound.Inst.Rec.muF_le
+  class 4 | rewrite   | div_zero | eth/proof/rates/ExplicitCost/GroupingPoly.lean:62 | ExplicitCost.label_le
+  class 4 | offered   | zero_div | eth/proof/sparsification/StepSparsify/CalLeaves.lean:85 | StepSparsify.stCalLeaves

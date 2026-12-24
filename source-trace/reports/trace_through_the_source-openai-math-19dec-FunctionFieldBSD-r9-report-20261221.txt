@@ -1,0 +1,82 @@
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, math repository, release of 19 December 2026: Birch and Swinnerton-Dyer over function fields
+version: commit 25d68c07; folder: the 3587 files listed in openai-math-19dec-FunctionFieldBSD.txt; Lean files read: 3,587; lines read: 740,472; declarations found: 82,978 (with a name 80,490; examples and unnamed instances 2,488)
+seconds: reading the declarations 4; tying the names 30; walking 0
+main theorems: OAI.ArithmeticGeometry.FunctionField.Comparator.birch_swinnerton_dyer; found: 1 of 1
+ties between declarations: 381,001; of them sure and a step 195,701; sure and only offered 5,883; not sure 179,417
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 8,527; along sure names in any form 8,797; along every tie 30,465
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 29 (naming div_zero or inv_zero: 4; naming a rule of kind A: 14)
+  class 1: 1 lines (division 0; kind A 0). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 0 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 9 lines (division 0; kind A 2). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 15 lines (division 3; kind A 8). not reached by name from a main theorem
+  class 5: 4 lines (division 1; kind A 4). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: sub_eq_zero_of_le (kind B). Links: 10.
+   [0] OAI.ArithmeticGeometry.FunctionField.Comparator.birch_swinnerton_dyer
+        calls OAI.ArithmeticGeometry.FunctionField.birch_swinnerton_dyer
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Comparator.lean, line 46:  obtain ⟨P, T, h⟩ := OAI.ArithmeticGeometry.FunctionField.birch_swinnerton_dyer
+   [1] OAI.ArithmeticGeometry.FunctionField.birch_swinnerton_dyer
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.TheoremA.functionBSD
+        at lean/OAI/ArithmeticGeometry/FunctionField/BirchSwinnertonDyerTheorem.lean, line 17:  TheoremA.functionBSD
+   [2] OAI.AlgebraicGeometry.FunctionFieldBSD.TheoremA.functionBSD
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.MinSha.functionBSD
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Assembly/BirchSwinnertonDyer.lean, line 516:  OAI.AlgebraicGeometry.FunctionFieldBSD.MinSha.functionBSD
+   [3] OAI.AlgebraicGeometry.FunctionFieldBSD.MinSha.functionBSD
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.Mu.SurfaceBr.functionBSD
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Assembly/BirchSwinnertonDyer.lean, line 509:  OAI.AlgebraicGeometry.FunctionFieldBSD.Mu.SurfaceBr.functionBSD
+   [4] OAI.AlgebraicGeometry.FunctionFieldBSD.Mu.SurfaceBr.functionBSD
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.Mu.SurfaceStrong.functionBSD
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Assembly/BirchSwinnertonDyer.lean, line 484:  OAI.AlgebraicGeometry.FunctionFieldBSD.Mu.SurfaceStrong.functionBSD
+   [5] OAI.AlgebraicGeometry.FunctionFieldBSD.Mu.SurfaceStrong.functionBSD
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.SurfaceTate.Exclusion.functionBSD
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Assembly/TateSurface.lean, line 238:  OAI.AlgebraicGeometry.FunctionFieldBSD.SurfaceTate.Exclusion.functionBSD
+   [6] OAI.AlgebraicGeometry.FunctionFieldBSD.SurfaceTate.Exclusion.functionBSD
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Theorem.functionBSD
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Assembly/TateSurface.lean, line 215:  OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Theorem.functionBSD
+   [7] OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Theorem.functionBSD
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.obstruction
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Assembly/TateSurface.lean, line 89:  @OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.obstruction
+   [8] OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.obstruction
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Compress.impossible
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/RankTests/Compression/Proof.lean, line 135:  exact impossible pos scale p big cost
+   [9] OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Compress.impossible
+        calls OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Compress.defect
+        at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/RankTests/Compression/Proof.lean, line 90:  refine (defect D v h.good).trans ?_
+   [10] OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Compress.defect
+        applies the rule (a rewrite list) at lean/OAI/AlgebraicGeometry/FunctionFieldBSD/RankTests/Compression/Bounds.lean, line 105:  · rw [Nat.sub_eq_zero_of_le h,Nat.cast_zero]; positivity
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | sub_eq_zero_of_le | lean/OAI/AlgebraicGeometry/FunctionFieldBSD/RankTests/Compression/Bounds.lean:105 | OAI.AlgebraicGeometry.FunctionFieldBSD.Coding.Compress.defect
+  class 3 | offered   | zero_rpow | lean/OAI/AlgebraicGeometry/FunctionFieldBSD/CompactSupportCohomology/Dense.lean:50 | OAI.AlgebraicGeometry.FunctionFieldBSD.Elle.Dense.dense_algebraic
+  class 3 | rewrite   | tsum_eq_zero_of_not_summable | lean/OAI/NumberTheory/Transcendence/Curves/Localization/Trace.lean:148 | OAI.NumberTheory.Transcendence.Curves.Kernel.Poincare.Model.seminorm_fiberSum
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/Curves/Localization/Weight.lean:241 | OAI.NumberTheory.Transcendence.Curves.Kernel.Poincare.Model.weight_diag
+  class 3 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/Curves/Localization/Weight.lean:242 | OAI.NumberTheory.Transcendence.Curves.Kernel.Poincare.Model.weight_diag
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Geo/Resolution/Derivative.lean:93 | OAI.NumberTheory.Transcendence.Resolution.jets_le_fil
+  class 3 | term      | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/Transcendence/Geo/SA/Arithmetic.lean:182 | OAI.NumberTheory.Transcendence.Geo.SA.sqrt
+  class 3 | term      | sqrt_eq_zero_of_nonpos | lean/OAI/NumberTheory/Transcendence/Geo/SA/Arithmetic.lean:185 | OAI.NumberTheory.Transcendence.Geo.SA.sqrt
+  class 3 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Modularity/EC/Tate.lean:126 | OAI.NumberTheory.Transcendence.Modularity.TateModule.exists_ev
+  class 3 | offered   | log_zero | lean/OAI/NumberTheory/Transcendence/Shared/LogCard.lean:46 | OAI.NumberTheory.Transcendence.logCard_le_logCard
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/Transcendence/Geo/Point/AChart.lean:461 | AlgebraicGeometry.Scheme.pt.eval_rinv
+  class 4 | term      | inv_zero | lean/OAI/NumberTheory/Transcendence/Geo/SA/Arithmetic.lean:92 | OAI.NumberTheory.Transcendence.Geo.SA.hasInv
+  class 4 | rewrite   | inv_zero | lean/OAI/NumberTheory/Transcendence/MumfordTate/CForms/DetectorTateAmbient.lean:453 | OAI.NumberTheory.Transcendence.MumfordTate.CForms.Detector.Tate.Base
+  class 4 | term      | inv_eq_zero | lean/OAI/AlgebraicGeometry/FunctionFieldBSD/LFunctions/Continue.lean:147 | OAI.AlgebraicGeometry.FunctionFieldBSD.BSD.Germ.continuation
+  class 4 | offered   | mod_zero | lean/OAI/AlgebraicGeometry/FunctionFieldBSD/UniformRankGap/SplitAt.lean:50 | IsLocalRing.mod_inj
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Curves/Localization/Poly.lean:305 | OAI.NumberTheory.Transcendence.Curves.Kernel.Poly.iteratedDeriv_eq_zero
+  class 4 | rewrite   | mod_zero | lean/OAI/NumberTheory/Transcendence/Deep/Fontaine/Modulo.lean:130 | OAI.NumberTheory.Transcendence.Deep.PadicFinish.mod_eq
+  class 4 | rewrite   | mod_zero | lean/OAI/NumberTheory/Transcendence/Deep/Fontaine/Modulo.lean:276 | OAI.NumberTheory.Transcendence.Deep.Ainf.θmod_zero
+  class 4 | offered   | zero_cpow | lean/OAI/NumberTheory/Transcendence/Exponential/MClass.lean:101 | OAI.NumberTheory.Transcendence.Exponential.mclass_cpow
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Geo/Resolution/Strip.lean:114 | OAI.NumberTheory.Transcendence.Resolution.Problem.Bound.stratum_accept
+  class 4 | rewrite   | arg_zero | lean/OAI/NumberTheory/Transcendence/MixedTate/AV/CodeExt.lean:220 | (instance)
+  class 4 | rewrite   | arg_zero | lean/OAI/NumberTheory/Transcendence/MixedTate/AV/CodeExt.lean:242 | OAI.NumberTheory.Transcendence.AGp.Code.IsLaw.u_act
+  class 4 | rewrite   | zero_div | lean/OAI/NumberTheory/Transcendence/PeriodRelations/Picard/Chern.lean:70 | OAI.NumberTheory.Transcendence.PeriodRelations.Picard.logn_one
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean:375 | OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion.neg_contractionPolynomial_reverse
+  class 4 | offered   | div_eq_zero_iff | lean/OAI/NumberTheory/Transcendence/Shared/TaylorSeries.lean:196 | OAI.NumberTheory.Transcendence.natCast_le_analyticOrderAt_iff_coeff_taylorSeries
+  class 5 | sets a fi | div_zero | lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Heights/Pairing.lean:26 | OAI.AlgebraicGeometry.FunctionFieldBSD.baer
+  class 5 | states a  | mod_zero | lean/OAI/AlgebraicGeometry/FunctionFieldBSD/UniformRankGap/SplitAt.lean:42 | IsLocalRing.mod_zero
+  class 5 | states a  | mod_zero | lean/OAI/NumberTheory/Transcendence/Deep/Fontaine/Modulo.lean:119 | OAI.NumberTheory.Transcendence.Deep.PadicFinish.mod_zero
+  class 5 | states a  | arg_zero | lean/OAI/NumberTheory/Transcendence/MixedTate/AV/CodeExt.lean:180 | OAI.NumberTheory.Transcendence.AGp.Code.IsLaw.arg_zero

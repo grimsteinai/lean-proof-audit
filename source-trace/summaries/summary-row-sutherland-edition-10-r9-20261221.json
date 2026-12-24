@@ -1,0 +1,104 @@
+{
+ "key": "sutherland-edition-10",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 10",
+ "commit": "91ea0fd9",
+ "scope": "4076 of the 4077 Lean files of the folder projects/10-szpiro-over-rationals, the ones the main theorems' files import",
+ "seconds": 29,
+ "ok": true,
+ "files": 4076,
+ "lines": 551487,
+ "declarations": 50140,
+ "mains_found": 26,
+ "mains_missing": 0,
+ "rule_lines": 228,
+ "by_class": {
+  "1": {
+   "lines": 24,
+   "division": 0,
+   "kindA": 8
+  },
+  "2": {
+   "lines": 6,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 43,
+   "division": 3,
+   "kindA": 12
+  },
+  "4": {
+   "lines": 155,
+   "division": 21,
+   "kindA": 45
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 6,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 8,
+   "path": "projects/10-szpiro-over-rationals/src/P/ResidueGeometry/ScaleRegimes/DerivIdealSheafIteratePowLe2.lean",
+   "line": 88,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 13,
+   "path": "projects/10-szpiro-over-rationals/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/10-szpiro-over-rationals/src/P/SzpiroConjecture/MinimalDiscriminants/CastRingHomHsize.lean",
+   "line": 61,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/DerivativeIdealElimination/Slice.lean",
+   "line": 181,
+   "form": "term"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 11,
+   "path": "projects/10-szpiro-over-rationals/src/P/AbcPolynomialMethod/WittCoordinatePolynomials/RatFuncWittVector.lean",
+   "line": 38,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 11,
+   "path": "projects/10-szpiro-over-rationals/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 15,
+   "path": "projects/10-szpiro-over-rationals/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

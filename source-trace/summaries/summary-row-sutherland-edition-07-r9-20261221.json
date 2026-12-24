@@ -1,0 +1,144 @@
+{
+ "key": "sutherland-edition-07",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 07",
+ "commit": "91ea0fd9",
+ "scope": "4786 of the 4787 Lean files of the folder projects/07-polynomial-values, the ones the main theorems' files import",
+ "seconds": 35,
+ "ok": true,
+ "files": 4786,
+ "lines": 646184,
+ "declarations": 55275,
+ "mains_found": 17,
+ "mains_missing": 0,
+ "rule_lines": 281,
+ "by_class": {
+  "1": {
+   "lines": 87,
+   "division": 18,
+   "kindA": 34
+  },
+  "2": {
+   "lines": 16,
+   "division": 0,
+   "kindA": 3
+  },
+  "3": {
+   "lines": 45,
+   "division": 3,
+   "kindA": 13
+  },
+  "4": {
+   "lines": 133,
+   "division": 23,
+   "kindA": 42
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 14,
+  "division": 0,
+  "kindA": 2
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 4,
+   "path": "projects/07-polynomial-values/src/P/DiophantineApplications/BinaryPolynomialValues/IntermediateFieldRatFunc.lean",
+   "line": 199,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 6,
+   "path": "projects/07-polynomial-values/src/P/EllipticGaloisImages/JInvariantRadicals/AddLeLog.lean",
+   "line": 45,
+   "form": "rewrite"
+  },
+  {
+   "rule": "nonsing_inv_apply_not_isUnit",
+   "kindA": true,
+   "links": 10,
+   "path": "projects/07-polynomial-values/src/P/DiophantineApplications/LocalHeightEstimates/CorollariesCurves.lean",
+   "line": 181,
+   "form": "term"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 13,
+   "path": "projects/07-polynomial-values/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "zero_div zero_rpow",
+   "kindA": false,
+   "links": 3,
+   "path": "projects/07-polynomial-values/src/P/DiophantineApplications/BinaryPolynomialValues/CardCondition.lean",
+   "line": 31,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/07-polynomial-values/src/P/EffectiveVojtaInequality/FunctionFieldDerivations/LiftCondition10.lean",
+   "line": 356,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff zero_div",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/07-polynomial-values/src/P/ArithmeticVariants/EtaleCoordinateSystems/LiftCondition5.lean",
+   "line": 187,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 7,
+   "path": "projects/07-polynomial-values/src/P/SzpiroConjecture/MinimalDiscriminants/MaxLeMaxOfLeLeft.lean",
+   "line": 146,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/07-polynomial-values/src/P/DiophantineApplications/BoundedHeightCurvePoints/ReflectTranscendental.lean",
+   "line": 100,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/07-polynomial-values/src/P/EffectiveVojtaInequality/UltrafilterFrames/StrictValuation.lean",
+   "line": 52,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 11,
+   "path": "projects/07-polynomial-values/src/P/GaussianGeometryEstimates/PrimeResidueTransfer/EqSelfIffTrueSqrtEqZero.lean",
+   "line": 93,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 16,
+   "path": "projects/07-polynomial-values/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}

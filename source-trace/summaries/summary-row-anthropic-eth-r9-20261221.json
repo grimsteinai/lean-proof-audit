@@ -1,0 +1,88 @@
+{
+ "key": "anthropic-eth",
+ "label": "Anthropic, formal-math: eth",
+ "commit": "6bb031d7",
+ "scope": "810 of the 1052 Lean files of the folder eth, the ones the main theorems' files import",
+ "seconds": 5,
+ "ok": true,
+ "files": 810,
+ "lines": 119956,
+ "declarations": 9868,
+ "mains_found": 2,
+ "mains_missing": 0,
+ "rule_lines": 17,
+ "by_class": {
+  "1": {
+   "lines": 10,
+   "division": 3,
+   "kindA": 7
+  },
+  "2": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "4": {
+   "lines": 5,
+   "division": 4,
+   "kindA": 4
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 5,
+   "path": "eth/proof/rates/CountedToPadded/Need.lean",
+   "line": 48,
+   "form": "rewrite"
+  },
+  {
+   "rule": "logb_zero",
+   "kindA": true,
+   "links": 8,
+   "path": "eth/proof/variables/PairsToBound/FrontEnd.lean",
+   "line": 85,
+   "form": "rewrite"
+  },
+  {
+   "rule": "mod_zero",
+   "kindA": true,
+   "links": 14,
+   "path": "eth/proof/machines/ToTuring/Lib/Nat2.lean",
+   "line": 165,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 9,
+   "path": "eth/proof/variables/RecursionToBound/Tree.lean",
+   "line": 68,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 14,
+   "path": "eth/proof/variables/RecursionToBound/Cert/Numbers.lean",
+   "line": 90,
+   "form": "rewrite"
+  }
+ ]
+}

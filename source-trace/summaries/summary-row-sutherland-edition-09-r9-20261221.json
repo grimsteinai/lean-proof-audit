@@ -1,0 +1,128 @@
+{
+ "key": "sutherland-edition-09",
+ "label": "Alpoge, Anonymous and Claude, Andrew Sutherland's readable edition, project 09",
+ "commit": "91ea0fd9",
+ "scope": "4235 of the 4236 Lean files of the folder projects/09-bombieri-lang-heights-explicit, the ones the main theorems' files import",
+ "seconds": 33,
+ "ok": true,
+ "files": 4235,
+ "lines": 643310,
+ "declarations": 54899,
+ "mains_found": 5,
+ "mains_missing": 0,
+ "rule_lines": 191,
+ "by_class": {
+  "1": {
+   "lines": 35,
+   "division": 2,
+   "kindA": 10
+  },
+  "2": {
+   "lines": 3,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 60,
+   "division": 8,
+   "kindA": 18
+  },
+  "4": {
+   "lines": 93,
+   "division": 10,
+   "kindA": 24
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 3,
+  "division": 0,
+  "kindA": 0
+ },
+ "certain_chains": [
+  {
+   "rule": "division by zero (div_zero, inv_zero)",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticVariants/EffectiveNumberFieldBounds/LangCondition3.lean",
+   "line": 160,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_of_not_bddBelow",
+   "kindA": true,
+   "links": 5,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/AnalyticStepProofs/FrameSpace.lean",
+   "line": 64,
+   "form": "rewrite"
+  },
+  {
+   "rule": "log_zero",
+   "kindA": true,
+   "links": 11,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/GaussianGeometryMethod/DependencyMatrices/VarArithmeticDep6.lean",
+   "line": 139,
+   "form": "rewrite"
+  },
+  {
+   "rule": "of_integral_ne_zero",
+   "kindA": true,
+   "links": 15,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Drop.lean",
+   "line": 72,
+   "form": "term"
+  },
+  {
+   "rule": "sqrt_eq_zero'",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/FderivLeToReal.lean",
+   "line": 518,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_div",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicCurveEstimates/SpaceEqBall.lean",
+   "line": 81,
+   "form": "rewrite"
+  },
+  {
+   "rule": "zero_rpow",
+   "kindA": false,
+   "links": 6,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/HolomorphicPeakFunctions/BallLtTop.lean",
+   "line": 49,
+   "form": "rewrite"
+  },
+  {
+   "rule": "div_eq_zero_iff",
+   "kindA": false,
+   "links": 8,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/ArithmeticHyperbolicity/ModelsAndBlowups/AwayCoordGenEquivMvPolynomial.lean",
+   "line": 38,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sub_eq_zero_of_le",
+   "kindA": false,
+   "links": 16,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/R/ResolutionOfSingularities/DerivativeIdeals/DerivativeIdealSheafOrderDecrease.lean",
+   "line": 120,
+   "form": "rewrite"
+  },
+  {
+   "rule": "sInf_empty",
+   "kindA": false,
+   "links": 18,
+   "path": "projects/09-bombieri-lang-heights-explicit/src/P/Framework/SubmoduleSystems/LatticeSystemsAndDegrees/SubmoduleSystemSInf.lean",
+   "line": 24,
+   "form": "rewrite"
+  }
+ ]
+}
