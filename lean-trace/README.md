@@ -20,6 +20,7 @@ A chain it prints is Lean's own record: each step is a constant that stands in t
 | `../.github/workflows/proof-term-trace.yml` | The recipe for GitHub's machines. For each release in its list it fetches the release at the counted commit, tries the trace on the test project with that release's own version of Lean, compiles the release, and runs the trace. Its list: the community repository of the Riemann proof, OpenAI's Navier–Stokes proof, OpenAI's Euler proof, and the Navier–Stokes proof of Alpöge and Buckmaster. |
 | `recorded/` | What Lean printed, kept as files: so far for OpenAI's Navier–Stokes proof, run on 21 December 2026. |
 | `recorded/by-githubs-machines/` | What Lean printed on GitHub's machines, one folder for each run of the workflow, written there by the run itself. |
+| `scripts/`, `reports/` | The program that sets Lean's record beside the counted division lines, release by release, and what it printed. |
 | `questions_asked_of_lean/` | Two small files that ask Lean how it ties a written name and what a checked term holds, with what Lean v4.34.0-rc2 printed. |
 | `stand_in_project/` | A small Lean project made to test the trace: lemmas that use the division rule in a rewrite, as a term, in a list given to the simplifier, and through the simplifier's own rule set, plus one lemma that lists the rule and leaves it unused. The trace found the first four and left out the fifth, and Lean's own build printed its warning for the unused one. |
 

@@ -1,0 +1,82 @@
+LEAN'S OWN RECORD BESIDE THE COUNTED DIVISION LINES
+run folder: lean-trace/recorded/by-githubs-machines/run-2-20261225
+   What Lean printed in run 2 of the workflow proof-term-trace
+   started by: public; commit of this repository: 76a5bb6d98cee9add20b4fa83751ee60b52a1239
+   written on: 2026-12-25 04:19 UTC; files kept here: 13
+   self-test: success; releases: success
+
+RELEASE openai-navier-stokes (OpenAI, Navier-Stokes blow-up)
+   Lean's version: 4.34.0-rc2; main theorems asked for: 2; found in what Lean loaded: 2
+   declarations whose checked term holds div_zero or inv_zero: 51; of them the main theorems rest on: 45
+   rows in Lean's list of declarations whose term holds a rule: 329
+   division lines of the count, from the trace through the source: 7
+      NavierStokes/ActualInitialCoherence.lean:127 | NavierStokes.ActualInitialCoherence.context_angular_band | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; NavierStokes.ActualInitialCoherence, line 119)
+      NavierStokes/LeadingStress.lean:58 | NavierStokes.LeadingStress.axial_eq_lag_plus_slope | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; NavierStokes.LeadingStress, line 49)
+      NavierStokes/PhysicalSignedWave.lean:60 | NavierStokes.PhysicalSignedWave.increment_square_scale | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; NavierStokes.PhysicalSignedWave, line 51)
+      NavierStokes/ShapeTransition.lean:830 | NavierStokes.ShapeTransition.prefix_bound_tendsto | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; NavierStokes.ShapeTransition, line 825)
+      NavierStokes/SlowFirstOrderEdge.lean:66 | NavierStokes.SlowFirstOrderEdge.taperSecond_factorization | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; NavierStokes.SlowFirstOrderEdge, line 40)
+      NavierStokes/SmoothFamilyTorusInverse.lean:601 | NavierStokes.SmoothFamilyTorusInverse.inverse_zeroMean | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; NavierStokes.SmoothFamilyTorusInverse, line 596)
+      NavierStokes/TorusInverse.lean:264 | NavierStokes.TorusInverse.norm_multiplier_le | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; NavierStokes.TorusInverse, line 260)
+   OF THE 7 DIVISION LINES: in a declaration whose checked term holds div_zero or inv_zero and on which the main theorems rest: 7;
+      in such a declaration on which the main theorems do not rest: 0; in a declaration that Lean's list does not name with the rule: 0
+
+RELEASE openai-euler (OpenAI, Euler blow-up)
+   Lean's version: 4.34.0-rc2; main theorems asked for: 2; found in what Lean loaded: 2
+   declarations whose checked term holds div_zero or inv_zero: 16; of them the main theorems rest on: 13
+   rows in Lean's list of declarations whose term holds a rule: 40
+   division lines of the count, from the trace through the source: 11
+      Euler/ContinuousSpatialFamily.lean:181 | EulerContinuousSpatialFamily.SpatialFamily.hasFDerivAt_field | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Euler.ContinuousSpatialFamily, line 169)
+      Euler/LpDominatedDerivative.lean:46 | EulerLpDerivative.hasFDerivAt_of_dominated | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Euler.LpDominatedDerivative, line 19)
+      Euler/MeanBoundaryFrechet.lean:95 | EulerMeanBoundary.cutoffOperation_hasFDerivAt | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Euler.MeanBoundaryFrechet, line 64)
+      Euler/MeanCoefficientPath.lean:110 | EulerMeanCoefficients.translateCoefficientPath_hasFDerivAt | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Euler.MeanCoefficientPath, line 91)
+      Euler/MeanCoefficientSpatial.lean:105 | EulerMeanCoefficients.translated_hasFDerivAt | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Euler.MeanCoefficientSpatial, line 89)
+      Euler/MeanCutoffDifferenceBound.lean:124 | EulerMeanBoundary.cutoffBound_differenceQuotient | its checked term holds [div_zero]; the main theorems rest on it: no (the same name; Euler.MeanCutoffDifferenceBound, line 99)
+      Euler/MeanCutoffDifferenceBound.lean:44 | EulerMeanBoundary.norm_differenceQuotient_le | its checked term holds [inv_zero]; the main theorems rest on it: no (the same name; Euler.MeanCutoffDifferenceBound, line 38)
+      Euler/MeanCutoffTaylor.lean:97 | EulerMeanBoundary.cutoffBound_le_of_support | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Euler.MeanCutoffTaylor, line 87)
+      Euler/PacketPhysicalFrameRenewal.lean:141 | EulerPacketMovingFrame.physical_frame_formulas | its checked term holds [zero_div, div_zero]; the main theorems rest on it: yes (the same name; Euler.PacketPhysicalFrameRenewal, line 80)
+      Euler/SmoothPathSuperposition.lean:81 | EulerMeanCoefficients.SmoothCoefficientPath.superposition_hasFDerivAt | its checked term holds [inv_zero]; the main theorems rest on it: no (the same name; Euler.SmoothPathSuperposition, line 68)
+      Euler/SmoothTimeSuperposition.lean:105 | SmoothTimeField.superposition_hasFDerivAt | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Euler.SmoothTimeSuperposition, line 92)
+   OF THE 11 DIVISION LINES: in a declaration whose checked term holds div_zero or inv_zero and on which the main theorems rest: 8;
+      in such a declaration on which the main theorems do not rest: 3; in a declaration that Lean's list does not name with the rule: 0
+
+RELEASE alpoge-buckmaster-navier-stokes (Levent Alpöge and Tristan Buckmaster, Navier-Stokes blow-up without a force)
+   Lean's version: 4.33.1; main theorems asked for: 19; found in what Lean loaded: 19
+   declarations whose checked term holds div_zero or inv_zero: 131; of them the main theorems rest on: 131
+   rows in Lean's list of declarations whose term holds a rule: 641
+   division lines of the count, from the trace through the source: 14
+      lean/Breakdown/CellReduction/InstPressureRegular.lean:236 | Breakdown.CellReduction.Instantiation.Internal.abs_heightRatio_le_one | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Breakdown.CellReduction.InstPressureRegular, line 233)
+      lean/Breakdown/CellReduction/InstPressureRegular.lean:276 | Breakdown.CellReduction.Instantiation.Internal.unitPlane_le | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Breakdown.CellReduction.InstPressureRegular, line 272)
+      lean/Breakdown/CertCell/AssemblyPiecesFinite.lean:69 | Breakdown.CertCell.Assembly.Internal.PiecesFinite.quad_gap_le | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Breakdown.CertCell.AssemblyPiecesFinite, line 57)
+      lean/Breakdown/CertCell/AssemblyPotentialStageCharge.lean:66 | Breakdown.CertCell.Assembly.Internal.inv_abs_le | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Breakdown.CertCell.AssemblyPotentialStageCharge, line 58)
+      lean/Breakdown/CertCell/AssemblyRowRemovalAlgebra.lean:386 | Breakdown.CertCell.Assembly.Internal.RowRemoval.lineWeight_bounds | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Breakdown.CertCell.AssemblyRowRemovalAlgebra, line 380)
+      lean/Breakdown/CertCell/InstanceBasic.lean:75 | Breakdown.CertCell.Instance.BasicFactsInternal.heightRatio_le_one | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Breakdown.CertCell.InstanceBasic, line 72)
+      lean/Breakdown/CertCell/InstanceBasic.lean:89 | Breakdown.CertCell.Instance.BasicFactsInternal.neg_heightRatio_le_one | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Breakdown.CertCell.InstanceBasic, line 85)
+      lean/Breakdown/CertCell/InstanceDecay.lean:312 | Breakdown.CertCell.Instance.heightRatio_mem | Lean's list names no declaration of that name with div_zero or inv_zero in its term
+      lean/Breakdown/FracCell/GivenAuxInverseSquareModes.lean:448 | Breakdown.CellCert.GivenFields.RingModesInternal.height_abs | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Breakdown.FracCell.GivenAuxInverseSquareModes, line 445)
+      lean/Breakdown/FracCell/GivenAuxInverseSquareModes.lean:559 | Breakdown.CellCert.GivenFields.RingModesInternal.radial_bdd | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Breakdown.FracCell.GivenAuxInverseSquareModes, line 554)
+      lean/Breakdown/FracCell/LayoutRowPressureSideCore.lean:318 | Breakdown.FracInternal.LayoutRowPressureSideCore.tent_int_radial | Lean's list names no declaration of that name with div_zero or inv_zero in its term
+      lean/Breakdown/FracCell/ReductionLossKernelBoundParts.lean:563 | Breakdown.CellCert.Reduction.shell_pointwise | Lean's list names no declaration of that name with div_zero or inv_zero in its term
+      lean/Breakdown/FracCert/NiceClassDense.lean:641 | Breakdown.SteadyCert.classAverage | Lean's list names no declaration of that name with div_zero or inv_zero in its term
+      lean/Breakdown/FreqTr/VelocityInvert.lean:59 | Breakdown.Freq.Internal.VelocityInvert.memLp_thetaFun | its checked term holds [inv_zero, Real.zero_rpow]; the main theorems rest on it: yes (the same name; Breakdown.FreqTr.VelocityInvert, line 39)
+   OF THE 14 DIVISION LINES: in a declaration whose checked term holds div_zero or inv_zero and on which the main theorems rest: 10;
+      in such a declaration on which the main theorems do not rest: 0; in a declaration that Lean's list does not name with the rule: 4
+
+RELEASE riemann-community-main (Community repository of the Riemann proof)
+   Lean's version: 4.37.0-rc2; main theorems asked for: 5; found in what Lean loaded: 5
+   declarations whose checked term holds div_zero or inv_zero: 18; of them the main theorems rest on: 18
+   rows in Lean's list of declarations whose term holds a rule: 168
+   division lines of the count, from the trace through the source: 5
+      src/Lib/Adelic/Adeles/Basic.lean:700 | New.exists_mem_nhds_isIntegral_sub_div | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; Lib.Adelic.Adeles.Basic, line 691)
+      src/Lib/Adelic/Adeles/SemilocalProducts.lean:360 | New.genIndex_eq_inv_prod_norm | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; Lib.Adelic.Adeles.SemilocalProducts, line 340)
+      src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean:133 | New.cokerKerIndex_mul_of_exact | its checked term holds [Nat.card_eq_zero_of_infinite, div_zero]; the main theorems rest on it: yes (the same name; Lib.ClassField.GaloisCohomology.TateIndexFormula, line 116)
+      src/New/Reduction/Zeros/PrimeError.lean:378 | New.isPolar_primeRemainder | its checked term holds [div_zero]; the main theorems rest on it: yes (the same name; New.Reduction.Zeros.PrimeError, line 350)
+      src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean:175 | New.Seesaw.lintegral_indicator_inv_coverMultiplicity | its checked term holds [inv_zero]; the main theorems rest on it: yes (the same name; New.UpperBound.Seesaw.IntegralAsCosetSum, line 134)
+   OF THE 5 DIVISION LINES: in a declaration whose checked term holds div_zero or inv_zero and on which the main theorems rest: 5;
+      in such a declaration on which the main theorems do not rest: 0; in a declaration that Lean's list does not name with the rule: 0
+
+SUMMARY (release | Lean | main theorems found of asked | declarations holding the rule | of them the main theorems rest on | division lines | of them in such a declaration that the main theorems rest on)
+   openai-navier-stokes | 4.34.0-rc2 | 2 of 2 | 51 | 45 | 7 | 7
+   openai-euler | 4.34.0-rc2 | 2 of 2 | 16 | 13 | 11 | 8
+   alpoge-buckmaster-navier-stokes | 4.33.1 | 19 of 19 | 131 | 131 | 14 | 10
+   riemann-community-main | 4.37.0-rc2 | 5 of 5 | 18 | 18 | 5 | 5
+RELEASES READ: 4

@@ -31,6 +31,7 @@ The papers that set these results out for readers are kept in a second repositor
 
 - **Work on a branch and open a pull request.** The author merges. Say in the pull request what changed, why, and which program printed each new figure.
 - **Run the check before the pull request:** `python3 -I checks/check_before_a_pull_request-r1-20261224.py .` It must end with `TO LOOK AT: 0`. GitHub runs the same check on every pull request.
+- **A session's commit names the author.** Give `git commit` the option `--author` with the author's alias and the no-reply address of his GitHub account, and read the author line with `git log` before the push. The session stays the committer. The first commit of this repository names the session in both places and stays as it is.
 - **Keep the history.** Never force-push, never rewrite a commit that is on GitHub, never delete a branch that holds unmerged work. A file that is replaced stays in git's history.
 - **Name a new program by what it does,** with its revision and date: `count_the_lines_that_name_a_rule-r1-20261224.py`. Its first lines say what it reads, how it is run, who wrote it and when. Its report takes the same name with `-report-` before the date.
 - **Each file carries one line of provenance:** its date and the model that last worked on it.

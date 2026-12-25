@@ -22,4 +22,9 @@ REPORT of check_the_front_page_counts_against_the_tables-r1-20261224.py
   [SAME] declarations whose checked term holds div_zero or inv_zero: 51; of them the main theorems rest on: 45; the front page gives 51 and 45
   [SAME] Lean's shortest chain from a main theorem to a use of div_zero: 12 steps; the front page gives 12
   [SAME] that chain ends in the lemma context_angular_band
+4. LEAN'S OWN RECORD for four releases, from what Lean printed on GitHub's machines in run 2 (24 December 2026)
+  [SAME] OpenAI, Navier-Stokes blow-up: main theorems found 2 of 2; declarations whose checked term holds div_zero or inv_zero: 51; of them the main theorems rest on: 45; division lines: 7; of them in such a declaration: 7; the front page gives 2, 2, 51, 45, 7, 7
+  [SAME] OpenAI, Euler blow-up: main theorems found 2 of 2; declarations whose checked term holds div_zero or inv_zero: 16; of them the main theorems rest on: 13; division lines: 11; of them in such a declaration: 8; the front page gives 2, 2, 16, 13, 11, 8
+  [SAME] Alpöge and Buckmaster, Navier-Stokes blow-up without a force: main theorems found 19 of 19; declarations whose checked term holds div_zero or inv_zero: 131; of them the main theorems rest on: 131; division lines: 14; of them in such a declaration: 10; the front page gives 19, 19, 131, 131, 14, 10
+  [SAME] Riemann proof, community repository: main theorems found 5 of 5; declarations whose checked term holds div_zero or inv_zero: 18; of them the main theorems rest on: 18; division lines: 5; of them in such a declaration: 5; the front page gives 5, 5, 18, 18, 5, 5
 FIGURES THAT DIFFER: 0

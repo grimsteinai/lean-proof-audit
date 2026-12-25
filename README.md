@@ -41,17 +41,30 @@ Lean keeps, for every theorem it accepts, the proof term its kernel checked. On 
 
 In the other declarations a tactic applied the rule without the proof naming it, so a search for the word cannot see them. Lean's shortest chain from the main theorem `navier_stokes_breakdown_R3` down to a use of `div_zero` is 12 steps long and ends in the lemma `context_angular_band`, which holds line 1 of the table above. Lean's printed output is in [`lean-trace/recorded/openai-navier-stokes`](lean-trace/recorded/openai-navier-stokes).
 
+### 🖥️ Four releases, compiled on GitHub's own machines
+
+On 24 December 2026 GitHub's machines compiled four releases with Lean, each at the commit counted here and with the version of Lean that the release itself names (run 2 of the workflow [`proof-term-trace`](.github/workflows/proof-term-trace.yml)). A Lean program then read the proof terms the checker had accepted. For OpenAI's Navier–Stokes proof Lean printed the same figures as on 21 December 2026.
+
+| Release | Lean's version; main theorems found | Declarations whose checked term holds `div_zero` or `inv_zero` | Of them, declarations that the main theorems rest on | Division lines that stand in a declaration of the column before |
+|---|---|---|---|---|
+| OpenAI, Navier–Stokes blow-up | 4.34.0-rc2; 2 of 2 | 51 | **45** | **7** of 7 |
+| OpenAI, Euler blow-up | 4.34.0-rc2; 2 of 2 | 16 | **13** | **8** of 11 |
+| Levent Alpöge and Tristan Buckmaster, Navier–Stokes blow-up without a force | 4.33.1; 19 of 19 | 131 | **131** | **10** of 14 |
+| Community repository of the Riemann proof | 4.37.0-rc2; 5 of 5 | 18 | **18** | **5** of 5 |
+
+The last column counts the division lines of a release that stand in a declaration whose checked term holds one of the two rules and on which the main theorems rest. What Lean printed is in [`lean-trace/recorded/by-githubs-machines/run-2-20261225`](lean-trace/recorded/by-githubs-machines/run-2-20261225). The program [`set_leans_record_beside_the_counted_division_lines-r1-20261225.py`](lean-trace/scripts/set_leans_record_beside_the_counted_division_lines-r1-20261225.py) copies the figures from that output and ties each division line to its declaration by name; [what it printed](lean-trace/reports/set_leans_record_beside_the_counted_division_lines-r1-report-20261225.txt), line by line, is kept beside it.
+
 ## 📊 The releases counted
 
-*Division lines* are lines of released code that name `div_zero` or `inv_zero`. *On a certain chain* counts those that a main theorem reaches through names that Lean ties to one lemma each, by steps the checker has to carry out, ending where the rule is applied. A line that only offers the rule to a tactic is left out of that column, and Lean's own record settles it.
+*Division lines* are lines of released code that name `div_zero` or `inv_zero`. *On a certain chain* counts those that a main theorem reaches through names that Lean ties to one lemma each, by steps the checker has to carry out, ending where the rule is applied. A line that only offers the rule to a tactic is left out of that column, and Lean's own record settles it. Where Lean has compiled the release, the column gives Lean's figure as well: the division lines that stand in a declaration whose checked term holds the rule and on which the main theorems rest.
 
 | Who | Release | Division lines | On a certain chain from a main theorem |
 |---|---|---|---|
 | OpenAI | Navier–Stokes blow-up, 8 September 2026 | 7 | all 7, by Lean's own record |
-| OpenAI | Euler blow-up, the same repository | 11 | 0 in the source trace; Lean's own record is still to be read |
+| OpenAI | Euler blow-up, the same repository | 11 | 0 in the source trace; 8 by Lean's own record |
 | OpenAI | Birch and Swinnerton-Dyer rank conjecture, 19 December 2026 | 32 in the files its theorem imports | 3 |
-| Levent Alpöge and Tristan Buckmaster, with Anthropic's models | Navier–Stokes blow-up without a force, 20 November 2026 | 14 | 6 |
-| Community repository of the Riemann proof | Newest version counted, 16 December 2026 | 5 | 0, and 1 line reached by certain links that offers the rule |
+| Levent Alpöge and Tristan Buckmaster, with Anthropic's models | Navier–Stokes blow-up without a force, 20 November 2026 | 14 | 6 in the source trace; 10 by Lean's own record |
+| Community repository of the Riemann proof | Newest version counted, 16 December 2026 | 5 | 0 in the source trace, and 1 line reached by certain links that offers the rule; 5 by Lean's own record |
 | Anthropic | Refutation of the Exponential Time Hypothesis | 7 | 3 |
 | Levent Alpöge, an anonymous colleague and Anthropic's models; edition by Andrew Sutherland | The proofs of the 41 statements, 15 projects | 636, each distinct file counted once | 547, a line counted once in each project that uses it |
 | Google DeepMind | AlphaProof Nexus results | 2 | 0 |
@@ -59,7 +72,7 @@ In the other declarations a tactic applied the rule without the proof naming it,
 
 For Google DeepMind's library two counts are kept apart. 1,085 lines of code hold one of the two names under any name space. The strict count, which leaves out a lemma of the library's own that carries the same name, a declaration, and a line where the text cannot say which rule is meant, gives 1,053; the program [`exact_name_counts_for_every_version-r1-20261210.py`](count/scripts/exact_name_counts_for_every_version-r1-20261210.py) states that sorting in its first lines.
 
-Every release, every version and every kind of rule: [the two reports of the count](count/reports) and [one table of lines for each release](count/lines-by-release). The program [`check_the_front_page_counts_against_the_tables-r1-20261224.py`](count/scripts/check_the_front_page_counts_against_the_tables-r1-20261224.py) counts the figures of the table above again from those files; [what it printed](count/reports/check_the_front_page_counts_against_the_tables-r1-report-20261224.txt) is kept beside it.
+Every release, every version and every kind of rule: [the two reports of the count](count/reports) and [one table of lines for each release](count/lines-by-release). The program [`check_the_front_page_counts_against_the_tables-r2-20261225.py`](count/scripts/check_the_front_page_counts_against_the_tables-r2-20261225.py) counts the figures of this page's tables again from those files; [what it printed](count/reports/check_the_front_page_counts_against_the_tables-r2-report-20261225.txt) is kept beside it.
 
 ## 🪜 Three kinds of evidence, kept apart
 
@@ -93,4 +106,4 @@ If a line, a count or a commit here is wrong, open an issue that names the file 
 
 Copyright © 2026 Grimm Oracular Δαίμων. MIT License; see [LICENSE](LICENSE). The quoted lines of code belong to their authors and are quoted for examination.
 
-The argument is the author's; the programs and the texts were typed by Claude Opus 5.5, Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), and each file names the model that wrote it. This page: revision of 24 December 2026, typed by Claude Fable 5.2 from the page of 23 December 2026 by Claude Opus 5.6.
+The argument is the author's; the programs and the texts were typed by Claude Opus 5.5, Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), and each file names the model that wrote it. This page: revision of 25 December 2026, typed by Claude Fable 5.2 from its revision of 24 December 2026, which Claude Fable 5.2 typed from the page of 23 December 2026 by Claude Opus 5.6.
