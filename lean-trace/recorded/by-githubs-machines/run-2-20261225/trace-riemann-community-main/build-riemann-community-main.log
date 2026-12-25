@@ -1,0 +1,1338 @@
+⚠ [19364/19804] Replayed Lib.ClassField.Places.GaloisDefs
+warning: src/Lib/ClassField/Places/GaloisDefs.lean:241:47: `pow_le_one'` has been deprecated: Use `pow_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_one'̵
+⚠ [19368/19804] Replayed Lib.ClassField.Places.ProfiniteGalois
+warning: src/Lib/ClassField/Places/ProfiniteGalois.lean:217:10: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [20740/20920] Replayed Lib.General.Algebra.AdicCompletion
+warning: src/Lib/General/Algebra/AdicCompletion.lean:502:13: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [21222/21484] Replayed Lib.Adelic.Hecke.Basic
+warning: src/Lib/Adelic/Hecke/Basic.lean:370:29: Variable name `hf_fin` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf_fin
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21292/21484] Replayed Lib.Adelic.Adeles.IdeleModulus
+warning: src/Lib/Adelic/Adeles/IdeleModulus.lean:347:29: `LinearMap.det_toLin'` has been deprecated: Use `Matrix.det_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det f.mulVecLin = f.det
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det (toLin' f) = f.det
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.det_toLin'` to `det_mulVecLin x`).
+warning: src/Lib/Adelic/Adeles/IdeleModulus.lean:652:10: This simp argument is unused:
+  TauCeti.GlobalNumberFields.coe_ideleNormMap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [21878/22040] Replayed Lib.Adelic.Unitary.ComponentsAndBlockSums
+warning: src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean:179:26: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+warning: src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean:331:41: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [22012/22040] Replayed Lib.Adelic.Adeles.LocalFactors
+warning: src/Lib/Adelic/Adeles/LocalFactors.lean:104:12: This simp argument is unused:
+  hI
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [maxPowDividing_eq_pow_multiplicity, ← intValuation_le_pow_iff_mem]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [22064/22592] Replayed Lib.General.Algebra.FittingIdealsAndLengths
+warning: src/Lib/General/Algebra/FittingIdealsAndLengths.lean:405:13: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/Lib/General/Algebra/FittingIdealsAndLengths.lean:503:19: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [22068/22592] Replayed Lib.ClassField.GaloisCohomology.ShapiroCorestriction
+warning: src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean:239:11: `Quotient.ind'` has been deprecated: Use `Quotient.ind` instead
+
+Hint: Replace the deprecated name:
+  ind'̵
+⚠ [22190/22592] Replayed Lib.ClassField.Places.LocalFields
+warning: src/Lib/ClassField/Places/LocalFields.lean:650:47: `pow_lt_one'` has been deprecated: Use `pow_lt_one` instead
+
+Hint: Replace the deprecated name:
+  pow_lt_one'̵
+⚠ [22982/23190] Replayed Lib.ClassField.Places.TameInertia
+warning: src/Lib/ClassField/Places/TameInertia.lean:284:53: `Quotient.ind'` has been deprecated: Use `Quotient.ind` instead
+
+Hint: Replace the deprecated name:
+  ind'̵
+⚠ [23622/23766] Replayed Lib.ClassField.HeckeL.ContinuationAtOne
+warning: src/Lib/ClassField/HeckeL/ContinuationAtOne.lean:572:2: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [25852/26002] Replayed Lib.General.LinearAlgebra.HermitianMatrices
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:83:3: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:91:11: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:110:16: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:110:40: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:111:17: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:112:39: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/General/LinearAlgebra/HermitianMatrices.lean:208:54: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [25882/26002] Replayed Lib.General.LinearAlgebra.MinorProducts
+warning: src/Lib/General/LinearAlgebra/MinorProducts.lean:308:37: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [26128/26554] Replayed Lib.General.LinearAlgebra.Eigenvalues
+warning: src/Lib/General/LinearAlgebra/Eigenvalues.lean:311:4: `IsConcreteLE.not_le_iff_exists` has been deprecated: Use `not_le_iff_exists_mem_notMem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.not_le_iff_exists` to `not_le_iff_exists_mem_notMem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵n̵o̵t̵_̵l̵e̵_̵i̵f̵f̵_̵e̵x̵i̵s̵t̵s̵n̲o̲t̲_̲l̲e̲_̲i̲f̲f̲_̲e̲x̲i̲s̲t̲s̲_̲m̲e̲m̲_̲n̲o̲t̲M̲e̲m̲
+⚠ [26994/27122] Replayed New.Reduction.Data.Existence
+warning: src/New/Reduction/Data/Existence.lean:263:9: `Real.pow_le_of_le_log` has been deprecated: Use `Real.le_pow_of_log_le` instead
+
+Hint: Replace the deprecated name:
+  p̵o̵w̵_̵l̵e̵_̵o̵f̵_̵l̵e̵_̵l̵o̵g̵l̲e̲_̲p̲o̲w̲_̲o̲f̲_̲l̲o̲g̲_̲l̲e̲
+⚠ [27156/27610] Replayed Lib.DiscreteSeries.FlenstedJensen.CoefficientDecay
+warning: src/Lib/DiscreteSeries/FlenstedJensen/CoefficientDecay.lean:58:26: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/DiscreteSeries/FlenstedJensen/CoefficientDecay.lean:58:58: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [27160/27610] Replayed Lib.DiscreteSeries.Rigidity.HighestVectorsAndFiltration
+warning: src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean:386:6: This simp argument is unused:
+  inner_sub_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, T, ← inner_conj_symm (D _), ← hD_form, hJ.sum_inner_casimirK hρ, inner_sub_right,
+    inner_smul_left_eq_star_smul, inner_smul_right_eq_smul, -Submodule.coe_orthogonalProjectionOnto_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean:386:22: This simp argument is unused:
+  inner_sub_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, T, ← inner_conj_symm (D _), ← hD_form, hJ.sum_inner_casimirK hρ, inner_sub_left,
+    inner_smul_left_eq_star_smul, inner_smul_right_eq_smul, -Submodule.coe_orthogonalProjectionOnto_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [27188/27610] Replayed Lib.GLn.SchurModule.WeylKernel
+warning: src/Lib/GLn/SchurModule/WeylKernel.lean:466:6: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/Lib/GLn/SchurModule/WeylKernel.lean:466:20: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+⚠ [27190/27610] Replayed Lib.GLn.SchurModule.GramMatrix
+warning: src/Lib/GLn/SchurModule/GramMatrix.lean:563:4: This simp argument is unused:
+  mulVec_transpose
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [comulMatrix_mulVec_weylEval, vecMul_comulMatrix_eq_iff, nablaCombination_weylGramOver_mulVec, pow_add,
+    kronecker_mulVec_vec, mul_vecMulVec, vecMulVec_mul, vecMul_transpose, weylKernel, highestPoly, tableauPoly,
+    Finset.prod_mul_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [27192/27610] Replayed Lib.GLn.SchurModule.SchurOrthogonality
+warning: src/Lib/GLn/SchurModule/SchurOrthogonality.lean:368:57: `Matrix.trace_toLin'_eq` has been deprecated: Use `Matrix.trace_mulVecLin_eq` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) A.mulVecLin = A.trace
+instead of
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) (toLin' A) = A.trace
+⚠ [27678/28093] Replayed Lib.PadicComparison.Descent.TestCategory
+warning: src/Lib/PadicComparison/Descent/TestCategory.lean:656:52: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [27686/28093] Replayed Lib.General.Combinatorics
+warning: src/Lib/General/Combinatorics.lean:375:8: `pow_le_pow_right'` has been deprecated: Use `pow_le_pow_right` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_right'̵
+⚠ [27812/28093] Replayed Lib.GaloisRep.Pseudocharacter.SemisimpleRepresentations
+warning: src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean:321:4: `Matrix.trace_toLin'_eq` has been deprecated: Use `Matrix.trace_mulVecLin_eq` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) A.mulVecLin = A.trace
+instead of
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) (toLin' A) = A.trace
+⚠ [27874/28093] Replayed Lib.PadicHodge.Crystalline.HodgeTateJumps
+warning: src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean:238:33: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean:302:8: `LinearMap.det_toLin'` has been deprecated: Use `Matrix.det_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det f.mulVecLin = f.det
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det (toLin' f) = f.det
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.det_toLin'` to `det_mulVecLin x`).
+⚠ [27902/28093] Replayed Lib.Adelic.AutomorphicForms.Cuspidality
+warning: src/Lib/Adelic/AutomorphicForms/Cuspidality.lean:347:65: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+warning: src/Lib/Adelic/AutomorphicForms/Cuspidality.lean:475:61: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+⚠ [27992/28093] Replayed Lib.GLn.Dual
+warning: src/Lib/GLn/Dual.lean:374:15: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+⚠ [28000/28093] Replayed Lib.GLn.Branching.IntegralMap
+warning: src/Lib/GLn/Branching/IntegralMap.lean:519:13: `Matrix.toLin'_mul` has been deprecated: Use `Matrix.mulVecLin_mul` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n]
+    [inst_2 : Fintype m] (M : Matrix l m R) (N : Matrix m n R), (M * N).mulVecLin = M.mulVecLin ∘ₗ N.mulVecLin
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n]
+    [inst_2 : Fintype n] [inst_3 : Fintype m] [inst_4 : DecidableEq m] (M : Matrix l m R) (N : Matrix m n R),
+    toLin' (M * N) = toLin' M ∘ₗ toLin' N
+warning: src/Lib/GLn/Branching/IntegralMap.lean:519:66: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/Lib/GLn/Branching/IntegralMap.lean:622:20: `Matrix.toLin'_mul` has been deprecated: Use `Matrix.mulVecLin_mul` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n]
+    [inst_2 : Fintype m] (M : Matrix l m R) (N : Matrix m n R), (M * N).mulVecLin = M.mulVecLin ∘ₗ N.mulVecLin
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n]
+    [inst_2 : Fintype n] [inst_3 : Fintype m] [inst_4 : DecidableEq m] (M : Matrix l m R) (N : Matrix m n R),
+    toLin' (M * N) = toLin' M ∘ₗ toLin' N
+warning: src/Lib/GLn/Branching/IntegralMap.lean:622:73: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+⚠ [28076/28093] Replayed Lib.General.Groups.CharacterTheory
+warning: src/Lib/General/Groups/CharacterTheory.lean:796:67: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [28154/28584] Replayed Lib.LocalGL.Green.LabelCharacters
+warning: src/Lib/LocalGL/Green/LabelCharacters.lean:703:47: `Matrix.charpoly_toLin'` has been deprecated: Use `Matrix.charpoly_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_5} [inst_1 : Fintype n] [inst_2 : DecidableEq n] (A : Matrix n n R),
+    A.mulVecLin.charpoly = A.charpoly
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_5} [inst_1 : Fintype n] [inst_2 : DecidableEq n] (A : Matrix n n R),
+    (toLin' A).charpoly = A.charpoly
+warning: src/Lib/LocalGL/Green/LabelCharacters.lean:705:77: `LinearMap.det_toLin'` has been deprecated: Use `Matrix.det_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det f.mulVecLin = f.det
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det (toLin' f) = f.det
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.det_toLin'` to `det_mulVecLin x`).
+warning: src/Lib/LocalGL/Green/LabelCharacters.lean:719:22: `LinearMap.det_toLin'` has been deprecated: Use `Matrix.det_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det f.mulVecLin = f.det
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det (toLin' f) = f.det
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.det_toLin'` to `det_mulVecLin x`).
+⚠ [28166/28584] Replayed Lib.Shimura.HeckeTower.HeckeData
+warning: src/Lib/Shimura/HeckeTower/HeckeData.lean:738:26: `Matrix.charpoly_toLin'` has been deprecated: Use `Matrix.charpoly_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_5} [inst_1 : Fintype n] [inst_2 : DecidableEq n] (A : Matrix n n R),
+    A.mulVecLin.charpoly = A.charpoly
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_5} [inst_1 : Fintype n] [inst_2 : DecidableEq n] (A : Matrix n n R),
+    (toLin' A).charpoly = A.charpoly
+warning: src/Lib/Shimura/HeckeTower/HeckeData.lean:937:13: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [28176/28584] Replayed New.UpperBound.Objects.LiftLawsModuloN
+warning: src/New/UpperBound/Objects/LiftLawsModuloN.lean:441:51: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [28208/28584] Replayed New.Determinant.Norms.AdjointThetaLift
+warning: src/New/Determinant/Norms/AdjointThetaLift.lean:115:30: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [28254/28584] Replayed Lib.Adelic.TraceFormula.LineCount
+warning: src/Lib/Adelic/TraceFormula/LineCount.lean:215:25: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/Adelic/TraceFormula/LineCount.lean:239:23: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/Adelic/TraceFormula/LineCount.lean:240:21: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/Adelic/TraceFormula/LineCount.lean:241:48: `Matrix.toSquareBlockProp_def` has been deprecated: unfold `submatrix` instead or use `toBlock_apply`
+⚠ [28256/28584] Replayed Lib.Adelic.TraceFormula.LineStabiliser
+warning: src/Lib/Adelic/TraceFormula/LineStabiliser.lean:806:10: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/Adelic/TraceFormula/LineStabiliser.lean:808:12: `Matrix.toSquareBlockProp_def` has been deprecated: unfold `submatrix` instead or use `toBlock_apply`
+warning: src/Lib/Adelic/TraceFormula/LineStabiliser.lean:808:12: This simp argument is unused:
+  toSquareBlockProp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [diagonal_apply, Matrix.one_apply, ha, h_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28330/28584] Replayed Lib.DiscreteSeries.Character.WeylCharacterFormula
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:402:29: `Equiv.Perm.support` has been deprecated: Use `Equiv.Perm.supportFinset` instead
+
+Hint: Replace the deprecated name:
+  supportF̲i̲n̲s̲e̲t̲
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:403:30: `Equiv.Perm.support_eq_empty_iff` has been deprecated: Use `Equiv.Perm.supportFinset_eq_empty_iff` instead
+
+Hint: Replace the deprecated name:
+  Perm.supportF̲i̲n̲s̲e̲t̲_eq_empty_iff
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:405:27: `Equiv.Perm.mem_support` has been deprecated: Use `Equiv.Perm.mem_supportFinset_iff` instead
+
+Hint: Replace the deprecated name:
+  Perm.mem_supportF̲i̲n̲s̲e̲t̲_̲i̲f̲f̲
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:407:18: `Equiv.Perm.apply_mem_support` has been deprecated: Use `Equiv.Perm.apply_mem_supportFinset` instead
+
+Hint: Replace the deprecated name:
+  Perm.apply_mem_supportF̲i̲n̲s̲e̲t̲
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:409:23: `Equiv.Perm.support` has been deprecated: Use `Equiv.Perm.supportFinset` instead
+
+Hint: Replace the deprecated name:
+  supportF̲i̲n̲s̲e̲t̲
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:409:34: `Equiv.Perm.mem_support` has been deprecated: Use `Equiv.Perm.mem_supportFinset_iff` instead
+
+Hint: Replace the deprecated name:
+  Perm.mem_supportF̲i̲n̲s̲e̲t̲_̲i̲f̲f̲
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:550:27: This simp argument is unused:
+  toSquareBlock_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaFiberEquiv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:687:49: This simp argument is unused:
+  toSquareBlock_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:827:8: This simp argument is unused:
+  toSquareBlock_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Z, (q τ _).property, hν_q, hδ_q, zpow_add₀, pow_add, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28332/28584] Replayed Lib.DiscreteSeries.Character.MultiplicityOrbitalIntegral
+warning: src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean:728:19: `ContinuousMap.mul_apply` has been deprecated: Use `_root_.mul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `_root_.mul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵_̲r̲o̲o̲t̲_̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean:873:33: `ContinuousMap.mul_apply` has been deprecated: Use `_root_.mul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `_root_.mul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵_̲r̲o̲o̲t̲_̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [28334/28584] Replayed Lib.DiscreteSeries.Character.OpenOrbitIntegral
+warning: src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean:128:29: This simp argument is unused:
+  toSquareBlockProp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [principalMinor, twoPowDiagConj, diagonal, Pi.neg_apply, _root_.zpow_neg, det_unique, default,
+    toBlock_apply, Matrix.mul_apply, conjTranspose_apply, star_def, of_apply, mul_ite, mul_zero, sum_ite_eq', mem_univ,
+    ↓reduceIte, mul_right_comm, ofReal_sum, ofReal_mul, ofReal_pow, ← conj_mul', ofReal_inv, ofReal_zpow, ofReal_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28408/28584] Replayed New.Determinant.Chain.SquareLaw
+warning: src/New/Determinant/Chain/SquareLaw.lean:317:0: automatically included section variable(s) unused in theorem `New.Exchange.hasLeftInv_submatrix_invLastRows`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [28420/28584] Replayed Lib.SiegelWeil.Tower.LargeSideConstantTerm
+warning: src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean:121:40: This simp argument is unused:
+  circleChar_inv_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [detFin, ← map_inv, rankTwist, upsilonU1_detFin_eq_one_of_mem_stdLevel hk, Prod.mk_one_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean:279:10: This simp argument is unused:
+  circleChar_inv_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [field]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28474/28584] Replayed Lib.SiegelWeil.Tower.TestVector
+warning: src/Lib/SiegelWeil/Tower/TestVector.lean:373:8: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/SiegelWeil/Tower/TestVector.lean:403:9: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [28490/28584] Replayed New.Determinant.Exchange.RealVectors
+warning: src/New/Determinant/Exchange/RealVectors.lean:333:11: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [28492/28584] Replayed New.Determinant.Exchange.TheoremForPartners
+warning: src/New/Determinant/Exchange/TheoremForPartners.lean:259:45: This simp argument is unused:
+  circleChar_inv_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairTheta, pairWeil, pairChar_apply, G.det_neg, rankTwist, hk, pow_mul', field]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28570/28584] Replayed Lib.GaloisRep.BaseChange.TwistedTraceIdentity
+warning: src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean:502:42: `Matrix.toLin'_mul` has been deprecated: Use `Matrix.mulVecLin_mul` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n]
+    [inst_2 : Fintype m] (M : Matrix l m R) (N : Matrix m n R), (M * N).mulVecLin = M.mulVecLin ∘ₗ N.mulVecLin
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n]
+    [inst_2 : Fintype n] [inst_3 : Fintype m] [inst_4 : DecidableEq m] (M : Matrix l m R) (N : Matrix m n R),
+    toLin' (M * N) = toLin' M ∘ₗ toLin' N
+warning: src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean:509:70: `Matrix.trace_toLin'_eq` has been deprecated: Use `Matrix.trace_mulVecLin_eq` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) A.mulVecLin = A.trace
+instead of
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) (toLin' A) = A.trace
+warning: src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean:518:42: `Matrix.toLin'_mul` has been deprecated: Use `Matrix.mulVecLin_mul` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n]
+    [inst_2 : Fintype m] (M : Matrix l m R) (N : Matrix m n R), (M * N).mulVecLin = M.mulVecLin ∘ₗ N.mulVecLin
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {l : Type u_3} {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n]
+    [inst_2 : Fintype n] [inst_3 : Fintype m] [inst_4 : DecidableEq m] (M : Matrix l m R) (N : Matrix m n R),
+    toLin' (M * N) = toLin' M ∘ₗ toLin' N
+warning: src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean:518:54: `Matrix.trace_toLin'_eq` has been deprecated: Use `Matrix.trace_mulVecLin_eq` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) A.mulVecLin = A.trace
+instead of
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) (toLin' A) = A.trace
+⚠ [28628/29118] Replayed Lib.GaloisRep.WeightCongruence
+warning: src/Lib/GaloisRep/WeightCongruence.lean:357:31: `ContinuousMap.coeFnLinearMap` has been deprecated: Use `FunLike.coeLinearMap` instead
+
+Note: The updated constant has a different type:
+  (R : Type u_1) →
+    (F : Type u_4) →
+      {α : Type u_5} →
+        {β : α → Type u_6} →
+          [i : DFunLike F α β] →
+            [inst : Semiring R] →
+              [inst_1 : AddCommMonoid F] →
+                [inst_2 : (a : α) → AddCommMonoid (β a)] →
+                  [IsAddApply F] →
+                    [inst_4 : Module R F] →
+                      [inst_5 : (a : α) → Module R (β a)] → [IsSMulApply R F] → F →ₗ[R] (a : α) → β a
+instead of
+  {α : Type u_1} →
+    [inst : TopologicalSpace α] →
+      (R : Type u_3) →
+        {M : Type u_5} →
+          [inst_1 : TopologicalSpace M] →
+            [inst_2 : Semiring R] →
+              [inst_3 : AddCommMonoid M] →
+                [inst_4 : ContinuousAdd M] →
+                  [inst_5 : Module R M] → [inst_6 : ContinuousConstSMul R M] → C(α, M) →ₗ[R] α → M
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeFnLinearMap` to `FunLike.coeLinearMap x`).
+⚠ [29162/29622] Replayed Lib.General.Geometry.EtaleCharts
+warning: src/Lib/General/Geometry/EtaleCharts.lean:279:46: `IsConcreteLE.not_le_iff_exists` has been deprecated: Use `not_le_iff_exists_mem_notMem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.not_le_iff_exists` to `not_le_iff_exists_mem_notMem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵n̵o̵t̵_̵l̵e̵_̵i̵f̵f̵_̵e̵x̵i̵s̵t̵s̵n̲o̲t̲_̲l̲e̲_̲i̲f̲f̲_̲e̲x̲i̲s̲t̲s̲_̲m̲e̲m̲_̲n̲o̲t̲M̲e̲m̲
+⚠ [29306/29622] Replayed Lib.Shimura.HeckeTower.Model
+warning: src/Lib/Shimura/HeckeTower/Model.lean:485:18: `pow_le_one'` has been deprecated: Use `pow_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_one'̵
+warning: src/Lib/Shimura/HeckeTower/Model.lean:487:71: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [29308/29622] Replayed Lib.Shimura.Transfer.Lefschetz
+warning: src/Lib/Shimura/Transfer/Lefschetz.lean:84:6: `LinearMap.det_toLin'` has been deprecated: Use `Matrix.det_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det f.mulVecLin = f.det
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_4} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (f : Matrix ι ι R),
+    LinearMap.det (toLin' f) = f.det
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.det_toLin'` to `det_mulVecLin x`).
+⚠ [29448/29622] Replayed Lib.Cohomology.Hodge.FixedPointFormula
+warning: src/Lib/Cohomology/Hodge/FixedPointFormula.lean:382:42: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+warning: src/Lib/Cohomology/Hodge/FixedPointFormula.lean:392:41: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [29474/29622] Replayed Lib.Cohomology.TorsionTheories
+warning: src/Lib/Cohomology/TorsionTheories.lean:665:26: `IsConcreteLE.not_le_iff_exists` has been deprecated: Use `not_le_iff_exists_mem_notMem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.not_le_iff_exists` to `not_le_iff_exists_mem_notMem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵n̵o̵t̵_̵l̵e̵_̵i̵f̵f̵_̵e̵x̵i̵s̵t̵s̵n̲o̲t̲_̲l̲e̲_̲i̲f̲f̲_̲e̲x̲i̲s̲t̲s̲_̲m̲e̲m̲_̲n̲o̲t̲M̲e̲m̲
+⚠ [29484/29622] Replayed Lib.Cohomology.Etale.ProperFunctors
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:214:37: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:245:27: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:270:27: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:403:19: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:467:27: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:683:11: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+warning: src/Lib/Cohomology/Etale/ProperFunctors.lean:937:27: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [29550/29622] Replayed Lib.Cohomology.ProperBaseChange.Theorem
+warning: src/Lib/Cohomology/ProperBaseChange/Theorem.lean:118:25: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+warning: src/Lib/Cohomology/ProperBaseChange/Theorem.lean:521:27: `Subtype.mono_coe` has been deprecated: Use `Subtype.val_monotone` instead
+
+Hint: Replace the deprecated name:
+  S̵u̵b̵t̵y̵p̵e̵.̵m̵o̵n̵o̵_̵c̵o̵e̵S̲u̲b̲t̲y̲p̲e̲.̲v̲a̲l̲_̲m̲o̲n̲o̲t̲o̲n̲e̲
+⚠ [29612/29622] Replayed Lib.PadicComparison.Crystalline.DividedPowerEnvelope
+warning: src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean:337:22: `Polynomial.binomExpansion` has been deprecated: Use `Polynomial.binom_expansion` instead
+
+Hint: Replace the deprecated name:
+  b̵i̵n̵o̵m̵E̵x̵p̵a̵n̵s̵i̵o̵n̵b̲i̲n̲o̲m̲_̲e̲x̲p̲a̲n̲s̲i̲o̲n̲
+⚠ [29622/30090] Replayed Lib.PadicComparison.Duality.GoodPairs
+warning: src/Lib/PadicComparison/Duality/GoodPairs.lean:442:34: `Polynomial.binomExpansion` has been deprecated: Use `Polynomial.binom_expansion` instead
+
+Hint: Replace the deprecated name:
+  b̵i̵n̵o̵m̵E̵x̵p̵a̵n̵s̵i̵o̵n̵b̲i̲n̲o̲m̲_̲e̲x̲p̲a̲n̲s̲i̲o̲n̲
+⚠ [29630/30090] Replayed Lib.PadicComparison.HodgeTate.PeriodMap
+warning: src/Lib/PadicComparison/HodgeTate/PeriodMap.lean:217:48: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+warning: src/Lib/PadicComparison/HodgeTate/PeriodMap.lean:489:28: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [29648/30090] Replayed Lib.Shimura.Uniformisation.BallModel
+warning: src/Lib/Shimura/Uniformisation/BallModel.lean:815:42: This simp argument is unused:
+  Prod.mk_zero_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [N, hY_first, hY_second]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/Shimura/Uniformisation/BallModel.lean:1022:41: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/Lib/Shimura/Uniformisation/BallModel.lean:1103:35: `Matrix.charpoly_toLin'` has been deprecated: Use `Matrix.charpoly_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_5} [inst_1 : Fintype n] [inst_2 : DecidableEq n] (A : Matrix n n R),
+    A.mulVecLin.charpoly = A.charpoly
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_5} [inst_1 : Fintype n] [inst_2 : DecidableEq n] (A : Matrix n n R),
+    (toLin' A).charpoly = A.charpoly
+warning: src/Lib/Shimura/Uniformisation/BallModel.lean:1096:59: This simp argument is unused:
+  mulVec_transpose
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hμ, he₀, ← star_mulVec, ← χ.symm_apply_eq.1 he₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [29650/30090] Replayed Lib.Shimura.Uniformisation.TorusModel
+warning: src/Lib/Shimura/Uniformisation/TorusModel.lean:737:37: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/Lib/Shimura/Uniformisation/TorusModel.lean:737:58: `Matrix.toLin'_toMatrix'` has been deprecated: Use `LinearMap.mulVecLin_toMatrix'` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (f : (n → R) →ₗ[R] m → R), (toMatrix' f).mulVecLin = f
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (f : (n → R) →ₗ[R] m → R), toLin' (toMatrix' f) = f
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toLin'_toMatrix'` to `mulVecLin_toMatrix' x`).
+⚠ [29662/30090] Replayed Lib.Shimura.CongruenceRelation.HeckeNeighbours
+warning: src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean:106:24: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+warning: src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean:259:9: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [29746/30090] Replayed Lib.Shimura.Transfer.WeightOccurs
+warning: src/Lib/Shimura/Transfer/WeightOccurs.lean:658:6: `Matrix.trace_toLin'_eq` has been deprecated: Use `Matrix.trace_mulVecLin_eq` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) A.mulVecLin = A.trace
+instead of
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) (toLin' A) = A.trace
+⚠ [29762/30090] Replayed Lib.LocalGL.Iwahori.HeckeDegrees
+warning: src/Lib/LocalGL/Iwahori/HeckeDegrees.lean:288:12: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [29766/30090] Replayed Lib.GaloisRep.BaseChange.IwahoriEigenforms
+warning: src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean:156:32: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [29838/30090] Replayed New.Congruences.Lifting.CutExponentBounds
+warning: src/New/Congruences/Lifting/CutExponentBounds.lean:672:17: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [29922/30090] Replayed Lib.Cyclotomic.Voronoi
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/Lib/Cyclotomic/Voronoi.lean:307:69: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [29936/30090] Replayed Lib.Cyclotomic.Kolyvagin.ReciprocityComponentBounds
+warning: src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean:725:59: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.cast_subNatNat, sub_mul, sum_sub_distrib, map_sum, map_mul, map_natCast, two_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean:725:68: This simp argument is unused:
+  map_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.cast_subNatNat, sub_mul, sum_sub_distrib, map_sub, map_mul, map_natCast, two_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean:725:77: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.cast_subNatNat, sub_mul, sum_sub_distrib, map_sub, map_sum, map_natCast, two_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean:725:86: This simp argument is unused:
+  map_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.cast_subNatNat, sub_mul, sum_sub_distrib, map_sub, map_sum, map_mul, two_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [29988/30090] Replayed Lib.ClassField.GreenbergWiles.CocycleCounts
+warning: src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean:85:30: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+warning: src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean:207:26: `Quotient.ind'` has been deprecated: Use `Quotient.ind` instead
+
+Hint: Replace the deprecated name:
+  ind'̵
+warning: src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean:374:6: `Quotient.ind'` has been deprecated: Use `Quotient.ind` instead
+
+Hint: Replace the deprecated name:
+  ind'̵
+warning: src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean:394:36: `Quotient.ind'` has been deprecated: Use `Quotient.ind` instead
+
+Hint: Replace the deprecated name:
+  ind'̵
+⚠ [29996/30090] Replayed New.Congruences.FirstOrder.KummerMaps
+warning: src/New/Congruences/FirstOrder/KummerMaps.lean:197:10: `MonoidHom.mem_range` does not have the `[simp]` attribute
+warning: src/New/Congruences/FirstOrder/KummerMaps.lean:199:10: `MonoidHom.mem_range` does not have the `[simp]` attribute
+⚠ [29998/30090] Replayed New.Congruences.FirstOrder.TrianglePrimes
+warning: src/New/Congruences/FirstOrder/TrianglePrimes.lean:109:9: `linearIndependent_iff_finset_linearIndependent` has been deprecated: Use `linearIndependent_iff_linearIndepOn_finset` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u'} {R : Type u_2} {M : Type u_4} {v : ι → M} [inst : Semiring R] [inst_1 : AddCommMonoid M]
+    [inst_2 : Module R M], LinearIndependent R v ↔ ∀ (s : Finset ι), LinearIndepOn R v ↑s
+instead of
+  ∀ {ι : Type u'} {R : Type u_2} {M : Type u_4} {v : ι → M} [inst : Semiring R] [inst_1 : AddCommMonoid M]
+    [inst_2 : Module R M], LinearIndependent R v ↔ ∀ (s : Finset ι), LinearIndependent R (v ∘ Subtype.val)
+⚠ [30184/30576] Replayed Lib.DiscreteSeries.Bruhat.FloorGroups
+warning: src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean:645:18: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [30186/30576] Replayed Lib.DiscreteSeries.Bruhat.FloorMeasures
+warning: src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean:198:34: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean:202:36: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean:741:35: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean:749:42: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [30308/30576] Replayed New.Congruences.Selmer.Descent
+warning: src/New/Congruences/Selmer/Descent.lean:414:35: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [30392/30576] Replayed Lib.Weil.Periods.ConstantTerm
+warning: src/Lib/Weil/Periods/ConstantTerm.lean:201:18: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/Weil/Periods/ConstantTerm.lean:203:12: `Matrix.toSquareBlockProp_def` has been deprecated: unfold `submatrix` instead or use `toBlock_apply`
+warning: src/Lib/Weil/Periods/ConstantTerm.lean:207:11: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/Lib/Weil/Periods/ConstantTerm.lean:203:12: This simp argument is unused:
+  toSquareBlockProp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h_one a b (not_lt.1 a.property) (neg_le_neg_iff.1 hab), Matrix.one_apply, Subtype.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/Weil/Periods/ConstantTerm.lean:731:12: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [30398/30576] Replayed New.Determinant.AuxiliaryForms.GridFirstColumns
+warning: src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean:145:27: `RingHom.mem_range` does not have the `[simp]` attribute
+⚠ [30452/30576] Replayed New.Determinant.AuxiliaryForms.SpanningForms
+warning: src/New/Determinant/AuxiliaryForms/SpanningForms.lean:969:14: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [30542/30576] Replayed New.Spanning.Frames.Levels
+warning: src/New/Spanning/Frames/Levels.lean:316:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [floorIndexEnum, upperGram, ← ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [30564/30576] Replayed New.Spanning.Frames.StandardLevel
+warning: src/New/Spanning/Frames/StandardLevel.lean:766:26: `ENNReal.div_eq_top` has been deprecated: Use `ENNReal.div_eq_top_iff` instead
+
+Hint: Replace the deprecated name:
+  div_eq_top_̲i̲f̲f̲
+warning: src/New/Spanning/Frames/StandardLevel.lean:766:26: This simp argument is unused:
+  div_eq_top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [30612/31048] Replayed Lib.General.NumberTheory.LatticeCovolumes
+warning: src/Lib/General/NumberTheory/LatticeCovolumes.lean:747:10: `LinearEquiv.coe_coe` has been deprecated: Use `LinearEquiv.coe_toLinearMap` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵n̵e̵a̵r̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵c̵o̵e̵L̲i̲n̲e̲a̲r̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲t̲o̲L̲i̲n̲e̲a̲r̲M̲a̲p̲
+⚠ [30614/31048] Replayed New.Spanning.RemainingTerms.SiegelLemma
+warning: src/New/Spanning/RemainingTerms/SiegelLemma.lean:111:9: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+warning: src/New/Spanning/RemainingTerms/SiegelLemma.lean:410:10: `IsConcreteLE.le_iff` has been deprecated: Use `IsMemLE.le_iff_mem_imp_mem` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_iff` to `le_iff_mem_imp_mem x`).
+
+Hint: Replace the deprecated name:
+  I̵s̵C̵o̵n̵c̵r̵e̵t̵e̵L̵E̵.̵l̵e̵_̵i̵f̵f̵l̲e̲_̲i̲f̲f̲_̲m̲e̲m̲_̲i̲m̲p̲_̲m̲e̲m̲
+⚠ [30684/31048] Replayed New.Spanning.Unfolding.CutoffIntegral
+warning: src/New/Spanning/Unfolding/CutoffIntegral.lean:321:7: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/New/Spanning/Unfolding/CutoffIntegral.lean:322:19: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/New/Spanning/Unfolding/CutoffIntegral.lean:332:8: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+warning: src/New/Spanning/Unfolding/CutoffIntegral.lean:571:28: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
+
+Note: The updated constant has a different type:
+  {m : Type u_2} →
+    {n : Type u_3} →
+      {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
+instead of
+  {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
+⚠ [30690/31048] Replayed New.Spanning.Frames.Depth
+warning: src/New/Spanning/Frames/Depth.lean:298:10: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/New/Spanning/Frames/Depth.lean:413:10: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [30694/31048] Replayed New.Spanning.Frames.BesselVector
+warning: src/New/Spanning/Frames/BesselVector.lean:391:69: `ENNReal.div_eq_top` has been deprecated: Use `ENNReal.div_eq_top_iff` instead
+
+Hint: Replace the deprecated name:
+  div_eq_top_̲i̲f̲f̲
+warning: src/New/Spanning/Frames/BesselVector.lean:391:69: This simp argument is unused:
+  div_eq_top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [IntermediateGroup.massRatio, hZ_pos, hK_pos, hZ_fin, hK_fin, mul_eq_top]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [30698/31048] Replayed New.Spanning.Frames.FiniteDepth
+warning: src/New/Spanning/Frames/FiniteDepth.lean:474:30: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/New/Spanning/Frames/FiniteDepth.lean:472:30: `pow_le_pow_right_of_le_one'` has been deprecated: Use `pow_le_pow_right_of_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_right_of_le_one'̵
+warning: src/New/Spanning/Frames/FiniteDepth.lean:495:50: `pow_le_pow_right_of_le_one'` has been deprecated: Use `pow_le_pow_right_of_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_right_of_le_one'̵
+⚠ [30700/31048] Replayed New.Spanning.Frames.Gains
+warning: src/New/Spanning/Frames/Gains.lean:594:8: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [30702/31048] Replayed New.Spanning.Frames.Shells
+warning: src/New/Spanning/Frames/Shells.lean:102:9: `pow_le_pow_right_of_le_one'` has been deprecated: Use `pow_le_pow_right_of_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_right_of_le_one'̵
+warning: src/New/Spanning/Frames/Shells.lean:216:23: `lt_of_pow_lt_pow_left'` has been deprecated: Use `lt_of_pow_lt_pow_left` instead
+
+Hint: Replace the deprecated name:
+  lt_of_pow_lt_pow_left'̵
+⚠ [30704/31048] Replayed New.Spanning.Frames.FiniteShells
+warning: src/New/Spanning/Frames/FiniteShells.lean:445:36: `pow_le_one'` has been deprecated: Use `pow_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_one'̵
+warning: src/New/Spanning/Frames/FiniteShells.lean:521:27: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/New/Spanning/Frames/FiniteShells.lean:521:45: `pow_le_pow_right_of_le_one'` has been deprecated: Use `pow_le_pow_right_of_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_right_of_le_one'̵
+⚠ [30732/31048] Replayed New.Spanning.Bessel.SobolevBound
+warning: src/New/Spanning/Bessel/SobolevBound.lean:863:30: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [30736/31048] Replayed New.Spanning.Bessel.OpenCellPairing
+warning: src/New/Spanning/Bessel/OpenCellPairing.lean:207:29: `pow_le_one'` has been deprecated: Use `pow_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_one'̵
+⚠ [30790/31048] Replayed New.Spanning.MainTerm.FiniteSieveSystem
+warning: src/New/Spanning/MainTerm/FiniteSieveSystem.lean:134:4: `pow_le_pow_right_of_le_one'` has been deprecated: Use `pow_le_pow_right_of_le_one` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_right_of_le_one'̵
+warning: src/New/Spanning/MainTerm/FiniteSieveSystem.lean:136:73: `ENNReal.div_eq_top` has been deprecated: Use `ENNReal.div_eq_top_iff` instead
+
+Hint: Replace the deprecated name:
+  div_eq_top_̲i̲f̲f̲
+warning: src/New/Spanning/MainTerm/FiniteSieveSystem.lean:136:73: This simp argument is unused:
+  div_eq_top
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [denomIndex_ne_zero, mul_eq_top]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [30848/31048] Replayed New.Spanning.Bessel.CutTailBound
+warning: src/New/Spanning/Bessel/CutTailBound.lean:633:32: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [30858/31048] Replayed New.Spanning.Frames.RealBandLimits
+warning: src/New/Spanning/Frames/RealBandLimits.lean:346:8: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+warning: src/New/Spanning/Frames/RealBandLimits.lean:589:36: `pow_le_pow_left'` has been deprecated: Use `pow_le_pow_left` instead
+
+Hint: Replace the deprecated name:
+  pow_le_pow_left'̵
+⚠ [30940/31048] Replayed New.UpperBound.Divisibility.SetupAtLevel
+warning: src/New/UpperBound/Divisibility/SetupAtLevel.lean:173:35: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [31004/31048] Replayed New.UpperBound.ElementaryDivisors.InvariantAverage
+warning: src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean:652:19: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean:750:6: `Matrix.range_toLin'` has been deprecated: Use `Matrix.range_mulVecLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R),
+    M.mulVecLin.range = span R (Set.range M.col)
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R), (toLin' M).range = span R (Set.range M.col)
+warning: src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean:809:17: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean:845:38: `Matrix.trace_toLin'_eq` has been deprecated: Use `Matrix.trace_mulVecLin_eq` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) A.mulVecLin = A.trace
+instead of
+  ∀ {R : Type u} [inst : CommSemiring R] {ι : Type w} [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (A : Matrix ι ι R),
+    (LinearMap.trace R (ι → R)) (toLin' A) = A.trace
+⚠ [31105/31419] Replayed New.UpperBound.Divisibility.HeckeEdges
+warning: src/New/UpperBound/Divisibility/HeckeEdges.lean:182:21: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [31143/31419] Replayed New.UpperBound.Seesaw.UnfoldingStages
+warning: src/New/UpperBound/Seesaw/UnfoldingStages.lean:460:12: `IsDedekindDomain.HeightOneSpectrum.count_normalizedFactors_eq_multiplicity` has been deprecated: Use `Ideal.count_normalizedFactors_eq_multiplicity` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommRing R] [inst_1 : IsDedekindDomain R] (P : Ideal R) [P.IsPrime] (I : Ideal R),
+    count P (normalizedFactors I) = multiplicity P I
+instead of
+  ∀ {R : Type u_1} [inst : CommRing R] [inst_1 : IsDedekindDomain R] {I : Ideal R},
+    I ≠ ⊥ →
+      ∀ (p : IsDedekindDomain.HeightOneSpectrum R), count p.asIdeal (normalizedFactors I) = multiplicity p.asIdeal I
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.count_normalizedFactors_eq_multiplicity` to `Ideal.count_normalizedFactors_eq_multiplicity x`).
+⚠ [31149/31419] Replayed New.UpperBound.Seesaw.NeighbourLattice
+warning: src/New/UpperBound/Seesaw/NeighbourLattice.lean:81:8: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+warning: src/New/UpperBound/Seesaw/NeighbourLattice.lean:93:13: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+⚠ [31155/31419] Replayed New.UpperBound.Seesaw.GoodDatum
+warning: src/New/UpperBound/Seesaw/GoodDatum.lean:230:13: `mul_le_one'` has been deprecated: Use `mul_le_one` instead
+
+Hint: Replace the deprecated name:
+  mul_le_one'̵
+Build completed successfully (31419 jobs).
