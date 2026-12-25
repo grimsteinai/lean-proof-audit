@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-check_the_front_page_counts_against_the_tables-r1-20261224.py
+check_the_front_page_counts_against_the_tables-r2-20261225.py
 
 Counts the figures of the front page (README.md) of the repository lean-proof-audit again, from the files the
 repository keeps:
@@ -10,15 +10,19 @@ repository keeps:
   - the lines on a certain chain from a main theorem, from the summaries of the trace through the source
     under source-trace/summaries (class 1 of the trace: reached through certain links, with the rule applied);
   - the three figures of Lean's own record for OpenAI's Navier-Stokes proof, from what Lean printed,
-    under lean-trace/recorded/openai-navier-stokes.
+    under lean-trace/recorded/openai-navier-stokes;
+  - Lean's own record for the four releases that GitHub's machines compiled in run 2 of the workflow
+    proof-term-trace, by running the program lean-trace/scripts/set_leans_record_beside_the_counted_division_lines
+    and reading its summary.
 It prints each figure beside the figure the front page gives, and ends with the number that differ.
 
-Usage: python3 -I count/scripts/check_the_front_page_counts_against_the_tables-r1-20261224.py [folder of the repository]
+Usage: python3 -I count/scripts/check_the_front_page_counts_against_the_tables-r2-20261225.py [folder of the repository]
 
 Copyright (c) 2026 Grimm Oracular Δαίμων. Licensed under the MIT License.
 Written by Claude Fable 5.2 (claude-fable-5-2) via claude.ai, 24 December 2026, under the author's direction.
+Revision 2, 25 December 2026, by the same model: part 4, Lean's own record for four releases.
 """
-import csv, glob, json, os, re, sys
+import csv, glob, json, os, re, subprocess, sys
 root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
 csv.field_size_limit(10**9)
 bad = 0
@@ -77,5 +81,18 @@ say(m and (int(m[1]), int(m[2])) == (51, 45), 'declarations whose checked term h
 first = re.search(r'RULE div_zero:[^\n]*\n\s+chain of (\d+) steps', t)
 say(first and int(first[1]) == 12, "Lean's shortest chain from a main theorem to a use of div_zero: %s steps; the front page gives 12" % first[1])
 say('context_angular_band' in t[first.start():first.start() + 2500], 'that chain ends in the lemma context_angular_band')
+print("4. LEAN'S OWN RECORD for four releases, from what Lean printed on GitHub's machines in run 2 (24 December 2026)")
+out = subprocess.run([sys.executable, '-I', os.path.join(root, 'lean-trace/scripts/set_leans_record_beside_the_counted_division_lines-r1-20261225.py'),
+                      'lean-trace/recorded/by-githubs-machines/run-2-20261225', root], capture_output=True, text=True).stdout
+got = {}
+for m in re.finditer(r'^   (\S+) \| (\S+) \| (\d+) of (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+)$', out, re.M):
+    got[m[1]] = tuple(int(m[i]) for i in (3, 4, 5, 6, 7, 8))
+for label, key, page in [("OpenAI, Navier-Stokes blow-up", 'openai-navier-stokes', (2, 2, 51, 45, 7, 7)),
+                         ("OpenAI, Euler blow-up", 'openai-euler', (2, 2, 16, 13, 11, 8)),
+                         ("Alpöge and Buckmaster, Navier-Stokes blow-up without a force", 'alpoge-buckmaster-navier-stokes', (19, 19, 131, 131, 14, 10)),
+                         ("Riemann proof, community repository", 'riemann-community-main', (5, 5, 18, 18, 5, 5))]:
+    g = got.get(key)
+    say(g == page, '%s: main theorems found %s of %s; declarations whose checked term holds div_zero or inv_zero: %s; of them the main theorems rest on: %s; division lines: %s; of them in such a declaration: %s; the front page gives %s'
+        % ((label,) + (g if g else ('?',) * 6) + (', '.join(map(str, page)),)))
 print('FIGURES THAT DIFFER: %d' % bad)
 sys.exit(1 if bad else 0)
