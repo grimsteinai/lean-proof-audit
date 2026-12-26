@@ -1,0 +1,89 @@
+About this report: the commit e6da4cad that it names is that of a folder made on 26 December 2026 for the count. The folder holds, unchanged,
+the 2,616 Lean files that the file of the main theorem imports, taken from the repository openai/math at commit 25d68c071b4859f800ddbe07a3d51f37830104d2.
+
+TRACE THROUGH THE SOURCE: FROM THE MAIN THEOREMS TO THE LINES THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE
+Script: trace_main_theorems_to_the_rule_lines_through_the_source-r9-20261221.py
+release: OpenAI, smooth Poincaré conjecture in dimension four
+version: commit HEAD; folder: .; Lean files read: 2,616; lines read: 430,753; declarations found: 41,206 (with a name 40,560; examples and unnamed instances 646)
+seconds: reading the declarations 3; tying the names 527; walking 0
+main theorems: OAI.Geometry.SmoothPoincare.smooth_dimension_four_false; found: 1 of 1
+ties between declarations: 249,113; of them sure and a step 145,294; sure and only offered 5,400; not sure 98,419
+declarations reached from the main theorems: along certain links (every tie sure, every use a step) 7,415; along sure names in any form 7,909; along every tie 21,779
+
+THE RULE LINES OF THE COUNT IN THESE FILES: 42 (naming div_zero or inv_zero: 5; naming a rule of kind A: 20)
+  class 1: 1 lines (division 0; kind A 1). CERTAIN CHAIN: every tie sure, every link a step the checker must use, and the rule applied in a rewrite or as a term
+  class 2: 1 lines (division 0; kind A 0). chain of sure names, in which a link or the rule itself is only offered to a tactic that may leave it unused (class 2a: every link above the line is certain, and only the rule on the line is offered)
+  class 3: 14 lines (division 0; kind A 4). reached only along a tie that is not sure (a local name of the same spelling, or a field written after a dot)
+  class 4: 24 lines (division 3; kind A 13). not reached by name from a main theorem
+  class 5: 2 lines (division 2; kind A 2). not a use: the line states a lemma of the release under the name, or sets a field of that name
+
+THE SHORTEST CERTAIN CHAIN FOR EACH RULE, EVERY LINK WITH ITS FILE, ITS LINE AND THE LINE AS WRITTEN
+
+RULE: toReal_top (kind A). Links: 7.
+   [0] OAI.Geometry.SmoothPoincare.smooth_dimension_four_false
+        calls OAI.Yamabe.exotic_four_sphere_exists
+        at lean/OAI/Geometry/SmoothPoincare.lean, line 73:  obtain ⟨M, t, c, hm, ⟨e⟩, hd⟩ := Yamabe.exotic_four_sphere_exists
+   [1] OAI.Yamabe.exotic_four_sphere_exists
+        calls OAI.Yamabe.filling_has_degree_two_and_is_exotic
+        at lean/OAI/Yamabe/ExoticSphere.lean, line 62:  ⟨filling 0, inferInstance, inferInstance, filling_has_degree_two_and_is_exotic.2.2⟩
+   [2] OAI.Yamabe.filling_has_degree_two_and_is_exotic
+        calls OAI.Yamabe.filling_is_calibrated_and_exotic
+        at lean/OAI/Yamabe/ExoticSphere.lean, line 58:  filling_is_calibrated_and_exotic 0
+   [3] OAI.Yamabe.filling_is_calibrated_and_exotic
+        calls OAI.Yamabe.Surgery.filling_calibration
+        at lean/OAI/Yamabe/ExoticSphere.lean, line 49:  (Localization.count_transfer_hypotheses (filling_calibration j))
+   [4] OAI.Yamabe.Surgery.filling_calibration
+        calls OAI.Yamabe.Surgery.exists_reference
+        at lean/OAI/Yamabe/Surgery/FillingCalibration.lean, line 47:  obtain ⟨B, hB, h⟩ := exists_reference
+   [5] OAI.Yamabe.Surgery.exists_reference
+        calls OAI.Yamabe.Surgery.ReferenceConstruction.assembly
+        at lean/OAI/Yamabe/Surgery/ReferenceExists.lean, line 613:  exact assembly hB hC hS hr pre
+   [6] OAI.Yamabe.Surgery.ReferenceConstruction.assembly
+        calls OAI.Yamabe.Surgery.ReferenceConstruction.strong
+        at lean/OAI/Yamabe/Surgery/ReferenceExists.lean, line 580:  have all (D) (hD : 1.01 ≤ D) := strong (pure D) (vol D) (sign D hD) (brightDark D)
+   [7] OAI.Yamabe.Surgery.ReferenceConstruction.strong
+        applies the rule (a rewrite list) at lean/OAI/Yamabe/Surgery/ReferenceExists.lean, line 497:  rw [← hvol, measureReal_def, hh, ENNReal.toReal_top]⟩
+
+EVERY RULE LINE: class, form, rule, where, the declaration that holds it
+  class 1 | rewrite   | toReal_top | lean/OAI/Yamabe/Surgery/ReferenceExists.lean:497 | OAI.Yamabe.Surgery.ReferenceConstruction.strong
+  class 2a | offered   | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/ExceptionalStretch.lean:150 | OAI.Yamabe.Surgery.ToricCorner.ExceptionalProfile.stretchWeight_exists
+  class 3 | offered   | zero_div | lean/OAI/DifferentialTopology/Handles/MoveSphere.lean:64 | OAI.DifferentialTopology.Handles.SlidePath.exists_slideProfile
+  class 3 | offered   | zero_div | lean/OAI/DifferentialTopology/Handles/WhitneyDisk/Bigon.lean:174 | OAI.DifferentialTopology.Handles.WhitneyDisk.avoids_opposite_sheet
+  class 3 | offered   | div_eq_zero_iff | lean/OAI/GeometricTopology/Shrinking/PluggedTorus.lean:130 | OAI.GeometricTopology.Shrinking.PluggedTorus.mem_centerFiber
+  class 3 | offered   | zero_div | lean/OAI/GeometricTopology/Shrinking/PluggedTorus.lean:229 | OAI.GeometricTopology.Shrinking.PluggedTorus.Profile.radiallyClosed_image
+  class 3 | rewrite   | integral_undef | lean/OAI/Yamabe/Clutching/RadialIntegral.lean:177 | OAI.Yamabe.Clutching.Normalize.cutoff_exists
+  class 3 | offered   | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/Degree/AffineInverse.lean:67 | OAI.Yamabe.Degree.ChangeOfVariables.fderiv_square
+  class 3 | offered   | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/Degree/AffineInverse.lean:68 | OAI.Yamabe.Degree.ChangeOfVariables.fderiv_square
+  class 3 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/Degree/RegularPerturbations.lean:197 | OAI.Yamabe.Degree.Transversality.transverse
+  class 3 | rewrite   | div_eq_zero_iff | lean/OAI/Yamabe/Monopole/TorusLieCoord.lean:54 | OAI.Yamabe.Monopole.ImaginaryQuaternion.root_one_zero
+  class 3 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/ArcTorus/RestorationCalculus.lean:563 | OAI.Yamabe.Surgery.ArcTorus.Restoration.mixed.q_le
+  class 3 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/Drilling/OuterAnnulus.lean:215 | OAI.Yamabe.Surgery.Drilling.HolonomyTransfer.Lift.diff_outerMat
+  class 3 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/Drilling/OuterAnnulus.lean:246 | OAI.Yamabe.Surgery.Drilling.HolonomyTransfer.Lift.alpha_pull
+  class 3 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/CenterIdentities.lean:291 | OAI.Yamabe.Surgery.ToricCorner.Center.center_conditions
+  class 3 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/PitchParameters.lean:160 | OAI.Yamabe.Surgery.ToricCorner.PitchProfile.ProfileParameters.speed_eq
+  class 4 | rewrite   | inv_zero | lean/OAI/Yamabe/RoundSphere/Transition.lean:110 | OAI.Yamabe.RoundSphere.chartTransition_zero
+  class 4 | term      | div_zero | lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean:85 | OAI.Yamabe.TorusCap.Boundary.Compactness.FourierAnalysis.div_of_l
+  class 4 | term      | div_zero | lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean:107 | OAI.Yamabe.TorusCap.Boundary.Compactness.FourierAnalysis.flux_supported
+  class 4 | rewrite   | zero_div | lean/OAI/Analysis/LocalFlow/Existence.lean:88 | OAI.Analysis.LocalFlow.exists_smooth_local_solution
+  class 4 | rewrite   | zero_div | lean/OAI/GeometricTopology/RadialCoordinates/Scaling.lean:140 | OAI.GeometricTopology.RadialCoordinates.adjust_zero
+  class 4 | rewrite   | zero_div | lean/OAI/Yamabe/Cohomology/LocalDuality.lean:156 | OAI.Yamabe.Cohomology.AlexanderSpanier.SupportCosheaf.Duality.germ_surjective
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/Degree/Linearization.lean:84 | OAI.Yamabe.Degree.Equivariant.compact
+  class 4 | rewrite   | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/Degree/Linearization.lean:92 | OAI.Yamabe.Degree.Equivariant.derivative_comp_velocity
+  class 4 | rewrite   | zero_div | lean/OAI/Yamabe/Localization/EnergyPieces.lean:157 | OAI.Yamabe.Localization.Energy.Bootstrap.rigid
+  class 4 | offered   | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/Manifolds/LaplacianMaximum.lean:57 | OAI.Yamabe.Manifolds.fderiv_fderiv_nonpos_of_max
+  class 4 | term      | integral_undef | lean/OAI/Yamabe/Manifolds/Orientation/IntegralLinearity.lean:129 | OAI.Yamabe.Manifolds.Orientation.integralForm_undef
+  class 4 | term      | fderivWithin_zero_of_not_differentiableWithinAt | lean/OAI/Yamabe/Manifolds/TorusFlat.lean:48 | OAI.Yamabe.Manifolds.cut
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/Yamabe/Monopole/PositivityCertificates.lean:86 | OAI.Yamabe.Monopole.Calibration.Hessian.Covers.bound
+  class 4 | rewrite   | sub_eq_zero_of_le | lean/OAI/Yamabe/Monopole/PositivityCertificates.lean:88 | OAI.Yamabe.Monopole.Calibration.Hessian.Covers.bound
+  class 4 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/ArcTorus/MeridianTwist.lean:127 | OAI.Yamabe.Surgery.ArcTorus.MeridianTwist.wind_high
+  class 4 | term      | integral_undef | lean/OAI/Yamabe/Surgery/Pants/Geometry.lean:76 | OAI.Yamabe.Surgery.Pants.MetricGeometry.volume_side
+  class 4 | offered   | log_neg_eq_log | lean/OAI/Yamabe/Surgery/ProductGeometry/SurfaceScalar.lean:87 | OAI.Yamabe.Surgery.ProductGeometry.SurfaceCoframes.deltaV_neg
+  class 4 | offered   | log_neg_eq_log | lean/OAI/Yamabe/Surgery/ProductGeometry/SurfaceScalar.lean:186 | OAI.Yamabe.Surgery.ProductGeometry.SurfaceCoframes.V_neg
+  class 4 | rewrite   | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/CenterPotential.lean:165 | OAI.Yamabe.Surgery.ToricCorner.Center.rise_near
+  class 4 | term      | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/DiagonalBounds.lean:58 | OAI.Yamabe.Surgery.ToricCorner.ExceptionalProfile.Pair.zx
+  class 4 | term      | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/DiagonalBounds.lean:61 | OAI.Yamabe.Surgery.ToricCorner.ExceptionalProfile.Pair.zy
+  class 4 | offered   | zero_div | lean/OAI/Yamabe/Surgery/ToricCorner/ShearIdentities.lean:71 | OAI.Yamabe.Surgery.ToricCorner.Shear.core_eq
+  class 4 | term      | fderiv_zero_of_not_differentiableAt | lean/OAI/Yamabe/TorusCap/ComplexBoundaryProblem.lean:73 | OAI.Yamabe.TorusCap.InteriorProblem.ComplexData.fderiv_prod_or_zero
+  class 4 | rewrite   | integral_undef | lean/OAI/Yamabe/Uhlenbeck/LpIntegral.lean:46 | OAI.Yamabe.Uhlenbeck.Estimates.LpBound.integral_norm_rpow_le
+  class 5 | states a  | div_zero | lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean:78 | OAI.Yamabe.TorusCap.Boundary.Compactness.FourierAnalysis.div_zero
+  class 5 | states a  | div_zero | lean/OAI/Yamabe/TorusCap/TangentialDerivative.lean:135 | OAI.Yamabe.TorusCap.TangentialTrace.div_zero

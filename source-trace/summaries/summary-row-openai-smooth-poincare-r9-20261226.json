@@ -1,0 +1,44 @@
+{
+ "key": "openai-smooth-poincare",
+ "label": "OpenAI, the smooth Poincaré conjecture in dimension four",
+ "commit": "25d68c07",
+ "scope": ".",
+ "files": 2616,
+ "lines": 430753,
+ "declarations": 41206,
+ "mains_found": 1,
+ "mains_missing": [],
+ "rule_lines": 42,
+ "by_class": {
+  "1": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 1
+  },
+  "2": {
+   "lines": 1,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 14,
+   "division": 0,
+   "kindA": 4
+  },
+  "4": {
+   "lines": 24,
+   "division": 3,
+   "kindA": 13
+  },
+  "5": {
+   "lines": 2,
+   "division": 2,
+   "kindA": 2
+  }
+ },
+ "class_2a": {
+  "lines": 1,
+  "division": 0,
+  "kindA": 0
+ }
+}

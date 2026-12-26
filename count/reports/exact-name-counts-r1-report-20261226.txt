@@ -1,0 +1,188 @@
+STRICT COUNTS BY EXACT NAME, 26 December 2026, printed by exact_name_counts_for_every_version-r1-20261210.py
+
+
+======== the exotic four-sphere of Levent Alpöge at Anthropic: 18 versions ========
+LINES OF LEAN CODE THAT WRITE A RULE FOR AN OPERATION THAT CANNOT BE DONE, BY EXACT NAME, FOR EVERY VERSION
+Script: exact_name_counts_for_every_version-r1-20261210.py
+Packed copy read: in/upstream/e4s/.git
+Pass 1: 6,537 objects of the packed copy read (56,780,745 bytes of content); files that hold one of the rule names: 85. Seconds: 0
+
+Alpöge, exotic four-sphere
+   branch or commit: 5845c7a2c1838138f1b73a862cb7225736977f77; folder inside the repository: (the whole repository); versions: 18; seconds: 0
+   first version: commit 687c6d0c of 2026-12-07T04:20:11Z; newest version: commit 5845c7a2 of 2026-12-07T15:28:22Z
+   lines of code that write                     | first | newest | fewest | most
+   lean_files                                   |     0 |  6,421 |      0 | 6,421
+   division_any_name_space                      |     0 |     78 |      0 |    78
+   division_strict                              |     0 |     78 |      0 |    78
+   division_library                             |     0 |     78 |      0 |    78
+   division_same_kind                           |     0 |      0 |      0 |     0
+   division_infinity                            |     0 |      0 |      0 |     0
+   division_ambiguous                           |     0 |      0 |      0 |     0
+   division_declaration                         |     0 |      0 |      0 |     0
+   division_other_name                          |     0 |      0 |      0 |     0
+   real_log_zero                                |     0 |     14 |      0 |    14
+   log_zero_any_name_space                      |     0 |     14 |      0 |    14
+   integral_undef                               |     0 |     12 |      0 |    12
+   tsum_eq_zero_of_not_summable                 |     0 |      0 |      0 |     0
+   deriv_zero_of_not_differentiableAt           |     0 |      0 |      0 |     0
+   fderiv_zero_of_not_differentiableAt          |     0 |      9 |      0 |     9
+   lemmas_stated_under_one_of_the_five_names    |     0 |      0 |      0 |     0
+   versions with no line of the strict division count: 4 of 18
+   versions with no line of any of the six counts (division strict, Real.log_zero, integral, sum, the two derivatives): 4 of 18
+   Every version (the same columns are in the CSV file four-sphere.csv):
+   version | date (UTC)           | commit   | Lean files | division: any name space, strict | Real.log_zero | integral | sum | deriv | fderiv
+         1 | 2026-12-07T04:20:11Z | 687c6d0c |          0 |     0,     0 |     0 |     0 |   0 |   0 |   0
+         2 | 2026-12-07T04:36:54Z | 6e79f8c2 |          0 |     0,     0 |     0 |     0 |   0 |   0 |   0
+         3 | 2026-12-07T04:40:11Z | 34322432 |          0 |     0,     0 |     0 |     0 |   0 |   0 |   0
+         4 | 2026-12-07T04:40:45Z | 4f6f85cb |          0 |     0,     0 |     0 |     0 |   0 |   0 |   0
+         5 | 2026-12-07T04:54:27Z | 42f406f0 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+         6 | 2026-12-07T04:59:08Z | b794cffa |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+         7 | 2026-12-07T05:03:59Z | ba82455f |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+         8 | 2026-12-07T05:06:28Z | ae03a4b4 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+         9 | 2026-12-07T05:07:26Z | c6b69d92 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        10 | 2026-12-07T05:08:55Z | 3f1233ca |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        11 | 2026-12-07T05:09:53Z | 91df58b5 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        12 | 2026-12-07T05:14:06Z | a506330e |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        13 | 2026-12-07T05:16:37Z | f0c9f082 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        14 | 2026-12-07T05:17:52Z | 65dd73ed |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        15 | 2026-12-07T05:20:32Z | 41fc49a8 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        16 | 2026-12-07T06:00:36Z | 3d0ac0d3 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        17 | 2026-12-07T15:12:35Z | a4a014bf |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+        18 | 2026-12-07T15:28:22Z | 5845c7a2 |      6,421 |    78,    78 |    14 |    12 |   0 |   0 |   9
+
+CHECKS AGAINST THE VALUES EARLIER SCRIPTS PRINTED
+   0 checks; ALL AGREE
+
+Written by exact_name_counts_for_every_version-r1-20261210.py in 0 seconds; text was read and nothing was run.
+
+
+======== OpenAI's proof on the smooth Poincaré conjecture in dimension four ========
+About this report: the commit e6da4cad that it names is that of a folder made on 26 December 2026 for the count. The folder holds, unchanged,
+the 2,616 Lean files that the file of the main theorem imports, taken from the repository openai/math at commit 25d68c071b4859f800ddbe07a3d51f37830104d2.
+
+LINES OF LEAN CODE THAT WRITE A RULE FOR AN OPERATION THAT CANNOT BE DONE, BY EXACT NAME, FOR EVERY VERSION
+Script: exact_name_counts_for_every_version-r1-20261210.py
+Packed copy read: in/upstream/oai-sp/.git
+Pass 1: 2,794 objects of the packed copy read (18,982,217 bytes of content); files that hold one of the rule names: 12. Seconds: 0
+
+OpenAI, smooth Poincaré
+   branch or commit: HEAD; folder inside the repository: (the whole repository); versions: 1; seconds: 0
+   first version: commit e6da4cad of 2026-12-26T05:58:23Z; newest version: commit e6da4cad of 2026-12-26T05:58:23Z
+   lines of code that write                     | first | newest | fewest | most
+   lean_files                                   | 2,616 |  2,616 |  2,616 | 2,616
+   division_any_name_space                      |     5 |      5 |      5 |     5
+   division_strict                              |     1 |      1 |      1 |     1
+   division_library                             |     1 |      1 |      1 |     1
+   division_same_kind                           |     0 |      0 |      0 |     0
+   division_infinity                            |     0 |      0 |      0 |     0
+   division_ambiguous                           |     2 |      2 |      2 |     2
+   division_declaration                         |     2 |      2 |      2 |     2
+   division_other_name                          |     0 |      0 |      0 |     0
+   real_log_zero                                |     0 |      0 |      0 |     0
+   log_zero_any_name_space                      |     0 |      0 |      0 |     0
+   integral_undef                               |     4 |      4 |      4 |     4
+   tsum_eq_zero_of_not_summable                 |     0 |      0 |      0 |     0
+   deriv_zero_of_not_differentiableAt           |     0 |      0 |      0 |     0
+   fderiv_zero_of_not_differentiableAt          |     7 |      7 |      7 |     7
+   lemmas_stated_under_one_of_the_five_names    |     0 |      0 |      0 |     0
+   versions with no line of the strict division count: 0 of 1
+   versions with no line of any of the six counts (division strict, Real.log_zero, integral, sum, the two derivatives): 0 of 1
+   Every version (the same columns are in the CSV file openai-smooth-poincare.csv):
+   version | date (UTC)           | commit   | Lean files | division: any name space, strict | Real.log_zero | integral | sum | deriv | fderiv
+         1 | 2026-12-26T05:58:23Z | e6da4cad |      2,616 |     5,     1 |     0 |     4 |   0 |   0 |   7
+
+CHECKS AGAINST THE VALUES EARLIER SCRIPTS PRINTED
+   0 checks; ALL AGREE
+
+Written by exact_name_counts_for_every_version-r1-20261210.py in 0 seconds; text was read and nothing was run.
+
+
+======== the main branch of the community's Riemann repository, its 976th to 991st version (numbered 1 to 16 here) ========
+LINES OF LEAN CODE THAT WRITE A RULE FOR AN OPERATION THAT CANNOT BE DONE, BY EXACT NAME, FOR EVERY VERSION
+Script: exact_name_counts_for_every_version-r1-20261210.py
+Packed copy read: in/upstream/rh-since-16.git
+Pass 1: 8,439 objects of the packed copy read (76,631,666 bytes of content); files that hold one of the rule names: 25. Seconds: 0
+
+Riemann main branch since 16 December
+   branch or commit: cd181234705059a5719c24808d66945e79a23cab; folder inside the repository: (the whole repository); versions: 16; seconds: 0
+   first version: commit 9b603cc6 of 2026-12-16T12:25:47Z; newest version: commit cd181234 of 2026-12-21T18:25:13Z
+   lines of code that write                     | first | newest | fewest | most
+   lean_files                                   |   827 |    826 |    826 |   827
+   division_any_name_space                      |     5 |      5 |      5 |     5
+   division_strict                              |     5 |      5 |      5 |     5
+   division_library                             |     5 |      5 |      5 |     5
+   division_same_kind                           |     0 |      0 |      0 |     0
+   division_infinity                            |     0 |      0 |      0 |     0
+   division_ambiguous                           |     0 |      0 |      0 |     0
+   division_declaration                         |     0 |      0 |      0 |     0
+   division_other_name                          |     0 |      0 |      0 |     0
+   real_log_zero                                |     0 |      0 |      0 |     0
+   log_zero_any_name_space                      |     0 |      0 |      0 |     0
+   integral_undef                               |     4 |      3 |      3 |     4
+   tsum_eq_zero_of_not_summable                 |     0 |      0 |      0 |     0
+   deriv_zero_of_not_differentiableAt           |     0 |      0 |      0 |     0
+   fderiv_zero_of_not_differentiableAt          |     0 |      0 |      0 |     0
+   lemmas_stated_under_one_of_the_five_names    |     0 |      0 |      0 |     0
+   versions with no line of the strict division count: 0 of 16
+   versions with no line of any of the six counts (division strict, Real.log_zero, integral, sum, the two derivatives): 0 of 16
+   Every version (the same columns are in the CSV file rh-since-16.csv):
+   version | date (UTC)           | commit   | Lean files | division: any name space, strict | Real.log_zero | integral | sum | deriv | fderiv
+         1 | 2026-12-16T12:25:47Z | 9b603cc6 |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         2 | 2026-12-17T03:28:57Z | 6825a872 |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         3 | 2026-12-18T00:10:19Z | 406bf42f |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         4 | 2026-12-18T10:43:52Z | 7debf309 |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         5 | 2026-12-20T20:31:00Z | 4d6484fd |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         6 | 2026-12-20T21:23:49Z | 6f82acb5 |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         7 | 2026-12-20T22:09:41Z | 139cf128 |        827 |     5,     5 |     0 |     4 |   0 |   0 |   0
+         8 | 2026-12-20T22:36:49Z | 4b678c30 |        827 |     5,     5 |     0 |     3 |   0 |   0 |   0
+         9 | 2026-12-20T23:04:41Z | 9a1c0669 |        827 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        10 | 2026-12-20T23:29:37Z | 7afdcd9b |        827 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        11 | 2026-12-20T23:53:51Z | e4c51f63 |        827 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        12 | 2026-12-21T06:13:35Z | 0f16c938 |        827 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        13 | 2026-12-21T11:07:44Z | d6660dd2 |        826 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        14 | 2026-12-21T11:46:15Z | 700f5f2d |        826 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        15 | 2026-12-21T12:10:46Z | 90056462 |        826 |     5,     5 |     0 |     3 |   0 |   0 |   0
+        16 | 2026-12-21T18:25:13Z | cd181234 |        826 |     5,     5 |     0 |     3 |   0 |   0 |   0
+
+CHECKS AGAINST THE VALUES EARLIER SCRIPTS PRINTED
+   0 checks; ALL AGREE
+
+Written by exact_name_counts_for_every_version-r1-20261210.py in 0 seconds; text was read and nothing was run.
+
+
+======== Google DeepMind's Formal Papers, version of 25 December 2026 ========
+LINES OF LEAN CODE THAT WRITE A RULE FOR AN OPERATION THAT CANNOT BE DONE, BY EXACT NAME, FOR EVERY VERSION
+Script: exact_name_counts_for_every_version-r1-20261210.py
+Packed copy read: in/upstream/dmfp/.git
+Pass 1: 95,872 objects of the packed copy read (2,571,505,805 bytes of content); files that hold one of the rule names: 1,863. Seconds: 35
+
+DeepMind Formal Papers
+   branch or commit: a83cc06f548cf3e81555fba2de928e8d66fbe8e5; folder inside the repository: (the whole repository); versions: 1; seconds: 0
+   first version: commit a83cc06f of 2026-12-25T19:11:19Z; newest version: commit a83cc06f of 2026-12-25T19:11:19Z
+   lines of code that write                     | first | newest | fewest | most
+   lean_files                                   | 43,617 | 43,617 | 43,617 | 43,617
+   division_any_name_space                      | 1,075 |  1,075 |  1,075 | 1,075
+   division_strict                              | 1,044 |  1,044 |  1,044 | 1,044
+   division_library                             |   959 |    959 |    959 |   959
+   division_same_kind                           |    17 |     17 |     17 |    17
+   division_infinity                            |    68 |     68 |     68 |    68
+   division_ambiguous                           |    14 |     14 |     14 |    14
+   division_declaration                         |    10 |     10 |     10 |    10
+   division_other_name                          |     9 |      9 |      9 |     9
+   real_log_zero                                |   165 |    165 |    165 |   165
+   log_zero_any_name_space                      |   225 |    225 |    225 |   225
+   integral_undef                               |   379 |    379 |    379 |   379
+   tsum_eq_zero_of_not_summable                 |    79 |     79 |     79 |    79
+   deriv_zero_of_not_differentiableAt           |    92 |     92 |     92 |    92
+   fderiv_zero_of_not_differentiableAt          |   126 |    126 |    126 |   126
+   lemmas_stated_under_one_of_the_five_names    |     1 |      1 |      1 |     1
+   versions with no line of the strict division count: 0 of 1
+   versions with no line of any of the six counts (division strict, Real.log_zero, integral, sum, the two derivatives): 0 of 1
+   Every version (the same columns are in the CSV file deepmind-formal-papers-25-december.csv):
+   version | date (UTC)           | commit   | Lean files | division: any name space, strict | Real.log_zero | integral | sum | deriv | fderiv
+         1 | 2026-12-25T19:11:19Z | a83cc06f |     43,617 |  1075,  1044 |   165 |   379 |  79 |  92 | 126
+
+CHECKS AGAINST THE VALUES EARLIER SCRIPTS PRINTED
+   0 checks; ALL AGREE
+
+Written by exact_name_counts_for_every_version-r1-20261210.py in 36 seconds; text was read and nothing was run.

@@ -1,0 +1,44 @@
+{
+ "key": "alpoge-exotic-four-sphere",
+ "label": "Levent Alpöge at Anthropic, an exotic four-sphere",
+ "commit": "5845c7a2",
+ "scope": ".",
+ "files": 6421,
+ "lines": 729142,
+ "declarations": 70117,
+ "mains_found": 1,
+ "mains_missing": [],
+ "rule_lines": 283,
+ "by_class": {
+  "1": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "2": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "3": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  },
+  "4": {
+   "lines": 283,
+   "division": 78,
+   "kindA": 119
+  },
+  "5": {
+   "lines": 0,
+   "division": 0,
+   "kindA": 0
+  }
+ },
+ "class_2a": {
+  "lines": 0,
+  "division": 0,
+  "kindA": 0
+ }
+}
