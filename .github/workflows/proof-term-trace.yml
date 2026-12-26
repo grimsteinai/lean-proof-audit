@@ -15,8 +15,14 @@
 # GitHub gives public repositories four processors and 16 GB of memory without a charge, and private ones two processors
 # and 8 GB, taken from the account's monthly allowance. What Lean prints is in the run's log and is kept as files of the run.
 #
-# Revision 5, 24 December 2026, by Claude Fable 5.2 (claude-fable-5-2) via claude.ai, under the direction of
-# Grimm Oracular Δαίμων: job 3 added; the workflow now stands in the repository lean-proof-audit. Revision 4, 22 December
+# To run chosen releases only: Actions, proof-term-trace, Run workflow, and write their keys, separated by commas and
+# without spaces, into the field; an empty field runs every release of the list.
+#
+# Revision 6, 26 December 2026, by Claude Opus 5.6 (claude-opus-5-6) via claude.ai, under the direction of
+# Grimm Oracular Δαίμων: two releases added (the version of 21 December 2026 of the community repository of the Riemann
+# proof, and the proof of an exotic four-sphere that Levent Alpöge produced at Anthropic); a run started by hand can name
+# the releases it is to read; job 3 writes to the branch the run was started on. Revision 5, 24 December 2026, by Claude
+# Fable 5.2 (claude-fable-5-2) via claude.ai: job 3 added; the workflow now stands in the repository lean-proof-audit. Revision 4, 22 December
 # 2026, by Claude Opus 5.6: starts when the repository is made public; can run the releases before that; tries the trace
 # on the small project first; adds swap space. Revision 3 (the same day, the same model) added the self-test. Revision 2
 # (21 December 2026) was by Claude Fable 5.2.
@@ -24,6 +30,12 @@
 name: proof-term-trace
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: 'Keys of the releases to run, separated by commas (empty: every release of the list)'
+        required: false
+        default: ''
+        type: string
   public:
   push:
     branches: [main]
@@ -72,6 +84,8 @@ jobs:
     if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run the releases]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 355
+    env:
+      RUN_THIS_ONE: ${{ github.event_name != 'workflow_dispatch' || inputs.only == '' || contains(format(',{0},', inputs.only), format(',{0},', matrix.key)) }}
     strategy:
       fail-fast: false
       matrix:
@@ -84,6 +98,22 @@ jobs:
             imports: "Main"
             build: "lake build Main"
             mains: "riemannHypothesis,riemannZeta_eq_zero_re,LFunction_ne_zero_of_half_lt_re,LFunction_eq_zero_re,LFunction_eq_zero_re_of_isPrimitive"
+          - key: riemann-community-main-of-21-december
+            repo: leanprover-community/riemann-hypothesis
+            commit: cd181234705059a5719c24808d66945e79a23cab
+            dir: "."
+            srcdir: "src"
+            imports: "Main"
+            build: "lake build Main"
+            mains: "riemannHypothesis,riemannZeta_eq_zero_re,LFunction_ne_zero_of_half_lt_re,LFunction_eq_zero_re,LFunction_eq_zero_re_of_isPrimitive"
+          - key: alpoge-exotic-four-sphere
+            repo: manolesc/ExoticFourSphere
+            commit: 5845c7a2c1838138f1b73a862cb7225736977f77
+            dir: "."
+            srcdir: "."
+            imports: "ExoticFourSphere"
+            build: "lake build ExoticFourSphere"
+            mains: "MonopoleEquations.existsExoticFourSphere"
           - key: openai-navier-stokes
             repo: openai/NavierStokesAndEuler
             commit: f9e8bc5b38b6e212696e8a30e3e91517af887bbd
@@ -110,6 +140,7 @@ jobs:
             mains: "Breakdown.breakdown_on_space,Breakdown.breakdown_on_torus,Breakdown.breakdown_on_space_of_weak,Breakdown.CellLayerSystem.breakdownOnSpace_of_cell_system_condition,Breakdown.CellLayerSystem.breakdownOnTorus_of_cell_system_condition,Breakdown.CellLayerSystem.breakdownOnSpaceAndTorus_of_cell_system_condition,Breakdown.certificate_orbit,Breakdown.ModeWeights.multiplier_density,Breakdown.ModeWeights.mode_azimuthal_gain,Breakdown.ModeWeights.stretch_mean_bound,Breakdown.ModeWeights.multiplierInequality_of_density,Breakdown.PieceWeights.piece_multiplier_density,Breakdown.PieceWeights.multiplierInequality_of_pieceDensity,Breakdown.extended_certificate_orbit,Breakdown.CoerciveWeak.extendedCoerciveClause_of_pieceData,Breakdown.CellCert.CellSystem.fractional_breakdown_of_cell_system,Breakdown.SteadyCert.fracCertificate_profile,Breakdown.fractional_breakdown_on_space,Breakdown.fractional_breakdown_on_torus"
     steps:
       - name: Make room on the disk, and add swap space
+        if: env.RUN_THIS_ONE == 'true'
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
           sudo docker image prune --all --force || true
@@ -118,13 +149,16 @@ jobs:
           free -h
           nproc
       - name: This repository (for the Lean file of the trace)
+        if: env.RUN_THIS_ONE == 'true'
         uses: actions/checkout@v7
       - name: Lean's installer, elan
+        if: env.RUN_THIS_ONE == 'true'
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
           sh elan-init.sh -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: The release, at the counted commit
+        if: env.RUN_THIS_ONE == 'true'
         run: |
           git init release
           cd release
@@ -133,6 +167,7 @@ jobs:
           git checkout --detach FETCH_HEAD
           git rev-parse HEAD
       - name: The trace, first on the small project with this release's own version of Lean
+        if: env.RUN_THIS_ONE == 'true'
         env:
           TRACE_ROOTS: Stand
           TRACE_MAINS: Stand.main1,Stand.main2,Stand.main3,Stand.missing
@@ -147,17 +182,20 @@ jobs:
           { echo "import Lean"; echo "import Stand"; cat ../lean-trace/proof_term_trace_body.lean; } > proof_term_trace.lean
           lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/first-try-${{ matrix.key }}.txt"
       - name: Ready-made compiled files (Mathlib's, and the release's own where it publishes them)
+        if: env.RUN_THIS_ONE == 'true'
         working-directory: release/${{ matrix.dir }}
         run: |
           lake exe cache get || true
           df -h /
       - name: Compile what the main theorems import
+        if: env.RUN_THIS_ONE == 'true'
         working-directory: release/${{ matrix.dir }}
         run: |
           set -o pipefail
           ${{ matrix.build }} 2>&1 | tee "$GITHUB_WORKSPACE/build-${{ matrix.key }}.log"
           df -h /
       - name: The proof-term trace
+        if: env.RUN_THIS_ONE == 'true'
         working-directory: release/${{ matrix.dir }}
         env:
           TRACE_MAINS: ${{ matrix.mains }}
@@ -170,7 +208,7 @@ jobs:
           { echo "import Lean"; for m in $(echo "${{ matrix.imports }}" | tr ',' ' '); do echo "import $m"; done; cat "$GITHUB_WORKSPACE/lean-trace/proof_term_trace_body.lean"; } > proof_term_trace.lean
           lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/trace-${{ matrix.key }}.txt"
       - name: Keep the results
-        if: always()
+        if: always() && env.RUN_THIS_ONE == 'true'
         uses: actions/upload-artifact@v7
         with:
           name: trace-${{ matrix.key }}
@@ -181,21 +219,23 @@ jobs:
   keep:
     name: keep what Lean printed, in this repository
     needs: [self-test, releases]
-    if: ${{ always() && github.ref == 'refs/heads/main' && (needs.releases.result != 'skipped' || contains(github.event.head_commit.message, '[keep the self-test]')) }}
+    if: ${{ always() && github.ref_type == 'branch' && (needs.releases.result != 'skipped' || contains(github.event.head_commit.message, '[keep the self-test]')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
       contents: write
     steps:
-      - name: This repository, at the main branch
+      - name: This repository, at the branch the run was started on
         uses: actions/checkout@v7
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - name: The files of this run
         uses: actions/download-artifact@v8
         with:
           path: fetched
       - name: Write them under lean-trace/recorded/by-githubs-machines, and commit
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
           set -e
           day=$(date -u +%Y%m%d)
@@ -224,5 +264,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$dest"
           git commit -m "Keep what Lean printed in run ${{ github.run_number }} of proof-term-trace"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:$BRANCH"
