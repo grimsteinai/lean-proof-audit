@@ -1,0 +1,284 @@
+path,line,names,kinds,text
+ClassicalDifferentialTopology/ClassicalTopology/CriticalPointTheory/ModelHandleRetraction.lean,95,div_zero,A,"· rw [← h, div_zero]; exact zero_le_one"
+ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/ChartwiseCellHomotopy.lean,43,div_zero,A,"rw [ContinuousAt, radialTruncation, norm_zero, div_zero]"
+ClassicalDifferentialTopology/ClassicalTopology/ManifoldCobordisms/HandleDecompositionChains/DescendingCellShrinking.lean,178,inv_eq_zero,B,· exact hu0 (norm_eq_zero.1 (inv_eq_zero.1 h))
+ClassicalDifferentialTopology/ClassicalTopology/ManifoldCobordisms/NormalizedInwardField.lean,53,zero_div,B,"simp only [c, hy, zero_div]"
+FourManifoldQuotient/CellHolonomy/SmallPointFamily.lean,63,zero_div,B,"rw [h', zero_div, Complex.zero_re] at this; exact lt_irrefl _ this"
+FourManifoldQuotient/CellHolonomy/SmallPointFamily.lean,68,zero_div,B,"rw [h', zero_mul, zero_div, Complex.zero_re] at this; exact lt_irrefl _ this"
+FourManifoldQuotient/EtaleQuotientGluing/LocalCoordAtOneNorm.lean,25,div_eq_zero_iff,B,"rw [eq_neg_iff_add_eq_zero, div_add_div _ _ h' h, div_eq_zero_iff]; left"
+FourManifoldQuotient/TubeShearCutoffs/VerticalHorizontalTubeCorners.lean,76,div_zero,A,"have h0 : 2 * f - 1 ≠ 0 := by intro h0; rw [h0, div_zero] at h; exact hn h.symm"
+FourManifoldQuotient/TubeShearCutoffs/VerticalTubeCornerIdentities.lean,27,zero_div,B,"intro h0; apply hden; rw [hD, h0, zero_div]"
+FourManifoldQuotient/TubeShearCutoffs/VerticalTubeImageClosed.lean,59,sqrt_eq_zero',B,"rw [h1', Real.sqrt_eq_zero'.mpr hLe, mul_zero, mul_zero] at h2"
+MonopoleEquations/APrioriEstimates/CouplingWeightedDensity.lean,145,zero_div,B,"rw [Finset.sum_eq_single α.factor (fun f _ hf => by rw [if_neg (Ne.symm hf), zero_div]) (by simp), if_pos rfl,"
+MonopoleEquations/APrioriEstimates/PinnedSolutionWeightedIntegralBound.lean,35,integral_undef,A,"· rw [integral_undef hi, hIg]; exact hI0"
+MonopoleEquations/AreaEstimates/CuspComplementCovering.lean,135,log_zero,A,"rw [this]; simp only [logNorm, norm_zero, Real.log_zero]; linarith"
+MonopoleEquations/AreaEstimates/CuspComplementCovering.lean,139,log_zero,A,"intro h0; rw [h0] at h2; simp only [logNorm, norm_zero, Real.log_zero] at h2; linarith"
+MonopoleEquations/AreaEstimates/FaceOneThreeFieldTwistedCoordinate.lean,47,div_zero,A,"rw [this, div_zero]"
+MonopoleEquations/AreaEstimates/InitialDensityLogNormBound.lean,45,log_zero,A,"rw [hx]; simp only [logNorm, norm_zero, Real.log_zero]"
+MonopoleEquations/AreaEstimates/NearPunctureLocalLog.lean,21,zero_div,B,"intro h; rw [h, zero_div] at hq; exact slitPlane_ne_zero hq rfl"
+MonopoleEquations/AreaEstimates/NeckInitialAreaBound.lean,48,log_zero,A,"rw [h0, logNorm, norm_zero, Real.log_zero] at this"
+MonopoleEquations/AreaEstimates/NeighbourDepthBounds.lean,70,div_zero,A,"have e : localCoordAtOne (conj y) = 0 := by rw [localCoordAtOne, this, div_zero]"
+MonopoleEquations/AreaEstimates/TwistCoordInverse.lean,40,div_zero,A,"· have : localCoordAtOne y = 0 := by unfold localCoordAtOne; rw [h1, div_zero]"
+MonopoleEquations/AreaEstimates/TwistCoordInverse.lean,41,log_zero,A,"rw [this]; simp only [logNorm, norm_zero, Real.log_zero]; linarith"
+MonopoleEquations/AreaEstimates/UniformAreaRegionCovering.lean,16,div_zero,A,"have hu : exp W + 1 ≠ 0 := fun h => hz (by rw [hζ]; unfold localCoordAtOne; rw [h, div_zero])"
+MonopoleEquations/AreaEstimates/UniformAreaRegionCovering.lean,17,div_zero,A,"have hv : exp (twoArtanhHalf ζ) + 1 ≠ 0 := fun h => hz (by rw [← hr]; unfold localCoordAtOne; rw [h, div_zero])"
+MonopoleEquations/AreaEstimates/UntwistedLogCoordSmoothness.lean,83,zero_div,B,"simp only [Complex.exp_zero, localCoordAtOne, sub_self, mul_zero, zero_div, norm_zero]"
+MonopoleEquations/BubbleTreeModels/DeterminantWithFirstRow.lean,206,zero_div,B,"rw [deriv_smoothTransition_eq_zero_of_not_mem_Icc, zero_div, zero_mul]"
+MonopoleEquations/BubbleTreeModels/UnitBallBumpSubtreeMass.lean,119,integral_undef,A,rw [integral_undef (hex t ht)]
+MonopoleEquations/BubblingCompactness/AnnulusDecayExponentIdentities.lean,16,zero_rpow,B,"· subst h0; simp [Real.zero_rpow (by norm_num : (2 / 5 : ℝ) ≠ 0),"
+MonopoleEquations/BubblingCompactness/AnnulusDecayExponentIdentities.lean,17,zero_rpow,B,Real.zero_rpow (by norm_num : (4 / 5 : ℝ) ≠ 0)]
+MonopoleEquations/BubblingCompactness/AnnulusDecayExponentIdentities.lean,29,zero_rpow,B,"· subst h0; simp [Real.zero_rpow (by norm_num : (2 / 5 : ℝ) ≠ 0),"
+MonopoleEquations/BubblingCompactness/AnnulusDecayExponentIdentities.lean,30,zero_rpow,B,Real.zero_rpow (by norm_num : (4 / 5 : ℝ) ≠ 0)]
+MonopoleEquations/BubblingCompactness/AnnulusDecayExponentIdentities.lean,42,zero_rpow,B,"· subst h0; simp [Real.zero_rpow (by norm_num : (2 / 5 : ℝ) ≠ 0),"
+MonopoleEquations/BubblingCompactness/AnnulusDecayExponentIdentities.lean,43,zero_rpow,B,Real.zero_rpow (by norm_num : (4 / 5 : ℝ) ≠ 0)]
+MonopoleEquations/BubblingCompactness/AntiSelfDualExtensionAcrossInfinity.lean,38,zero_div,B,"hfP, factorNormSq_zero, zero_div]"
+MonopoleEquations/BubblingCompactness/ClutchingRelativeGauge.lean,37,inv_eq_zero,B,exact norm_eq_zero.1 (inv_eq_zero.1 this.symm)
+MonopoleEquations/BubblingCompactness/EnergyDensityIntegrability.lean,120,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 e.symm with h' | h'
+MonopoleEquations/BubblingCompactness/EnergyDensityInversion.lean,53,inv_eq_zero,B,exact hw (norm_eq_zero.1 (inv_eq_zero.1 this.symm))
+MonopoleEquations/BubblingCompactness/IntertwiningConnectionWeights.lean,91,fderiv_zero_of_not_differentiableAt,A,"simp [Frame.directionalDeriv, fderiv_zero_of_not_differentiableAt hd]"
+MonopoleEquations/BubblingCompactness/InverseFrameBarrier.lean,57,zero_rpow,B,rw [Real.zero_rpow hp.ne'] at h2
+MonopoleEquations/BubblingCompactness/LintegralConcentrationCriterion.lean,61,integral_undef,A,· rw [integral_undef hi]; exact hc
+MonopoleEquations/BubblingCompactness/LocalLimitGaugeAction.lean,23,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt h2, fderiv_zero_of_not_differentiableAt hf]"
+MonopoleEquations/BubblingCompactness/LocalSmoothConvergenceBasic.lean,88,zero_div,B,"have hψx : a x / (a x + b x) = 0 := by rw [ha1 x hx', zero_div]"
+MonopoleEquations/BubblingCompactness/QuaternionInversionChangeOfVariables.lean,11,inv_eq_zero,B,"rw [h, norm_zero, eq_comm, inv_eq_zero, norm_eq_zero] at this"
+MonopoleEquations/BubblingCompactness/RadialContraction.lean,104,zero_div,B,"simp only [smul_zero, inner_zero_right, zero_div, mul_zero, sub_zero, zero_add, mul_one]"
+MonopoleEquations/BubblingCompactness/RadialDerivativeEquationBounds.lean,71,zero_rpow,B,"have hf0 : f 0 = 0 := by simp [hf, Real.zero_rpow hc0]"
+MonopoleEquations/BubblingCompactness/ZeroWeakGradientConstancy.lean,83,integral_undef,A,· rw [integral_undef hi]
+MonopoleEquations/CollarDepthCharts/CutoffLogNormBounds.lean,10,div_zero,A,"intro h; apply hX; unfold localCoordAtOne; rw [h, div_zero]"
+MonopoleEquations/CollarDepthCharts/DepthCompatibility.lean,39,div_zero,A,"simp only [relativeNormalSize, GluingData.fromNormalized, hp1, div_zero, norm_zero, zero_mul]"
+MonopoleEquations/CollarDepthCharts/GeometricChartHeight.lean,118,zero_div,B,"rw [zero_div, sub_zero] at this"
+MonopoleEquations/CollarDepthCharts/TimeOfRadius.lean,46,zero_div,B,"rw [timeOfRadius_eq, sub_self, zero_div, sub_zero, ramp_of_one_le (by linarith), softCap_eq_self_of_le (by linarith)]; ring"
+MonopoleEquations/CollarDepthCharts/TorusLatticeBounds.lean,38,zero_div,B,"rw [h3, sub_self, zero_div]"
+MonopoleEquations/CollarDepthCharts/TorusLatticeBounds.lean,41,div_zero,A,"rw [h3, neg_add_cancel, div_zero]"
+MonopoleEquations/ConnectionsAndCurvature/ClutchedBundleRoundMetric.lean,76,inv_eq_zero,B,exact hy (norm_eq_zero.1 (inv_eq_zero.1 this.symm))
+MonopoleEquations/ConnectionsAndCurvature/CovariantDerivativeCongr.lean,39,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt this, fderiv_zero_of_not_differentiableAt hf,"
+MonopoleEquations/ConnectionsAndCurvature/ReducibleConnectionChargeVanishing.lean,119,zero_div,B,"rw [CompatibleMetric.topologicalCharge, key, zero_div]"
+MonopoleEquations/ConnectionsAndCurvature/RoundSphereVolume.lean,72,of_integral_ne_zero,A,Integrable.of_integral_ne_zero (by rw [integral_stereographicSphere_volumeDensity]; positivity)
+MonopoleEquations/ConnectionsAndCurvature/SquarePartitionOfUnity.lean,72,zero_div,B,"simp only [θ, Real.smoothTransition.zero_of_nonpos hx.le, zero_div]"
+MonopoleEquations/ConnectionsAndCurvature/TransitionComposition.lean,19,fderiv_zero_of_not_differentiableAt,A,"simp [Frame.directionalDeriv, fderiv_zero_of_not_differentiableAt hd, fderiv_zero_of_not_differentiableAt hd']"
+MonopoleEquations/ControlledCharts/EndDepthThresholdBounds.lean,17,log_zero,A,"intro h0; simp only [logNorm, h0, Real.log_zero] at h; linarith"
+MonopoleEquations/ControlledCharts/EndDepthThresholdBounds.lean,32,div_zero,A,"· rw [← e, div_zero] at h0; exact absurd h0 (lt_irrefl 0)"
+MonopoleEquations/ControlledCharts/EndDepthThresholdBounds.lean,41,div_zero,A,"· rw [← e, div_zero] at h0; exact absurd h0 (lt_irrefl 0)"
+MonopoleEquations/ControlledCharts/EndDepthThresholdBounds.lean,50,div_zero,A,"· rw [← e, div_zero] at h0; exact absurd h0 (lt_irrefl 0)"
+MonopoleEquations/ControlledCharts/EndDepthThresholdBounds.lean,131,inv_zero,A,"· rw [← e, inv_zero] at hs; exact absurd hs.1 (lt_irrefl 0)"
+MonopoleEquations/ControlledCharts/NeighborChartCorrespondence.lean,108,div_zero,A,"· rw [e2', div_zero] at eb"
+MonopoleEquations/ControlledCharts/NeighborChartCorrespondenceAtTwo.lean,39,div_zero,A,"· rw [e2', div_zero] at eb"
+MonopoleEquations/ControlledCharts/NeighborChartCorrespondenceAtTwo.lean,81,div_zero,A,"· rw [e2', div_zero] at eb"
+MonopoleEquations/ControlledCharts/SmoothRampCompSmoothness.lean,47,div_zero log_zero,A,"· rw [← h0, div_zero, Real.log_zero]"
+MonopoleEquations/ControlledCharts/SmoothStepAndEndCoordinate.lean,88,div_zero,A,"have hcd : c * w + d ≠ 0 := by intro h; apply hb; rw [hbz, h, div_zero]"
+MonopoleEquations/ControlledCharts/SmoothStepAndEndCoordinate.lean,89,zero_div,B,"have hab : a * w + b ≠ 0 := by intro h; apply hb; rw [hbz, h, zero_div]"
+MonopoleEquations/ControlledCharts/TubeDepthCorners.lean,40,div_zero,A,"intro h'; apply h; unfold localCoordAtOne; rw [h', div_zero]"
+MonopoleEquations/ControlledCharts/TubeDepthCorners.lean,62,div_zero,A,"intro h; apply hp.1; rw [h1]; unfold transitionAtInfinity; rw [h, div_zero]"
+MonopoleEquations/ControlledCharts/TubeDepthCorners.lean,116,div_zero,A,"intro h; apply hz0; rw [← h2]; unfold transitionAtZero; rw [h, div_zero]"
+MonopoleEquations/ControlledCharts/TubeLogWeightLogEstimates.lean,45,log_zero,A,"simp only [logNorm, norm_zero, Real.log_zero, max_self, add_zero]"
+MonopoleEquations/ControlledCharts/VerticalTubeDepthAtCorners.lean,40,div_zero,A,"intro h'; apply h; unfold localCoordAtOne; rw [h', div_zero]"
+MonopoleEquations/ControlledCharts/VerticalTubeDepthAtCorners.lean,61,div_zero,A,"intro h; apply hp.1; rw [h1]; unfold transitionAtInfinity; rw [h, div_zero]"
+MonopoleEquations/ControlledCharts/VerticalTubeDepthAtCorners.lean,114,div_zero,A,"intro h; apply hz0; rw [← h2]; unfold transitionAtZero; rw [h, div_zero]"
+MonopoleEquations/CuspNeckDensities/BubbleSideLatticeIndex.lean,124,div_zero,A,"· have hv0 : v = 0 := by rw [hv]; unfold twistCoordinate; rw [h2η, div_zero]"
+MonopoleEquations/CuspNeckDensities/BubbleSideLatticeIndex.lean,140,div_zero,A,"intro e; rw [e, mul_zero, div_zero] at hinv; rw [hinv, norm_zero] at hη'n; linarith"
+MonopoleEquations/CuspNeckDensities/BubbleTwistLinearFractional.lean,136,div_eq_zero_iff,B,"rw [bubbleTwist_eq_inverseLinearFractional t.radialTwist a η h, two_mul_inverseLinearFractional_sub_one _ hw, div_eq_zero_iff, or_iff_left h1, mul_eq_zero,"
+MonopoleEquations/CuspNeckDensities/BubbleTwistLinearFractional.lean,137,div_eq_zero_iff,B,"or_iff_right two_ne_zero, mul_eq_zero, or_iff_left hex, twistCoordinate, div_eq_zero_iff,"
+MonopoleEquations/CuspNeckDensities/BubbleTwistLinearFractional.lean,144,div_zero,A,"have e2 : twistCoordinate η = 0 := by rw [twistCoordinate, h, div_zero]"
+MonopoleEquations/CuspNeckDensities/BubbleTwistSmoothness.lean,70,zero_div,B,"have hv0 : twistCoordinate η₀ = 0 := by rw [twistCoordinate, h2, zero_div]"
+MonopoleEquations/CuspNeckDensities/BubbleTwistSmoothness.lean,84,zero_div,B,"have hv0 : twistCoordinate η₀ = 0 := by rw [twistCoordinate, h2, zero_div]"
+MonopoleEquations/CuspNeckDensities/BubbleTwistSmoothness.lean,104,zero_div,B,"have hu0 : twistCoordinateInv η₀ = 0 := by rw [twistCoordinateInv, h1, zero_div]"
+MonopoleEquations/CuspNeckDensities/BubbleTwistSmoothness.lean,118,zero_div,B,"have hu0 : twistCoordinateInv η₀ = 0 := by rw [twistCoordinateInv, h1, zero_div]"
+MonopoleEquations/CuspNeckDensities/BubbleTwistSmoothness.lean,132,zero_div,B,"· have hu : twistCoordinateInv q.2 = 0 := by rw [twistCoordinateInv, hq, zero_div]"
+MonopoleEquations/CuspNeckDensities/CollarStretchDerivative.lean,119,differentiableAt_of_deriv_ne_zero,A,have hdiff : DifferentiableAt ℝ (collarStretch s₀ A B) (-v) := differentiableAt_of_deriv_ne_zero hpos.ne'
+MonopoleEquations/CuspNeckDensities/CollarStretchProperties.lean,14,differentiableAt_of_deriv_ne_zero,A,have hdX : DifferentiableAt ℝ (fun u => periodicCollarStretch s₀ P₀ s 1 B u) u := differentiableAt_of_deriv_ne_zero hX.ne'
+MonopoleEquations/CuspNeckDensities/CuspChartCentre.lean,165,div_zero,A,"intro e; apply h.cuspMapCentre_ne_zero; unfold cuspMapCentre twistCoordOfLog twistCoordinate; rw [e, div_zero]"
+MonopoleEquations/CuspNeckDensities/CuspChartPhaseForm.lean,56,zero_div,B,"simp only [neg_zero, zero_div, Real.exp_zero, ofReal_one, one_mul]"
+MonopoleEquations/CuspNeckDensities/DensityWithFreeParamsSmoothness.lean,33,div_zero,A,"· rw [localCoordAtOne, h, div_zero]; simp [logNorm]; linarith [hc.twenty_le_initialDepth]"
+MonopoleEquations/CuspNeckDensities/ExpCoordLocalFormAwayFromPuncture.lean,42,div_zero,A,"· rw [localCoordAtOne, h, div_zero]; simp [logNorm]; linarith"
+MonopoleEquations/CuspNeckDensities/ExpCoordLocalFormAwayFromPuncture.lean,72,div_zero,A,"· rw [localCoordAtOne, h, div_zero]; simp [logNorm]; linarith"
+MonopoleEquations/CuspNeckDensities/FibreFactorExponentialForm.lean,108,zero_div,B,"simp only [neg_zero, zero_div, Real.exp_zero, Complex.ofReal_one, one_mul, inv_one, mul_one]"
+MonopoleEquations/CuspNeckDensities/HolomorphicCoordDerivComparison.lean,43,differentiableAt_of_deriv_ne_zero,A,differentiableAt_of_deriv_ne_zero (by linarith)
+MonopoleEquations/CuspNeckDensities/InitialDensityOnNeck.lean,18,div_zero,A,"refine ⟨fun h => key (by rw [h]; simp [localCoordAtOne]), fun h => key (by rw [localCoordAtOne, h, div_zero]), key⟩"
+MonopoleEquations/CuspNeckDensities/LocalCoordExpInverse.lean,117,div_eq_zero_iff,B,"rw [eq_neg_iff_add_eq_zero, div_add_div _ _ h2 h, div_eq_zero_iff]"
+MonopoleEquations/CuspNeckDensities/LogNormNearPunctureBounds.lean,18,log_zero,A,"· rw [← e, Real.log_zero] at hv; norm_num at hv"
+MonopoleEquations/CuspNeckDensities/LogNormNearPunctureBounds.lean,31,div_zero,A,"· rw [← e, div_zero] at hv0; exact absurd hv0 (lt_irrefl 0)"
+MonopoleEquations/CuspNeckDensities/LogNormNearPunctureBounds.lean,35,zero_div,B,"· rw [← e, zero_div] at hv0; exact absurd hv0 (lt_irrefl 0)"
+MonopoleEquations/CuspNeckDensities/LogNormNearPunctureBounds.lean,68,log_zero,A,"· rw [← e, Real.log_zero] at hv; norm_num at hv"
+MonopoleEquations/CuspNeckDensities/LogNormNearPunctureBounds.lean,79,div_zero,A,"· rw [← e, div_zero] at hv0; exact absurd hv0 (lt_irrefl 0)"
+MonopoleEquations/CuspNeckDensities/LogNormNearPunctureBounds.lean,83,zero_div,B,"· rw [← e, zero_div] at hv0; exact absurd hv0 (lt_irrefl 0)"
+MonopoleEquations/CuspNeckDensities/NeckChartComplexCoordDeriv.lean,43,differentiableAt_of_deriv_ne_zero,A,differentiableAt_of_deriv_ne_zero hf'0.ne'
+MonopoleEquations/CuspNeckDensities/PeriodicCollarStretch.lean,116,differentiableAt_of_deriv_ne_zero,A,have hd := ((differentiableAt_of_deriv_ne_zero hpos.ne').hasDerivAt.comp_sub_const u
+MonopoleEquations/CuspNeckDensities/TwistCoordinateOfLogAnalyticity.lean,103,div_eq_zero_iff,B,"· rw [twistCoordOfLog_eq]; unfold twistCoordinate; rw [div_eq_zero_iff, ← two_mul_scaledLocalCoordExp_sub_one_eq_zero_iff h l hl hW3]"
+MonopoleEquations/ExponentialDecay/ExpPullbackDerivBounds.lean,87,zero_div,B,"zero_smul, zero_div] at hcomp₀ hcomp₂ hcomp₁ vSnd vs"
+MonopoleEquations/ExponentialDecay/FluxBound.lean,79,zero_rpow,B,rw [Real.zero_rpow (by norm_num)] at this
+MonopoleEquations/ExponentialDecay/FluxIntegrandBound.lean,74,zero_div,B,"simp only [fluxIntegrand, hd, hf1, zero_div, mul_zero, add_zero]"
+MonopoleEquations/ExponentialDecay/FluxRadialTestFunction.lean,76,div_zero,A,"simp only [derivAlongReal, derivAlongImag, fderiv_zero_of_eq_zero_near_zero hρ2 hXv, fderiv_zero_of_eq_zero_near_zero hρ2 hYv, fluxIntegrand, radialTestFunction, norm_zero, div_zero,"
+MonopoleEquations/ExponentialDecay/FluxTorusVectorBound.lean,87,zero_div,B,"simp only [zero_mul, zero_div, zero_smul, neg_zero, Real.exp_zero, one_mul, PiLp.zero_apply, zero_add]"
+MonopoleEquations/ExponentialDecay/GluedGauge.lean,51,zero_rpow,B,"simp only [norm_zero, Real.zero_rpow (by norm_num : (1 / 10 : ℝ) ≠ 0), mul_zero] at this"
+MonopoleEquations/ExponentialDecay/RadialStretchGauge.lean,31,zero_div,B,"rw [smoothStep_eq_one_of_le (by linarith : R + 3/8 < R + 1/2) hz, sub_self, mul_zero, zero_div, add_zero, one_smul]"
+MonopoleEquations/ExponentialDecay/TruncatedSqrtRadialCutoff.lean,42,zero_div,B,"rw [div_self hd2.ne', sub_self, zero_div] at this"
+MonopoleEquations/GeometricFamilyAssembly/ChartCenterCovering.lean,90,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 e2 with h | h
+MonopoleEquations/GeometricFamilyAssembly/DepthRampLogNormBounds.lean,71,div_eq_zero_iff,B,"simp only [localCoordAtOne, div_eq_zero_iff, mul_eq_zero] at hX0"
+MonopoleEquations/GeometricFamilyAssembly/ExtendedCoverDeckRelation.lean,102,zero_div,B,"simp only [TubeModelGeometry.adaptedChartMap, hpz, zero_div]"
+MonopoleEquations/GeometricFamilyAssembly/FillingChartImage.lean,129,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 h2 with h | h
+MonopoleEquations/GeometricFamilyAssembly/LineArrangementComplement.lean,40,inv_zero,A,"· have : (1 + x) ≠ 0 := by rintro e; rw [e, inv_zero] at h; exact h0 h"
+MonopoleEquations/LinearizationLimits/UnitQuaternionLogarithm.lean,43,sqrt_eq_zero',B,apply h0; rw [hS]; apply Real.sqrt_eq_zero'.mpr; nlinarith
+MonopoleEquations/NeckMetricEstimates/ChartLocalizationVolume.lean,72,integral_undef,A,"· rw [integral_undef hI, mul_zero]; exact integral_nonneg hu0"
+MonopoleEquations/NeckMetricEstimates/ChartMultiplicityBounds.lean,24,sqrt_eq_zero',B,rw [Real.sqrt_eq_zero'.2 (not_lt.1 hL)] at h5
+MonopoleEquations/NeckMetricEstimates/ComplexCoordinatesTriangularMaps.lean,69,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt h2, fderiv_zero_of_not_differentiableAt hg]"
+MonopoleEquations/NeckMetricEstimates/CuspQuadraticComparison.lean,102,div_eq_zero_iff,B,(div_eq_zero_iff.mp z1).resolve_right (by positivity)
+MonopoleEquations/NeckMetricEstimates/DepthRatioDerivBounds.lean,71,sqrt_eq_zero',B,have h0 : √I.1.bubblingData.gluing.depth = 0 := Real.sqrt_eq_zero'.2 (le_of_not_gt hh)
+MonopoleEquations/NeckMetricEstimates/FoldMapSymmetry.lean,35,sqrt_eq_zero',B,· rw [Real.sqrt_eq_zero'.mpr h0]; norm_num
+MonopoleEquations/NeckMetricEstimates/HorizontalPosTubeFrame.lean,16,sqrt_eq_zero',B,rw [Real.sqrt_eq_zero'.2 (not_lt.1 hneg)] at hLκ; linarith
+MonopoleEquations/NeckMetricEstimates/InterpolatedPotential.lean,62,sqrt_eq_zero_of_nonpos,B,rw [Real.sqrt_eq_zero_of_nonpos (not_le.1 hh).le] at h6
+MonopoleEquations/NeckMetricEstimates/ScaledCuspChartCoframe.lean,58,fderiv_zero_of_not_differentiableAt,A,· rw [fderiv_zero_of_not_differentiableAt hd]; rfl
+MonopoleEquations/NeckMetricEstimates/ScaledCuspChartLogScales.lean,47,sqrt_eq_zero',B,have h0 : √J.bubblingData.gluing.depth = 0 := Real.sqrt_eq_zero'.2 (le_of_not_gt h)
+MonopoleEquations/NeckMetricEstimates/ShearCoframe.lean,53,fderiv_zero_of_not_differentiableAt,A,· rw [fderiv_zero_of_not_differentiableAt hd]; rfl
+MonopoleEquations/NeckMetricEstimates/SincSum.lean,32,zero_div,B,"have hp : Real.sinc π = 0 := by rw [Real.sinc_of_ne_zero Real.pi_ne_zero, Real.sin_pi, zero_div]"
+MonopoleEquations/NeckMetricEstimates/SwapChartElementaryBounds.lean,42,sqrt_eq_zero',B,· rw [Real.sqrt_eq_zero'.mpr h0]; norm_num
+MonopoleEquations/NeckMetricEstimates/UniformPositivityOfDepthBound.lean,16,sqrt_eq_zero_of_nonpos,B,have := Real.sqrt_eq_zero_of_nonpos (not_le.mp hneg).le
+MonopoleEquations/NeckMetricEstimates/WidthOfDepthBounds.lean,16,sqrt_eq_zero',B,have := Real.sqrt_eq_zero'.2 hn.le; linarith
+MonopoleEquations/NeckMetricEstimates/WidthShiftedCoframeCorrection.lean,46,sqrt_eq_zero',B,have : √I.bubblingData.gluing.depth = 0 := Real.sqrt_eq_zero'.2 (not_lt.1 h)
+MonopoleEquations/NeckMetricEstimates/WidthShiftedCoframeCorrection.lean,53,sqrt_eq_zero',B,have h0 : √I.bubblingData.gluing.depth = 0 := Real.sqrt_eq_zero'.2 (not_lt.1 h)
+MonopoleEquations/NeckSplicingLimits/ChartLimitSmoothConvergence.lean,179,integral_undef,A,· rw [integral_undef hI]; exact hG.integral_nonneg h0
+MonopoleEquations/NeckSplicingLimits/FirstOrderOperatorL2Bounds.lean,43,integral_undef,A,· rw [integral_undef hint]; exact le_max_left _ _
+MonopoleEquations/NeckSplicingLimits/RescaledKernelLimit.lean,135,integral_undef,A,· rw [integral_undef hi]; linarith
+MonopoleEquations/NeckSplicingLimits/SegmentNeckWeightIntegral.lean,115,integral_undef,A,· rw [intervalIntegral.integral_undef hf]; positivity
+MonopoleEquations/NeckSplicingLimits/SplicingDisjointSupportIntegral.lean,49,integral_undef,A,"have : G.integral (fun a x => F₀ a x + ∑ k, F k a x) = 0 := integral_undef hn"
+MonopoleEquations/PhaseTransitionEnergy/AdmissibilityMonotonicity.lean,131,toReal_top,A,"rw [h, ENNReal.toReal_top] at hvol"
+MonopoleEquations/PhaseTransitionEnergy/TorsionFreeReferencePotential.lean,64,zero_div,B,"rw [h0, zero_div]"
+MonopoleEquations/QuasiCharts/AngularFormDerivative.lean,12,zero_div,B,"have hx : evenCoordsToComplex x ≠ 0 := by intro h0; rw [h0, zero_div] at h; simp at h"
+MonopoleEquations/QuasiCharts/ModelCoordinateDerivative.lean,41,zero_div,B,rintro rfl; rw [zero_div] at hs; exact Complex.slitPlane_ne_zero hs rfl
+MonopoleEquations/QuasiCharts/RadialCutoffBounds.lean,48,div_eq_zero_iff,B,"rw [hd, eq_comm, div_eq_zero_iff] at hc2"
+MonopoleEquations/QuasiCharts/ThreeHalvesPowerTransition.lean,32,zero_div,B,"refine ⟨Complex.mem_slitPlane_iff.2 (Or.inl hre), ?_, fun h => hq (by rw [h, zero_div]), hq⟩"
+MonopoleEquations/QuasiCharts/TubeCoveringChart.lean,26,zero_cpow,B,"simp [DeckPeriodicTubeSolutions.threeHalvesRadius, this, PlanarFieldEquations.threeHalvesPow, Complex.zero_cpow (by norm_num : (3 / 2 : ℂ) ≠ 0)] at h"
+MonopoleEquations/QuotientGluingModel/AreaCoordHomeomorph.lean,113,div_eq_zero_iff,B,"rw [eq_neg_iff_add_eq_zero, div_add_div _ _ h' h, div_eq_zero_iff]; left"
+MonopoleEquations/QuotientGluingModel/AreaCoordTwistValues.lean,58,div_eq_zero_iff,B,"rw [scaledLogNorm_eq, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/ChartLocalDiffeomorphisms.lean,23,div_zero,A,"intro h'; apply h; unfold localCoordAtOne; rw [h', div_zero]"
+MonopoleEquations/QuotientGluingModel/ChartLocalDiffeomorphisms.lean,27,div_zero,A,"· intro h'; apply h; unfold transitionAtZero; rw [h', div_zero]"
+MonopoleEquations/QuotientGluingModel/ChartLocalDiffeomorphisms.lean,29,div_zero,A,"intro h'; apply h; unfold transitionAtInfinity; rw [h', div_zero]"
+MonopoleEquations/QuotientGluingModel/CornerTransitionBounds.lean,25,div_zero,A,"intro h'; apply h0; rw [transitionAtInfinity, h', div_zero]"
+MonopoleEquations/QuotientGluingModel/CornerTransitionBounds.lean,35,div_zero,A,"intro h'; apply h0; rw [transitionAtZero, h', div_zero]"
+MonopoleEquations/QuotientGluingModel/CornerTransitionBounds.lean,52,div_eq_zero_iff,B,"simp only [transitionAtZero, transitionAtInfinity]; rw [eq_neg_iff_add_eq_zero, div_add_div _ _ h2 h, div_eq_zero_iff]"
+MonopoleEquations/QuotientGluingModel/CornerTransitionBounds.lean,89,div_eq_zero_iff,B,"rw [transitionAtInfinity, div_eq_zero_iff] at h0"
+MonopoleEquations/QuotientGluingModel/CornerTransitionBounds.lean,104,div_eq_zero_iff,B,"rw [transitionAtZero, div_eq_zero_iff] at h0"
+MonopoleEquations/QuotientGluingModel/CoverCoordsExistence.lean,124,div_eq_zero_iff,B,"have := h0; rw [hX, localCoordAtOne, div_eq_zero_iff] at this"
+MonopoleEquations/QuotientGluingModel/DeckPointGluedPairs.lean,9,div_zero,A,"have ha1 : a + 1 ≠ 0 := fun h1 => ha (by unfold localCoordAtOne; rw [h1, div_zero])"
+MonopoleEquations/QuotientGluingModel/DeckPointGluedPairs.lean,10,div_zero,A,"have hb1 : b + 1 ≠ 0 := fun h1 => ha (by rw [h]; unfold localCoordAtOne; rw [h1, div_zero])"
+MonopoleEquations/QuotientGluingModel/DeckPointGluedPairs.lean,18,div_eq_zero_iff,B,rw [div_eq_zero_iff] at h
+MonopoleEquations/QuotientGluingModel/DepthLatticeIdentities.lean,48,div_zero,A,"intro e; apply h; unfold GluingData.horizontalNegBaseCoord; rw [e, div_zero]"
+MonopoleEquations/QuotientGluingModel/DoubleArctanAngle.lean,104,div_zero,A,"· left; unfold localCoordAtOne; rw [h, div_zero]"
+MonopoleEquations/QuotientGluingModel/ExpNegDepthEstimates.lean,33,log_zero,A,"intro h; rw [hx, logNorm, ← ha, h, Real.log_zero] at h0; exact lt_irrefl _ h0"
+MonopoleEquations/QuotientGluingModel/ExpNegDepthEstimates.lean,39,div_zero,A,"intro h; apply ha0; rw [ha]; unfold localCoordAtOne; rw [h, div_zero, norm_zero]"
+MonopoleEquations/QuotientGluingModel/ExpNegDepthEstimates.lean,124,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 hx with h1 | h1
+MonopoleEquations/QuotientGluingModel/ExtendedCoverCoords.lean,117,div_eq_zero_iff,B,"have := h0; rw [hXd, localCoordAtOne, div_eq_zero_iff] at this"
+MonopoleEquations/QuotientGluingModel/ExtendedCoverLocalCoords.lean,98,div_zero,A,"have : p.2 = 0 := by rw [hp2, GluingData.horizontalNegBaseCoord, h0, div_zero]"
+MonopoleEquations/QuotientGluingModel/FromNormalizedNearOne.lean,33,zero_div,B,"simp only [GluingData.fromNormalized, hbt, hpp, zero_div, ofReal_zero, neg_zero, zero_mul, exp_zero, mul_one]"
+MonopoleEquations/QuotientGluingModel/GluedPairRelation.lean,26,div_eq_zero_iff,B,rcases div_eq_zero_iff.mp h with h | h
+MonopoleEquations/QuotientGluingModel/GluingClassificationPairGluing.lean,96,div_zero,A,"· rw [h1, div_zero]; simp"
+MonopoleEquations/QuotientGluingModel/GluingRelationOfCoverCoords.lean,92,div_eq_zero_iff,B,rw [div_eq_zero_iff] at e
+MonopoleEquations/QuotientGluingModel/GluingRelationOfCoverCoords.lean,102,div_zero,A,"intro e; apply hp'.2.1; rw [hp'2, GluingData.horizontalNegBaseCoord, e, div_zero]"
+MonopoleEquations/QuotientGluingModel/HorizontalDeckChartGluing.lean,107,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 this with h' | h'
+MonopoleEquations/QuotientGluingModel/HorizontalDeckCharts.lean,96,div_zero,A,"have : p.2 = 0 := by rw [hp2, GluingData.horizontalNegBaseCoord, h0, div_zero]"
+MonopoleEquations/QuotientGluingModel/HorizontalDeckFamilyParamConnected.lean,42,div_zero log_zero,A,"· rw [norm_localCoordAtOne, ← h0, div_zero, Real.log_zero]"
+MonopoleEquations/QuotientGluingModel/HorizontalDeckPairSameQuotient.lean,111,zero_div,B,"· show logNorm N / g.heightUnit < 1; unfold logNorm; rw [hN, Real.log_one, zero_div]; norm_num"
+MonopoleEquations/QuotientGluingModel/HorizontalMidRegionCoords.lean,50,zero_div,B,"rw [div_re, ofReal_re, ofReal_im, zero_mul, zero_div, add_zero]"
+MonopoleEquations/QuotientGluingModel/HorizontalNegFoldedPairFamily.lean,132,zero_div,B,"unfold GluingData.scaledLogNorm logNorm; rw [Circle.norm_coe, Real.log_one, zero_div]; norm_num"
+MonopoleEquations/QuotientGluingModel/HorizontalNegPhaseComparison.lean,148,div_zero,A,"have hx : x ≠ 0 := fun h => slitPlane_ne_zero hs (by rw [h, div_zero, zero_mul])"
+MonopoleEquations/QuotientGluingModel/HorizontalNegPhaseComparison.lean,149,zero_div,B,"have hx' : x' ≠ 0 := fun h => slitPlane_ne_zero hs (by rw [h, zero_div, zero_mul])"
+MonopoleEquations/QuotientGluingModel/InfinityCornerEstimates.lean,100,div_zero,A,"intro h; simp only [transitionAtZero, h, div_zero] at hf; exact hm0 (neg_eq_zero.1 hf.symm)"
+MonopoleEquations/QuotientGluingModel/LogNormTwistIdentities.lean,104,div_zero,A,"intro e; apply h; unfold GluingData.horizontalNegBaseCoord; rw [e, div_zero]"
+MonopoleEquations/QuotientGluingModel/PairGluingRelation.lean,120,div_eq_zero_iff,B,rw [div_eq_zero_iff] at e
+MonopoleEquations/QuotientGluingModel/PairGluingRelation.lean,130,div_zero,A,"intro e; apply hp'.1; rw [hp'2, GluingData.horizontalNegBaseCoord, e, div_zero]"
+MonopoleEquations/QuotientGluingModel/RealBasePointBounds.lean,49,zero_div,B,"rw [scaledLogNorm_eq, h, Real.log_one, zero_div]"
+MonopoleEquations/QuotientGluingModel/RealBasePointBounds.lean,111,div_zero,A,"intro hz; rw [localCoordAtOne, hz, div_zero] at h; exact h0 h.symm"
+MonopoleEquations/QuotientGluingModel/RemovedCircleFoldGluing.lean,63,div_zero,A,"intro h1; apply hz0; unfold localCoordAtOne; rw [h1, div_zero]"
+MonopoleEquations/QuotientGluingModel/SectorEndContinuity.lean,41,div_zero,A,"have hd : sectorEndDenominator i w ≠ 0 := fun h' => h (by rw [h', div_zero])"
+MonopoleEquations/QuotientGluingModel/SectorEndContinuity.lean,56,log_zero,A,"intro hz; rw [hz, norm_zero, Real.log_zero] at h; nlinarith"
+MonopoleEquations/QuotientGluingModel/SectorEndContinuity.lean,57,div_zero,A,"have hdw : d w ≠ 0 := fun h' => hz (by rw [h', div_zero])"
+MonopoleEquations/QuotientGluingModel/SectorGluingLocalDiffeomorphism.lean,15,zero_div,B,"· exact isSmoothLocalDiffeomorphAt_div_localCoordAtOne g.expNegTwoThirdsDepth hQ p (fun e => h2 (by show localCoordAtOne p.2 / (g.expNegTwoThirdsDepth : ℂ) = 0; rw [e, zero_div]))"
+MonopoleEquations/QuotientGluingModel/SectorGluingLocalDiffeomorphism.lean,18,zero_div,B,"· exact isSmoothLocalDiffeomorphAt_div_localCoordAtOne g.expNegTwoThirdsDepth hQ p (fun e => h2 (by show localCoordAtOne p.2 / (g.expNegTwoThirdsDepth : ℂ) = 0; rw [e, zero_div]))"
+MonopoleEquations/QuotientGluingModel/SectorGluingRelation.lean,15,div_eq_zero_iff div_zero,AB,"· rw [hw, div_zero, eq_comm, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/SectorGluingRelation.lean,20,div_eq_zero_iff div_zero,AB,"· rw [hw', div_zero, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/SectorGluingRelation.lean,32,div_eq_zero_iff div_zero,AB,"· rw [hw, div_zero, eq_comm, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/SectorGluingRelation.lean,37,div_eq_zero_iff div_zero,AB,"· rw [hw', div_zero, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/SectorGluingRelation.lean,49,div_eq_zero_iff div_zero,AB,"· rw [hw, div_zero, eq_comm, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/SectorGluingRelation.lean,54,div_eq_zero_iff div_zero,AB,"· rw [hw', div_zero, div_eq_zero_iff] at h"
+MonopoleEquations/QuotientGluingModel/SectorPathHorizontalNegFold.lean,44,div_zero,A,"intro h0; unfold transitionAtInfinity at h; rw [h0, div_zero] at h; exact hc' h.symm"
+MonopoleEquations/QuotientGluingModel/SectorPathRealBounds.lean,153,div_eq_zero_iff,B,rcases div_eq_zero_iff.mp h0 with h2 | h2
+MonopoleEquations/QuotientGluingModel/SectorPathVerticalDeckPreimage.lean,18,div_zero,A,"intro h0; unfold localCoordAtOne at h; rw [h0, div_zero] at h"
+MonopoleEquations/QuotientGluingModel/TruncatedHeightConstants.lean,44,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 h with h | h
+MonopoleEquations/QuotientGluingModel/TruncatedHeightHorizontalBounds.lean,109,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 h with h | h
+MonopoleEquations/QuotientGluingModel/TubeChartNormBounds.lean,93,div_zero,A,"intro h'; apply h0; rw [transitionAtInfinity, h', div_zero]"
+MonopoleEquations/QuotientGluingModel/TubeChartNormBounds.lean,103,div_zero,A,"intro h'; apply h0; rw [transitionAtZero, h', div_zero]"
+MonopoleEquations/QuotientGluingModel/TubeGluingRelationSymmetries.lean,22,div_zero,A,"· rw [ha, div_zero] at h"
+MonopoleEquations/QuotientGluingModel/TubeGluingRelationSymmetries.lean,25,div_zero,A,"· rw [hb, div_zero] at h"
+MonopoleEquations/QuotientGluingModel/TubeGluingRelationSymmetries.lean,45,div_zero,A,"have ha : a + 1 ≠ 0 := by intro e; apply h0; rw [e, div_zero]"
+MonopoleEquations/QuotientGluingModel/TubeGluingRelationSymmetries.lean,46,div_zero,A,"have hb : b + 1 ≠ 0 := by intro e; apply h0; rw [h, e, div_zero]"
+MonopoleEquations/QuotientGluingModel/VerticalGluingMapChart.lean,31,div_eq_zero_iff,B,"simp only [transitionAtZero, transitionAtInfinity]; rw [eq_neg_iff_add_eq_zero, div_add_div _ _ h2 h, div_eq_zero_iff]"
+MonopoleEquations/QuotientGluingModel/VerticalGluingMapChart.lean,42,div_eq_zero_iff,B,"simp only [localCoordAtOne, transitionAtInfinity]; rw [eq_neg_iff_add_eq_zero, div_add_div _ _ h2 h, div_eq_zero_iff]"
+MonopoleEquations/QuotientGluingModel/VerticalGluingMapChart.lean,54,inv_eq_zero,B,exact inv_eq_zero.1 this
+MonopoleEquations/QuotientGluingModel/VerticalHoleBasePoint.lean,48,div_zero log_zero,A,"· rw [h0, div_zero]; simp only [logNorm, norm_zero, Real.log_zero]"
+MonopoleEquations/QuotientGluingModel/VerticalHoleBasePoint.lean,127,div_eq_zero_iff,B,"rw [div_add' _ _ _ hp.ne', div_eq_zero_iff] at this; rcases this with h | h <;> nlinarith"
+MonopoleEquations/QuotientGluingModel/VerticalLogNormBounds.lean,24,div_zero,A,"· rw [← h, div_zero] at hrel; linarith [Real.exp_pos (-g.depth / 100)]"
+MonopoleEquations/RadialAndCylinderGauges/FarFieldSpinorBound.lean,10,zero_div,B,"simp only [rotationLift, neg_zero, zero_div]"
+MonopoleEquations/RadialAndCylinderGauges/FieldSymmetryActionAlgebra.lean,129,zero_div,B,"rw [neg_zero, zero_div, quaternionExpJ_zero, bifundamentalDoubletFirstRep_isQuaternionicUnitary.quaternionMul_one]; rfl"
+MonopoleEquations/RadialAndCylinderGauges/LinearizationKernelDerivativeBounds.lean,24,zero_div,B,"simp only [zero_mul, zero_div] at hC1"
+MonopoleEquations/RadialAndCylinderGauges/ParallelSpinorRadialGauge.lean,24,zero_div,B,"simp only [PiLp.zero_apply, smul_zero, s1, s2, zero_div, zero_smul, sub_zero] at n0 n2"
+MonopoleEquations/RadialAndCylinderGauges/RadialGaugeFormulaPuncturedDisc.lean,78,zero_rpow,B,"simp only [Real.zero_rpow hε.ne', mul_zero] at h2"
+MonopoleEquations/RadialAndCylinderGauges/ReducedFieldEquationIdentities.lean,34,zero_rpow,B,"· rw [← h0, Real.zero_rpow (by norm_num)]; norm_num"
+MonopoleEquations/RadialAndCylinderGauges/ReferenceConfigurationAsymptotics.lean,60,zero_div,B,"rw [hg, zero_mul, zero_div] at hD"
+MonopoleEquations/RadialAndCylinderGauges/SmoothExtensionAtOrigin.lean,40,zero_rpow,B,"rwa [norm_zero, Real.zero_rpow hβ.ne', mul_zero] at this"
+MonopoleEquations/RadialAndCylinderGauges/WarpedScalarCurvatureDivergenceFormula.lean,42,fderiv_zero_of_not_differentiableAt,A,"rw [fderiv_zero_of_not_differentiableAt hn, fderiv_zero_of_not_differentiableAt hG]"
+MonopoleEquations/RadialAndCylinderGauges/WeightedConfigurationGaugeInvariance.lean,104,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul] at hcr"
+MonopoleEquations/RadialAndCylinderGauges/WeightedConfigurationGaugeInvariance.lean,110,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul] at hcr"
+MonopoleEquations/RoundFourSphere/ChiralAdjointCodifferential.lean,10,inv_zero,A,"have := norm_quaternionNegInv (0 : RealFourSpace); rw [norm_zero, inv_zero] at this; exact norm_eq_zero.1 this"
+MonopoleEquations/RoundFourSphere/QuaternionInversionAdjointAction.lean,34,inv_eq_zero,B,exact hy (norm_eq_zero.1 (inv_eq_zero.1 this.symm))
+MonopoleEquations/RoundFourSphere/QuaternionInversionStereographic.lean,36,inv_eq_zero,B,exact norm_eq_zero.1 (inv_eq_zero.1 this.symm)
+MonopoleEquations/RoundFourSphere/SegmentParallelTransport.lean,185,zero_div,B,simp only [zero_div]; exact hT0
+MonopoleEquations/RoundFourSphere/SelfDualComponentNonvanishing.lean,23,zero_div,B,"rw [hc2, he, sub_self, zero_div] at this"
+MonopoleEquations/RoundFourSphere/SimilarityOrbitCurvesSpan.lean,91,differentiableAt_of_deriv_ne_zero,A,simpa using (differentiableAt_of_deriv_ne_zero hb).hasDerivAt
+MonopoleEquations/RoundFourSphere/WeightedInnerDuality.lean,104,inv_eq_zero,B,"rw [mul_eq_zero, inv_eq_zero] at this"
+MonopoleEquations/ThickenedFiniteIndexSystems/IndexZeroPathInvertibleLift.lean,127,zero_div,B,"simp only [Nat.cast_zero, zero_div] at ht"
+MonopoleEquations/ThickenedFiniteIndexSystems/PerturbAndAugmentDerivative.lean,40,fderiv_zero_of_not_differentiableAt,A,rw [fderiv_zero_of_not_differentiableAt this]; exact isFiniteRankLimit_zero
+MonopoleEquations/ThinTubeGluing/BoundedTubeZeroOfSolution.lean,78,zero_rpow,B,"rw [h0', norm_zero, Real.zero_rpow (by norm_num)] at this"
+MonopoleEquations/ThinTubeGluing/BranchedCylinderChart.lean,67,zero_cpow,B,"rw [threeHalvesPow, Complex.zero_cpow (by norm_num)]"
+MonopoleEquations/ThinTubeGluing/ComplexCoordinateCouplings.lean,63,zero_rpow,B,"rw [hn, norm_zero, Real.zero_rpow (by norm_num)] at hu"
+MonopoleEquations/ThinTubeGluing/CutoffEnergyDensity.lean,36,zero_rpow,B,"rw [h0, norm_zero, Real.zero_rpow (by norm_num)] at this"
+MonopoleEquations/ThinTubeGluing/CutoffEnergyIntegral.lean,25,integral_undef,A,· rw [integral_undef hE]
+MonopoleEquations/ThinTubeGluing/CutoffModelSolution.lean,22,zero_rpow,B,"rintro rfl; rw [norm_threeHalvesPow, norm_zero, Real.zero_rpow (by norm_num)] at h; exact lt_irrefl _ h"
+MonopoleEquations/ThinTubeGluing/DeckTransformTubeConvergence.lean,75,zero_rpow,B,"rw [(h6 _).1, (h7 0 δ μ).1, norm_zero, Real.zero_rpow (by norm_num)]; exact hρ"
+MonopoleEquations/ThinTubeGluing/EquivariantGaugeTrivialFar.lean,20,zero_rpow,B,"rw [h0, norm_zero, Real.zero_rpow (by norm_num)] at this"
+MonopoleEquations/ThinTubeGluing/FarZoneSeedEquivalence.lean,171,zero_rpow,B,"rw [h0, norm_zero, Real.zero_rpow (by norm_num)] at e"
+MonopoleEquations/ThinTubeGluing/GluedUnitarizerSmoothness.lean,30,zero_rpow,B,"rw [h, norm_zero, Real.zero_rpow (by norm_num)] at h1"
+MonopoleEquations/ThinTubeGluing/IneffectiveKernelIntertwiner.lean,38,zero_div,B,"simp only [rotationLift, neg_zero, zero_div, quaternionExpJ_zero]"
+MonopoleEquations/ThinTubeGluing/LinearizedGaugeCoefficients.lean,103,zero_rpow,B,"rw [h0, norm_zero, Real.zero_rpow (by norm_num)] at h"
+MonopoleEquations/ThinTubeGluing/ModelSolutionNormalization.lean,84,zero_rpow,B,"rw [norm_zero, Real.zero_rpow (by norm_num)] at this"
+MonopoleEquations/ThinTubeGluing/PositiveClassSeed.lean,28,zero_cpow,B,unfold threeHalvesPow; exact Complex.zero_cpow (by norm_num)
+MonopoleEquations/ThinTubeGluing/PotentialSpinorPartJetNorms.lean,209,zero_rpow,B,"rw [h0, norm_zero, Real.zero_rpow (by norm_num)] at this"
+MonopoleEquations/ThinTubeGluing/PushforwardExtension.lean,138,integral_undef,A,· rw [integral_undef hint]; exact hA.le
+MonopoleEquations/ThinTubeGluing/RadialGaugeOnTube.lean,21,zero_cpow,B,"simp [threeHalvesRadius, complexCoord_ofCoords, threeHalvesPow, Complex.zero_cpow (show (3 / 2 : ℂ) ≠ 0 by norm_num)]"
+MonopoleEquations/ThinTubeGluing/RotatedNonlinearityCompactSupport.lean,86,zero_rpow,B,"rw [norm_zero, Real.zero_rpow (by norm_num)]; exact hR"
+MonopoleEquations/ThinTubeGluing/RotatedPowerTransitionFactor.lean,15,zero_rpow,B,"rw [h, norm_zero, Real.zero_rpow (by norm_num)] at e"
+MonopoleEquations/ThinTubeGluing/RotationSpinLift.lean,13,zero_div,B,"simp only [rotationSpinLift, rotationLift, neg_zero, zero_div, quaternionExpJ_zero]; rfl"
+MonopoleEquations/ThinTubeGluing/SeedOrbitDistance.lean,83,zero_cpow,B,"· have hz : ‖threeHalvesPow (planeComplexCoord x)‖ ≤ R₁ := by rw [hu, threeHalvesPow, Complex.zero_cpow (by norm_num), norm_zero]; exact hR"
+MonopoleEquations/ThinTubeGluing/SliceUnitariser.lean,22,zero_div,B,"simp only [MomentMapSlice.rotatingSeed, MomentMapSlice.torusFrameChange, MomentMapSlice.torusExp_zero, zero_div, neg_zero, MomentMapSlice.quaternionExpJ_zero,"
+MonopoleEquations/ThinTubeGluing/ThreeHalvesRadiusGradient.lean,49,zero_rpow,B,"· rw [hsR, ← h, Real.zero_rpow (by norm_num)] at hx; linarith"
+MonopoleEquations/ThinTubeGluing/TubeCoveringRadius.lean,42,zero_rpow,B,"rw [h0, norm_zero, Real.zero_rpow (by norm_num)] at this"
+MonopoleEquations/ThinTubeGluing/UPlaneProjection.lean,111,zero_rpow,B,"have hf0 : f 0 = 0 := by simp [hf, Real.zero_rpow hc0]"
+MonopoleEquations/ThinTubeGluing/UnitarizingMap.lean,18,zero_rpow,B,"intro h0; rw [threeHalvesRadius_eq_norm_complexCoord_rpow, h0, norm_zero, Real.zero_rpow (by norm_num)] at h; linarith"
+MonopoleEquations/ThinTubeGluing/WindingClassStability.lean,35,zero_cpow zero_rpow,B,"· rw [Complex.zero_cpow (by norm_num), norm_zero, Real.zero_rpow (by norm_num)]"
+MonopoleEquations/WeightedAnalysis/CircleFluxAnnulusIntegral.lean,163,zero_div,B,"deriv_smoothTransitionBetween_eq_zero hεr (Or.inr (by linarith)), zero_div, zero_mul, sub_self]"
+MonopoleEquations/WeightedAnalysis/CircleFluxVanishing.lean,42,zero_div,B,"rw [deriv_smoothTransitionBetween_eq_zero hεr (Or.inr (by linarith)), zero_div, zero_mul]), hH0] at hpol"
+MonopoleEquations/WeightedAnalysis/CouplingWeightedInnerProduct.lean,50,div_eq_zero_iff,B,rw [div_eq_zero_iff] at this
+MonopoleEquations/WeightedAnalysis/CutoffParallelSection.lean,31,zero_div,B,"· have : firstFiberPotential (D.referenceConfigurationAt s) z = _ := h1; simp only [hc, sub_self, zero_mul, zero_div, zero_smul] at this; exact this"
+MonopoleEquations/WeightedAnalysis/CutoffParallelSection.lean,32,zero_div,B,"· have : secondFiberPotential (D.referenceConfigurationAt s) z = _ := h3; simp only [hc, sub_self, zero_mul, zero_div, zero_smul] at this; exact this"
+MonopoleEquations/WeightedAnalysis/DeformationMassPartRescaling.lean,12,sqrt_eq_zero',B,· rw [Real.sqrt_eq_zero'.2 h]; simp
+MonopoleEquations/WeightedAnalysis/FirstOrderPartConnectionComponent.lean,55,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul, map_zero, ContinuousLinearMap.zero_apply, smul_zero,"
+MonopoleEquations/WeightedAnalysis/FirstOrderPartRemainingComponents.lean,50,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul, map_zero, ContinuousLinearMap.zero_apply, smul_zero,"
+MonopoleEquations/WeightedAnalysis/FirstOrderPartRemainingComponents.lean,89,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul, map_zero, ContinuousLinearMap.zero_apply, smul_zero,"
+MonopoleEquations/WeightedAnalysis/FirstOrderPartRemainingComponents.lean,128,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul, map_zero, ContinuousLinearMap.zero_apply, smul_zero,"
+MonopoleEquations/WeightedAnalysis/FirstOrderPartRemainingComponents.lean,167,zero_div,B,"simp only [sub_self, zero_mul, zero_div, zero_smul, map_zero, ContinuousLinearMap.zero_apply, smul_zero,"
+MonopoleEquations/WeightedAnalysis/GaugeCovariantDerivativeFormula.lean,28,zero_div,B,"· have : firstFiberPotential (D.referenceConfigurationAt s) z = _ := h1; simp only [hc, sub_self, zero_mul, zero_div, zero_smul] at this; exact this"
+MonopoleEquations/WeightedAnalysis/GaugeCovariantDerivativeFormula.lean,29,zero_div,B,"· have : secondFiberPotential (D.referenceConfigurationAt s) z = _ := h3; simp only [hc, sub_self, zero_mul, zero_div, zero_smul] at this; exact this"
+MonopoleEquations/WeightedAnalysis/InnerDiscAnnulusEstimates.lean,75,zero_div,B,"· rw [h0, norm_zero]; simp only [ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, zero_pow, zero_div]"
+MonopoleEquations/WeightedAnalysis/InnerDiscAnnulusEstimates.lean,96,zero_div,B,"· rw [h0]; simp only [inner_zero_left, mul_zero, zero_div, abs_zero]; exact weightedJetDensity_nonneg g z"
+MonopoleEquations/WeightedAnalysis/MollifierCommutatorEstimate.lean,133,zero_div,B,"simp only [weightedNormIntegrand, h0, mul_zero, zero_div]"
+MonopoleEquations/WeightedAnalysis/RadialFluxWeightedInner.lean,67,div_eq_zero_iff,B,rcases div_eq_zero_iff.1 h1 with h1 | h1
+MonopoleEquations/WeightedAnalysis/WeightedJetInnerProduct.lean,64,div_eq_zero_iff,B,"rw [weightedJetIntegrand_zero, Pi.zero_apply, div_eq_zero_iff] at h1"
+MonopoleEquations/WeightedAnalysis/WeightedMollifierBound.lean,39,of_integral_ne_zero,A,have hki : Integrable (mollifierKernel ε) := Integrable.of_integral_ne_zero (by rw [hk1]; exact one_ne_zero)
