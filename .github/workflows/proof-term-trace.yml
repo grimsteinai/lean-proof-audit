@@ -19,9 +19,9 @@
 # without spaces, into the field; an empty field runs every release of the list.
 #
 # Revision 6, 26 December 2026, by Claude Opus 5.6 (claude-opus-5-6) via claude.ai, under the direction of
-# Grimm Oracular Δαίμων: two releases added (the version of 21 December 2026 of the community repository of the Riemann
-# proof, and the proof of an exotic four-sphere that Levent Alpöge produced at Anthropic); a run started by hand can name
-# the releases it is to read; job 3 writes to the branch the run was started on. Revision 5, 24 December 2026, by Claude
+# Grimm Oracular Δαίμων: three releases added (the version of 21 December 2026 of the community repository of the Riemann
+# proof, and two proofs that the smooth Poincaré conjecture fails in dimension four: the one that Levent Alpöge produced
+# at Anthropic, and OpenAI's); a run started by hand can name the releases it is to read; job 3 writes to the branch the run was started on. Revision 5, 24 December 2026, by Claude
 # Fable 5.2 (claude-fable-5-2) via claude.ai: job 3 added; the workflow now stands in the repository lean-proof-audit. Revision 4, 22 December
 # 2026, by Claude Opus 5.6: starts when the repository is made public; can run the releases before that; tries the trace
 # on the small project first; adds swap space. Revision 3 (the same day, the same model) added the self-test. Revision 2
@@ -114,6 +114,14 @@ jobs:
             imports: "ExoticFourSphere"
             build: "lake build ExoticFourSphere"
             mains: "MonopoleEquations.existsExoticFourSphere"
+          - key: openai-smooth-poincare
+            repo: openai/math
+            commit: 25d68c071b4859f800ddbe07a3d51f37830104d2
+            dir: "lean"
+            srcdir: "."
+            imports: "OAI.Geometry.SmoothPoincare"
+            build: "lake build OAI.Geometry.SmoothPoincare"
+            mains: "OAI.Geometry.SmoothPoincare.smooth_dimension_four_false"
           - key: openai-navier-stokes
             repo: openai/NavierStokesAndEuler
             commit: f9e8bc5b38b6e212696e8a30e3e91517af887bbd
