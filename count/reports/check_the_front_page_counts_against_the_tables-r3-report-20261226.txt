@@ -1,0 +1,44 @@
+REPORT of check_the_front_page_counts_against_the_tables-r3-20261226.py
+1. DIVISION LINES and 2. LINES ON A CERTAIN CHAIN, each figure read from the page and counted again
+  [SAME] OpenAI, Navier–Stokes blow-up, 8 September 2026: 7 division lines in the table of 164 rows; the page gives 7
+  [SAME] OpenAI, Navier–Stokes blow-up, 8 September 2026: 7 lines reached by certain links and offered to a tactic, settled by Lean's own record; the page gives 7,
+  [SAME] OpenAI, Euler blow-up, the same repository: 11 division lines in the table of 29 rows; the page gives 11
+  [SAME] OpenAI, Euler blow-up, the same repository: 0 on a certain chain; the page gives 0
+  [SAME] OpenAI, Birch and Swinnerton-Dyer rank conjecture, 19 December 2026: 3 on a certain chain; the page gives 3
+  [SAME] OpenAI, Birch and Swinnerton-Dyer rank conjecture, 19 December 2026: 32 division lines traced; the page gives 32
+  [SAME] OpenAI, The smooth Poincaré conjecture fails in dimension four, first published on 4 December 2026: 1 division lines in the table of 42 rows (the lines of its own lemmas named div_zero left out: 4); the page gives 1
+  [SAME] OpenAI, The smooth Poincaré conjecture fails in dimension four, first published on 4 December 2026: 0 on a certain chain; the page gives 0
+  [SAME] Levent Alpöge and Tristan Buckmaster, with Anthropic's models, Navier–Stokes blow-up without a force, 20 November 2026: 14 division lines in the table of 299 rows; the page gives 14
+  [SAME] Levent Alpöge and Tristan Buckmaster, with Anthropic's models, Navier–Stokes blow-up without a force, 20 November 2026: 6 on a certain chain; the page gives 6
+  [SAME] Levent Alpöge at Anthropic, with a version of Claude, An exotic four-sphere: the smooth Poincaré conjecture fails in dimension four, 7 December 2026: 78 division lines in the table of 283 rows; the page gives 78
+  [SAME] Levent Alpöge at Anthropic, with a version of Claude, An exotic four-sphere: the smooth Poincaré conjecture fails in dimension four, 7 December 2026: 0 on a certain chain; the page gives 0
+  [SAME] Community repository of the Riemann proof, Version of 16 December 2026: 5 division lines in the table of 57 rows; the page gives 5
+  [SAME] Community repository of the Riemann proof, Version of 16 December 2026: 0 on a certain chain; the page gives 0
+  [SAME] Community repository of the Riemann proof, Version of 16 December 2026: 1 line that offers the rule; the page gives 1
+  [SAME] Community repository of the Riemann proof, Version of 21 December 2026: 5 division lines in the table of 54 rows; the page gives 5
+  [SAME] Community repository of the Riemann proof, Version of 21 December 2026: 0 on a certain chain; the page gives 0
+  [SAME] Community repository of the Riemann proof, Version of 21 December 2026: 1 line that offers the rule; the page gives 1
+  [SAME] Anthropic, Refutation of the Exponential Time Hypothesis: 7 division lines in the table of 17 rows; the page gives 7
+  [SAME] Anthropic, Refutation of the Exponential Time Hypothesis: 3 on a certain chain; the page gives 3
+  [SAME] Levent Alpöge, an anonymous colleague and Anthropic's models; edition by Andrew Sutherland, The proofs of the 41 statements, 15 projects: 636 division lines in the table of 2,845 rows; the page gives 636
+  [SAME] Google DeepMind, AlphaProof Nexus results: 2 division lines in the table of 14 rows; the page gives 2
+  [SAME] Google DeepMind, AlphaProof Nexus results: 0 on a certain chain; the page gives 0
+  [SAME] Google DeepMind, Formal Papers and PaperLib, version of 11 December 2026: 1,085 division lines in the table of 15,784 rows; the page gives 1,085
+  [SAME] Google DeepMind, The same library, version of 25 December 2026: 1,075 division lines in the table of 15,836 rows; the page gives 1,075
+  [SAME] every row of the page was read: 13 rows, 13 known releases
+  [SAME] the 41 statements, Sutherland's edition: 547 division lines on a certain chain, added over the 15 projects; the page gives 547,
+3. LEAN'S OWN RECORD for OpenAI's Navier-Stokes proof, from what Lean 4.34.0-rc2 printed on 21 December 2026
+  [SAME] declarations holding a rule 51, of them the main theorems rest on 45; the page gives 51 and 45
+  [SAME] Lean's shortest chain: 12 steps, ending in the lemma context_angular_band; the page gives 12
+4. LEAN'S OWN RECORD of the proofs that GitHub's machines compiled
+  [SAME] OpenAI, Navier–Stokes blow-up: Lean 4.34.0-rc2; 2 of 2; holding a rule 51, resting 45, lines 7 of 7; the page gives 4.34.0-rc2; 2 of 2, 51, 45, 7 of 7
+  [SAME] OpenAI, Euler blow-up: Lean 4.34.0-rc2; 2 of 2; holding a rule 16, resting 13, lines 8 of 11; the page gives 4.34.0-rc2; 2 of 2, 16, 13, 8 of 11
+  [SAME] OpenAI, the smooth Poincaré conjecture fails in dimension four: Lean 4.34.1; 1 of 1; holding a rule 29, resting 28, lines 0 of 1; the page gives 4.34.1; 1 of 1, 29, 28, 0 of 1
+  [SAME] Levent Alpöge and Tristan Buckmaster, Navier–Stokes blow-up without a force: Lean 4.33.1; 19 of 19; holding a rule 131, resting 131, lines 10 of 14; the page gives 4.33.1; 19 of 19, 131, 131, 10 of 14
+  [SAME] Levent Alpöge at Anthropic, an exotic four-sphere: the smooth Poincaré conjecture fails in dimension four: Lean 4.33.1; 1 of 1; holding a rule 227, resting 225, lines 78 of 78; the page gives 4.33.1; 1 of 1, 227, 225, 78 of 78
+  [SAME] Community repository of the Riemann proof, version of 16 December 2026: Lean 4.37.0-rc2; 5 of 5; holding a rule 18, resting 18, lines 5 of 5; the page gives 4.37.0-rc2; 5 of 5, 18, 18, 5 of 5
+  [SAME] Community repository of the Riemann proof, version of 21 December 2026: Lean 4.38.0-rc2; 5 of 5; holding a rule 15, resting 15, lines 5 of 5; the page gives 4.38.0-rc2; 5 of 5, 15, 15, 5 of 5
+  [SAME] no compiled proof is missing from the page: none missing
+5. STRICT COUNTS of Google DeepMind's library
+  [SAME] the strict count of the version of 25 December, 1,044, stands in the report of the strict count
+FIGURES COMPARED: 38; FIGURES THAT DIFFER: 0

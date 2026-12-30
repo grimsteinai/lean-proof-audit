@@ -1,0 +1,171 @@
+⚠ [22054/22586] Replayed Lib.Adelic.Adeles.IdeleModulus
+warning: src/Lib/Adelic/Adeles/IdeleModulus.lean:652:10: This simp argument is unused:
+  TauCeti.GlobalNumberFields.coe_ideleNormMap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [22789/23219] Replayed Lib.Adelic.Adeles.LocalFactors
+warning: src/Lib/Adelic/Adeles/LocalFactors.lean:105:12: This simp argument is unused:
+  hI
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [maxPowDividing_eq_pow_multiplicity, ← intValuation_le_pow_iff_mem]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/Adelic/Adeles/LocalFactors.lean:483:0: automatically included section variable(s) unused in theorem `New.schwartzBruhat.mem_of_support_isPrimitiveMatrix`:
+  [Fintype b]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype b] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [23799/23908] Replayed Lib.ClassField.Places.TameInertia
+warning: src/Lib/ClassField/Places/TameInertia.lean:236:6: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [w, valuationVia, ← hy, zpow_mul, ← zpow_natCast, zpow_comm, zpow_left_inj₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26773/27168] Replayed Lib.GLn.SchurModule.SchurMatrix
+warning: src/Lib/GLn/SchurModule/SchurMatrix.lean:909:76: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, ← Nat.Iio_eq_range, ← Fin.map_valEmbedding_Iio, diagramWeight, ite_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/GLn/SchurModule/SchurMatrix.lean:910:6: This simp argument is unused:
+  ite_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, ← Nat.Iio_eq_range, ← Fin.map_valEmbedding_Iio, diagramWeight, Finsupp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28778/29023] Replayed Lib.DiscreteSeries.FlenstedJensen.PsiKTypes
+warning: src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean:295:30: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, t', T, diagChar, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean:305:72: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, T, conj_weightMinors, dotProduct, ← _root_.zpow_mul, ← zpow_sum_of_ne_zero, ← s.coe_inv_eq_conj,
+    Pi.star_def, GeneralLinearGroup.det_ne_zero, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [28811/29023] Replayed Lib.GLn.SchurModule.GramMatrix
+warning: src/Lib/GLn/SchurModule/GramMatrix.lean:563:4: This simp argument is unused:
+  mulVec_transpose
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [comulMatrix_mulVec_weylEval, vecMul_comulMatrix_eq_iff, nablaCombination_weylGramOver_mulVec, pow_add,
+    kronecker_mulVec_vec, mul_vecMulVec, vecMulVec_mul, vecMul_transpose, weylKernel, highestPoly, tableauPoly,
+    Finset.prod_mul_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [29151/29650] Replayed Lib.Weil.DualPair.WeilAction
+warning: src/Lib/Weil/DualPair/WeilAction.lean:360:59: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [GeneralLinearGroup.det_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [29480/29650] Replayed Lib.PadicHodge.Characters
+warning: src/Lib/PadicHodge/Characters.lean:143:53: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ψ, Units.ext_iff, h_rat, prod_eq_zero_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [29814/30262] Replayed Lib.General.Groups.CharacterTheory
+warning: src/Lib/General/Groups/CharacterTheory.lean:393:33: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h.isClassFunction g x, one_def, single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [30056/30262] Replayed Lib.DiscreteSeries.Character.WeylCharacterFormula
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:545:27: This simp argument is unused:
+  toSquareBlock_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaFiberEquiv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:682:49: This simp argument is unused:
+  toSquareBlock_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean:822:8: This simp argument is unused:
+  toSquareBlock_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Z, (q τ _).property, hν_q, hδ_q, zpow_add₀, pow_add, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [31723/32031] Replayed New.Congruences.Lifting.ExponentLattices
+warning: src/New/Congruences/Lifting/ExponentLattices.lean:984:44: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, π]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [32223/32622] Replayed Lib.DiscreteSeries.Holomorphic.ModelFunction
+warning: src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean:102:67: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean:225:84: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [r, χ, prod_mul_distrib, diagTorus, Matrix.GeneralLinearGroup.det_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean:227:59: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [χ, prod_ne_zero_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean:228:71: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [χ, prod_mul_distrib, zpow_add₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [32502/32622] Replayed Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
+warning: src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean:179:23: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [*]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [33204/33209] Replayed New.UpperBound.Seesaw.SeesawIdentity
+warning: src/New/UpperBound/Seesaw/SeesawIdentity.lean:173:58: This simp argument is unused:
+  zpow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, Finset.prod_ne_zero_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (33589 jobs).

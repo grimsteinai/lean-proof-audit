@@ -1,0 +1,76 @@
+COUNT OF 74 RULES, 26 December 2026: four releases, printed by count_every_rule_that_gives_a_value_where_mathematics_gives_none-r3-20261219.py
+
+
+======== riemann-community-main-of-21-december ========
+LINES OF LEAN CODE THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE, AND LINES THAT CALL A TACTIC WHICH CAN APPLY ONE UNNAMED
+Script: count_every_rule_that_gives_a_value_where_mathematics_gives_none-r3-20261219.py; run 2026-12-26 05:35 UTC
+Rules: 74 names from rules_to_find_and_count-r4-20261217.json; kind A: every use gives a value where mathematics gives none (53 names); kind B: the rule also covers inputs where mathematics gives the same value, so a line may use either case (21 names)
+Comment reader: lines_of from division_by_zero_rules_in_public_lean_proofs-r1-20261207.py, run unchanged
+
+Riemann proof, community repository, newest version of its main branch (21 December 2026)
+   source: https://github.com/leanprover-community/riemann-hypothesis/tree/cd181234705059a5719c24808d66945e79a23cab ; version: commit cd181234 of 2026-12-21T18:25:13+00:00 ; folder: (the whole release)
+   Lean files: 826 ; lines: 479,645 ; lines of code: 297,075 ; seconds for this version: 5
+   BY NAME. Lines of code that name at least one rule of the list: 54; of them naming a rule of kind A: 21; naming only rules of kind B: 33
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 36; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 3 (A); inv_zero 2 (A); zero_div 13 (B); div_eq_zero_iff 2 (B); inv_eq_zero 5 (B); sqrt_eq_zero' 4 (B); zero_zpow 1 (B); zero_cpow 1 (B); integral_undef 3 (A); of_integral_ne_zero 7 (A); riemannZeta_one_ne_zero 1 (A); Gammaℝ_eq_zero_iff 2 (A); card_eq_zero_of_infinite 3 (A); sub_eq_zero_of_le 6 (B); nonsing_inv_apply_not_isUnit 1 (A); sSup_empty 1 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 21,401; norm_num in any form 202; the ring normalizer 1,258; grind 1,085
+
+
+======== alpoge-exotic-four-sphere ========
+LINES OF LEAN CODE THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE, AND LINES THAT CALL A TACTIC WHICH CAN APPLY ONE UNNAMED
+Script: count_every_rule_that_gives_a_value_where_mathematics_gives_none-r3-20261219.py; run 2026-12-26 05:39 UTC
+Rules: 74 names from rules_to_find_and_count-r4-20261217.json; kind A: every use gives a value where mathematics gives none (53 names); kind B: the rule also covers inputs where mathematics gives the same value, so a line may use either case (21 names)
+Comment reader: lines_of from division_by_zero_rules_in_public_lean_proofs-r1-20261207.py, run unchanged
+
+Levent Alpöge at Anthropic, with Claude: an exotic four-sphere, a counterexample to the smooth Poincaré conjecture in dimension four (posted by Ciprian Manolescu, 7 December 2026)
+   source: https://github.com/manolesc/ExoticFourSphere/tree/5845c7a ; version: commit 5845c7a2 of 2026-12-07T07:28:22-08:00 ; folder: (the whole release)
+   Lean files: 6,421 ; lines: 722,721 ; lines of code: 647,677 ; seconds for this version: 10
+   BY NAME. Lines of code that name at least one rule of the list: 283; of them naming a rule of kind A: 119; naming only rules of kind B: 164
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 210; lines naming div_zero or inv_zero 78
+      each rule named, lines of code: div_zero 75 (A); inv_zero 3 (A); zero_div 72 (B); div_eq_zero_iff 39 (B); inv_eq_zero 9 (B); log_zero 14 (A); sqrt_eq_zero_of_nonpos 2 (B); sqrt_eq_zero' 12 (B); zero_rpow 31 (B); zero_cpow 6 (B); integral_undef 12 (A); of_integral_ne_zero 2 (A); differentiableAt_of_deriv_ne_zero 6 (A); fderiv_zero_of_not_differentiableAt 9 (A); toReal_top 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 34,335; norm_num in any form 4,850; the ring normalizer 8,402; grind 3
+
+
+======== openai-smooth-poincare ========
+About this report: the commit e6da4cad that it names is that of a folder made on 26 December 2026 for the count. The folder holds, unchanged,
+the 2,616 Lean files that the file of the main theorem imports, taken from the repository openai/math at commit 25d68c071b4859f800ddbe07a3d51f37830104d2.
+
+LINES OF LEAN CODE THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE, AND LINES THAT CALL A TACTIC WHICH CAN APPLY ONE UNNAMED
+Script: count_every_rule_that_gives_a_value_where_mathematics_gives_none-r3-20261219.py; run 2026-12-26 05:58 UTC
+Rules: 74 names from rules_to_find_and_count-r4-20261217.json; kind A: every use gives a value where mathematics gives none (53 names); kind B: the rule also covers inputs where mathematics gives the same value, so a line may use either case (21 names)
+Comment reader: lines_of from division_by_zero_rules_in_public_lean_proofs-r1-20261207.py, run unchanged
+
+OpenAI, the proof that the smooth Poincaré conjecture fails in dimension four: the 2,616 files its main theorem imports (openai/math, folder lean, commit 25d68c07 of 19 December 2026)
+   source: https://github.com/openai/math/tree/25d68c07/lean ; version: commit e6da4cad of 2026-12-26T05:58:23+00:00 ; folder: (the whole release)
+   Lean files: 2,616 ; lines: 428,137 ; lines of code: 331,320 ; seconds for this version: 7
+   BY NAME. Lines of code that name at least one rule of the list: 42; of them naming a rule of kind A: 20; naming only rules of kind B: 22
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 22; lines naming div_zero or inv_zero 5
+      each rule named, lines of code: div_zero 4 (A); inv_zero 1 (A); zero_div 18 (B); div_eq_zero_iff 2 (B); log_neg_eq_log 2 (A); integral_undef 4 (A); fderiv_zero_of_not_differentiableAt 7 (A); fderivWithin_zero_of_not_differentiableWithinAt 1 (A); toReal_top 1 (A); sub_eq_zero_of_le 2 (B)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 12,057; norm_num in any form 1,184; the ring normalizer 1,035; grind 88
+   The release states lemmas of its own under one of the names, on 2 lines (first ones):
+      lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean:78: theorem div_zero (u : TangentialTrace) (h : projection t .longitudinal u = 0) :
+      lean/OAI/Yamabe/TorusCap/TangentialDerivative.lean:135: @[simp] protected theorem div_zero (t) (y) :
+
+
+======== deepmind-formal-papers ========
+LINES OF LEAN CODE THAT WRITE A RULE WHICH GIVES A VALUE WHERE MATHEMATICS GIVES NONE, AND LINES THAT CALL A TACTIC WHICH CAN APPLY ONE UNNAMED
+Script: count_every_rule_that_gives_a_value_where_mathematics_gives_none-r3-20261219.py; run 2026-12-26 05:38 UTC
+Rules: 74 names from rules_to_find_and_count-r4-20261217.json; kind A: every use gives a value where mathematics gives none (53 names); kind B: the rule also covers inputs where mathematics gives the same value, so a line may use either case (21 names)
+Comment reader: lines_of from division_by_zero_rules_in_public_lean_proofs-r1-20261207.py, run unchanged
+
+Google DeepMind, Formal Papers and PaperLib, newest version (25 December 2026)
+   source: https://github.com/google-deepmind/formal-papers/tree/a83cc06f548cf3e81555fba2de928e8d66fbe8e5 ; version: commit a83cc06f of 2026-12-25T11:11:19-08:00 ; folder: (the whole release)
+   Lean files: 43,617 ; lines: 39,138,494 ; lines of code: 31,344,145 ; seconds for this version: 381
+   BY NAME. Lines of code that name at least one rule of the list: 15,836; of them naming a rule of kind A: 2,706; naming only rules of kind B: 13,130
+      for comparison with the count of 7 December 2026: lines naming one of its 31 rules 8,834; lines naming div_zero or inv_zero 1,075
+      each rule named, lines of code: div_zero 687 (A); inv_zero 394 (A); zero_div 5,697 (B); div_eq_zero_iff 911 (B); inv_eq_zero 180 (B); mod_zero 7 (A); ediv_zero 2 (A); emod_zero 2 (A); log_zero 225 (A); logb_zero 12 (A); log_neg_eq_log 21 (A); arg_zero 12 (A); sqrt_eq_zero_of_nonpos 119 (B); sqrt_eq_zero' 19 (B); zero_rpow 4,839 (B); zero_zpow 39 (B); zero_cpow 148 (B); rpow_def_of_neg 10 (B); integral_undef 379 (A); of_integral_ne_zero 51 (A); integral_non_aestronglyMeasurable 6 (A); tsum_eq_zero_of_not_summable 79 (A); tprod_eq_one_of_not_multipliable 3 (A); deriv_zero_of_not_differentiableAt 92 (A); differentiableAt_of_deriv_ne_zero 18 (A); fderiv_zero_of_not_differentiableAt 126 (A); derivWithin_zero_of_not_differentiableWithinAt 19 (A); fderivWithin_zero_of_not_differentiableWithinAt 1 (A); lineDeriv_zero_of_not_lineDifferentiableAt 2 (A); derivWithin_zero_of_not_accPt 5 (A); fderivWithin_zero_of_not_accPt 1 (A); derivWithin_zero_of_notMem_closure 4 (A); riemannZeta_one 1 (A); riemannZeta_one_ne_zero 5 (A); riemannZeta_ne_zero_of_one_le_re 105 (B); riemannZeta_conj 32 (B); Gamma_zero 104 (A); Gamma_neg_nat_eq_zero 76 (A); Gamma_eq_zero_iff 22 (A); Gammaℝ_eq_zero_iff 21 (A); arccos_of_one_le 4 (B); arccos_of_le_neg_one 4 (B); sSup_of_not_bddAbove 125 (A); iSup_of_not_bddAbove 7 (A); sInf_of_not_bddBelow 20 (A); iInf_of_not_bddBelow 7 (A); card_eq_zero_of_infinite 39 (A); toNat_top 21 (A); toReal_top 111 (A); toNNReal_top 1 (A); tsub_eq_zero_of_le 67 (B); sub_eq_zero_of_le 253 (B); gradient_eq_zero_of_not_differentiableAt 11 (A); nonsing_inv_apply_not_isUnit 130 (A); dist_eq_zero_of_not_reachable 27 (A); csSup_of_not_bddAbove 8 (A); csInf_of_not_bddBelow 3 (A); sSup_empty 517 (B); sInf_empty 460 (B); isNat_inv_zero 1 (A); isInt_ediv_zero 1 (A)
+   WITHOUT A NAME. Lines of code that call: the simplifier with its whole rule set 1,871,987; norm_num in any form 216,495; the ring normalizer 409,513; grind 229,395
+   The release states lemmas of its own under one of the names, on 17 lines (first ones):
+      PaperLib/Algebra/Quaternion/HybridNumberAnalysis.lean:298: @[simp] theorem inv_zero : inv (0 : HybridNumber K) = 0 :=
+      PaperLib/Algebra/Quaternion/SplitQuaternion.lean:489: @[simp] theorem inv_zero : inv (0 : SplitQuaternion K) = 0 :=
+      PaperLib/Analysis/Complex/BiharmonicAlgebra/Defs.lean:748: theorem inv_zero : (0 : BiharmonicAlgebra)⁻¹ = 0 := by
+      PaperLib/Analysis/FunctionSpace/MusielakOrliczSeq/OrliczFunction.lean:290: theorem inv_zero : Φ.inv 0 = 0 :=
+      PaperLib/Analysis/Sobolev/HDiv/Basic.lean:349: theorem HDiv.div_zero : HDiv.div (0 : HDiv Ω) = 0 := by
+      PaperLib/Analysis/Sobolev/PeriodicHDiv.lean:476: @[simp] theorem div_zero : div (0 : Space d L) = 0 := map_zero divL
+      PaperLib/Analysis/Sobolev/ZeroNormalDiv.lean:289: theorem div_zero : div (0 : Space μ Ω) = 0 :=
+      PaperLib/Analysis/StarAlgebra/CStarSeminorm.lean:382: @[simp] theorem sSup_empty : sSup (∅ : Set (CStarSeminorm A)) = 0 := by

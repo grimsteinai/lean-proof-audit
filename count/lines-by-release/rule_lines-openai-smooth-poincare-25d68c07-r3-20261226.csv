@@ -1,0 +1,43 @@
+path,line,names,kinds,text
+lean/OAI/Analysis/LocalFlow/Existence.lean,88,zero_div,B,"rw [scaled x hx 0 (by simp [hδ]), zero_div]"
+lean/OAI/DifferentialTopology/Handles/MoveSphere.lean,64,zero_div,B,"simp only [comp_apply, F, zero_div]"
+lean/OAI/DifferentialTopology/Handles/WhitneyDisk/Bigon.lean,174,zero_div,B,"simp only [v, b.1, newHeight, localizedDisplacement, verticalDisplacement, norm_zero, zero_div, sub_zero, sub_self, mul_zero]"
+lean/OAI/GeometricTopology/RadialCoordinates/Scaling.lean,140,zero_div,B,"rw[radiusAdjustment, zero_div, min_eq_left (le_max_left ..)]; ring"
+lean/OAI/GeometricTopology/Shrinking/PluggedTorus.lean,130,div_eq_zero_iff,B,"simp [collapsedRadius, center, max_eq_right (sub_nonneg.mpr k.le), div_eq_zero_iff, (sub_pos.mpr d).ne', eq_comm (a := (0 : ℝ)), (sub_pos.mpr k).ne'] at c"
+lean/OAI/GeometricTopology/Shrinking/PluggedTorus.lean,229,zero_div,B,"simp only [sub_self, le_refl, max_eq_left, zero_div, mul_zero, add_zero] at c"
+lean/OAI/Yamabe/Clutching/RadialIntegral.lean,177,integral_undef,A,"rw [integral_undef h, eq_comm, neg_eq_zero] at hint"
+lean/OAI/Yamabe/Cohomology/LocalDuality.lean,156,zero_div,B,"rw [show q = 0 by dsimp [q]; rw [this, zero_div], zero_smul]"
+lean/OAI/Yamabe/Degree/AffineInverse.lean,67,fderiv_zero_of_not_differentiableAt,A,"· simp [fderiv_zero_of_not_differentiableAt hf,"
+lean/OAI/Yamabe/Degree/AffineInverse.lean,68,fderiv_zero_of_not_differentiableAt,A,fderiv_zero_of_not_differentiableAt (hdiff.not.mp hf)]
+lean/OAI/Yamabe/Degree/Linearization.lean,84,fderiv_zero_of_not_differentiableAt,A,"· rw [fderiv_zero_of_not_differentiableAt hd, ContinuousLinearMap.zero_comp]"
+lean/OAI/Yamabe/Degree/Linearization.lean,92,fderiv_zero_of_not_differentiableAt,A,"· rw [fderiv_zero_of_not_differentiableAt hd, ContinuousLinearMap.zero_comp]"
+lean/OAI/Yamabe/Degree/RegularPerturbations.lean,197,fderiv_zero_of_not_differentiableAt,A,"· exact ⟨0, by rw [map_zero, fderiv_zero_of_not_differentiableAt d]; rfl⟩"
+lean/OAI/Yamabe/Localization/EnergyPieces.lean,157,zero_div,B,have hg : regularOrbitIntegral b q z ≤ 0 := hf.clamp.trans (by rw [zero_div])
+lean/OAI/Yamabe/Manifolds/LaplacianMaximum.lean,57,fderiv_zero_of_not_differentiableAt,A,· simp [fderiv_zero_of_not_differentiableAt hd]
+lean/OAI/Yamabe/Manifolds/Orientation/IntegralLinearity.lean,129,integral_undef,A,integral_undef h
+lean/OAI/Yamabe/Manifolds/TorusFlat.lean,48,fderivWithin_zero_of_not_differentiableWithinAt,A,· exact .inr (fderivWithin_zero_of_not_differentiableWithinAt hf)
+lean/OAI/Yamabe/Monopole/PositivityCertificates.lean,86,sub_eq_zero_of_le,B,"· rw [Nat.sub_eq_zero_of_le hi, zero_add, Nat.cast_sub hi, abs_sub_comm, abs_of_nonneg]"
+lean/OAI/Yamabe/Monopole/PositivityCertificates.lean,88,sub_eq_zero_of_le,B,"· rw [Nat.sub_eq_zero_of_le hi, add_zero, Nat.cast_sub hi, abs_of_nonneg]"
+lean/OAI/Yamabe/Monopole/TorusLieCoord.lean,54,div_eq_zero_iff,B,"rw [root_one, div_eq_zero_iff]"
+lean/OAI/Yamabe/RoundSphere/Transition.lean,110,inv_zero,A,"chartTransition 0 = 0 := by rw [← norm_eq_zero, norm_chartTransition, norm_zero, inv_zero]"
+lean/OAI/Yamabe/Surgery/ArcTorus/MeridianTwist.lean,127,zero_div,B,"zero_mul, zero_div, add_zero, one_mul]"
+lean/OAI/Yamabe/Surgery/ArcTorus/RestorationCalculus.lean,563,zero_div,B,"rw [abs_zero, zero_div, add_zero]"
+lean/OAI/Yamabe/Surgery/Drilling/OuterAnnulus.lean,215,zero_div,B,"hv.diff_half, ang_0 hi, zero_div, map_zero]"
+lean/OAI/Yamabe/Surgery/Drilling/OuterAnnulus.lean,246,zero_div,B,"rw [hv.velocity, ang_0 hi, zero_div, zero_add, CornerProfile.alpha_apply]"
+lean/OAI/Yamabe/Surgery/Pants/Geometry.lean,76,integral_undef,A,exact Real.pi_ne_zero (HexIntegral.integral_density.symm.trans (integral_undef h))
+lean/OAI/Yamabe/Surgery/ProductGeometry/SurfaceScalar.lean,87,log_neg_eq_log,A,"simp [deltaV, cutoff, hyperV, hyperH, Real.log_neg_eq_log]"
+lean/OAI/Yamabe/Surgery/ProductGeometry/SurfaceScalar.lean,186,log_neg_eq_log,A,"simp [V, ToricCorner.ExceptionalProfile.V_neg, deltaV_neg, Real.log_neg_eq_log]"
+lean/OAI/Yamabe/Surgery/ReferenceExists.lean,497,toReal_top,A,"rw [← hvol, measureReal_def, hh, ENNReal.toReal_top]⟩"
+lean/OAI/Yamabe/Surgery/ToricCorner/CenterIdentities.lean,291,zero_div,B,"(by rw [sh, hx, zero_div]) (by rw [sh]; positivity)"
+lean/OAI/Yamabe/Surgery/ToricCorner/CenterPotential.lean,165,zero_div,B,"rw [hx, zero_div, abs_zero]; linarith [ExceptionalProfile.cut_one]"
+lean/OAI/Yamabe/Surgery/ToricCorner/DiagonalBounds.lean,58,zero_div,B,((Jet.zero ..).div_const s).refine (div_self hs.ne') (zero_div _)
+lean/OAI/Yamabe/Surgery/ToricCorner/DiagonalBounds.lean,61,zero_div,B,((Jet.one ..).div_const s).refine (zero_div _) (div_self hs.ne')
+lean/OAI/Yamabe/Surgery/ToricCorner/ExceptionalStretch.lean,150,zero_div,B,"simp only [ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, zero_pow, mul_zero, zero_div]"
+lean/OAI/Yamabe/Surgery/ToricCorner/PitchParameters.lean,160,zero_div,B,"rw [speed, he.deriv_eq, deriv_const, mul_zero, zero_div, (P.late D hy'.le).2]"
+lean/OAI/Yamabe/Surgery/ToricCorner/ShearIdentities.lean,71,zero_div,B,"simp only [rayField, tail_eq_recipe, recipe, hq, hm, ha, hax, zero_div, mul_zero, sub_zero,"
+lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean,78,div_zero,A,theorem div_zero (u : TangentialTrace) (h : projection t .longitudinal u = 0) :
+lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean,85,div_zero,A,apply div_zero
+lean/OAI/Yamabe/TorusCap/Boundary/CompactnessSmoothing.lean,107,div_zero,A,"refine ⟨div_of_l k t bc.l_zero, div_zero k r _ (proj_reference r (by decide)), ?_⟩"
+lean/OAI/Yamabe/TorusCap/ComplexBoundaryProblem.lean,73,fderiv_zero_of_not_differentiableAt,A,· exact Or.inr (fderiv_zero_of_not_differentiableAt h)
+lean/OAI/Yamabe/TorusCap/TangentialDerivative.lean,135,div_zero,A,@[simp] protected theorem div_zero (t) (y) :
+lean/OAI/Yamabe/Uhlenbeck/LpIntegral.lean,46,integral_undef,A,· rw [integral_undef hi]

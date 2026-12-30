@@ -1,0 +1,12 @@
+REPORT of count_the_steps_that_use_the_rule_without_naming_it-r1-20261226.py
+SILENT | PROOF | declarations whose checked term holds div_zero or inv_zero | of them, a line of the code names the rule | of them, no line names it | of these last, under the main theorems
+SILENT | OpenAI's Navier–Stokes proof | 51 | 7 | 44 | 38
+SILENT | OpenAI's Euler proof | 16 | 11 | 5 | 5
+SILENT | OpenAI's proof on the smooth Poincaré conjecture | 29 | 1 | 28 | 28
+SILENT | the Navier–Stokes proof of Alpöge and Buckmaster | 131 | 11 | 120 | 120
+SILENT | the Riemann proof, version of 16 December 2026 | 18 | 5 | 13 | 13
+SILENT | the Riemann proof, version of 21 December 2026 | 15 | 5 | 10 | 10
+SILENT | the exotic four-sphere of Levent Alpöge | 227 | 69 | 158 | 156
+SUM | 7 proofs | 487 declarations hold the rule | 109 with a line that names it | 378 without one | 370 of these under the main theorems
+
+PASS  in every proof the two parts add up to the whole

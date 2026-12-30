@@ -1,0 +1,248 @@
+# proof-term-trace-in-stages.yml: has GitHub's own machines read Lean's proof terms of a release that takes longer to compile than the six hours
+# that GitHub gives one job.
+#
+# Job 1, compile: a row of stages, one after another. Each stage fetches the release at the counted commit, takes over the compiled files that the
+# stage before it saved, compiles for at most 4 hours and 50 minutes, and saves what is compiled. Once a stage has finished the work, every stage
+# after it ends within a few minutes.
+# Job 2, trace: takes over the compiled files, has Lean confirm that nothing is left to compile, and runs the proof-term trace, as the workflow
+# proof-term-trace does for the smaller releases.
+# Job 3, keep: writes what Lean printed into this repository, under lean-trace/recorded/by-githubs-machines, one folder for each run.
+#
+# It starts by hand only: Actions, proof-term-trace-in-stages, Run workflow, with the release chosen from the list. If the stages end before the work
+# is done, start it once more: the first stage of the new run takes over the files that the last run saved (GitHub keeps them for seven days after
+# their last use, up to 10 GB for a repository).
+# GitHub gives public repositories four processors and 16 GB of memory without a charge.
+#
+# Revision 1, 26 December 2026, by Claude Opus 5.6 (claude-opus-5-6) via claude.ai, under the direction of Grimm Oracular Δαίμων.
+# Copyright (c) 2026 Grimm Oracular Δαίμων. Licensed under the MIT License.
+name: proof-term-trace-in-stages
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: 'The release to compile and to read'
+        required: true
+        type: choice
+        options:
+          - alpoge-exotic-four-sphere
+          - openai-birch-and-swinnerton-dyer
+permissions:
+  contents: read
+concurrency:
+  group: proof-term-trace-in-stages
+  cancel-in-progress: false
+jobs:
+  choose:
+    name: the release and its commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      repo: ${{ steps.pick.outputs.repo }}
+      commit: ${{ steps.pick.outputs.commit }}
+      dir: ${{ steps.pick.outputs.dir }}
+      module: ${{ steps.pick.outputs.module }}
+      mains: ${{ steps.pick.outputs.mains }}
+    steps:
+      - name: Look the release up
+        id: pick
+        env:
+          RELEASE: ${{ inputs.release }}
+        run: |
+          case "$RELEASE" in
+            alpoge-exotic-four-sphere)
+              repo=manolesc/ExoticFourSphere; commit=5845c7a2c1838138f1b73a862cb7225736977f77; dir=.
+              module=ExoticFourSphere; mains=MonopoleEquations.existsExoticFourSphere ;;
+            openai-birch-and-swinnerton-dyer)
+              repo=openai/math; commit=25d68c071b4859f800ddbe07a3d51f37830104d2; dir=lean
+              module=OAI.NumberTheory.BSD.WeakBSD; mains=WeierstrassCurve.Affine.Rat.weakBSD ;;
+            *) echo "unknown release: $RELEASE"; exit 1 ;;
+          esac
+          for k in repo commit dir module mains; do echo "$k=${!k}" | tee -a "$GITHUB_OUTPUT"; done
+  compile:
+    name: compile, stage ${{ matrix.stage }}
+    needs: choose
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        stage: [1, 2, 3, 4, 5, 6]
+    steps:
+      - name: Make room on the disk, and add swap space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          sudo docker image prune --all --force || true
+          sudo fallocate -l 12G /more_swap && sudo chmod 600 /more_swap && sudo mkswap /more_swap && sudo swapon /more_swap || true
+          df -h /
+          free -h
+          nproc
+      - name: Lean's installer, elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: The release, at the counted commit
+        run: |
+          git init release
+          cd release
+          git remote add origin "https://github.com/${{ needs.choose.outputs.repo }}.git"
+          git fetch --depth 1 origin "${{ needs.choose.outputs.commit }}"
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+      - name: The compiled files of the stage before
+        uses: actions/cache/restore@v5
+        with:
+          path: release/${{ needs.choose.outputs.dir }}/.lake/build
+          key: stages-${{ inputs.release }}-${{ needs.choose.outputs.commit }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.stage }}
+          restore-keys: |
+            stages-${{ inputs.release }}-${{ needs.choose.outputs.commit }}-
+      - name: Is the work finished already?
+        id: before
+        working-directory: release/${{ needs.choose.outputs.dir }}
+        run: |
+          if [ -f .lake/build/STAGES-FINISHED ]; then echo "finished=yes" >> "$GITHUB_OUTPUT"; else echo "finished=no" >> "$GITHUB_OUTPUT"; fi
+          echo "compiled files taken over: $(find .lake/build -name '*.olean' 2>/dev/null | wc -l)"
+      - name: Ready-made compiled files (Mathlib's, and the release's own where it publishes them)
+        if: steps.before.outputs.finished == 'no'
+        working-directory: release/${{ needs.choose.outputs.dir }}
+        run: |
+          lake exe cache get || true
+          df -h /
+      - name: Compile, for at most 4 hours and 50 minutes
+        if: steps.before.outputs.finished == 'no'
+        working-directory: release/${{ needs.choose.outputs.dir }}
+        run: |
+          code=0
+          timeout --signal=INT --kill-after=120 290m lake build "${{ needs.choose.outputs.module }}" > "$GITHUB_WORKSPACE/build.log" 2>&1 || code=$?
+          tail -n 40 "$GITHUB_WORKSPACE/build.log"
+          echo "compiled files at the end of this stage: $(find .lake/build -name '*.olean' 2>/dev/null | wc -l)"
+          df -h /
+          if [ "$code" -eq 0 ]; then
+            touch .lake/build/STAGES-FINISHED
+            echo "THE WORK IS FINISHED"
+          elif [ "$code" -eq 124 ] || [ "$code" -eq 130 ] || [ "$code" -eq 137 ]; then
+            echo "the time of this stage is over; the next stage goes on"
+          else
+            echo "lake ended with the code $code, which is not the end of the time"
+            exit "$code"
+          fi
+      - name: Save the compiled files for the next stage
+        if: always() && steps.before.outputs.finished == 'no'
+        uses: actions/cache/save@v5
+        with:
+          path: release/${{ needs.choose.outputs.dir }}/.lake/build
+          key: stages-${{ inputs.release }}-${{ needs.choose.outputs.commit }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.stage }}
+  trace:
+    name: read the proof terms
+    needs: [choose, compile]
+    if: always() && needs.choose.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Make room on the disk, and add swap space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          sudo fallocate -l 12G /more_swap && sudo chmod 600 /more_swap && sudo mkswap /more_swap && sudo swapon /more_swap || true
+      - name: This repository (for the Lean file of the trace)
+        uses: actions/checkout@v7
+      - name: Lean's installer, elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: The release, at the counted commit
+        run: |
+          git init release
+          cd release
+          git remote add origin "https://github.com/${{ needs.choose.outputs.repo }}.git"
+          git fetch --depth 1 origin "${{ needs.choose.outputs.commit }}"
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+      - name: The compiled files of the last stage
+        uses: actions/cache/restore@v5
+        with:
+          path: release/${{ needs.choose.outputs.dir }}/.lake/build
+          key: stages-${{ inputs.release }}-${{ needs.choose.outputs.commit }}-the-newest
+          restore-keys: |
+            stages-${{ inputs.release }}-${{ needs.choose.outputs.commit }}-
+      - name: Is the work finished?
+        working-directory: release/${{ needs.choose.outputs.dir }}
+        run: |
+          if [ ! -f .lake/build/STAGES-FINISHED ]; then
+            echo "The stages ended before the work was done. Start the workflow once more: it goes on from the files that were saved."
+            exit 1
+          fi
+          lake exe cache get || true
+          lake build "${{ needs.choose.outputs.module }}" 2>&1 | tail -n 20
+      - name: The trace, first on the small project with this release's own version of Lean
+        env:
+          TRACE_ROOTS: Stand
+          TRACE_MAINS: Stand.main1,Stand.main2,Stand.main3,Stand.missing
+          TRACE_MAX_CHAINS: "6"
+        run: |
+          set -o pipefail
+          cp -r lean-trace/stand_in_project first-try
+          cp "release/${{ needs.choose.outputs.dir }}/lean-toolchain" first-try/lean-toolchain
+          cd first-try
+          cat lean-toolchain
+          lake build
+          { echo "import Lean"; echo "import Stand"; cat ../lean-trace/proof_term_trace_body.lean; } > proof_term_trace.lean
+          lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/first-try-${{ inputs.release }}.txt"
+      - name: The proof-term trace
+        working-directory: release/${{ needs.choose.outputs.dir }}
+        env:
+          TRACE_MAINS: ${{ needs.choose.outputs.mains }}
+          TRACE_MAX_CHAINS: "6"
+        run: |
+          set -o pipefail
+          roots=$(ls -d */ *.lean 2>/dev/null | sed 's#/$##; s#\.lean$##' | sort -u | paste -sd, -)
+          export TRACE_ROOTS="$roots"
+          echo "TRACE_ROOTS=$TRACE_ROOTS"
+          { echo "import Lean"; echo "import ${{ needs.choose.outputs.module }}"; cat "$GITHUB_WORKSPACE/lean-trace/proof_term_trace_body.lean"; } > proof_term_trace.lean
+          lake env lean proof_term_trace.lean | tee "$GITHUB_WORKSPACE/trace-${{ inputs.release }}.txt"
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: trace-${{ inputs.release }}
+          path: |
+            first-try-${{ inputs.release }}.txt
+            trace-${{ inputs.release }}.txt
+          if-no-files-found: ignore
+  keep:
+    name: keep what Lean printed, in this repository
+    needs: trace
+    if: needs.trace.result == 'success' && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: This repository, at the branch the run was started on
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - name: The files of this run
+        uses: actions/download-artifact@v8
+        with:
+          path: fetched
+      - name: Write them under lean-trace/recorded/by-githubs-machines, and commit
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -e
+          dest="lean-trace/recorded/by-githubs-machines/run-in-stages-${{ github.run_number }}-$(date -u +%Y%m%d)"
+          mkdir -p "$dest"
+          cp -r fetched/. "$dest/"
+          {
+            echo "What Lean printed in run ${{ github.run_number }} of the workflow proof-term-trace-in-stages"
+            echo "release: ${{ inputs.release }}; commit of this repository: ${{ github.sha }}"
+            echo "written on: $(date -u '+%Y-%m-%d %H:%M UTC')"
+          } > "$dest/ABOUT-THIS-RUN.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$dest"
+          git commit -m "Keep what Lean printed in run ${{ github.run_number }} of proof-term-trace-in-stages"
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:$BRANCH"

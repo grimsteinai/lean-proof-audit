@@ -1,0 +1,47 @@
+REPORT of count_what_lean_warned_of-r1-20261226.py
+
+WARNINGS | PROOF | LEAN | warnings that Lean printed | of them about a division by zero | declarations that hold div_zero or inv_zero | of them under the main theorems | last line of the build
+WARNINGS | OpenAI's Navier–Stokes proof | Lean 4.34.0-rc2 | 0 | 0 | 51 | 45 | Build completed successfully (9371 jobs)
+WARNINGS | OpenAI's Euler proof | Lean 4.34.0-rc2 | 0 | 0 | 16 | 13 | Build completed successfully (10591 jobs)
+WARNINGS | OpenAI's proof on the smooth Poincaré conjecture | Lean 4.34.1 | 11 | 0 | 29 | 28 | Build completed successfully (6515 jobs)
+WARNINGS | the Navier–Stokes proof of Alpöge and Buckmaster | Lean 4.33.1 | 2261 | 0 | 131 | 131 | Build completed successfully (10963 jobs)
+WARNINGS | the Riemann proof, version of 16 December 2026 | Lean 4.37.0-rc2 | 213 | 0 | 18 | 18 | Build completed successfully (31419 jobs)
+WARNINGS | the Riemann proof, version of 21 December 2026 | Lean 4.38.0-rc2 | 22 | 0 | 15 | 15 | Build completed successfully (33589 jobs)
+WARNINGS | the exotic four-sphere of Levent Alpöge | Lean 4.33.1 | 12770 | 0 | 227 | 225 | Build completed successfully (15127 jobs)
+SUM | 7 proofs | 15277 warnings | 0 about a division by zero | 487 declarations that hold the rule | 475 of them under the main theorems
+
+What the warnings were about:
+   4904  linter.unusedSimpArgs (a rule listed for the simplifier and left unused)
+   3976  a name that is out of date (deprecated)
+   3143  linter.unusedSectionVars (an assumption carried along and not needed)
+   1338  linter.unusedVariables (a variable that is never used)
+    622  linter.unusedTactic (a step that does nothing)
+    423  linter.unreachableTactic (a step that is never reached)
+    385  linter.unnecessarySeqFocus
+    381  linter.style.haveILetI
+     62  linter.unnecessarySimpa (a longer command than needed)
+     11  the build tool lake, on the state of a folder it fetched
+      6  linter.ambiguousOpen
+      6  other: Definition … of class type is semireducible. Most type class instances
+      6  linter.dupNamespace
+      3  other: this constant has no effect on the linear combination; it can be dropp
+      3  other: … does not have the … attribute
+      2  linter.overlappingInstances
+      1  linter.unusedRCasesPattern
+      1  other: Try this: intro W W' W'' _ _ _ _ _ _ γ e A Γ ψ Γ' χ j z a b hγ ha hb h
+      1  other: Try this: intro r s V _ _ _ P τ hP e U O A z lam pq g he hA hez hlam h
+      1  other: Try this: intro r s V _ _ _ P τ hP ι l C K e A j x₀ R₀ e' hL z lam pq 
+      1  other: Try this: intro e U f ζ ε he hf hζ hε… hε… x hx hR hfC hζC hζ… hζ… hor
+      1  other: Left-hand side of simp theorem has a variable as head symbol. This mea
+
+The small test project (v4.34.0-rc2): 1 warning, about line 6 of Stand/A.lean
+  the line:    theorem listedButUnused (a : Nat) : a + 0 = a := by simp only [Nat.add_zero, Nat.div_zero]
+  the warning: warning: Stand/A.lean:6:77: This simp argument is unused:   Nat.div_zero
+  lines that state a division by zero and got no warning: 5
+    line 3: theorem viaRw (a : Nat) : a / 0 + 0 = 0 := by rw [Nat.div_zero]
+    line 4: theorem viaSimpList (a : Nat) : a / 0 = 0 := by simp only [Nat.div_zero]
+    line 5: theorem viaSimpSilent (a : Nat) : a / 0 = 0 := by simp
+    line 7: theorem viaTerm (a : Nat) : a / 0 = 0 := Fake.div_zero a
+    line 9: theorem notReached (a : Nat) : a / 0 = 0 := Nat.div_zero a
+
+PASS  Lean printed 15277 warnings while it compiled 7 proofs, and none speaks of a division by zero
