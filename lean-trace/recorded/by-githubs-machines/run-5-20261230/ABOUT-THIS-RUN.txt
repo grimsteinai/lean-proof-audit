@@ -1,0 +1,4 @@
+What Lean printed in run 5 of the workflow proof-term-trace
+started by: push; commit of this repository: 1c9db3e1d777a71eb11402ad642a8b0369af83f7
+written on: 2026-12-30 23:42 UTC; files kept here: 22
+self-test: success; releases: success

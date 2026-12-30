@@ -1,0 +1,42 @@
+PROOF-TERM TRACE. Lean 4.37.0-rc2
+modules of the release: first names [Stand]
+main theorems asked for: 4; found in what Lean loaded: 3
+   NOT FOUND: Stand.missing
+declarations of the release that Lean loaded (helpers Lean makes included): 11
+rule constants present in the libraries: 45
+declarations of the release that the main theorems rest on, through the proof terms: 9
+
+RESULT
+declarations of the release whose checked term holds a rule of the list: 5; of them the main theorems rest on: 4
+   holding a rule of kind A (every use gives a value where mathematics gives none): 5; of them the main theorems rest on: 4
+   holding div_zero or inv_zero (a number divided by zero, or the inverse of zero, given the value zero): 5; of them the main theorems rest on: 4
+
+RULE BY RULE (declarations whose term holds it; of them, those the main theorems rest on)
+   div_zero (kind A): 5; 4
+
+CHAINS, from a main theorem down to a declaration whose term holds the rule (up to 6 for a rule, the shortest first)
+
+RULE div_zero: 4 declarations on the way to a main theorem
+   chain of 1 steps, ending in a term that holds [Fake.div_zero]:
+      [0] Stand.main2   [Stand.B, line 5]
+      [1] Stand.viaTerm   [Stand.A, line 7]
+   chain of 1 steps, ending in a term that holds [Nat.div_zero]:
+      [0] Stand.main2   [Stand.B, line 5]
+      [1] Stand.viaRw   [Stand.A, line 3]
+   chain of 1 steps, ending in a term that holds [Nat.div_zero]:
+      [0] Stand.main1   [Stand.B, line 4]
+      [1] Stand.viaSimpList   [Stand.A, line 4]
+   chain of 2 steps, ending in a term that holds [Nat.div_zero]:
+      [0] Stand.main2   [Stand.B, line 5]
+      [1] Stand.mid   [Stand.B, line 3]
+      [2] Stand.viaSimpSilent   [Stand.A, line 5]
+
+EVERY DECLARATION OF THE RELEASE WHOSE TERM HOLDS A RULE (on the way to a main theorem: yes or no)
+   yes | Stand.viaRw | Stand.A, line 3 | [Nat.div_zero]
+   yes | Stand.viaTerm | Stand.A, line 7 | [Fake.div_zero]
+   yes | Stand.viaSimpList | Stand.A, line 4 | [Nat.div_zero]
+   no  | Stand.notReached | Stand.A, line 9 | [Nat.div_zero]
+   yes | Stand.viaSimpSilent | Stand.A, line 5 | [Nat.div_zero]
+
+FOR SCALE: constants below the main theorems, the libraries included: 240; library declarations among them whose own term holds a rule: 1
+END OF THE PROOF-TERM TRACE
